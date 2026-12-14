@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-236 parts searched, 139 with at least one SEC filer, 304 companies, 258 with a ticker.
+[note kept private]
 
 ## Leading-edge logic wafer fabrication (the GPU and ASIC compute die, TSMC N4/N3 class, N2 coming)
 
@@ -18,7 +18,7 @@ The compute chip itself: billions of transistors printed in layers on a silicon 
   https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm
 - ADVANCED MICRO DEVICES INC (AMD) 5 hits, 10-Q filed 2026-11-04 [buys it]
   https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm
-- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF) 2 hits, 20-F filed 2026-04-16 [makes it]
+- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF (type unknown)) 2 hits, 20-F filed 2026-04-16 [makes it]
   Checked: 2nm/3nm leading-edge logic wafer fabrication
   > In 2026 , we anticipate our capital expenditures to focus primarily on the following: • installing and expanding capacity, mainly for 2-nanometer and 3-nanometer nodes, including building/facility expansion for Fab 20, Fab 21 and Fab 22; • expanding capacity for specialty technologies and advanced packaging, including building/facility expansion for Fab 24; and • investing in research and development projects for new process technologies.
   https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
@@ -49,7 +49,7 @@ High-bandwidth memory (HBM) is the fast memory sitting right next to an AI accel
 - AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [buys it]
   > Some FCBGA products incorporate 2.5D technology, which utilizes high density silicon interposers to enable the integration of high-performance chips, such as high bandwidth memory and graphics processors, into a single package.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - CAMTEK LTD (CAMT) 6 hits, 20-F filed 2026-03-19 [supplies inputs or tools]
   Checked: inspection and metrology systems for HBM
@@ -71,22 +71,22 @@ High-bandwidth memory (HBM) is the fast memory sitting right next to an AI accel
   https://www.sec.gov/Archives/edgar/data/1387467/000162828026071659/aosl-20260930.htm
 - ChangXin Memory Technologies (CXMT) (no ticker) [research]
   > Developing domestic HBM3 (knowledge, unverified)
-- SK hynix (000660) [research]
+- SK hynix (SKHY (type unknown), HXSCL (type unknown), KRX:000660; no current SEC reports (no periodic report on file; registered: 8-A12B 0001193125-26-299071 2026-07-09); no verified US equity line) [research]
   > HBM3E/HBM4 stacks, MR-MUF process; incumbent leader
-- Samsung Electronics (005930) [research]
+- Samsung Electronics (KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > HBM3E/HBM4 stacks using NCF TCB; HBM4 shipping since 2Q26
 
-Buyers (they say they purchase it): ARM HOLDINGS PLC /UK (ARM); AIRGAIN INC (AIRG); CHIPMOS TECHNOLOGIES INC (IMOS); GCT Semiconductor Holding, Inc. (GCTS, GCTS-WT)
+Buyers (they say they purchase it): ARM HOLDINGS PLC /UK (ARM); AIRGAIN INC (AIRG); CHIPMOS TECHNOLOGIES INC (IMOS); GCT Semiconductor Holding, Inc. (GCTS, GCTS-WT (type unknown))
 
 ## 2.5D advanced packaging (CoWoS-class: silicon interposers, chip-on-wafer bonding)
 
 A modern AI accelerator is not one chip. It is a large GPU or ASIC compute die sitting side by side with several stacks of HBM memory. CoWoS (Chip-on-Wafer-on-Substrate) is the packaging process that connects them. Compute and memory dies are bonded face-down onto a thin slab of silicon, the interposer, which carries thousands of very fine wires and through-silicon vias. That assembly is then mounted on a large organic (ABF) package substrate. Without this step the memory cannot be wired to the processor at the needed bandwidth. TSMC invented and dominates it, and its CoWoS-S/R/L variants carry nearly all Nvidia and most custom ASIC volume. The front end (interposer making and chip-on-wafer bonding) uses semiconductor-fab techniques. The back end (wafer-on-substrate, molding, ball attach) is the part Amkor, SPIL and ASE already do. It is hard because interposers keep getting larger (multiple-reticle sizes), yield losses on expensive known-good dies are costly, and capacity needs scarce bonders, wet-process tools, inspection tools and ABF substrates. Capacity has been a gating factor on AI accelerator shipments since 2023.
 
-- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF) 10 hits, also in our research, 20-F filed 2026-04-16 [makes it]
+- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF (type unknown)) 10 hits, also in our research, 20-F filed 2026-04-16 [makes it]
   Checked: CoWoS advanced packaging services
   > tsm-20251231 false FY 0001046179 2025 xbrli:shares iso4217:TWD iso4217:USD iso4217:TWD xbrli:shares iso4217:USD xbrli:shares xbrli:pure iso4217:JPY tsm:vote tsm:patent tsm:segment 0001046179 2025-01-01 2025-12-31 0001046179 dei:BusinessContactMember 2025-01-01 2025-12-31 0001046179 2025-12-31 0001046179 2024-12-31 0001046179 2023-01-01 2023-12-31 0001046179 2024-01-01 2024-12-31 0001046179 tsm:AmericanDepositarySharesMember 2023-01-01 2023-12-31 0001046179 tsm:AmericanDepositarySharesMember 2024-01-01 2024-12-31 0001046179 tsm:AmericanDepositarySharesMember 2025-01-01 2025-12-31 0001046179 ifr...
   https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
-- SCHMID Group N.V. (SHMD, SHMDW) 8 hits, 20-F filed 2026-05-15 [supplies inputs or tools]
+- SCHMID Group N.V. (SHMD, SHMDW (warrant)) 8 hits, 20-F filed 2026-05-15 [supplies inputs or tools]
   Checked: PCB and substrate manufacturing technology/equipment
   > While concepts such as chiplet-based architectures and advanced packaging (e.g., CoWoS) continue to evolve, SCHMID primarily benefits from upstream PCB and substrate manufacturing technologies required to support these architectures.
   https://www.sec.gov/Archives/edgar/data/1987240/000110465926062643/shmd-20251231x20f.htm
@@ -106,11 +106,11 @@ A modern AI accelerator is not one chip. It is a large GPU or ASIC compute die s
   https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm
 - Amkor Technology (AMKR) [research]
   > Back-end (wafer-on-substrate) steps for CoWoS under TSMC licence; own 2.5D/S-SWIFT and fan-out; copper hybrid bonding in development
-- Samsung Electronics (I-Cube, X-Cube) (005930.KS) [research]
+- Samsung Electronics (I-Cube, X-Cube) (KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > I-Cube 2.5D interposer packaging
 - Siliconware Precision Industries (SPIL) (no ticker) [research]
   > CoWoS wafer-on-substrate back end; building chip-on-wafer lines
-- UMC (United Microelectronics) (2303.TW, UMC) [research]
+- UMC (United Microelectronics) (UMC, TWSE:2303) [research]
   > Silicon interposer wafers (merchant interposer supplier for 2.5D; historically for Xilinx and others)
 
 Buyers (they say they purchase it): Credo Technology Group Holding Ltd (CRDO)
@@ -147,14 +147,14 @@ Every chip, and every finished package, is electrically tested. Probe cards touc
 - SEQUANS COMMUNICATIONS (SQNS) 6 hits, 20-F filed 2026-05-11 [only mentions it]
   > In addition, we provide our customers with design support, in the form of reference designs that specify recommended methods for interconnecting our chips to surrounding devices, such as host processors, memory and RF front-end components as well as tools to integrate with products from major automatic test equipment vendors.
   https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [only mentions it]
+- STMicroelectronics N.V. (STM, STMEF (type unknown)) 6 hits, 20-F filed 2026-02-26 [only mentions it]
   > The manufacturing tools that we use in the back-end process include bonders, burn-in ovens, testers and other specialized equipment.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
 - VICOR CORP (VICR) 6 hits, 10-K filed 2026-03-02 [only mentions it]
   > Our quality assurance practices include rigorous testing and, as necessary, burn-in and temperature cycling (i.e., extended operation of a product to confirm performance) of our products using automated equipment.
   https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm
 
-Buyers (they say they purchase it): LFTD PARTNERS INC. (LIFD); Nuvectis Pharma, Inc. (NVCT); CHIPMOS TECHNOLOGIES INC (IMOS); TD SYNNEX CORP (SNX); NEXTNRG, INC. (NXXT); Vroom, Inc. (VRM, VRMWW); 3 E Network Technology Group Ltd (MASK); Bionano Genomics, Inc. (BNGO)
+Buyers (they say they purchase it): LFTD PARTNERS INC. (LIFD); Nuvectis Pharma, Inc. (NVCT); CHIPMOS TECHNOLOGIES INC (IMOS); TD SYNNEX CORP (SNX); NEXTNRG, INC. (NXXT); Vroom, Inc. (VRM, VRMWW (type unknown)); 3 E Network Technology Group Ltd (MASK); Bionano Genomics, Inc. (BNGO)
 
 ## HBM-grade DRAM wafer fabrication (1b/1c-class DRAM, EUV layers) and HBM base die
 
@@ -201,7 +201,7 @@ The DRAM dies and the HBM4 logic base die come from advanced fabs.
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [buys it]
   > 34 Table of Contents Package Types Number of Leads Description End-Use Applications Small Outline Plastic Package (SOP)/Thin Small Outline Plastic Package (TSOP) 8-56 Designed for memory devices including static random access memory, or SRAM, dynamic random access memory, or DRAM, fast static RAM, also called FSRAM, and flash memory devices.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [supplies inputs or tools]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [supplies inputs or tools]
   Checked: EUV lithography systems for DRAM fabs
   > We have seen strong execution of our technology roadmap across the business, most particularly in EUV with our TWINSCAN NXE:3800E system w hich conti nues to be adopted by advanced Logic and DRAM customers due to its higher productivity and cost of technology benefits .
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
@@ -233,15 +233,15 @@ A silicon interposer is a thin, blank slice of silicon, sized like a large posta
   > Silicon bridge (EMIB) and silicon base-tile interposer technology, mostly captive
 - Nhanced Semiconductors (being acquired by Quantum Computing Inc.) (no ticker) [research]
   > Advanced packaging and 2.5D/3D integration services, small scale
-- Samsung Electronics (Foundry, I-Cube) (005930) [research]
+- Samsung Electronics (Foundry, I-Cube) (KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > I-Cube silicon interposer packaging, mostly captive for HBM-plus-logic
 - Silicon Box (no ticker) [research]
   > Panel-level fan-out and chiplet interposer-class packaging
-- SkyWater Technology (SKYT) [research]
+- SkyWater Technology (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) [research]
   > Interposer technology licensed from IMEC at Florida facility; early-stage
-- TSMC (2330, TSM) [research]
+- TSMC (TSM, TSMWF (type unknown), TWSE:2330) [research]
   > CoWoS-S/L/R silicon interposers and RDL in its own advanced packaging fabs; outsources part to VIS, UMC, GF
-- Vanguard International Semiconductor (VIS) (5347) [research]
+- Vanguard International Semiconductor (VIS) (TWSE:5347; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Interposer production outsourced from TSMC (confirmed only by a TSMC 6-K sentence)
 
 ## ABF build-up package substrates (ABF film, low-CTE glass cloth, high-layer-count substrates)
@@ -250,23 +250,23 @@ An ABF substrate is a small, thick circuit board, about the size of a postage st
 
 - ASE Technology Holding Co., Ltd. (ASX) 18 hits, 20-F filed 2026-04-01 [buys it]
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- AT&S Austria Technologie & Systemtechnik AG (ATS) [research]
+- AT&S Austria Technologie & Systemtechnik AG (Vienna:ATS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ABF IC substrates (Kulim, Malaysia) and HDI PCBs.
 - Daeduck Electronics, Shennan Circuits, Zhen Ding, Simmtech, Korea Circuit, Victory Giant (not researched) (no ticker) [research]
   > IC substrates and PCBs, with ABF scale-up in progress at some (hypothesis).
-- Ibiden Co., Ltd. (4062) [research]
+- Ibiden Co., Ltd. (TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) [research]
   > High-end FC-BGA substrates for GPUs and CPUs, historically a major Nvidia GPU substrate supplier, also supplies Intel.
-- Kinsus Interconnect Technology Corp. (3189) [research]
+- Kinsus Interconnect Technology Corp. (TWSE:3189; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ABF and BT substrates, reported to gain Nvidia high-end substrate share in 2027 with Rubin.
-- LG Innotek (011070) [research]
+- LG Innotek (KRX:011070; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > FC-BGA substrates, plus camera modules and others.
-- Nan Ya Printed Circuit Board Corp. (8046) [research]
+- Nan Ya Printed Circuit Board Corp. (parent TWSE:8046) [research]
   > ABF and BT IC substrates, and reportedly some glass cloth weaving for Nittobo-type cloth.
-- Samsung Electro-Mechanics (009150) [research]
+- Samsung Electro-Mechanics (KRX:009150; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > FC-BGA substrates for AI, servers and CPUs, plus MLCCs and camera modules.
 - Shinko Electric Industries (Fujitsu group; taken private by JIC in 2025, hypothesis) (no ticker) [research]
   > FC-BGA and other IC substrates, named as an EMIB substrate partner.
-- Unimicron Technology Corp. (3037) [research]
+- Unimicron Technology Corp. (TWSE:3037; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ABF FC-BGA substrates for CoWoS-class AI packages, also PCBs.
 
 Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS)
@@ -278,23 +278,23 @@ Glass cloth is a very thin woven fabric made from glass threads (yarn). Inside a
 - Silicon Motion Technology CORP (SIMO) 1 hits, 20-F filed 2026-04-30 [buys it]
   > Other factors that could materially adversely affect our business and results of operation include, but are not limited to, our foundries and subcontractors being unable to secure the necessary raw materials from their suppliers, such as packaging component shortages, including T-Glass substrate, experience power outages, lack sufficient capacity to manufacture our products or 14 Table of Contents suffer other disruption or reduction in efficiency.
   https://www.sec.gov/Archives/edgar/data/1329394/000119312526197184/d17718d20f.htm
-- Asahi Kasei (Asahi-Schwebel) (3407) [research]
+- Asahi Kasei (Asahi-Schwebel) (TSE:3407; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Ultra-thin glass cloth for substrates via Asahi-Schwebel (Taiwan, Japan); reported entering low-CTE; not confirmed
-- Chien Jung / Jian Rong (建榮, Baotek) (5340) [research]
+- Chien Jung / Jian Rong (建榮, Baotek) (TPEx:5340) [research]
   > Weaves T-glass and other high-end cloth from Nittobo yarn; has no own yarn plant
 - Chinese weavers (e.g. Honghe/Grace Fabric, China Jushi, Sinoma Science & Technology/Taishan Fiberglass) (no ticker) [research]
   > Standard E-glass electronic cloth at scale; low-CTE T-glass reportedly lagging in yield and stability
-- Fulltech Fiber Glass (富喬 / Fu Chiao) (1815) [research]
+- Fulltech Fiber Glass (富喬 / Fu Chiao) (TWSE:1815; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Glass yarn and cloth; shifting capacity to low-Dk high-end; high-end share 45% to 60%; Thailand plant H2 2027
-- Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan (no ticker) [research]
+- Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan (parent TSE:3110) [research]
   > Glass yarn (T-glass) from Taiwan furnace; Taiwan's only T-glass yarn site per press
-- Nan Ya Plastics (1303) [research]
+- Nan Ya Plastics (TWSE:1303; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Weaves Nittobo yarn into glass cloth; reported to handle about 20% of Nittobo cloth by 2027; also makes own electronic glass cloth and copper-clad laminate
-- Nitto Boseki Co., Ltd. (Nittobo) (3110) [research]
+- Nitto Boseki Co., Ltd. (Nittobo) (TSE:3110; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > T-glass yarn and ultra-thin low-CTE glass cloth for IC substrates (about 90% share per press); also low-Dk NE-glass cloth, glass fibre and other specialty glass
-- Taiwan Glass Industry Corp. (1802) [research]
+- Taiwan Glass Industry Corp. (TWSE:1802; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Electronic glass yarn and cloth including Low-Dk and Low-CTE; claims world number two in high-end cloth
-- Unitika (3103) [research]
+- Unitika (TSE:3103; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Ultrathin low-expansion glass cloth for smartphone chip substrates
 
 ## ABF insulating film and its epoxy, silica filler and resin inputs
@@ -304,16 +304,16 @@ ABF (Ajinomoto Build-up Film) is a thin, pale epoxy sheet loaded with ultra-fine
 - ASE Technology Holding Co., Ltd. (ASX) 12 hits, 20-F filed 2026-04-01 [only mentions it]
   > Specifically, the Ajinomoto Build-up Film (ABF) substrate, a crucial component for manufacturing high-performance chips, may face a higher risk of supply shortages or extended lead times due to potential strong demand for AI, elevated manufacturing difficulty, and heavy capital requirements for capacity expansion.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- Ajinomoto Co., Inc. (Ajinomoto Fine-Techno makes the film) (2802) [research]
+- Ajinomoto Co., Inc. (Ajinomoto Fine-Techno makes the film) (TSE:2802; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ABF build-up film (GX series etc.), the dominant supplier; produced at Gunma and Kawasaki sites via Ajinomoto Fine-Techno
 - Chinese and Korean entrants (e.g. Taiwan/China resin-film developers; Doosan, Kukdo-type epoxy houses) (no ticker) [research]
   > Developing or sampling build-up dielectric films; none confirmed in volume for AI-grade substrates
-- Resonac Holdings Corporation (4004) [research]
+- Resonac Holdings Corporation (TSE:4004; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Photosensitive and other dielectric films and resin materials for packaging; not confirmed as an ABF-class build-up film supplier at scale
-- Sekisui Chemical Co., Ltd. (4204) [research]
+- Sekisui Chemical Co., Ltd. (TSE:4204; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Build-up/insulating films for substrates (reported few percent share)
 
-Buyers (they say they purchase it): KKR FS Income Trust (no ticker); Sanara MedTech Inc. (SMTI); KKR FS Income Trust Select (no ticker); FS KKR Capital Corp (FSK); ARCBEST CORP /DE/ (ARCB); FEDEX CORP (FDX); Blackstone Secured Lending Fund (BXSL); First Phosphate Corp. (FRSPF, PHOS)
+Buyers (they say they purchase it): KKR FS Income Trust (reporting: current (10-Q 2026-11-12, 0001628280-26-073181); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001193125-23-008192 (2023-01-13; a registration statement withdrawn)); Sanara MedTech Inc. (SMTI); KKR FS Income Trust Select (reporting: current (10-Q 2026-11-12, 0001628280-26-073182); equity: not listed (no ticker in SEC company_tickers_exchange.json)); FS KKR Capital Corp (FSK); ARCBEST CORP /DE/ (ARCB); FEDEX CORP (FDX); Blackstone Secured Lending Fund (BXSL); First Phosphate Corp. (PHOS (type unknown), FRSPF (type unknown); reporting: terminated 2025-04-30 (15F-12G 0001753926-25-000715); equity security unresolved)
 
 ## Underfill, non-conductive film (NCF/NCP), molded underfill and epoxy mold compound for HBM and 2.5D
 
@@ -322,15 +322,15 @@ Chips stacked in an HBM memory tower, and the large GPU-plus-memory packages bui
 - TTM TECHNOLOGIES INC (TTMI) 2 hits, 10-K filed 2025-02-21 [buys it]
   > We continue to invest in state-of-the-art equipment for precision microelectronic assembly processes including custom ceramic substrate manufacturing, eutectic die attach, precision flip chip die attach, underfill, automated epoxy dispense, wire bonding, lid attach, and lead forming.
   https://www.sec.gov/Archives/edgar/data/1116942/000095017025024839/ttmi-20241230.htm
-- Henkel (Loctite) (HEN3) [research]
+- Henkel (Loctite) (XETRA:HEN3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Capillary underfill, NCP and encapsulants
-- Namics Corporation (4971) [research]
+- Namics Corporation (TSE:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Capillary and NCF/NCP underfill, die attach and encapsulants for advanced packaging; widely cited as a leading HBM/2.5D underfill supplier
-- Resonac Holdings (4004) [research]
+- Resonac Holdings (TSE:4004; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > NCF for TC bonding, epoxy mold compound, liquid compression molding compound, TIM
 - Samsung SDI / Hanwha / Dongjin / Korean EMC makers (no ticker) [research]
   > Unverified possible EMC/NCF localisation for Samsung and SK hynix
-- Sumitomo Bakelite (4203) [research]
+- Sumitomo Bakelite (TSE:4203; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Sumitomo Bakelite Co Limited/ADR (CIK 2087852); not verified as this company)) [research]
   > Epoxy mold compound (largest EMC supplier per 2021 report), liquid molding compounds
 
 Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS)
@@ -363,25 +363,25 @@ HBM is a tower of 8 to 16 thin DRAM chips joined by thousands of tiny connection
 - Quantum Computing Inc. (QUBT) 2 hits, 10-Q filed 2026-11-09 [buys it]
   > based packaging foundry with expertise in hybrid bonding, chiplet architectures, silicon interposers, photonic device integration, advanced semiconductor packaging and manufacturing.
   https://www.sec.gov/Archives/edgar/data/1758009/000162828026072119/qubt-20260930.htm
-- SkyWater Technology, Inc (SKYT) 2 hits, 10-K filed 2025-03-14 [buys it]
+- SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) 2 hits, 10-K filed 2025-03-14 [buys it]
   > Our Florida facility adds unique interposer technology licensed from IMEC, and we expect it to also accelerate our roadmaps for other key technologies in this category including hybrid bonding, FOWLP, and assembly/test.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997425000010/skyt-20241229.htm
-- ASMPT (0522) [research]
+- ASMPT (HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > TCB (including SK hynix HBM4 orders) and hybrid bonders
 - Applied Materials (AMAT) [research]
   > Hybrid bonding partner and Besi shareholder; own wafer-bonding/CMP tools
-- BE Semiconductor Industries (Besi) (BESI) [research]
+- BE Semiconductor Industries (Besi) (Euronext Amsterdam:BESI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Hybrid bonders (leader), die attach, TCB
 - EV Group, SUSS MicroTec, Toray Engineering, SET (France), Finetech, LG Electronics (no ticker) [research]
   > Wafer bonders and W2W/D2W bonding and TCB or hybrid R&D tools (hypothesis, from knowledge)
-- Hanmi Semiconductor (042700) [research]
+- Hanmi Semiconductor (KRX:042700; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Dual TC bonders for HBM (SK hynix, Micron); developing hybrid bonders
 - Hanwha Semitech (no ticker) [research]
   > TC bonders for HBM; in patent dispute with Hanmi
-- SEMES (no ticker) [research]
+- SEMES (parent KRX:005930) [research]
   > TC bonders for Samsung HBM; developing hybrid bonders
 
-Buyers (they say they purchase it): e.l.f. Beauty, Inc. (ELF); CRYO CELL INTERNATIONAL INC (CCEL); HARTE HANKS INC (HHS); Antares Private Credit Fund (no ticker); Infinera Corp (INFN); Sunnova Energy International Inc. (NOVA)
+Buyers (they say they purchase it): e.l.f. Beauty, Inc. (ELF); CRYO CELL INTERNATIONAL INC (CCEL); HARTE HANKS INC (HHS); Antares Private Credit Fund (reporting: current (10-Q 2026-11-12, 0001193125-26-458365); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001104659-24-114219 (2024-11-05; a class registered under section 12(g))); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN); Sunnova Energy International Inc. (reporting: reports not current (latest periodic report 10-K 2025-03-03, 0001772695-25-000020; more than 15 months old); equity: delisted 2025-06-10 (25-NSE 0000876661-25-000435); former ticker NOVA)
 
 ## Wafer thinning, grinding, temporary bonding/debonding, dicing and TSV etch/fill for HBM
 
@@ -405,7 +405,7 @@ An HBM memory stack is a tower of 8 to 16 DRAM chips glued on top of each other 
   Checked: Ultra ECP 3d TSV copper-fill plating tool
   > Product extensions include the Ultra SFP ap tool for advanced packaging solutions, the Ultra C VI 18-chamber single wafer cleaning tool for advanced memory devices, and the Ultra ECP 3d platform for through-silicon-via, or tsv, application.
   https://www.sec.gov/Archives/edgar/data/1680062/000168006225000003/acmr-20241231.htm
-- Akoustis Technologies, Inc. (AKTS) 4 hits, 10-K filed 2024-10-08 [makes it]
+- Akoustis Technologies, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-097800; more than 15 months old); equity: delisted 2025-06-06 (25-NSE 0001354457-25-000512); former ticker AKTS) 4 hits, 10-K filed 2024-10-08 [makes it]
   Checked: wafer thinning, TSV via reveal and dicing-before-grinding foundry services
   > The services offer tight tolerances for TTV and final thickness accuracy, 3DICs/TSV with via reveal or grinding into interposer, DBG for ultra-thin die or increased die strength.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
@@ -428,45 +428,45 @@ An HBM memory stack is a tower of 8 to 16 DRAM chips glued on top of each other 
   Checked: TSV-middle active interposer
   > For edge AI and high-bandwidth memory applications, Our active interposer, which combines through-silicon via (TSV-middle) technology with logic processes, is currently being validated with multiple customers.
   https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm
-- Transphorm, Inc. (no ticker) 1 hits, 10-Q filed 2024-02-20 [unclear]
+- [note kept private]
   https://www.sec.gov/Archives/edgar/data/1715768/000171576824000009/tgan-20231231.htm
-- AMEC (Advanced Micro-Fabrication Equipment) (688012) [research]
+- AMEC (Advanced Micro-Fabrication Equipment) (SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > TSV deep silicon etch (my knowledge)
 - Applied Materials (AMAT) [research]
   > TSV etch, CVD liners, PVD barrier/seed, CMP for HBM (my knowledge)
-- Disco Corporation (6146) [research]
+- Disco Corporation (TSE:6146; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Disco Corporation/ADR (CIK 1671750); not verified as this company)) [research]
   > Wafer grinders, dicing saws, laser saws, polishers for HBM DRAM thinning and dicing
 - EV Group (EVG) (no ticker) [research]
   > Temporary bonding and debonding incl. IR LayerRelease laser debond for HBM and 3D DRAM; wafer bonders
-- Naura Technology (002371) [research]
+- Naura Technology (SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Etch and plating tools incl. TSV (my knowledge)
 - Plasma-Therm (no ticker) [research]
   > Plasma dicing and deep silicon etch (my knowledge)
-- SUSS MicroTec SE (SMHN) [research]
+- SUSS MicroTec SE (XETRA:SMHN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Temporary bonders and debonders, coaters, hybrid bonders
-- Tokyo Electron (8035) [research]
+- Tokyo Electron (TSE:8035; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Wafer bonders/debonders, etch, coater/developer, cleaning for HBM
-- Tokyo Seimitsu (Accretech) (7729) [research]
+- Tokyo Seimitsu (Accretech) (TSE:7729; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Dicing saws and grinders/polishers (second source to Disco, hypothesis)
 
-Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); ioneer Ltd (GSCCF, IONR); Bionano Genomics, Inc. (BNGO); QVC Group, Inc. (QVCGA, QVCGB, QVCGP); QVC INC (QVCG)
+Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); ioneer Ltd (IONR, GSCCF (type unknown)); Bionano Genomics, Inc. (BNGO); QVC Group, Inc. (reporting: terminated 2026-08-21 (15-12G 0001104659-26-099689); equity security unresolved: equity class delisted 2026-04-20 (8-K 0001355096-26-000015); former ticker QVCAQ; candidate successor CIK 1254699, QVCG (candidate, not verified: no 8-K12B or 8-K12G3 (successor issuer notice) filed by it; equity: QVCG typed common on the cover page of 10-Q 0001254699-26-000034); formerly QVCGA (type unknown), QVCGB (type unknown), QVCGP (type unknown)); QVC INC (QVCG)
 
 ## EUV lithography (scanners, optics, light source, mask blanks, pellicles)
 
 EUV (extreme ultraviolet) lithography is how the finest, most valuable layers of a leading-edge chip are printed. A scanner shines 13.5 nm light (far shorter than the 193 nm of older machines) through a patterned mirror-mask onto a silicon wafer coated with light-sensitive resist, printing wires and transistors only a few tens of nanometres wide. The light cannot pass through glass or air, so the whole machine runs in vacuum and uses only ultra-precise multilayer mirrors. The light is made by firing a high-power CO2 laser at about 50,000 tin droplets per second, which creates a plasma that radiates EUV. ASML (Netherlands) is the only company that sells production EUV scanners. Its optics come exclusively from Carl Zeiss SMT, its light source from its own Cymer unit in San Diego (with a CO2 laser from Germany's TRUMPF), and the masks start as multilayer-coated glass blanks made almost entirely by two Japanese firms, Hoya and AGC. TSMC N4/N3/N2 GPU compute dies and the 1b/1c-class HBM DRAM layers both depend on it. It is hard because each scanner has tens of thousands of parts, costs hundreds of millions of dollars, and the mirrors must be polished to sub-atomic smoothness; ASML says its output is capped by Zeiss optics capacity and that Zeiss is a sole supplier it could not replace.
 
-- ASML HOLDING NV (ASML, ASMLF) 12 hits, also in our research, 20-F filed 2026-02-25 [makes it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 12 hits, also in our research, 20-F filed 2026-02-25 [makes it]
   Checked: EUV lithography scanners (TWINSCAN NXE/EXE)
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
-- AGC Inc. (5201) [research]
+- AGC Inc. (Tokyo Stock Exchange:5201; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > EUV mask blanks and low-expansion glass substrates, from its Electronics division. It also makes synthetic quartz.
 - Carl Zeiss SMT GmbH (Carl Zeiss AG, foundation-owned) (no ticker) [research]
   > EUV projection optics, illuminators, collectors and other critical optical components. It is ASML's sole supplier.
-- HOYA Corporation (7741) [research]
+- HOYA Corporation (Tokyo Stock Exchange:7741; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > EUV mask blanks (multilayer-coated ULE-type glass substrates), plus mask blanks for DUV. It also makes some actinic and optical blank inspection capability.
-- Lasertec Corporation (6920) [research]
+- Lasertec Corporation (Tokyo Stock Exchange:6920; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)) [research]
   > Actinic (13.5 nm) EUV mask blank and mask inspection systems, which the industry uses to qualify blanks and masks.
-- Mitsui Chemicals Inc. (4183) [research]
+- Mitsui Chemicals Inc. (MITUF (type unknown), Tokyo Stock Exchange:4183; not registered for SEC periodic reports (F-6 POS 0001104659-26-002351 2026-01-09); no verified US equity line) [research]
   > EUV pellicles, including the carbon-nanotube (CNT) pellicle developed with imec.
 - TRUMPF SE + Co. KG (CO2 drive laser) (no ticker) [research]
   > High-power pulsed CO2 drive laser for the EUV source (the laser that vaporises the tin droplets). Reported from general knowledge, not found in a filing.
@@ -477,7 +477,7 @@ EUV (extreme ultraviolet) lithography is how the finest, most valuable layers of
 
 An EUV scanner prints chips with light of 13.5 nanometre wavelength. Such light is absorbed by glass and air, so lenses cannot be used. Instead the scanner uses a chain of curved mirrors, each coated with about 40 to 50 alternating ultra-thin layers of molybdenum and silicon that reflect the light by interference. The mirrors are made on ultra-low-expansion glass or glass-ceramic blanks, ground and polished to an error of tens of picometres (a fraction of an atom), then coated and measured with interferometers. Carl Zeiss SMT (Oberkochen and Wetzlar, Germany) makes all of these optics (projection optics, illuminators, collectors) for ASML, and ASML's 20-F says the number of lithography systems it can produce is limited by Zeiss SMT's production capacity. The work is slow, largely hand-guided precision finishing, tied to proprietary metrology, and has no second source. High-NA projection optics reportedly contain over 40,000 parts and weigh about 12 tonnes (trade press, hypothesis).
 
-- ASML HOLDING NV (ASML, ASMLF) 12 hits, 20-F filed 2026-02-25 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 12 hits, 20-F filed 2026-02-25 [buys it]
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - CORNING INC /NY (GLW) 6 hits, also in our research, 10-K filed 2026-02-12 [supplies inputs or tools]
   Checked: ULE ultra-low expansion glass and fused silica optical materials, the substrate material for EUV mirrors and mask blanks
@@ -492,7 +492,7 @@ An EUV scanner prints chips with light of 13.5 nanometre wavelength. Such light 
 
 An EUV scanner prints chip patterns with light of 13.5 nm wavelength, which is absorbed by almost everything, including air, so it cannot come from an ordinary lamp or laser. The source makes it by firing tiny molten tin droplets (about 25 micrometres across) through a vacuum chamber at roughly 50,000 per second. Each droplet is hit by a small pre-pulse that flattens it, then by a very powerful infrared CO2 laser pulse that turns it into a plasma at around 200,000 degrees that emits EUV. A large curved multilayer mirror (the collector) gathers the light and passes it to the scanner. The CO2 drive laser (a multi-stage amplifier chain delivering tens of kilowatts) is built by TRUMPF; ASML's Cymer unit in San Diego builds the vessel, droplet generator, and controls and integrates the source; Zeiss is believed to make the collector. Source power in watts is the main limit on how many wafers per hour a scanner can expose, and the tin debris constantly contaminates the collector, which is why uptime and collector lifetime matter. There is effectively one supply chain: only ASML ships production EUV, and its laser has one outside supplier. Gigaphoton in Japan has developed a similar source but has not shipped scanners.
 
-- ASML HOLDING NV (ASML, ASMLF) 4 hits, also in our research, 20-F filed 2025-03-05 [makes it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 4 hits, also in our research, 20-F filed 2025-03-05 [makes it]
   Checked: EUV laser-produced-plasma source inside its scanners
   > We are further increasing the EUV source power in order to accommodate our customers’ dose requirements, while improving the conversion efficiency (energy used per photon output) and creating various options to increase the robustness and durability of our wafer tables.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
@@ -507,23 +507,23 @@ An EUV chip layer is printed by bouncing 13.5 nm light off a patterned mirror ca
   Checked: Ion beam deposition (IBD) systems used to coat EUV mask blanks with multilayers
   > ​ We also have two Ion Beam Deposition 300 (“IBD300”) systems under evaluation at leading DRAM memory customers.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-- AGC Inc. (5201) [research]
+- AGC Inc. (TSE:5201; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > EUV mask blanks, from synthetic glass material through multilayer coating (claims full in-house chain)
 - Canatu (no ticker) [research]
   > Carbon nanotube membranes for EUV pellicles (own knowledge)
 - Corning (GLW) [research]
   > ULE ultra-low-expansion glass and HPFS fused silica for EUV optics and masks
-- FST (036810) [research]
+- FST (KOSDAQ:036810; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FST Corp. (CIK 2014254); not verified as this company)) [research]
   > Pellicles (DUV, EUV development)
-- HOYA Corporation (7741) [research]
+- HOYA Corporation (TSE:7741; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > EUV and other photomask blanks (multilayer-coated glass), also mask blanks for ArF/KrF; reported leading EUV blank supplier
-- Lasertec (6920) [research]
+- Lasertec (TSE:6920; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)) [research]
   > EUV mask blank and mask actinic inspection (ACTIS A200HiT, A300 for High-NA)
-- Mitsui Chemicals (4183) [research]
+- Mitsui Chemicals (MITUF (type unknown), TSE:4183; not registered for SEC periodic reports (F-6 POS 0001104659-26-002351 2026-01-09); no verified US equity line) [research]
   > EUV pellicles (CNT membrane; also now ASML-transferred pellicle production per search result)
-- S&S Tech (101490) [research]
+- S&S Tech (KOSDAQ:101490; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Photomask blanks including EUV blank development/supply, and pellicles
-- Shin-Etsu Chemical (4063) [research]
+- Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Photomask blanks (ArF/KrF; EUV blank status unverified) and pellicles for DUV
 
 ## Photomasks and reticles (EUV and DUV masks) and mask writing
@@ -549,7 +549,7 @@ The masters that carry each layer's pattern. A mask is a quartz plate with the c
 - ASE Technology Holding Co., Ltd. (ASX) 6 hits, 20-F filed 2026-04-01 [only mentions it]
   > Wafer Fabrication Process begins with the generation of a photomask through the definition of the circuit design pattern on a photographic negative, known as a mask, by an electron beam or laser beam writer.
   https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [only mentions it]
   > A lithography 1 system essentially projects light through or from a blueprint of a pattern (known as a ‘mask’ or ‘reticle’), shrinking and focusing it onto a photosensitive silicon wafer.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - ENTEGRIS INC (ENTG) 6 hits, 10-K filed 2026-02-11 [supplies inputs or tools]
@@ -564,7 +564,7 @@ The masters that carry each layer's pattern. A mask is a quartz plate with the c
   Checked: reticle/mask inspection and process control equipment
   > We provide advanced process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (“ICs” or “chips”), packaged ICs and printed circuit boards (“PCBs”), as well as comprehensive support and services across our installed base.
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm
-- BRUKER CORP (BRKR, BRKRP) 4 hits, 10-K filed 2026-02-27 [supplies inputs or tools]
+- BRUKER CORP (BRKR, BRKRP (preferred)) 4 hits, 10-K filed 2026-02-27 [supplies inputs or tools]
   Checked: photomask repair and cleaning equipment
   > In addition, the division manufacturers and markets automated X-ray metrology, automated AFM defect-detection, and photomask repair and cleaning equipment for semiconductor process control.
   https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/brkr-20251231.htm
@@ -575,7 +575,7 @@ The masters that carry each layer's pattern. A mask is a quartz plate with the c
   > ● “tape-out” refers to the final result of the design process for ICs when the graphic for the photomask of the IC is sent to the fabrication facility, and a successful tape-out means all the stages in the design and verification process of ICs have been completed.
   https://www.sec.gov/Archives/edgar/data/1895597/000149315226016360/form20-f.htm
 
-Buyers (they say they purchase it): MICROCHIP TECHNOLOGY INC (MCHP, MCHPP); CHIPMOS TECHNOLOGIES INC (IMOS); Ebang International Holdings Inc. (EBON); Bionano Genomics, Inc. (BNGO); Block, Inc. (BSQKZ, XYZ); GrabAGun Digital Holdings Inc. (PEW, PEW-WT); SkyWater Technology, Inc (SKYT)
+Buyers (they say they purchase it): MICROCHIP TECHNOLOGY INC (MCHP, MCHPP (preferred)); CHIPMOS TECHNOLOGIES INC (IMOS); Ebang International Holdings Inc. (EBON); Bionano Genomics, Inc. (BNGO); Block, Inc. (XYZ, BSQKZ (type unknown)); GrabAGun Digital Holdings Inc. (PEW, PEW-WT (type unknown)); SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT)
 
 ## Wafer and mask inspection and metrology for yield
 
@@ -585,7 +585,7 @@ Inspection tools photograph or scan every wafer and mask at nanometre scale to f
   Checked: wafer and reticle inspection and metrology systems
   > klac-20260930 false 2027 Q1 0000319201 06-30 http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#Secu...
   https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm
-- ASML HOLDING NV (ASML, ASMLF) 12 hits, also in our research, 20-F filed 2026-02-25 [makes it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 12 hits, also in our research, 20-F filed 2026-02-25 [makes it]
   Checked: optical and e-beam wafer metrology and inspection (eScan, HMI)
   > EMS Environmental management system EoL End of life EPE Edge placement error EPS Earnings per share ERM Enterprise risk management ERP Enterprise resource planning eScan ASML’s e-beam wafer inspection system family for targeted in-line defect detection.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
@@ -601,7 +601,7 @@ Inspection tools photograph or scan every wafer and mask at nanometre scale to f
   Checked: e-beam review/inspection, optical inspection, CD-SEM, mask inspection (SEMVision, PROVision, Enlight, Aera)
   > SEMVision eBeam Review PROVision eBeam Metrology PrimeVision eBeam Inspection Enlight Optical Inspection UVision Optical Inspection VeritySEM CD-SEM Metrology Aera Mask Inspection 5 Table of Contents Applied Global Services The Applied Global Services® (AGS) segment provides integrated solutions to optimize equipment and fab performance and productivity, including spares, upgrades, services, remanufactured earlier generation equipment and factory automation software for semiconductor, display and other products. Customer demand for products and services is fulfilled through a global distributi...
   https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [supplies inputs or tools]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [supplies inputs or tools]
   Checked: crystals/optical components used in XPS analysis instruments for semiconductor wafer inspection
   > This technology is used in OEM and research and development (R&D) high-impact applications, including x-ray photoelectron spectroscopy (XPS) for elemental surface analysis applications in semiconductor wafer inspection, life science and micro-probe chemical analysis.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
@@ -609,11 +609,11 @@ Inspection tools photograph or scan every wafer and mask at nanometre scale to f
   Checked: DirectScan e-beam inspection system (voltage contrast) with design analysis
   > Our DirectScan system combines voltage contrast e-beam inspection with design layout analysis to help identify systematic failures inline before they occur.
   https://www.sec.gov/Archives/edgar/data/1120914/000143774926005366/pdfs20251231d_10k.htm
-- Hitachi High-Tech Corporation (no ticker) [research]
+- Hitachi High-Tech Corporation (parent TSE:6501) [research]
   > CD-SEM (critical dimension scanning electron microscopes), e-beam and dark-field inspection, review SEM
 - Korean and Taiwanese specialists (Nextin, Park Systems, Muetec, Hermes Epitek, Machvision, Utechzone) and Chinese domestic makers (Skyverse, RSIC) (no ticker) [research]
   > Niche optical inspection, AFM metrology, AOI and domestic inspection tools
-- Lasertec Corporation (6920) [research]
+- Lasertec Corporation (Tokyo Stock Exchange:6920; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company)) [research]
   > Actinic EUV mask and mask-blank inspection (ACTIS, MATRICS); SiC wafer inspection
 - Nova Ltd. (NVMI) [research]
   > Optical CD, materials and X-ray metrology, Dragonfly-class advanced-packaging metrology; software analytics
@@ -659,16 +659,16 @@ The bulk of a chip fab's tools: machines that lay down thin films (CVD, ALD, PVD
   Checked: CVD, physical vapor transport and thermal process equipment (small, materials/compound-semi focus)
   > Overview CVD has served the advanced materials markets with chemical vapor deposition, physical vapor transport and thermal process equipment for over 40 years.
   https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [buys it]
+- STMicroelectronics N.V. (STM, STMEF (type unknown)) 6 hits, 20-F filed 2026-02-26 [buys it]
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
-- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF) 6 hits, 20-F filed 2026-04-16 [buys it]
+- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF (type unknown)) 6 hits, 20-F filed 2026-04-16 [buys it]
   > The principal pieces of equipment used by us to manufacture semiconductors are scanners, cleaners and track equipment, inspection equipment, etchers, furnaces, wet stations, strippers, implanters, sputterers, chemical vapor deposition (“CVD”) equipment, chemical mechanism polish (“CMP”) equipment, testers and probers.
   https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
 - UNITED MICROELECTRONICS CORP (UMC) 6 hits, 20-F filed 2026-04-30 [buys it]
   > Our primary market risk exposures relate to interest rate movements on borrowings and exchange rate movements on foreign currency-denominated accounts receivable, capital expenditures relating to equipment used in manufacturing processes (including lithography, etching and chemical vapor deposition) and purchased primarily from Europe, Japan and the United States.
   https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm
 
-Buyers (they say they purchase it): DALRADA FINANCIAL CORP (DHTI); Forge Nano Holdings, Inc. (NANO, NANOW)
+Buyers (they say they purchase it): DALRADA FINANCIAL CORP (DHTI); Forge Nano Holdings, Inc. (NANO, NANOW (warrant))
 
 ## Ion implantation tools
 
@@ -686,7 +686,7 @@ Machines that fire charged atoms (boron, phosphorus, arsenic) into the silicon t
   Checked: ion implantation equipment
   > (“Axcelis,” the “Company,” “we,” “us,” or “our”) designs, manufactures and services ion implantation and other processing equipment used in the fabrication of semiconductor chips.
   https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [only mentions it]
   > Ion implantation : The wafer may be bombarded with ions to tune the semiconductor’s properties.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [buys it]
@@ -696,7 +696,7 @@ Machines that fire charged atoms (boron, phosphorus, arsenic) into the silicon t
   Checked: high-purity gas/chemical process systems that connect to implant, etch and deposition chambers
   > Through the high purity system, supporting equipment connects to the process chamber of oxidation/diffusion, etching, ion implantation, deposition, grinding, cleaning and other processes as a working system.
   https://www.sec.gov/Archives/edgar/data/1945415/000121390026048296/ea0287116-20f_huhutech.htm
-- SkyWater Technology, Inc (SKYT) 2 hits, 10-K filed 2025-03-14 [buys it]
+- SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) 2 hits, 10-K filed 2025-03-14 [buys it]
   > Front-end semiconductor foundry wafer manufacturing services utilize unique combinations of film process steps including photolithography, film deposition, etching and ion implantation.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997425000010/skyt-20241229.htm
 - ADVANCED ENERGY INDUSTRIES INC (AEIS) 1 hits, 10-Q filed 2026-11-02 [supplies inputs or tools]
@@ -704,7 +704,7 @@ Machines that fire charged atoms (boron, phosphorus, arsenic) into the silicon t
   > Our semiconductor market products are incorporated into a wide range of applications, including dry etch and strip, deposition, ion implantation, inspection and metrology, rapid thermal processing, epitaxy, and back-end test and packaging.
   https://www.sec.gov/Archives/edgar/data/927003/000092700326000039/aeis-20260930x10q.htm
 
-Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU); INTEL CORP (INTC); Infinera Corp (INFN)
+Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU); INTEL CORP (INTC); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN)
 
 ## EUV and ArF photoresists and high-purity process chemicals
 
@@ -716,7 +716,7 @@ A photoresist is a light-sensitive polymer coating spun onto a silicon wafer. Th
 - ACM Research, Inc. (ACMR) 6 hits, 10-K filed 2026-03-02 [only mentions it]
   > We develop, manufacture and sell a wide range of advanced packaging equipment, such as coaters, developers, photoresist strippers, scrubbers, wet etchers and copper-plating equipment.
   https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [only mentions it]
   > Photoresist coating : The wafer is coated with a light-sensitive layer called photoresist.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - AXCELIS TECHNOLOGIES INC (ACLS) 6 hits, 10-K filed 2026-02-26 [only mentions it]
@@ -732,13 +732,13 @@ A photoresist is a light-sensitive polymer coating spun onto a silicon wafer. Th
 - GLOBALFOUNDRIES Inc. (GFS) 6 hits, 20-F filed 2026-02-27 [buys it]
   > Our production operations require that we obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals and photoresist, on a timely basis and at commercially reasonable prices, many of which are not commodities easily replaced with substitutions.
   https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm
-- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF) 6 hits, 20-F filed 2026-04-16 [buys it]
+- TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (TSM, TSMWF (type unknown)) 6 hits, 20-F filed 2026-04-16 [buys it]
   > Our production operations require that we obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist, on a timely basis and at commercially reasonable prices.
   https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
 - ONTO INNOVATION INC. (ONTO) 3 hits, 10-K filed 2026-02-24 [only mentions it]
   > Substrates are aligned on the system and the mask is imaged through a projection lens onto photoresist material coated on the substrate.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
+- SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
   > These raw materials include silicon wafers, high-purity compressed gases, high-purity metals for film deposition processes, high-purity acid, base, and cleaning solutions for various wet processing steps, and semiconductor grade photoresist and developer for photolithography.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm
 - LAM RESEARCH CORP (LRCX) 2 hits, 10-K filed 2026-08-07 [supplies inputs or tools]
@@ -748,13 +748,13 @@ A photoresist is a light-sensitive polymer coating spun onto a silicon wafer. Th
 - VEECO INSTRUMENTS INC (VECO) 2 hits, 10-K filed 2024-02-16 [only mentions it]
   > Additionally, our lithography systems for Advanced Packaging are used for packaging approaches such as fan out wafer level packaging and other advanced packaging applications, while our wet processing systems are used for Photoresist Strip, Solvent Cleans, and flux removal.
   https://www.sec.gov/Archives/edgar/data/103145/000155837024001289/veco-20231231x10k.htm
-- VIA optronics AG (VIAOY) 2 hits, 20-F filed 2024-04-26 [buys it]
+- VIA optronics AG (reporting: terminated 2024-04-29 (15-12G 0001104659-24-053344); equity: delisted 2024-04-19 (25 0001104659-24-049065); formerly VIAOY (type unknown)) 2 hits, 20-F filed 2024-04-26 [buys it]
   > First, a photoresist material is applied to the copper electrode base film.
   https://www.sec.gov/Archives/edgar/data/1769116/000155837024005900/viao-20221231x20f.htm
 - Xanadu Quantum Technologies Ltd (XNDU) 2 hits, 20-F filed 2026-04-09 [only mentions it]
   > We are collaborating with Mitsubishi Chemical to develop quantum algorithms that simulate the interaction of extreme-ultraviolet (“EUV”) light with photoresist materials used in advanced semiconductor lithography, aiming to improve the design and efficiency of next-generation chip fabrication processes.
   https://www.sec.gov/Archives/edgar/data/2097163/000121390026042080/ea0285152-20f_xanadu.htm
-- Dongjin Semichem (005290) [research]
+- Dongjin Semichem (KRX:005290; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > EUV resist used by Samsung on one layer (2022); ArF/KrF resists; thinners
 - DuPont (Rohm and Haas Electronic Materials) (DD) [research]
   > Photoresists, anti-reflective coatings, CMP
@@ -762,19 +762,19 @@ A photoresist is a light-sensitive polymer coating spun onto a silicon wafer. Th
   > ArF resists, developers, CMP slurries, high-purity solvents
 - JSR Corporation (Inpria subsidiary) (no ticker) [research]
   > ArF, KrF and EUV chemically amplified resists; Inpria metal-oxide EUV resist
-- Jingrui Electronic Materials (晶瑞电材) (300655) [research]
+- Jingrui Electronic Materials (晶瑞电材) (SZSE:300655; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > i-line, KrF, small-batch ArF resists; high-purity wet chemicals
-- Merck KGaA / EMD Electronics (AZ Electronic Materials) (MRK) [research]
+- Merck KGaA / EMD Electronics (AZ Electronic Materials) (XETRA:MRK) [research]
   > Photoresists, solvents, high-purity chemicals
-- Nanda Optoelectronic (南大光电) (300346) [research]
+- Nanda Optoelectronic (南大光电) (SZSE:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ArF resist, about 50 t/yr design capacity, 6 products validated; 2025 ArF revenue about RMB 20 million
-- Shin-Etsu Chemical (Shin-Etsu MicroSi) (4063) [research]
+- Shin-Etsu Chemical (Shin-Etsu MicroSi) (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > EUV, ArF, KrF resists; also silicon wafers
-- Sumitomo Chemical (4005) [research]
+- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > ArF/KrF/EUV resists, high-purity chemicals
-- Tokyo Ohka Kogyo (TOK) (4186) [research]
+- Tokyo Ohka Kogyo (TOK) (TSE:4186; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Tokyo Ohka Kogyo Co., Ltd./ADR (CIK 2066601); not verified as this company)) [research]
   > EUV, ArF, KrF resists, developers, high-purity solvents
-- Tongcheng New Materials / Kempur (彤程新材) (603650) [research]
+- Tongcheng New Materials / Kempur (彤程新材) (SSE:603650) [research]
   > KrF/ArF/i-line resists, Shanghai total about 1,000 t
 
 Buyers (they say they purchase it): INTEL CORP (INTC)
@@ -794,9 +794,9 @@ Every chip, including GPU compute dies and HBM memory dies, starts as a 300 mm (
   https://www.sec.gov/Archives/edgar/data/1821769/000182176926000007/nvts-20251231.htm
 - Chinese 300 mm entrants (NSIG / National Silicon Industry Group, Zhonghuan Advanced, Gritek, Zing Semiconductor) (no ticker) [research]
   > 300 mm wafers for domestic fabs, mostly mature node
-- Ferrotec Holdings (6890) [research]
+- Ferrotec Holdings (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Quartz crucibles, graphite and CVD parts, plus 300 mm wafers in China (Ferrotec subsidiaries)
-- GlobalWafers Co., Ltd. (6488) [research]
+- GlobalWafers Co., Ltd. (TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > 300 mm polished/epi wafers, SOI; plants in Taiwan, Japan, Korea, Italy, Denmark, US (Sherman TX)
 - Hemlock Semiconductor (Corning) (no ticker) [research]
   > Hyper-pure polysilicon for semiconductor and solar
@@ -804,19 +804,19 @@ Every chip, including GPU compute dies and HBM memory dies, starts as a 300 mm (
   > Fused quartz crucibles and quartz glass
 - Momentive Technologies (no ticker) [research]
   > Fused quartz crucibles and high-purity quartz
-- OCI Holdings (010060) [research]
+- OCI Holdings (KRX:010060; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Polysilicon (OCI TerraSolar Malaysia), semi-grade capable
-- SK Siltron (no ticker) [research]
+- SK Siltron (parent KRX:034730) [research]
   > 300 mm wafers (Gumi) and SiC wafers (US)
-- SUMCO Corporation (3436) [research]
+- SUMCO Corporation (TSE:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > 300 mm polished and epi wafers; captive crucibles via Japan Super Quartz
-- Shin-Etsu Chemical (Shin-Etsu Handotai) (4063) [research]
+- Shin-Etsu Chemical (Shin-Etsu Handotai) (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > 300 mm polished and epi wafers, SOI; also own quartz crucible supply (Shin-Etsu Quartz) and polysilicon
-- Siltronic AG (WAF) [research]
+- Siltronic AG (XETRA:WAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > 300 mm polished/epi wafers (Burghausen, Freiberg, Singapore)
-- Tokuyama Corporation (4043) [research]
+- Tokuyama Corporation (TSE:4043; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Electronic-grade polysilicon (Yamaguchi), Malaysia plant
-- Wacker Chemie (WCH) [research]
+- Wacker Chemie (XETRA:WCH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Electronic-grade polysilicon (Burghausen, Nunchritz)
 
 Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU)
@@ -829,7 +829,7 @@ Raw silicon for crystal growth.
   Checked: polysilicon made with the modified Siemens process via trichlorosilane (mainly solar/mono-wafer grade)
   > For example, in the production of polysilicon, we use trichlorosilane, or TCS, which is a highly combustible substance if brought into contact with moisture in the air and is therefore potentially destructive and extremely dangerous if mishandled or used in uncontrolled circumstances.
   https://www.sec.gov/Archives/edgar/data/1477641/000110465926045134/dq-20251231x20f.htm
-- CORETEC GROUP INC. (CRTG) 4 hits, 10-Q filed 2024-08-14 [only mentions it]
+- CORETEC GROUP INC. (reporting: terminated 2026-09-17 (15-12G 0001493152-26-043010); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001437749-24-027592 (2024-08-22; item 2.01), 8-K 0001144204-16-127199 (2016-10-06; item 2.01), 8-A12G 0001144204-12-025784 (2012-05-03; a class registered under section 12(g)); formerly CRTG (type unknown)) 4 hits, 10-Q filed 2024-08-14 [only mentions it]
   > CHS is superior to other silicon precursor in many ways compared to materials commonly used for manufacturing silicon-based semiconductors and solar cells (monosilane or trichlorosilane), which have much lower boiling points that require more prescriptive handling that results in higher shipping and handling costs.
   https://www.sec.gov/Archives/edgar/data/1375195/000143774924026718/crtg20240630_10q.htm
 
@@ -845,11 +845,11 @@ Almost every 300 mm silicon wafer starts as a single crystal grown by the Czochr
   https://www.sec.gov/Archives/edgar/data/1497649/000190359626000052/gstx_10k.htm
 - ATSC Solartech (no ticker) [research]
   > Quartz crucibles (Vietnam plant), PV
-- Ferrotec Holdings (6890) [research]
+- Ferrotec Holdings (TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Large quartz crucibles (mainly PV, Yinchuan China) and quartzware
 - Heraeus Covantics (Heraeus Quarzglas) (no ticker) [research]
   > Fused-quartz crucibles and quartz glass for semiconductor
-- Jiangsu Pacific Quartz Co (Pacific Quartz) (603688) [research]
+- Jiangsu Pacific Quartz Co (Pacific Quartz) (SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-purity quartz sand from its own deposits, quartz tubes and quartz crucibles for PV and semiconductor
 - Lianyungang Southeast Quartz (no ticker) [research]
   > Fused-silica crucibles, mainly PV
@@ -882,7 +882,7 @@ Hydrogen flows protect optics from tin contamination.
 - Aptiv PLC (APTV) 18 hits, 10-K filed 2026-02-06 [only mentions it]
   > Ukraine and Russia are significant global producers of raw materials used in our supply chain, including copper, aluminum, palladium and neon gases.
   https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm
-- BHP Group Ltd (BHP, BHPLF) 12 hits, 20-F filed 2026-08-18 [only mentions it]
+- BHP Group Ltd (BHP, BHPLF (type unknown)) 12 hits, 20-F filed 2026-08-18 [only mentions it]
   > helium and carbon dioxide), geothermal fields, and water.
   https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm
 - ONTO INNOVATION INC. (ONTO) 7 hits, 10-K filed 2026-02-24 [only mentions it]
@@ -899,7 +899,7 @@ Hydrogen flows protect optics from tin contamination.
   Checked: helium, hydrogen and specialty gases (also supplies semiconductor industry)
   > apd-20260930 0000002969 2026 FY false http://fasb.org/us-gaap/2026#IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest http://fasb.org/us-gaap/2026#IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest http://fasb.org/us-gaap/2026#IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest P3Y P5Y0M0D P5Y0M0D 0.3333 50 50 http://fasb.org/us-gaap/2026#AccountsPayableAndAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccountsPayableAndAccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#Secure...
   https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm
-- CHART INDUSTRIES INC (GTLS, GTLS-PB) 6 hits, 10-K filed 2026-02-27 [supplies inputs or tools]
+- CHART INDUSTRIES INC (reporting: terminated 2026-07-29 (15-12G 0001193125-26-322203); equity: delisted 2026-07-16 (25-NSE 0000876661-26-000623); former ticker GTLS; formerly GTLS-PB (type unknown)) 6 hits, 10-K filed 2026-02-27 [supplies inputs or tools]
   Checked: helium liquefaction, storage and compression equipment
   > Our Specialty Products segment supplies products used in specialty end-market applications including engineered liquefaction, storage and compression equipment for hydrogen and helium, LNG for over-the-highway vehicles, biofuels, carbon capture, food and beverage, aerospace, nuclear, marine, metals and mining, lasers, gas by rail, energy recovery, infrastructure and water treatment end markets.
   https://www.sec.gov/Archives/edgar/data/892553/000089255326000027/gtls-20251231.htm
@@ -913,7 +913,7 @@ Hydrogen flows protect optics from tin contamination.
   > Although the impact of the Russia/Ukraine conflict on our supply chain has not been significant, some sub-tier suppliers providing raw materials such as palladium, neon gas, and high-grade aluminum are partially dependent on supply from the regions that may be impacted by the conflict.
   https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm
 
-Buyers (they say they purchase it): LINDE PLC (LIN); XBP Global Holdings, Inc. (XBP, XBPEW); First Eagle Private Credit Fund (no ticker); BOSTON BEER CO INC (SAM); Enpro Inc. (NPO); Graphene & Solar Technologies Ltd (GSTX); IMAX CORP (IMAX); INTEL CORP (INTC)
+Buyers (they say they purchase it): LINDE PLC (LIN); XBP Global Holdings, Inc. (XBP, XBPEW (warrant)); First Eagle Private Credit Fund (reporting: current (10-Q 2026-11-12, 0001193125-26-458642); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001193125-24-135177 (2024-05-09; a class registered under section 12(g))); BOSTON BEER CO INC (SAM); Enpro Inc. (NPO); Graphene & Solar Technologies Ltd (GSTX); IMAX CORP (IMAX); INTEL CORP (INTC)
 
 ## CMP slurries, pads and post-CMP cleaners
 
@@ -949,7 +949,7 @@ Each RDL layer is planarised.
   Checked: CMP pads and slurries (FY2024 10-K, before the Qnity spin-off)
   > The segment offers a broad portfolio of semiconductor and advanced packaging materials, providing chemical mechanical planarization ("CMP") pads and slurries, photoresists and advanced coatings for lithography, removers and cleaners; dielectric and metallization solutions for advanced chip packaging; along with silicones for light emitting diode ("LED") packaging and semiconductor applications.
   https://www.sec.gov/Archives/edgar/data/1666700/000166670025000005/dd-20241231.htm
-- SCHMID Group N.V. (SHMD, SHMDW) 2 hits, 20-F filed 2026-05-15 [buys it]
+- SCHMID Group N.V. (SHMD, SHMDW (warrant)) 2 hits, 20-F filed 2026-05-15 [buys it]
   > This system enables panel-level CMP (Chemical Mechanical Planarization) processes, which are critical as the final process step in the ET production chain and therefore of high strategic importance.
   https://www.sec.gov/Archives/edgar/data/1987240/000110465926062643/shmd-20251231x20f.htm
 
@@ -963,17 +963,17 @@ TSV and RDL wiring metals.
   > The core raw material in the production of our aerogel insulation products are alkyl silicate and silane precursors.
   https://www.sec.gov/Archives/edgar/data/1145986/000119312526106453/aspn-20251231.htm
 
-Buyers (they say they purchase it): IN8BIO, INC. (INAB); CYBIN INC. (HELP); 3M CO (MMM); AIM ImmunoTech Inc. (AIM); Abivax S.A. (AAVXF, ABVX); Cronos Group Inc. (CRON); ENSIGN GROUP, INC (ENSG); Entera Bio Ltd. (ENTX)
+Buyers (they say they purchase it): IN8BIO, INC. (INAB); CYBIN INC. (HELP); 3M CO (MMM); AIM ImmunoTech Inc. (AIM); Abivax S.A. (ABVX, AAVXF (type unknown)); Cronos Group Inc. (CRON); ENSIGN GROUP, INC (ENSG); Entera Bio Ltd. (ENTX)
 
 ## Vacuum pumps, abatement (scrubbers) and gas exhaust systems for fab tools
 
 Used by e-beam inspection tools.
 
-- INTEVAC INC (IVAC) 12 hits, 10-K/A filed 2025-03-19 [only mentions it]
+- INTEVAC INC (reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC) 12 hits, 10-K/A filed 2025-03-19 [only mentions it]
   > Dickinson held various management and engineering roles at the Edwards Group, a leading developer and manufacturer of sophisticated vacuum products, abatement solutions and related value-added services.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525057827/d896482d10ka.htm
 
-Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); OGE ENERGY CORP. (OGE); Viking Therapeutics, Inc. (VKTX); Waste Connections, Inc. (WCN); Crexendo, Inc. (CXDO); Ventyx Biosciences, Inc. (VTYX); CarParts.com, Inc. (PRTS); Instil Bio, Inc. (TIL)
+Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); OGE ENERGY CORP. (OGE); Viking Therapeutics, Inc. (VKTX); Waste Connections, Inc. (WCN); Crexendo, Inc. (CXDO); Ventyx Biosciences, Inc. (reporting: terminated 2026-03-16 (15-12G 0001193125-26-107754); equity: delisted 2026-03-04 (25-NSE 0001354457-26-000227); former ticker VTYX); CarParts.com, Inc. (PRTS); Instil Bio, Inc. (TIL)
 
 ## RF power generators and matching networks, gas panels, mass flow controllers and valves
 
@@ -1000,7 +1000,7 @@ Plasma tools ignite their plasma with radio-frequency power from generators and 
   > Our gas delivery systems consist of a number of gas lines, each controlled by a series of mass flow controllers, regulators, pressure transducers, valves, and an integrated electronic control system.
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
 
-Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (VERO)
+Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO)
 
 ## Precision ceramic and quartz parts and electrostatic chucks (alumina, AlN, yttria-coated, SiC, fused quartz)
 
@@ -1017,7 +1017,7 @@ Bond head and stage materials.
   > However, demand has been rapidly growing for applications in automotive driven by adoption of electric vehicles (“EV”), energy and industrial end-markets which require compound semiconductor devices such as those made from gallium nitride and silicon carbide to address higher voltages and higher power requirements.
   https://www.sec.gov/Archives/edgar/data/103145/000110465926019711/veco-20251231x10k.htm
 
-Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Firsthand Technology Value Fund, Inc. (SVVC); Ideal Power Inc. (IPWR); ZOOZ Power Ltd. (ZOOZ, ZOOZW); MICRON TECHNOLOGY INC (MU); INTEL CORP (INTC); Infinera Corp (INFN)
+Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Firsthand Technology Value Fund, Inc. (SVVC); Ideal Power Inc. (IPWR); ZOOZ Power Ltd. (ZOOZ, ZOOZW (warrant)); MICRON TECHNOLOGY INC (MU); INTEL CORP (INTC); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN)
 
 ## Ultra-low-expansion glass and synthetic fused silica for masks and optics
 
@@ -1032,7 +1032,7 @@ The substrate that defines mask flatness and thermal stability.
   > We also design and fabricate application-specific crystals, lenses, prisms, mirrors, laser components, and substrates (collectively referred to as “customized optics”) and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products (collectively referred to as “customized glass”).
   https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm
 
-Buyers (they say they purchase it): HOVNANIAN ENTERPRISES INC (HOV, HOVNP, HOVVB); PENNANTPARK INVESTMENT CORP (PNNT); PennantPark Floating Rate Capital Ltd. (PFLA, PFLT); Crescent Private Credit Income Corp (no ticker); MARIMED INC. (MRMD); Monroe Capital Enhanced Corporate Lending Fund (no ticker); Nkarta, Inc. (NKTX); Portman Ridge Finance Corp (BCIC)
+Buyers (they say they purchase it): HOVNANIAN ENTERPRISES INC (HOV, HOVVB (type unknown), HOVNP (preferred)); PENNANTPARK INVESTMENT CORP (PNNT); PennantPark Floating Rate Capital Ltd. (PFLT, PFLA (debt)); Crescent Private Credit Income Corp (reporting: current (10-Q 2026-11-13, 0001193125-26-460859); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001193125-23-134527 (2023-05-03; a class registered under section 12(g))); MARIMED INC. (MRMD); Monroe Capital Enhanced Corporate Lending Fund (reporting: current (10-Q 2026-11-09, 0002061670-26-000101); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001104659-25-114526 (2025-11-20; a class registered under section 12(g))); Nkarta, Inc. (NKTX); Portman Ridge Finance Corp (BCIC)
 
 ## FC-BGA substrate equipment: laser via drilling, plating lines, vacuum laminators, direct imaging and AOI
 
@@ -1046,15 +1046,15 @@ An FC-BGA substrate is a small, many-layered circuit board under an AI accelerat
   > Direct imaging (laser DI) and AOI/inspection for PCBs and IC substrates through its PCB and Component Inspection segment (Orbotech).
 - Meiki Co., Ltd. (no ticker) [research]
   > Vacuum laminators/presses for PCB and substrates (hypothesis).
-- Mitsubishi Electric (6503) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > CO2 laser via-drilling machines for PCB and substrates (from general knowledge).
 - Nova Ltd. (NVMI) [research]
   > Metrology platforms targeted at advanced packaging, TSV, PCB and IC-substrate measurement (adjacent, not core substrate line tools).
-- SCHMID Group N.V. (SHMD) [research]
-  > Wet-process and plating equipment for high-end PCBs and IC substrates; says embedded-trace (ET) is next-level technology for high-end PCBs and substrates. Files 20-F, small cap, new to engine.
+- SCHMID Group N.V. (SHMD, SHMDW (warrant)) [research]
+  > [note kept private]
 - Screen Holdings; Camtek; C. Uyemura; Han's Laser; Utechzone (no ticker) [research]
   > Plausible makers: Screen (direct imaging), Camtek (inspection, Nasdaq CAMT), Uyemura (plating chemistry, TSE 4966), Han's Laser (China laser drills), Utechzone (Taiwan AOI). All from general knowledge, not verified.
-- Ushio Inc (6925) [research]
+- Ushio Inc (TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Direct-imaging and exposure systems and UV light sources (hypothesis).
 
 Buyers (they say they purchase it): Borr Drilling Ltd (BORR)
@@ -1069,45 +1069,45 @@ Chip inspection tools (KLA, Lasertec, Onto, Nova and others) find defects a few 
 - APPLIED MATERIALS INC /DE (AMAT) 2 hits, 10-K filed 2023-12-15 [buys it]
   > Endura and Producer Systems Metrology and Inspection Metrology and inspection tools are used to locate, measure, and analyze defects and features on the wafer during various stages of the fabrication processes.
   https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > These include choices of resist and their stochastic (randomly variable) effects, reticle absorber materials and the necessary metrology and inspection tools to examine the quality of the printed features on a chip.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
 - Carl Zeiss (Zeiss SMT / Semiconductor Manufacturing Technology) (no ticker) [research]
   > Precision UV optics; listed by the node as a known maker
 - Coherent Corp. (COHR) [research]
   > 193 nm excimer lasers and 266 nm DPSS lasers (CW and pulsed, e.g. Azure NX) positioned for wafer and reticle inspection
-- Fujian Castech Crystals (002222.SZ) [research]
+- Fujian Castech Crystals (SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Nonlinear crystals (BBO, LBO) used to frequency-convert lasers to 266 nm (from knowledge; known to engine in optical chain)
-- Hamamatsu Photonics (6965.T) [research]
+- Hamamatsu Photonics (TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Deep-UV lamps and light sources, UV detectors and image sensors for inspection (from knowledge)
 - MKS Instruments (Spectra-Physics / Newport) (MKSI) [research]
   > Ultrafast and UV DPSS lasers, precision optics (from my knowledge; not verified in this session)
-- Ushio Inc. (6925.T) [research]
+- Ushio Inc. (TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Deep-UV and excimer lamps, UV light sources (from knowledge)
 
-Buyers (they say they purchase it): PEMBINA PIPELINE CORP (PBA, PBNAF, PBPRF, PMBPF, PMMBF, PPLAF, PPLOF); Boardwalk Pipeline Partners, LP (no ticker); Pheton Holdings Ltd (ITOC); Summit Midstream Corp (SMC); Equitrans Midstream Corp (EQTNP); Infinera Corp (INFN); NATIONAL GRID PLC (NEWEN, NGG, NGGTF, NMKBP, NMKCP, NMPWP); PG&E Corp (PCG, PCG-PX)
+Buyers (they say they purchase it): PEMBINA PIPELINE CORP (PBA, PBNAF (type unknown), PBPRF (type unknown), PMBPF (type unknown), PMMBF (type unknown), PPLAF (type unknown), PPLOF (type unknown)); Boardwalk Pipeline Partners, LP (reporting: current (10-Q 2026-11-02, 0001336047-26-000017); equity: delisted 2018-06-29 (8-K 0000950103-18-008076)); Pheton Holdings Ltd (ITOC); Summit Midstream Corp (SMC); Equitrans Midstream Corp (reporting: terminated 2024-08-01 (15-12G 0001104659-24-084595); equity: delisted 2024-07-22 (25-NSE 0000876661-24-000595); former ticker ETRN; formerly EQTNP (type unknown)); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN); NATIONAL GRID PLC (NGG, NGGTF (type unknown), NEWEN (type unknown), NMKBP (type unknown), NMKCP (type unknown), NMPWP (type unknown)); PG&E Corp (PCG, PCG-PX (preferred))
 
 ## Electron-beam columns, multibeam sources and SEM components
 
 An electron-beam column is the tube-shaped heart of an electron microscope. A tiny emitter (a sharp tungsten tip or a lanthanum-hexaboride crystal) is heated or field-driven to release electrons. Magnetic and electric lenses, deflectors and detectors then focus them into a spot a few nanometres wide that is scanned across a wafer. In chipmaking this does two jobs. Critical-dimension SEMs (CD-SEMs) measure line widths and overlay on patterns far too small for light. E-beam inspection tools find tiny defects, such as a single broken via, that optical tools cannot see. Multibeam systems, like ASML HMI's 25-beam eScan 1100, split one source into many beams so the tool can scan fast enough for production. Columns are made by hand-assembling ultra-high-vacuum parts to sub-micron tolerances and tuning them for months, and the know-how sits inside the few toolmakers. Hitachi High-Tech dominates CD-SEM; ASML (via HMI) leads e-beam inspection. AMAT and KLA run smaller in-house e-beam lines. The ASML 20-F (2026-02-25) calls multibeam mature enough for high-volume manufacturing. For AI chips, e-beam defect finding on N3/N2 logic, EUV DRAM and hybrid-bond pads gets more important as feature sizes shrink. The components inside the columns (emitters, lens-grade magnetic alloys, ceramics, high-vacuum pumps, high-voltage supplies) are poorly documented, and I found no shortage evidence.
 
-- ASML (HMI, Hermes Microvision, Taiwan and Veldhoven) (ASML) [research]
+- ASML (HMI, Hermes Microvision, Taiwan and Veldhoven) (ASML, ASMLF (type unknown)) [research]
   > Single-beam and multibeam e-beam inspection and metrology tools (eScan, eP5, eScan 1100 with 25 beams) with in-house columns
 - Applied Materials (AMAT) [research]
   > eBeam review and inspection (SEMVision, PROVision) with in-house columns, plus CD-SEM (VeritySEM) from process control
 - Carl Zeiss (private foundation-owned, Germany) (no ticker) [research]
   > Electron and ion beam microscopes (Sigma, Crossbeam) and multi-SEM, with in-house columns. Also sole optics supplier to ASML.
-- Denka Co., Ltd. (4061) [research]
+- Denka Co., Ltd. (TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Thermionic electron emitters (LaB6 and tungsten) and field-emission sources sold to microscope makers. I did not verify this from a source this session; it is from my knowledge.
-- Hitachi High-Tech Corporation (6501) [research]
+- Hitachi High-Tech Corporation (parent TSE:6501) [research]
   > CD-SEMs (CG7300, CS5000, GT2000) and review SEMs with in-house cold-field-emission columns; also general electron microscopes (SU series)
 - IMS Nanofabrication (Intel majority-owned, Bain Capital minority; Austria) (no ticker) [research]
   > Multibeam mask writer (512,000-beam class) using a different multibeam optics approach. This is adjacent technology, not wafer inspection.
-- JEOL Ltd. (6951) [research]
+- JEOL Ltd. (TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company)) [research]
   > Scanning and transmission electron microscopes, e-beam lithography and mask-writer tools, electron guns and columns. It sells the semiconductor SEM line to R&D, and I found no volume use for wafer fabs.
 - KLA Corporation (KLAC) [research]
   > e-beam wafer inspection and review (eSL10, eDR series) with in-house columns, as a niche beside its optical lines
-- NuFlare Technology (Toshiba group) (no ticker) [research]
+- NuFlare Technology (Toshiba group) (parent TSE:6502) [research]
   > Electron-beam mask writers (single and multibeam, MBM-series), a related e-beam column technology. The mask-making side is relevant to the photomasks node.
 - Raith GmbH (private, Germany) (no ticker) [research]
   > E-beam lithography and nano-fabrication tools with in-house columns, plus SEM-based tools
@@ -1118,7 +1118,7 @@ An electron-beam column is the tube-shaped heart of an electron microscope. A ti
 
 ## Wet process, thinning/grinding, dispensing, laser and thermal tools for CoWoS (Taiwan supply chain)
 
-Small and mid-cap Taiwanese equipment names overlooked by US investors; the equipment order timeline gates TSMC expansion.
+[note kept private]
 
 - AMTECH SYSTEMS INC (ASYS) 13 hits, 10-K filed 2025-12-10 [makes it]
   Checked: CMP and wafer cleaning equipment, polishing and grinding consumables for wet processing
@@ -1134,7 +1134,7 @@ Small and mid-cap Taiwanese equipment names overlooked by US investors; the equi
 - NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [only mentions it]
   > Additionally, our chemical metrology equipment requires coverage of various elements and sub-systems performing various types of chemical analysis of the process chemicals and semiconductor wet process control – including electrodeposition, wet etch and clean and CMP sectors.
   https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm
-- SCHMID Group N.V. (SHMD, SHMDW) 2 hits, 20-F filed 2024-05-15 [makes it]
+- SCHMID Group N.V. (SHMD, SHMDW (warrant)) 2 hits, 20-F filed 2024-05-15 [makes it]
   Checked: wet process equipment (horizontal, vertical, single panel) for PCBs and IC substrates
   > Our modular equipment kit includes equipment for processes such as automation, wet processes (horizontal, vertical and single panel) and vacuum processes.
   https://www.sec.gov/Archives/edgar/data/1987240/000110465924062029/shmd-20231231x20f.htm
@@ -1165,16 +1165,16 @@ Plating copper wiring in the build-up layers.
 - ROGERS CORP (ROG) 6 hits, 10-K filed 2026-02-19 [buys it]
   > Manufacturing and Raw Materials The key raw materials used in our business are as follows: for our AES operating segment, copper, including copper foil, polymer, polytetrafluoroethylene, fiberglass materials, ceramic and brazing paste materials, including silver, and various fillers and flame retardants; and for our EMS operating segment, polyol, isocyanates, polytetrafluoroethylene, ultra-high molecular weight polyethylene materials and silicone materials.
   https://www.sec.gov/Archives/edgar/data/84748/000008474826000007/rog-20251231.htm
-- SCHMID Group N.V. (SHMD, SHMDW) 4 hits, 20-F filed 2026-02-13 [only mentions it]
+- SCHMID Group N.V. (SHMD, SHMDW (warrant)) 4 hits, 20-F filed 2026-02-13 [only mentions it]
   > In the energy storage field, we focus on technologies related to the structuring of copper foil for current collectors, equipment for fuel cell production, and support for business partners in the vanadium redox flow battery (VRFB) segment for large-scale energy storage applications.
   https://www.sec.gov/Archives/edgar/data/1987240/000110465926014740/shmd-20241231x20f.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 4 hits, 20-F filed 2025-04-25 [only mentions it]
+- Sibanye Stillwater Ltd (SBSW, SBYSF (type unknown)) 4 hits, 20-F filed 2025-04-25 [only mentions it]
   > Iridium-coated electrodes are important in a wide range of electrochemical processes; production of copper foil for use in batteries is a growth area.
   https://www.sec.gov/Archives/edgar/data/1786909/000178690925000021/sbsw-20241231.htm
 - DuPont de Nemours, Inc. (DD) 2 hits, 10-K filed 2025-02-14 [buys it]
   > Key Raw Materials The major commodities, raw materials and supplies for the Electronics & Industrial segment include: p-acetoxystyrene, monomers, pigments and dyes, styrenic block copolymers, copper foil, diglycolamine, hydroxylamine, filler alumina, nickel silver, oxydianiline, palladium, photoactive compounds, polyester and other polymer films, polyethylene resins, polyurethane resins, polyvinyl chloride compounds, pyromellitic dianhydride and silicones.
   https://www.sec.gov/Archives/edgar/data/1666700/000166670025000005/dd-20241231.htm
-- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (XXC) 1 hits, 20-F filed 2025-11-18 [buys it]
+- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing); formerly XXC (type unknown)) 1 hits, 20-F filed 2025-11-18 [buys it]
   > The copper soft connection bars are constructed by stacking multiple layers of copper foil, each ranging from 0.05 to 0.3 mm in thickness.
   https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/ea0265744-20f_xinxu.htm
 
@@ -1206,7 +1206,7 @@ Wafer-per-hour throughput needs fast sensors and image-processing hardware; note
 - ONTO INNOVATION INC. (ONTO) 8 hits, 10-K filed 2026-02-24 [only mentions it]
   > Our products are also used for process control in a number of other specialty device manufacturing markets, including light emitting diodes (“LED”), vertical-cavity surface-emitting lasers (“VCSEL”), micro-electromechanical systems (“MEMS”), CMOS image sensors (“CIS”), silicon and compound semiconductor (SiC and GaN) power devices, analog devices, RF filters, data storage, and certain industrial and scientific applications.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [only mentions it]
   > It offers up to four times higher productivity compared to existing solutions, making it a cost-effective technology to support our customers in 3D integration applications, including advanced packaging, as well as other emerging technologies, such as image sensors, displays and photonics.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 - AXCELIS TECHNOLOGIES INC (ACLS) 6 hits, 10-K filed 2026-02-26 [only mentions it]
@@ -1223,7 +1223,7 @@ Wafer-per-hour throughput needs fast sensors and image-processing hardware; note
   Checked: foundry process technology for CMOS image sensors
   > We use standard analog CMOS process technology, as well as specialized specific technologies including CMOS image sensors, non-imaging sensors, micro-electromechanical systems (MEMS), wireless antenna switch Silicon-on-Insulator (SOI), mixed-signal, radio frequency CMOS (RFCMOS), bipolar CMOS (BiCMOS), silicon-germanium BiCMOS (SiGe BiCMOS or SiGe), silicon photonics (SiPho), including silicon and advanced low-loss silicon nitride waveguides, high voltage CMOS, and power management technologies. To better serve our customers, we have developed and are continuously expanding our technology offe...
   https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
-- Techpoint, Inc. (THPTF) 4 hits, 10-K filed 2025-03-05 [buys it]
+- Techpoint, Inc. (reporting: terminated 2025-06-02 (15-12G 0000950103-25-006765); equity: delisted 2025-06-02 (8-K 0001193125-25-132858); former ticker 0001556898; formerly THPTF (type unknown)) 4 hits, 10-K filed 2025-03-05 [buys it]
   > Automotive HD-TVI Transmitters: Our automotive HD-TVI transmitters are designed to work specifically with current automotive camera processors and image sensors.
   https://www.sec.gov/Archives/edgar/data/1556898/000095017025033305/ck0001556898-20241231.htm
 - Aeluma, Inc. (ALMU) 3 hits, 10-K filed 2026-09-16 [only mentions it]
@@ -1243,13 +1243,13 @@ Wafer-per-hour throughput needs fast sensors and image-processing hardware; note
   > Typical applications include complementary metal-oxide semiconductor (“CMOS”) image sensors, surface acoustical wave (“SAW”) filters and high brightness LEDs.
   https://www.sec.gov/Archives/edgar/data/56978/000005697825000081/klic-20251004.htm
 
-Buyers (they say they purchase it): Alarm.com Holdings, Inc. (ALRM); AMBARELLA INC (AMBA); ARM HOLDINGS PLC /UK (ARM); ON SEMICONDUCTOR CORP (ON); Sony Group Corp (SNEJF, SONY); Hesai Group (HSAI, HSIGF)
+Buyers (they say they purchase it): Alarm.com Holdings, Inc. (ALRM); AMBARELLA INC (AMBA); ARM HOLDINGS PLC /UK (ARM); ON SEMICONDUCTOR CORP (ON); Sony Group Corp (SONY, SNEJF (type unknown)); Hesai Group (HSAI, HSIGF (type unknown))
 
 ## Ultra-precise air-bearing wafer stages and vibration isolation
 
 Nanometre positioning at speed.
 
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [buys it]
   > asml-20251231 0000937966 2025 FY FALSE TRUE FALSE FALSE FALSE http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#AccountsPayableCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsNoncurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsCurrent http://fasb.org/us-gaap/2025#PrepaidExpenseAndOtherAssetsNoncurrent ht...
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 
@@ -1260,7 +1260,7 @@ Needed to qualify and expand inspection fleets.
 No suppliers found.
 
 
-Buyers (they say they purchase it): BHP Group Ltd (BHP, BHPLF); ALAMOS GOLD INC (AGI); ENDEAVOUR SILVER CORP (EXK); Equinox Gold Corp. (EQX); First Mining Gold Corp. (FFMGF); NEW PACIFIC METALS CORP (NEWP); Osisko Development Corp. (OGG, OGGWZ, OSDVF); SILVERCORP METALS INC (SVM)
+Buyers (they say they purchase it): BHP Group Ltd (BHP, BHPLF (type unknown)); ALAMOS GOLD INC (AGI); ENDEAVOUR SILVER CORP (EXK); Equinox Gold Corp. (EQX); First Mining Gold Corp. (FFMGF); NEW PACIFIC METALS CORP (NEWP); Osisko Development Corp. (OGG, OGGWZ (type unknown), OSDVF (type unknown)); SILVERCORP METALS INC (SVM)
 
 ## Photo-acid generators, specialty acrylate/hydroxystyrene monomers and polymer resins for resists
 
@@ -1327,7 +1327,7 @@ Sub-micron alignment
   Checked: GaAs substrates used for optoelectronic devices (LEDs, sensors, lasers)
   > Semi-conducting GaAs substrates are used to create opto-electronic products, such as light emitting diodes (LEDs) that are used in a wide range of applications, including automotive lighting, horticulture, signage, display, sensors and machine vision.
   https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm
-- NOVANTA INC (NOVT, NOVTU) 14 hits, 10-K filed 2026-02-23 [makes it]
+- NOVANTA INC (NOVT, NOVTU (type unknown)) 14 hits, 10-K filed 2026-02-23 [makes it]
   Checked: camera-based machine vision products and laser light engines
   > Imaging, Identification and RFID Solutions Camera-based machine vision products and solutions used for image analysis within medical devices and advanced industrial applications, RFID technologies via High-Frequency (HF) and Ultra-High Frequency (UHF) readers, writers and antennas for applications such as surgical part tracking and counterfeit detection, and embedded and handheld data collection products for barcode identification. Advanced Motion Control Solutions High-precision, customized subsystems and components, specializing in proprietary precision motion and advanced motion control sol...
   https://www.sec.gov/Archives/edgar/data/1076930/000119312526064230/novt-20251231.htm
@@ -1370,13 +1370,13 @@ Sub-micron alignment
   > We also provide 4 Table of Contents machine vision and self-serve touchscreen solutions; a full range of services, including maintenance, technical support, repair, managed and professional services; as well as cloud-based software subscriptions.
   https://www.sec.gov/Archives/edgar/data/877212/000162828026007668/zbra-20251231.htm
 
-Buyers (they say they purchase it): COGNEX CORP (CGNX); LATTICE SEMICONDUCTOR CORP (LSCC); Evolution Metals & Technologies Corp. (EMAT); MicroCloud Hologram Inc. (HOLO, HOLOW); ON SEMICONDUCTOR CORP (ON); VISTEON CORP (VC); AMBARELLA INC (AMBA); Ainos, Inc. (AIMD, AIMDW)
+Buyers (they say they purchase it): COGNEX CORP (CGNX); LATTICE SEMICONDUCTOR CORP (LSCC); Evolution Metals & Technologies Corp. (EMAT); MicroCloud Hologram Inc. (HOLO, HOLOW (warrant)); ON SEMICONDUCTOR CORP (ON); VISTEON CORP (VC); AMBARELLA INC (AMBA); Ainos, Inc. (AIMD, AIMDW (warrant))
 
 ## Hybrid-bond surface prep: CMP planarization, plasma activation, wafer metrology
 
 Required before a hybrid bonder can work
 
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [makes it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [makes it]
   Checked: optical and e-beam wafer metrology and inspection systems
   > Our suite of optical and e-beam wafer metrology and inspection products measure features on the wafers to assess pattern quality which helps control the process window and maximize lithography performance.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
@@ -1436,7 +1436,7 @@ Needed to scale film and compression-molding capacity.
   > We are the world leader in the design and manufacture of ultrasonic coating systems for applying precise, thin film coatings to add functional properties, protect or strengthen surfaces on parts and components for the microelectronics/electronics, alternative energy, medical, industrial and emerging research & development and other markets.
   https://www.sec.gov/Archives/edgar/data/806172/000117152026000305/eps12281_sotk.htm
 
-Buyers (they say they purchase it): EASTMAN KODAK CO (KODK); Forge Nano Holdings, Inc. (NANO, NANOW)
+Buyers (they say they purchase it): EASTMAN KODAK CO (KODK); Forge Nano Holdings, Inc. (NANO, NANOW (warrant))
 
 ## Temporary bonding adhesives, release layers and glass/silicon carriers
 
@@ -1473,10 +1473,10 @@ No suppliers found.
 
 Laser debond and laser saws need industrial lasers; grinders need air-bearing spindles (largely in-house at Disco, hypothesis).
 
-- Nuburu, Inc. (BURU, BURUW) 14 hits, 10-Q filed 2026-11-23 [unclear]
+- [note kept private]
   > Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).
   https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm
-- NOVANTA INC (NOVT, NOVTU) 8 hits, 10-Q filed 2026-11-09 [makes it]
+- NOVANTA INC (NOVT, NOVTU (type unknown)) 8 hits, 10-Q filed 2026-11-09 [makes it]
   Checked: laser sources and bearing spindles
   > Automation Enabling Technologies The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.
   https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm
@@ -1523,7 +1523,7 @@ Weaving 10-30 micron cloth without defects needs specialized looms; Nittobo outs
 No suppliers found.
 
 
-Buyers (they say they purchase it): Light & Wonder, Inc. (LAWIL, LNWO); Jet.AI Inc. (JTAI); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA)
+Buyers (they say they purchase it): Light & Wonder, Inc. (LNWO (type unknown), LAWIL (type unknown); reporting: current (10-Q 2026-11-04, 0000750004-26-000047); equity: delisted 2025-11-03 (25 0000950157-25-000903)); Jet.AI Inc. (JTAI); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA (preferred))
 
 ## Silane coupling agents and sizing chemicals for glass cloth finishing
 
@@ -1571,10 +1571,10 @@ Every laser drill, laminator and imaging stage needs sub-micron positioning; sho
 
 Core energy source for via drilling and direct imaging.
 
-- Nuburu, Inc. (BURU, BURUW) 14 hits, 10-Q filed 2026-11-23 [unclear]
+- [note kept private]
   > Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).
   https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm
-- NOVANTA INC (NOVT, NOVTU) 8 hits, 10-Q filed 2026-11-09 [makes it]
+- NOVANTA INC (NOVT, NOVTU (type unknown)) 8 hits, 10-Q filed 2026-11-09 [makes it]
   Checked: laser beam steering/galvo scanning solutions and laser sources
   > Automation Enabling Technologies The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.
   https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm
@@ -1582,7 +1582,7 @@ Core energy source for via drilling and direct imaging.
   Checked: high-power laser sources, industrial short-pulse and fiber lasers
   > Beyond standard offerings, we deliver customized solutions tailored to specific customer needs, such as high-power laser sources, compact laser arrays, and advanced packaging schemes enabling co-packaged optics and integrated photonics assemblies.
   https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm
-- APPLIED ENERGETICS, INC. (AERG, AERGP) 5 hits, 10-Q filed 2024-11-14 [only mentions it]
+- APPLIED ENERGETICS, INC. (AERG, AERGP (type unknown)) 5 hits, 10-Q filed 2024-11-14 [only mentions it]
   > Harrison is an experienced professional in the area of laser sources including design, manufacturing, program management and business development, with an emphasis on semiconductor and solid-state lasers.
   https://www.sec.gov/Archives/edgar/data/879911/000121390024097856/ea0219100-10q_applied.htm
 - COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [makes it]
@@ -1596,7 +1596,7 @@ Core energy source for via drilling and direct imaging.
 - Innoviz Technologies Ltd. (INVZ) 2 hits, 20-F filed 2026-03-04 [buys it]
   > While ~1550nm systems can send stronger light pulses within eye-safety limits, they generally require more expensive laser sources and indium gallium arsenide (“InGaAs”) detectors (as silicon detectors cannot efficiently detect ~1550nm light), consume more electrical power, generate more heat, and result in larger form factors.
   https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/zk2634434.htm
-- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [buys it]
+- META MATERIALS INC. (reporting: reports not current (latest periodic report 10-Q 2024-05-13, 0000950170-24-058713; more than 15 months old); equity: delisted 2024-09-20 (25-NSE 0001354457-24-000709); former ticker MMAT; formerly MMATQ (type unknown)) 1 hits, 10-K filed 2024-03-28 [buys it]
   > Our tunable laser sources allow us to write holographic gratings efficiently and with great flexibility while avoiding compromises on the optical function.
   https://www.sec.gov/Archives/edgar/data/1431959/000095017024038010/mmat-20231231.htm
 
@@ -1623,7 +1623,7 @@ Copper fill quality sets yield on microvias.
 - DIODES INC /DEL/ (DIOD) 11 hits, 10-K filed 2026-02-10 [buys it]
   > In addition, our subsidiaries in China lease their manufacturing facilities in Shanghai from, and subcontract a portion of our manufacturing process (metal plating and environmental services) to, Keylink.
   https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 8 hits, 20-F filed 2026-04-24 [supplies inputs or tools]
+- Sibanye Stillwater Ltd (SBSW, SBYSF (type unknown)) 8 hits, 20-F filed 2026-04-24 [supplies inputs or tools]
   Checked: nickel metal sold to plating product distributors
   > The balance of the nickel product was sold to catalyst producers and plating product distributors.
   https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm
@@ -1638,7 +1638,7 @@ Copper fill quality sets yield on microvias.
   > Our Industrial Solutions Group specializes in providing industrial chemicals, products and services to industries such as industrial manufacturing, chemical processing, electronics, energy, plating, and surface finishing.
   https://www.sec.gov/Archives/edgar/data/46250/000004625026000018/hwkn-20260329.htm
 
-Buyers (they say they purchase it): Aqua Metals, Inc. (AQMS); BAIYU Holdings, Inc. (BYU); AMERICAN BATTERY TECHNOLOGY Co (ABAT); First Watch Restaurant Group, Inc. (FWRG); QuantumScape Corp (QS); MASTERBEEF GROUP (MB); THC Therapeutics, Inc. (no ticker); CCH Holdings Ltd (CCHH, FDVS)
+Buyers (they say they purchase it): Aqua Metals, Inc. (AQMS); BAIYU Holdings, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-13, 0001213900-24-097147; more than 15 months old); equity: delisted 2025-05-30 (25-NSE 0001354457-25-000479); former ticker BYU); AMERICAN BATTERY TECHNOLOGY Co (ABAT); First Watch Restaurant Group, Inc. (FWRG); QuantumScape Corp (QS); MASTERBEEF GROUP (MB); THC Therapeutics, Inc. (reporting: current (10-K 2026-02-27, 0001477932-26-001083); annual report overdue (no 10-K for the fiscal year ended 2026-07-31 on file; due by 2026-10-29); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001477932-25-005094 (2025-07-17; item 2.01), 8-K 0001477932-25-004827 (2025-06-27; item 2.01)); CCH Holdings Ltd (CCHH, FDVS (type unknown))
 
 ## Picometre-class interferometers and surface metrology
 
@@ -1680,7 +1680,7 @@ No suppliers found.
 
 Transmit and steer tens of kW of 10.6 micron laser light into the vessel.
 
-- NOVANTA INC (NOVT, NOVTU) 5 hits, 10-Q filed 2024-11-05 [unclear]
+- [note kept private]
   > NOTES TO CONSOLIDATED FINANCIAL STATEMENTS AS OF SEPTEMBER 27, 2024 (Unaudited) Precision Medicine and Manufacturing The Precision Medicine and Manufacturing segment designs, manufactures and markets photonics-based solutions, including laser scanning, laser beam delivery, CO2 laser, solid state laser, ultrafast laser, and optical light engine products to customers worldwide.
   https://www.sec.gov/Archives/edgar/data/1076930/000095017024121113/novt-20240927.htm
 
@@ -1709,11 +1709,11 @@ Qualifying defect-free blanks and masks needs EUV-wavelength inspection.
 - APPLIED MATERIALS INC /DE (AMAT) 2 hits, 10-K filed 2023-12-15 [only mentions it]
   > Endura and Producer Systems Metrology and Inspection Metrology and inspection tools are used to locate, measure, and analyze defects and features on the wafer during various stages of the fabrication processes.
   https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > These include choices of resist and their stochastic (randomly variable) effects, reticle absorber materials and the necessary metrology and inspection tools to examine the quality of the printed features on a chip.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
 
-Buyers (they say they purchase it): PEMBINA PIPELINE CORP (PBA, PBNAF, PBPRF, PMBPF, PMMBF, PPLAF, PPLOF); Boardwalk Pipeline Partners, LP (no ticker); Pheton Holdings Ltd (ITOC); Summit Midstream Corp (SMC); Equitrans Midstream Corp (EQTNP); Infinera Corp (INFN); NATIONAL GRID PLC (NEWEN, NGG, NGGTF, NMKBP, NMKCP, NMPWP); PG&E Corp (PCG, PCG-PX)
+Buyers (they say they purchase it): PEMBINA PIPELINE CORP (PBA, PBNAF (type unknown), PBPRF (type unknown), PMBPF (type unknown), PMMBF (type unknown), PPLAF (type unknown), PPLOF (type unknown)); Boardwalk Pipeline Partners, LP (reporting: current (10-Q 2026-11-02, 0001336047-26-000017); equity: delisted 2018-06-29 (8-K 0000950103-18-008076)); Pheton Holdings Ltd (ITOC); Summit Midstream Corp (SMC); Equitrans Midstream Corp (reporting: terminated 2024-08-01 (15-12G 0001104659-24-084595); equity: delisted 2024-07-22 (25-NSE 0000876661-24-000595); former ticker ETRN; formerly EQTNP (type unknown)); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN); NATIONAL GRID PLC (NGG, NGGTF (type unknown), NEWEN (type unknown), NMKBP (type unknown), NMKCP (type unknown), NMPWP (type unknown)); PG&E Corp (PCG, PCG-PX (preferred))
 
 ## Carbon nanotube and polysilicon pellicle membranes and frames
 
@@ -1755,10 +1755,10 @@ Optics must transmit DUV with low absorption and stay damage-free; links to fuse
 - Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [buys it]
   > The key non-metal materials used in our manufacturing processes include amorphous and crystalline scintillator materials, ceramics, epoxies, silicon and fused silica, polyethylene, polyurethane and injection molded plastic parts and components such as lenses, monitors, sensors, dosimeters, electronic boards, detectors and cables.
   https://www.sec.gov/Archives/edgar/data/1809987/000162828026009869/mir-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [only mentions it]
+- Akoustis Technologies, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-097800; more than 15 months old); equity: delisted 2025-06-06 (25-NSE 0001354457-25-000512); former ticker AKTS) 2 hits, 10-K filed 2024-10-08 [only mentions it]
   > Its services process multiple materials including silicon, silicon carbide, silicon germanium, fused silica, quartz, alumina, ceramics, MEMS, optical filers and components, gallium nitride and PZT.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [buys it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [buys it]
   > Planar, prismatic, and spherical components are fabricated from glass and synthetic crystals, including fused silica, germanium, quartz, silicon, zinc selenide, zinc sulfide, and other optical glasses.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -1795,7 +1795,7 @@ Coating and polishing quality determine UV throughput and lifetime.
   Checked: complex optical coatings and optical assemblies (Advanced Thin Films, CVI, Iridian)
   > The IDEX 3 Table of Contents Optical Technologies businesses of Advanced Thin Films, CVI Laser Optics, CVI Infrared Optics, Iridian Spectral Technologies and Micro-LAM (acquired in July 2025) specialize in precision substrate forming, complex optical coatings and optical assemblies.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [makes it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [makes it]
   Checked: precision custom optics and thin film optical coatings
   > It develops, manufactures, and delivers precision custom optics and thin film optical coatings.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
@@ -1807,7 +1807,7 @@ Coating and polishing quality determine UV throughput and lifetime.
 
 Source of the 1064/532 nm light converted to UV.
 
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [only mentions it]
+- Nuburu, Inc. (BURU, BURUW (type unknown)) 8 hits, 10-K/A filed 2024-11-08 [only mentions it]
   > However, the lamp pump lasers still had poor absorption in materials such as aluminum and copper given the IR wavelength of these lasers.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
 - COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [only mentions it]
@@ -1914,20 +1914,20 @@ Activation sets bond energy; mostly built into bonder platforms.
 - TOWER SEMICONDUCTOR LTD (TSEM) 4 hits, 20-F filed 2026-04-30 [only mentions it]
   > Numerous emerging applications require 3D integration, in particular, high precision wafer bonding.
   https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
-- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
+- SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
   > This facility supports development and manufacturing of advanced packaging solutions, including fan-out wafer-level packaging, silicon interposers and hybrid wafer bonding.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2026-02-25 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2026-02-25 [only mentions it]
   > Wafer bonding Wafer bonding is a rising trend in chip manufacturing that enables the fusion of separate wafers – such as Logic and Memory (see box ) – into a single, high -performance stack.
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
 
-Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU); Cavitation Technologies, Inc. (CVAT); INTEL CORP (INTC); Infinera Corp (INFN)
+Buyers (they say they purchase it): MICRON TECHNOLOGY INC (MU); Cavitation Technologies, Inc. (CVAT); INTEL CORP (INTC); Infinera Corp (reporting: terminated 2025-03-10 (15-12G 0001193125-25-050331); equity: delisted 2025-02-28 (25-NSE 0001354457-25-000146); former ticker INFN)
 
 ## Broad-beam ion sources, grids and power supplies for IBD
 
 Core of the tool; believed made in-house by Veeco (hypothesis)
 
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
+- INTEVAC INC (reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
   > Other competitors are Kaufmann and Robinson, Inc., who are known for their technical expertise on ion sources, radio frequency (RF) discharges, and power supplies, and Techleader Tooling, Inc.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
 
@@ -1944,7 +1944,7 @@ Consumed by IBD; suppliers unverified (hypothesis)
 - UNITED MICROELECTRONICS CORP (UMC) 6 hits, 20-F filed 2026-04-30 [buys it]
   > Raw Materials Our manufacturing processes use many raw materials, primarily silicon wafers, chemicals, gases and various types of precious sputtering targets.
   https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm
-- SkyWater Technology, Inc (SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
+- SkyWater Technology, Inc (reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT) 3 hits, 10-K filed 2026-03-11 [buys it]
   > (metal sputtering targets) 12 • JX Metals USA, Inc.
   https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm
 
@@ -1987,7 +1987,7 @@ No suppliers found.
 
 Needed to scale TRUMPF output; makers not identified.
 
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [buys it]
+- Nuburu, Inc. (BURU, BURUW (type unknown)) 8 hits, 10-K/A filed 2024-11-08 [buys it]
   > The need to maintain precision alignment typically represents a challenge for optical systems intended for use in production environments, but we have developed proprietary active and automated alignment technology that solves this challenge and streamlines laser assembly and leads to robust and reliable performance in the field.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
 
@@ -2007,7 +2007,7 @@ No suppliers found.
 
 Motor magnet tracks
 
-- 5E Advanced Materials, Inc. (FEAM, FEAV) 2 hits, 10-Q filed 2026-05-12 [only mentions it]
+- 5E Advanced Materials, Inc. (FEAM, FEAV (type unknown)) 2 hits, 10-Q filed 2026-05-12 [only mentions it]
   > Highlights for the Three Months Ended March 31, 2026 Operational Highlights Ferroboron Supply Chain Initiative We are advancing research and development to produce ferroboron, an iron-boron alloy used in specialty steel and as a boron source in neodymium-iron-boron permanent magnet manufacturing.
   https://www.sec.gov/Archives/edgar/data/1888654/000119312526219331/feam-20260331.htm
 - MP Materials Corp. / DE (MP) 2 hits, 10-K filed 2026-02-26 [supplies inputs or tools]
@@ -2037,7 +2037,7 @@ No suppliers found.
 - AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [unclear]
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
+- STMicroelectronics N.V. (STM, STMEF (type unknown)) 6 hits, 20-F filed 2026-02-26 [makes it]
   Checked: IGBTs, SiC MOSFETs and power modules
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
@@ -2058,11 +2058,11 @@ No suppliers found.
 - POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [only mentions it]
   > Our motor-driver ICs compete with power modules from such companies as ON Semiconductor, Infineon, STMicroelectronics, Mitsubishi and Sanken as well as discrete designs from a wide range of other suppliers.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [buys it]
+- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW (warrant)) 4 hits, 20-F filed 2025-05-12 [buys it]
   > Raw Materials and Suppliers ADSE sources primarily in European Union and Asia a number of key raw materials, parts and supplies for the assembly of its products including but not limited to semiconductors, power modules, battery cells, HVAC components, mechanical systems, electrical components, and electronic components, such as conductors, switches, fuses and DC-meters.
   https://www.sec.gov/Archives/edgar/data/1879248/000121390025041631/ea0239649-20f_adstec.htm
 
-Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
+Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
 
 ## Stator winding and magnet-assembly machinery
 
@@ -2081,11 +2081,11 @@ No suppliers found.
 
 Inputs to laser debond tools
 
-- Nuburu, Inc. (BURU, BURUW) 14 hits, 10-Q filed 2026-11-23 [makes it]
+- Nuburu, Inc. (BURU, BURUW (type unknown)) 14 hits, 10-Q filed 2026-11-23 [makes it]
   Checked: laser sources and laser platforms (via Lyocon subsidiary)
   > Lyocon Acquisition On January 15, 2026 (the “Lyocon Closing Date”), the Company consummated the acquisition of all of the ownership interests in Lyocon, an Italian laser-engineering and photonics company specializing in advanced laser sources, precision optical systems and customized laser platforms (the “Lyocon Acquisition”).
   https://www.sec.gov/Archives/edgar/data/1814215/000119312526472658/buru-20260930.htm
-- NOVANTA INC (NOVT, NOVTU) 8 hits, 10-Q filed 2026-11-09 [makes it]
+- NOVANTA INC (NOVT, NOVTU (type unknown)) 8 hits, 10-Q filed 2026-11-09 [makes it]
   Checked: laser sources and bearing spindles, precision motion
   > Automation Enabling Technologies The Automation Enabling Technologies segment designs, manufactures and markets laser beam steering and scanning solutions, laser sources, robotic and precision motion, robotic end-of-arm tooling, and bearing spindles to customers worldwide.
   https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm
@@ -2093,7 +2093,7 @@ Inputs to laser debond tools
   Checked: high-power laser sources and laser arrays
   > Beyond standard offerings, we deliver customized solutions tailored to specific customer needs, such as high-power laser sources, compact laser arrays, and advanced packaging schemes enabling co-packaged optics and integrated photonics assemblies.
   https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm
-- APPLIED ENERGETICS, INC. (AERG, AERGP) 5 hits, 10-Q filed 2024-11-14 [only mentions it]
+- APPLIED ENERGETICS, INC. (AERG, AERGP (type unknown)) 5 hits, 10-Q filed 2024-11-14 [only mentions it]
   > Harrison is an experienced professional in the area of laser sources including design, manufacturing, program management and business development, with an emphasis on semiconductor and solid-state lasers.
   https://www.sec.gov/Archives/edgar/data/879911/000121390024097856/ea0219100-10q_applied.htm
 - COHERENT CORP. (COHR) 5 hits, 10-K filed 2026-08-14 [makes it]
@@ -2107,7 +2107,7 @@ Inputs to laser debond tools
 - Innoviz Technologies Ltd. (INVZ) 2 hits, 20-F filed 2026-03-04 [buys it]
   > While ~1550nm systems can send stronger light pulses within eye-safety limits, they generally require more expensive laser sources and indium gallium arsenide (“InGaAs”) detectors (as silicon detectors cannot efficiently detect ~1550nm light), consume more electrical power, generate more heat, and result in larger form factors.
   https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/zk2634434.htm
-- META MATERIALS INC. (MMATQ) 1 hits, 10-K filed 2024-03-28 [buys it]
+- META MATERIALS INC. (reporting: reports not current (latest periodic report 10-Q 2024-05-13, 0000950170-24-058713; more than 15 months old); equity: delisted 2024-09-20 (25-NSE 0001354457-24-000709); former ticker MMAT; formerly MMATQ (type unknown)) 1 hits, 10-K filed 2024-03-28 [buys it]
   > Our tunable laser sources allow us to write holographic gratings efficiently and with great flexibility while avoiding compromises on the optical function.
   https://www.sec.gov/Archives/edgar/data/1431959/000095017024038010/mmat-20231231.htm
 
@@ -2136,7 +2136,7 @@ Position feedback
   > The Company’s products include brushed and brushless DC motors, brushless servo and torque motors, coreless DC motors, integrated brushless motor-drives, gearmotors, gearing, modular digital servo drives, motion controllers, incremental and absolute optical encoders, active and passive filters for power quality and harmonic issues, transformers, and other controlled motion-related products.
   https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm
 
-Buyers (they say they purchase it): 908 Devices Inc. (MASS); CALIX, INC (CALX); IMAGING DIAGNOSTIC SYSTEMS INC /FL/ (no ticker); L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX); NCR Atleos Corp (NATL); SYNOPSYS INC (SNPS); 3M CO (MMM); Energous Corp (WATT)
+Buyers (they say they purchase it): 908 Devices Inc. (MASS); CALIX, INC (CALX); IMAGING DIAGNOSTIC SYSTEMS INC /FL/ (reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-098306; more than 15 months old); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0000790652-12-000022 (2012-05-17; a registration statement withdrawn), RW 0000790652-10-000030 (2010-12-20; a registration statement withdrawn), RW 0000790652-10-000029 (2010-12-20; a registration statement withdrawn)); L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX); NCR Atleos Corp (NATL); SYNOPSYS INC (SNPS); 3M CO (MMM); Energous Corp (WATT)
 
 ## Precision grinding and lapping machines and metrology for stage parts
 
@@ -2157,7 +2157,7 @@ No suppliers found.
 
 Sets overlay accuracy for stitching.
 
-- ASML HOLDING NV (ASML, ASMLF) 6 hits, 20-F filed 2026-02-25 [makes it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 6 hits, 20-F filed 2026-02-25 [makes it]
   Checked: lithography systems (TWINSCAN) with built-in dual wafer stages
   > ...form (EUV 0.33 NA) Our TWINSCAN NXE platform was first introduced in 2013 and is now widely adopted in high-volume manufacturing by our major customers. Read more about our EUV lithography systems at asml.com Latest: TWINSCAN NXE:3800E reaches full productivity specification In 2025, we shipped TWINSCAN NXE:3800E systems to our customers at full specification, which includes 220 wafers-per-hour throughput – a 37% improvement compared to the TWINSCAN NXE:3600D – a higher-power light source, new wafer handler, faster wafer stages and high-power imaging control functionality.........................
   https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
@@ -2262,14 +2262,14 @@ Plates and chips are etched silicon MEMS.
   Checked: process control and inspection tools for MEMS manufacturing
   > Our products are also used for process control in a number of other specialty device manufacturing markets, including light emitting diodes (“LED”), vertical-cavity surface-emitting lasers (“VCSEL”), micro-electromechanical systems (“MEMS”), CMOS image sensors (“CIS”), silicon and compound semiconductor (SiC and GaN) power devices, analog devices, RF filters, data storage, and certain industrial and scientific applications.
   https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
-- Qorvo, Inc. (QRVO) 8 hits, 10-K filed 2026-05-08 [unclear]
+- [note kept private]
   > ...to improve 7 Table of Contents device performance, reduce die size and lower manufacturing costs. We also source technologies in cooperation with key suppliers, including GaAs; silicon on insulator ("SOI") for LNAs, switches and tuners; silicon germanium ("SiGe") for amplifiers and LNAs; complementary metal oxide semiconductor ("CMOS") for digital controllers; specialized CMOS for PMICs, SoC solutions, ET and average power tracking ("APT") power management, and power control in cellular modules; and microelectromechanical system (“MEMS”) technology for switches and tuners.........................
   https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm
 - TELEDYNE TECHNOLOGIES INC (TDY) 8 hits, 10-K filed 2026-02-20 [makes it]
   Checked: MEMS manufacturing services (foundry)
   > We also produce and provide manufacturing services for micro electromechanical systems (“MEMS”) and high-performance, high-reliability semiconductors, including analog-to-digital and digital-to-analog converters, as well as unmanned aerial and ground systems.
   https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm
-- Akoustis Technologies, Inc. (AKTS) 7 hits, 10-Q filed 2024-11-14 [unclear]
+- [note kept private]
   > To construct the resonator devices that are the building blocks for its RF filters, the Company has developed a family of novel, high purity acoustic piezoelectric materials as well as a unique microelectromechanical system (“MEMS”) wafer semiconductor process, collectively referred to as XBAW® technology.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024097800/ea0218907-10q_akoustis.htm
 - AMKOR TECHNOLOGY, INC. (AMKR) 6 hits, 10-K filed 2026-02-20 [only mentions it]
@@ -2289,7 +2289,7 @@ Plates and chips are etched silicon MEMS.
   > Our probe cards utilize a variety of technologies and product architectures, including micro-electromechanical systems (MEMS) technologies.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
 
-Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); M-tron Industries, Inc. (MPTI); OOMA INC (OOMA); GB SCIENCES INC (GBLX); ioneer Ltd (GSCCF, IONR); NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
+Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); M-tron Industries, Inc. (MPTI); OOMA INC (OOMA); GB SCIENCES INC (reporting: reports not current (latest periodic report 10-Q 2025-08-12, 0001437749-25-026237; more than 15 months old); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001437749-22-000540 (2022-01-06; item 2.01), 8-K 0001437749-20-025695 (2020-12-21; item 2.01), 8-A12G 0000939798-15-000045 (2015-06-29; a class registered under section 12(g)); formerly GBLX (type unknown)); ioneer Ltd (IONR, GSCCF (type unknown)); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
 
 ## Deep reactive ion etch and lithography equipment for MEMS aperture fabrication
 
@@ -2374,7 +2374,7 @@ Needed to build CO2 and UV lasers and f-theta lenses
 - Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [buys it]
   > The key non-metal materials used in our manufacturing processes include amorphous and crystalline scintillator materials, ceramics, epoxies, silicon and fused silica, polyethylene, polyurethane and injection molded plastic parts and components such as lenses, monitors, sensors, dosimeters, electronic boards, detectors and cables.
   https://www.sec.gov/Archives/edgar/data/1809987/000162828026009869/mir-20251231.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [makes it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [makes it]
   Checked: optical components from fused silica, germanium, zinc selenide and synthetic crystals
   > Planar, prismatic, and spherical components are fabricated from glass and synthetic crystals, including fused silica, germanium, quartz, silicon, zinc selenide, zinc sulfide, and other optical glasses.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
@@ -2420,7 +2420,7 @@ Equipment needed to expand output; not researched.
 No suppliers found.
 
 
-Buyers (they say they purchase it): Vestis Corp (VSTS); CINTAS CORP (CTAS); New Horizon Aircraft Ltd. (HOVR, HOVRW); Avalo Therapeutics, Inc. (AVTX); BT Brands, Inc. (BTBD); Boot Barn Holdings, Inc. (BOOT); FERRELLGAS PARTNERS L P (FGPR); SRIVARU Holding Ltd (SVMH, SVMHW)
+Buyers (they say they purchase it): Vestis Corp (VSTS); CINTAS CORP (CTAS); New Horizon Aircraft Ltd. (HOVR, HOVRW (warrant)); Avalo Therapeutics, Inc. (AVTX); BT Brands, Inc. (BTBD); Boot Barn Holdings, Inc. (BOOT); FERRELLGAS PARTNERS L P (FGPR (type unknown); reporting: current (10-Q 2026-12-11, 0001104659-26-136388); equity security unresolved); SRIVARU Holding Ltd (reporting: reports not current (latest periodic report 20-F 2025-08-08, 0001641172-25-022759; more than 15 months old); equity: delisted 2025-07-15 (25-NSE 0001354457-25-000670); former ticker SVUHF; formerly SVMH (type unknown), SVMHW (type unknown))
 
 ## Low-CTE glass wafer carriers
 
@@ -2436,7 +2436,7 @@ Shared fab-equipment subsystem supply chain
 No suppliers found.
 
 
-Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (VERO)
+Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO)
 
 ## High-purity SiCl4 or silane feed for synthetic fused silica
 
@@ -2449,10 +2449,10 @@ Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Conce
 - Mirion Technologies, Inc. (MIR) 4 hits, 10-K filed 2026-02-19 [buys it]
   > The key non-metal materials used in our manufacturing processes include amorphous and crystalline scintillator materials, ceramics, epoxies, silicon and fused silica, polyethylene, polyurethane and injection molded plastic parts and components such as lenses, monitors, sensors, dosimeters, electronic boards, detectors and cables.
   https://www.sec.gov/Archives/edgar/data/1809987/000162828026009869/mir-20251231.htm
-- Akoustis Technologies, Inc. (AKTS) 2 hits, 10-K filed 2024-10-08 [buys it]
+- Akoustis Technologies, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-097800; more than 15 months old); equity: delisted 2025-06-06 (25-NSE 0001354457-25-000512); former ticker AKTS) 2 hits, 10-K filed 2024-10-08 [buys it]
   > Its services process multiple materials including silicon, silicon carbide, silicon germanium, fused silica, quartz, alumina, ceramics, MEMS, optical filers and components, gallium nitride and PZT.
   https://www.sec.gov/Archives/edgar/data/1584754/000121390024085984/ea0209774-10k_akoustis.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [buys it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [buys it]
   > Planar, prismatic, and spherical components are fabricated from glass and synthetic crystals, including fused silica, germanium, quartz, silicon, zinc selenide, zinc sulfide, and other optical glasses.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -2515,7 +2515,7 @@ Core tester used for final test
   > Our Products and Services Cohu is a leading supplier of semiconductor test automation and interface solutions, and a growing provider of semiconductor test equipment, inspection and metrology solutions, and software analytics to optimize semiconductor manufacturing yield and productivity.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
 
-Buyers (they say they purchase it): CALIX, INC (CALX); Ballard Power Systems Inc. (BLDP); Distribution Solutions Group, Inc. (DSGR); CCO HOLDINGS LLC (no ticker); CHARTER COMMUNICATIONS, INC. /MO/ (CHTR, CHTRP); CHIPMOS TECHNOLOGIES INC (IMOS); COGNEX CORP (CGNX); MKS INSTRUMENTS INC (MKSI)
+Buyers (they say they purchase it): CALIX, INC (CALX); Ballard Power Systems Inc. (BLDP); Distribution Solutions Group, Inc. (DSGR; reporting: terminated 2026-12-11 (15-12G 0001193125-26-494283); equity: Nasdaq:DSGR (common; cover page 10-Q 0000703604-26-000051)); CCO HOLDINGS LLC (reporting: current (10-Q 2026-11-06, 0001271833-26-000018); equity: delisted 2009-03-31 (8-K 0001091667-09-000055)); CHARTER COMMUNICATIONS, INC. /MO/ (CHTR, CHTRP (preferred)); CHIPMOS TECHNOLOGIES INC (IMOS); COGNEX CORP (CGNX); MKS INSTRUMENTS INC (MKSI)
 
 ## Probe cards and wafer probers
 
@@ -2548,11 +2548,11 @@ Wafer sort contact
 - SEALSQ Corp (LAES) 2 hits, 20-F filed 2026-03-31 [buys it]
   > The useful economic life of property plant and equipment is as follows: ​ ​ ​ ​ · Production tools 8 to 10 years · Office equipment and furniture: 2 to 5 years · Production masks 5 years · Probe cards 5 years · Licenses 3 years · Software 1 year ​ ​ F-26 Table of Contents ​ ​ ​ SEALSQ Corp Consolidated Financial Statements as at December 31, 2025 ​ Note 16.
   https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm
-- Wisekey International Holding S.A. (WQEY, WSKEF) 2 hits, 20-F filed 2026-04-30 [buys it]
+- Wisekey International Holding S.A. (WQEY, WSKEF (type unknown)) 2 hits, 20-F filed 2026-04-30 [buys it]
   > The useful economic life of property plant and equipment is as follows: ​ ​ ● Production tools 8 to 10 years ● Office equipment and furniture 2 to 5 years ● Production masks 5 years ● Probe cards 5 years ● Licenses 3 years ● Software 1 year ​ ​ F-27 Table of Contents WISeKey International Holding Ltd Consolidated Financial Statements as at December 31, 2025 ​ Note 16.
   https://www.sec.gov/Archives/edgar/data/1738699/000110465926053033/tmb-20251231x20f.htm
 
-Buyers (they say they purchase it): Block, Inc. (BSQKZ, XYZ); CAMTEK LTD (CAMT)
+Buyers (they say they purchase it): Block, Inc. (XYZ, BSQKZ (type unknown)); CAMTEK LTD (CAMT)
 
 ## Test handlers, burn-in systems and SLT cells
 
@@ -2584,7 +2584,7 @@ Consumable high-purity parts inside every etch and CVD chamber.
   > We became a full-service manufacturer of high-performance thin film materials, providing a wide selection of metals, ceramics, and alloys for sputtering targets, evaporation sources, and other PVD applications.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926015820/scia-20251231x10k.htm
 
-Buyers (they say they purchase it): QuantumScape Corp (QS); M-tron Industries, Inc. (MPTI); CDT Environmental Technology Investment Holdings Ltd (CDTG); 3M CO (MMM); ARM HOLDINGS PLC /UK (ARM); ARTESIAN RESOURCES CORP (ARTNA, ARTNB); Alphatec Holdings, Inc. (ATEC); COPART INC (CPRT)
+Buyers (they say they purchase it): QuantumScape Corp (QS); M-tron Industries, Inc. (MPTI); CDT Environmental Technology Investment Holdings Ltd (CDTG); 3M CO (MMM); ARM HOLDINGS PLC /UK (ARM); ARTESIAN RESOURCES CORP (ARTNA, ARTNB (type unknown)); Alphatec Holdings, Inc. (ATEC); COPART INC (CPRT)
 
 ## Precision machined modules, weldments and frame assemblies outsourced by tool makers
 
@@ -2640,32 +2640,32 @@ Reduces fab dependence on new supply
 - JABIL INC (JBL) 6 hits, 10-K filed 2026-10-23 [only mentions it]
   > Although the impact of the Russia/Ukraine conflict on our supply chain has not been significant, some sub-tier suppliers providing raw materials such as palladium, neon gas, and high-grade aluminum are partially dependent on supply from the regions that may be impacted by the conflict.
   https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm
-- MICROCHIP TECHNOLOGY INC (MCHP, MCHPP) 5 hits, 10-K filed 2026-05-21 [only mentions it]
+- MICROCHIP TECHNOLOGY INC (MCHP, MCHPP (preferred)) 5 hits, 10-K filed 2026-05-21 [only mentions it]
   > Although we do not purchase significant amounts of materials, components or equipment from Russia, Belarus, or Ukraine, the broader semiconductor industry relies on raw materials sourced from these regions - such as neon, palladium, cesium, rubidium, and nickel.
   https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm
 - Interactive Strength, Inc. (TRNR) 4 hits, 10-K filed 2026-03-31 [only mentions it]
   > For example, as Russia and Ukraine produce a significant portion of certain key raw materials used in semiconductor manufacturing such as neon and palladium, Russia’s invasion of Ukraine could exacerbate the ongoing semiconductor supply chain issues.
   https://www.sec.gov/Archives/edgar/data/1785056/000119312526134836/trnr-20251231.htm
-- SatixFy Communications Ltd. (SATX, STXYF) 4 hits, 20-F filed 2025-04-01 [only mentions it]
+- SatixFy Communications Ltd. (reporting: terminated 2025-07-08 (15F-12B 0001178913-25-002329); equity: delisted 2025-07-02 (25-NSE 0001143313-25-000042); former ticker SATX; formerly STXYF (type unknown)) 4 hits, 20-F filed 2025-04-01 [only mentions it]
   > Additionally, the Russia-Ukraine conflict has an adverse impact on the supply of certain commodities used in the fabrication of silicon chips (such as neon gas), of which Ukraine and Russia were significant producers.
   https://www.sec.gov/Archives/edgar/data/1915403/000117891325001156/zk2532913.htm
 
-Buyers (they say they purchase it): XBP Global Holdings, Inc. (XBP, XBPEW); First Eagle Private Credit Fund (no ticker); BOSTON BEER CO INC (SAM); IMAX CORP (IMAX); LINDE PLC (LIN); Texas Roadhouse, Inc. (TXRH); dLocal Ltd (DLO); ALPINE IMMUNE SCIENCES, INC. (no ticker)
+Buyers (they say they purchase it): XBP Global Holdings, Inc. (XBP, XBPEW (warrant)); First Eagle Private Credit Fund (reporting: current (10-Q 2026-11-12, 0001193125-26-458642); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001193125-24-135177 (2024-05-09; a class registered under section 12(g))); BOSTON BEER CO INC (SAM); IMAX CORP (IMAX); LINDE PLC (LIN); Texas Roadhouse, Inc. (TXRH); dLocal Ltd (DLO); ALPINE IMMUNE SCIENCES, INC. (reporting: terminated 2024-05-30 (15-12G 0001193125-24-149921); equity: delisted 2024-05-20 (25-NSE 0001354457-24-000354); former ticker ALPN)
 
 ## High-purity alumina, AlN, SiC and yttria powders
 
 Raw powder purity and particle size set plasma resistance and particle shedding.
 
-- SASOL LTD (SASOF, SSL) 4 hits, 20-F filed 2026-09-01 [makes it]
+- SASOL LTD (SSL, SASOF (type unknown)) 4 hits, 20-F filed 2026-09-01 [makes it]
   Checked: high-purity alumina
   > Advanced Materials Advanced Materials specialises in developing high-purity alumina, a critical material with the ability to be engineered to meet precise physical and chemical requirements.
   https://www.sec.gov/Archives/edgar/data/314590/000110465926104048/ssl-20260630x20f.htm
 - Energy Recovery, Inc. (ERII) 3 hits, 10-K filed 2026-02-25 [buys it]
   > Alumina ceramic components for our PX products are manufactured in-house from high-purity alumina to the final product.
   https://www.sec.gov/Archives/edgar/data/1421517/000142151726000022/erii-20251231.htm
-- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [only mentions it]
+- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF; reporting: terminated 2024-12-04 (15-12G 0001437749-24-036644); equity: OTC:SCYYF (common; cover page 10-K 0001437749-24-010242)) 3 hits, 10-K filed 2024-04-01 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1408146/000143774924010242/scy20231231_10k.htm
-- RIO TINTO PLC (RIO, RTPPF) 2 hits, 20-F filed 2025-02-20 [only mentions it]
+- RIO TINTO PLC (RIO, RTPPF (type unknown)) 2 hits, 20-F filed 2025-02-20 [only mentions it]
   > Providing the materials and minerals essential to the energy transition – In Australia, we advocated for the inclusion of copper, aluminium, alumina and bauxite into Australia’s revised Critical Minerals List as they are central to the clean energy transition (high-purity alumina was already on the list).
   https://www.sec.gov/Archives/edgar/data/863064/000162828025006642/rio-20241231.htm
 
@@ -2679,7 +2679,7 @@ Plasma-resistant surface layer for chamber parts.
   > Zircon is also a vital domestic feedstock for zircon-based supply chains linked to nuclear and ultra-high-temperature alloys and emphasizing the Project’s ability to pair zircon production with yttrium supply for yttria-stabilized zirconia (YSZ) applications.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/finalprojecttitantrsipx1.htm
 
-Buyers (they say they purchase it): Scage Future (SCAG, SCAGW)
+Buyers (they say they purchase it): Scage Future (SCAG, SCAGW (warrant))
 
 ## Hot presses, sintering furnaces and precision grinding/lapping machines
 
@@ -2722,7 +2722,7 @@ DRAM capacitors need high-aspect-ratio etch and ALD high-k dielectric; Lam, Appl
   Checked: plasma power products for dry etch and deposition tools
   > Our plasma power products enable innovation in complex semiconductor and thin film plasma processes such as dry etch and deposition.
   https://www.sec.gov/Archives/edgar/data/927003/000092700326000039/aeis-20260930x10q.htm
-- Amprius Technologies, Inc. (AMPX, AMPX-WT) 12 hits, 10-Q filed 2025-11-06 [buys it]
+- Amprius Technologies, Inc. (AMPX, AMPX-WT (type unknown)) 12 hits, 10-Q filed 2025-11-06 [buys it]
   > Some of the processes in the manufacturing of our silicon anodes require chemical vapor deposition, for which equipment is more costly than those involved in standard anode production techniques.
   https://www.sec.gov/Archives/edgar/data/1899287/000162828025050308/ampx-20250930.htm
 - Element Solutions Inc (ESI) 12 hits, 10-K filed 2026-02-18 [only mentions it]
@@ -2759,7 +2759,7 @@ Testers are needed to expand test capacity.
   > Our thermal subsystems include thermal chucks and other test systems used in probe stations and other applications where precise temperature management is required.
   https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm
 
-Buyers (they say they purchase it): AT&T INC. (T, T-PA, T-PC, TBB); HEALTHEQUITY, INC. (HQY); Sleep Number Corp (SNBR); QUEST DIAGNOSTICS INC (DGX); Roblox Corp (RBLX); IMMUNIC, INC. (IMUX); NuCana plc (NCNA)
+Buyers (they say they purchase it): AT&T INC. (T, TBB (debt), T-PA (preferred), T-PC (preferred)); HEALTHEQUITY, INC. (HQY); Sleep Number Corp (reporting: terminated 2026-08-03 (15-12G 0000950103-26-011604); equity: delisted 2026-07-14 (25-NSE 0001354457-26-000682); former ticker SNBR); QUEST DIAGNOSTICS INC (DGX); Roblox Corp (RBLX); IMMUNIC, INC. (IMUX); NuCana plc (NCNA)
 
 ## Burn-in boards and sockets
 
@@ -2791,7 +2791,7 @@ Drive force without contact.
 No suppliers found.
 
 
-Buyers (they say they purchase it): BICYCLE THERAPEUTICS plc (BCYC); ChargePoint Holdings, Inc. (CHPT); Entrada Therapeutics, Inc. (TRDA); Nuvation Bio Inc. (NUVB); Regulus Therapeutics Inc. (RGLS); Altice USA, Inc. (OPTU); GH Research PLC (GHRS); Linear Minerals Corp (LINMF)
+Buyers (they say they purchase it): BICYCLE THERAPEUTICS plc (BCYC); ChargePoint Holdings, Inc. (CHPT); Entrada Therapeutics, Inc. (TRDA); Nuvation Bio Inc. (NUVB); Regulus Therapeutics Inc. (reporting: terminated 2025-07-07 (15-12G 0001104659-25-065915); equity: delisted 2025-06-25 (25-NSE 0001354457-25-000571); former ticker RGLS); Altice USA, Inc. (OPTU); GH Research PLC (GHRS); Linear Minerals Corp (LINMF)
 
 ## Optical encoders and laser interferometers
 
@@ -2805,7 +2805,7 @@ Nanometre position feedback.
   Checked: optical encoders (optical sensors line)
   > Our optical sensors products include ambient light sensors, optical encoders, integrated photodiode and I/V amplifiers, proximity sensors, color sensors, and UV sensors.
   https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm
-- NOVANTA INC (NOVT, NOVTU) 2 hits, 10-K filed 2024-02-28 [makes it]
+- NOVANTA INC (NOVT, NOVTU (type unknown)) 2 hits, 10-K filed 2024-02-28 [makes it]
   Checked: optical encoders (Celera Motion) for semiconductor and metrology motion control
   > The Robotics and Automation segment is comprised of the following seven product lines: Product Lines Key End Markets Brand Names Description Optical Encoders Advanced Industrial and Medical Celera Motion Optical encoders for precision motion control and sensing in semiconductor and electronics manufacturing, industrial and medical robotics, metrology, satellite communications, medical devices, and laboratory and diagnostics equipment.
   https://www.sec.gov/Archives/edgar/data/1076930/000095017024021689/novt-20231231.htm
@@ -2818,7 +2818,7 @@ Stiff, thermally stable stage bodies.
   > ...gains (losses) on available for sale securities 17,132 ( 2,293 ) 13,773 7,913 Reclassification adjustment for gains included in net income - - - ( 16,237 ) Total other comprehensive income (loss) 17,132 ( 2,293 ) 13,773 ( 8,324 ) Comprehensive income 363,889 205,671 104,097 399,435 Net income per basic common share $ 0.02 $ 0.01 $ 0.00 $ 0.03 Weighted average number of basic common shares outstanding 19,412,796 14,527,126 18,491,213 14,526,349 Net income per diluted common share $ 0.02 $ 0.01 $ 0.00 $ 0.03 Weighted average number of diluted common shares outstanding 19,757,374 14,674,384 18,79...
   https://www.sec.gov/Archives/edgar/data/814676/000143774926036016/cpsh20260926_10q.htm
 
-Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Lottery.com Inc. (SEGG); Abivax S.A. (AAVXF, ABVX); Asana, Inc. (ASAN); BBB FOODS INC (TBBB); CHIPMOS TECHNOLOGIES INC (IMOS); CSG SYSTEMS INTERNATIONAL INC (CSGS); Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (CTTRF, VLRS)
+Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); Lottery.com Inc. (SEGG); Abivax S.A. (ABVX, AAVXF (type unknown)); Asana, Inc. (ASAN); BBB FOODS INC (TBBB); CHIPMOS TECHNOLOGIES INC (IMOS); CSG SYSTEMS INTERNATIONAL INC (reporting: terminated 2026-05-26 (15-12G 0001193125-26-237761); equity: delisted 2026-05-14 (25-NSE 0001354457-26-000450); former ticker CSGS); Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (VLRS, CTTRF (type unknown))
 
 ## Ultra-precision lapping, grinding and interferometric flatness metrology equipment
 
@@ -2836,16 +2836,16 @@ Needed to finish air-bearing surfaces to micron flatness.
 - NOVA LTD. (NVMI) 3 hits, 20-F filed 2026-02-17 [only mentions it]
   > While certain export regulations issued in some jurisdictions currently do not have a direct major effect on us, these may have an adverse effect on our supply chain, as well as the semiconductor manufacturing sector in China by reducing the demand for metrology equipment from this sector and therefore indirectly affect our sales.
   https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [only mentions it]
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW (type unknown)) 3 hits, 10-K filed 2026-03-31 [only mentions it]
   > ● Semiconductor processing (+7%), driven by demand for optical processing and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > Metrology equipment and wafer processing equipment were installed and logistical wafer flow was tested.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
 - COHU INC (COHU) 2 hits, 10-K filed 2026-02-17 [only mentions it]
   > These cycles have consistently influenced the timing and magnitude of customer investments in semiconductor test, automation, inspection and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/21535/000143774926004339/cohu20251227_10k.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [only mentions it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [only mentions it]
   > These customers included three OEM manufacturers of process control and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -2878,7 +2878,7 @@ Buyers (they say they purchase it): Planet Green Holdings Corp. (PLAG)
 No suppliers found.
 
 
-Buyers (they say they purchase it): Zentalis Pharmaceuticals, Inc. (ZNTL); Forte Biosciences, Inc. (FBRX); ALUMIS INC. (ALMS); Nuvectis Pharma, Inc. (NVCT); Nurix Therapeutics, Inc. (NRIX); Stoke Therapeutics, Inc. (STOK); Ventyx Biosciences, Inc. (VTYX); ACHIEVE LIFE SCIENCES, INC. (QUIT)
+Buyers (they say they purchase it): Zentalis Pharmaceuticals, Inc. (ZNTL); Forte Biosciences, Inc. (reporting: terminated 2026-09-08 (15-12G 0001140361-26-035938); equity: delisted 2026-08-27 (25-NSE 0001354457-26-000824); former ticker FBRX); ALUMIS INC. (ALMS); Nuvectis Pharma, Inc. (NVCT); Nurix Therapeutics, Inc. (NRIX); Stoke Therapeutics, Inc. (STOK); Ventyx Biosciences, Inc. (reporting: terminated 2026-03-16 (15-12G 0001193125-26-107754); equity: delisted 2026-03-04 (25-NSE 0001354457-26-000227); former ticker VTYX); ACHIEVE LIFE SCIENCES, INC. (QUIT)
 
 ## Aerosol particle deposition and certification systems
 
@@ -2887,7 +2887,7 @@ Needed to deposit and count spheres on wafers.
 No suppliers found.
 
 
-Buyers (they say they purchase it): Haleon plc (HLN, HLNCF); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); TOYOTA MOTOR CORP/ (TM, TOYOF)
+Buyers (they say they purchase it): Haleon plc (HLN, HLNCF (type unknown)); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); TOYOTA MOTOR CORP/ (TM, TOYOF (type unknown))
 
 ## Ceria and colloidal/fumed silica abrasive particles
 
@@ -2897,7 +2897,7 @@ Core slurry ingredient
   > However, certain raw materials and components—such as certain filtration membranes and polymer resins in our APS segment and certain engineered abrasive particles, specialty and commodity chemicals and petroleum coke in our MS segment—are obtained from a single source, a limited group of suppliers or from suppliers in a single country.
   https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm
 
-Buyers (they say they purchase it): APEX Global Solutions Ltd (APEX)
+Buyers (they say they purchase it): APEX Global Solutions Ltd (reporting: terminated 2026-07-27 (15-15D 0001213900-26-081632); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-076923 (2026-07-10; a registration statement withdrawn), RW 0001213900-26-050734 (2026-05-01; a registration statement withdrawn), RW 0001213900-26-020412 (2026-02-25; a registration statement withdrawn); formerly APEX (type unknown))
 
 ## Polyurethane pad resins and pad conditioner diamond discs
 
@@ -2968,7 +2968,7 @@ Core of the line; no evidence found of a bottleneck
 
 Drying without curing is a core process step
 
-- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 9 hits, 10-K filed 2026-03-30 [only mentions it]
+- Dragonfly Energy Holdings Corp. (DFLI, DFLIW (warrant)) 9 hits, 10-K filed 2026-03-30 [only mentions it]
   > Since our inception, we have built a comprehensive patent portfolio around our proprietary dry-electrode battery manufacturing process, which eliminates the use of harmful solvents and energy-intensive drying ovens compared to traditional methods.
   https://www.sec.gov/Archives/edgar/data/1847986/000149315226013635/form10-k.htm
 - HIGHWAY HOLDINGS LTD (HIHO) 4 hits, 20-F filed 2026-07-14 [buys it]
@@ -3060,7 +3060,7 @@ Consumable in every pull; existing quartz node in map (id may differ).
   > ISP Latvia’s Riga Facility consists of crystal growth, grinding, polishing, diamond turning, quality control departments and a mechanical shop to provide the departments with the necessary tooling.
   https://www.sec.gov/Archives/edgar/data/889971/000165495424012103/lpth_10k.htm
 
-Buyers (they say they purchase it): Alcoa Corp (AA); ioneer Ltd (GSCCF, IONR); CENTURY ALUMINUM CO (CENX)
+Buyers (they say they purchase it): Alcoa Corp (AA); ioneer Ltd (IONR, GSCCF (type unknown)); CENTURY ALUMINUM CO (CENX)
 
 ## Superconducting/magnetic-field coils for MCZ pullers
 
@@ -3102,14 +3102,14 @@ Needed to grow YAG/YAP boules and coat scintillators.
 - LIGHTPATH TECHNOLOGIES INC (LPTH) 6 hits, 10-K filed 2026-09-11 [buys it]
   > The Orlando and Zhenjiang Facilities have anti-reflective and infrared coating equipment to coat our lenses in-house.
   https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
-- Enovix Corp (ENVX, ENVXW) 3 hits, 10-K filed 2026-02-25 [buys it]
+- Enovix Corp (ENVX, ENVXW (type unknown)) 3 hits, 10-K filed 2026-02-25 [buys it]
   > In South Korea, we integrated facilities and assets acquired during the second quarter of 2025, which expanded available floor space and increased coating equipment capacity.
   https://www.sec.gov/Archives/edgar/data/1828318/000182831826000006/envx-20251228.htm
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2024-02-15 [only mentions it]
+- INTEVAC INC (reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC) 2 hits, 10-K filed 2024-02-15 [only mentions it]
   > TRIO leverages Intevac’s materials science and coating equipment technology to deposit SP and AR coatings with enhanced durability for all types of mobile consumer devices, as well as auto display glass.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312524037524/d727242d10k.htm
 
-Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW)
+Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW (warrant))
 
 ## Linear motors, encoders and laser interferometers
 
@@ -3208,13 +3208,13 @@ Hypothesis
 No suppliers found.
 
 
-Buyers (they say they purchase it): ROPER TECHNOLOGIES INC (ROP); ioneer Ltd (GSCCF, IONR); VISTA GOLD CORP (VGZ)
+Buyers (they say they purchase it): ROPER TECHNOLOGIES INC (ROP); ioneer Ltd (IONR, GSCCF (type unknown)); VISTA GOLD CORP (VGZ)
 
 ## Broad-beam ion sources, grids and RF/vacuum components
 
 Core of both figuring and deposition tools
 
-- INTEVAC INC (IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
+- INTEVAC INC (reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC) 2 hits, 10-K filed 2025-02-14 [only mentions it]
   > Other competitors are Kaufmann and Robinson, Inc., who are known for their technical expertise on ion sources, radio frequency (RF) discharges, and power supplies, and Techleader Tooling, Inc.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
 
@@ -3287,7 +3287,7 @@ Needed for generators and matching networks.
   > Examples of 3 RF components offered are: Hybrid and Directional Couplers, Baluns, Power Dividers, and RF Resistors.
   https://www.sec.gov/Archives/edgar/data/1116942/000095017025024839/ttmi-20241230.htm
 
-Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (VERO)
+Buyers (they say they purchase it): SKYWORKS SOLUTIONS, INC. (SWKS); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO)
 
 ## Orbital welding and UHP assembly cleanroom equipment
 
@@ -3316,7 +3316,7 @@ Drives void-free fill; the real know-how
 No suppliers found.
 
 
-Buyers (they say they purchase it): JBS S.A. (JBSAY)
+Buyers (they say they purchase it): JBS S.A. (reporting: reports not current (latest periodic report 20-F 2025-03-26, 0001013762-25-002376; more than 15 months old); equity listing unresolved: not listed (no ticker in SEC company_tickers_exchange.json); candidate successor CIK 1791942, JBS (candidate, not verified: no 8-K12B or 8-K12G3 (successor issuer notice) filed by it; equity: JBS typed common on the cover page of 10-Q 0001791942-26-000011); formerly JBSAY (type unknown))
 
 ## Ion-beam sputtering and coating deposition chambers
 
@@ -3345,13 +3345,13 @@ Required for angstrom roughness
   Checked: optical metrology systems for semiconductor fabs
   > While certain export regulations issued in some jurisdictions currently do not have a direct major effect on us, these may have an adverse effect on our supply chain, as well as the semiconductor manufacturing sector in China by reducing the demand for metrology equipment from this sector and therefore indirectly affect our sales.
   https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm
-- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW) 3 hits, 10-K filed 2026-03-31 [only mentions it]
+- SYNTEC OPTICS HOLDINGS, INC. (OPTX, OPTXW (type unknown)) 3 hits, 10-K filed 2026-03-31 [only mentions it]
   > ● Semiconductor processing (+7%), driven by demand for optical processing and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/1866816/000149315226014180/form10-k.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2024-02-14 [only mentions it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2024-02-14 [only mentions it]
   > Metrology equipment and wafer processing equipment were installed and logistical wafer flow was tested.
   https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm
-- Inrad Optics, Inc. (no ticker) 2 hits, 10-K filed 2024-03-28 [buys it]
+- Inrad Optics, Inc. (reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092)) 2 hits, 10-K filed 2024-03-28 [buys it]
   > These customers included three OEM manufacturers of process control and metrology equipment.
   https://www.sec.gov/Archives/edgar/data/719494/000141057824000337/inrd-20231231x10k.htm
 
@@ -3392,13 +3392,13 @@ Abatement units depend on these
 - GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [buys it]
   > In the rolling mills, the billet is reheated in a walking beam furnace with preheating burners, passed through a rolling mill for size reduction and conformed into final sections and sizes.
   https://www.sec.gov/Archives/edgar/data/887153/000121390026083889/ea0299895-20f_grupo.htm
-- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [buys it]
+- TENARIS SA (TS, TNRSF (type unknown)) 6 hits, 20-F filed 2026-03-31 [buys it]
   > All revamped furnaces include low-NOx emission burners and new varnishing lines for pipes are using water-based products to minimize VOC emissions.
   https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm
 - YPF SOCIEDAD ANONIMA (YPF) 6 hits, 20-F filed 2026-03-26 [buys it]
   > The management of other atmospheric emissions is focused on minimizing them through monitoring and increasing the efficiency of the burners.
   https://www.sec.gov/Archives/edgar/data/904851/000119312526126363/d95578d20f.htm
-- BERKSHIRE HATHAWAY ENERGY CO (no ticker) 5 hits, 10-K filed 2025-02-24 [buys it]
+- BERKSHIRE HATHAWAY ENERGY CO (reporting: current (10-Q 2026-11-09, 0001081316-26-000026); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-23-227676 (2023-09-01; item 2.01), 8-K 0001081316-14-000010 (2014-03-07; item 2.01), 8-K 0001081316-13-000038 (2013-12-19; item 2.01)) 5 hits, 10-K filed 2025-02-24 [buys it]
   > The EPA's final action on the Wyoming SIP in 2014 approved the state's plan to have PacifiCorp install low-NO x burners at Naughton Units 1 and 2, SCR controls at Naughton Unit 3 by December 2014, SCR controls at Jim Bridger Units 1 through 4 between 2015 and 2022, and low-NO x burners at Dave Johnston Unit 4.
   https://www.sec.gov/Archives/edgar/data/1081316/000108131625000004/bhe-20241231.htm
 - EAGLE MATERIALS INC (EXP) 5 hits, 10-K filed 2026-05-19 [buys it]
@@ -3407,11 +3407,11 @@ Abatement units depend on these
 - CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [buys it]
   > During the winter, we heat the fresh air necessary to ventilate the underground workings using propane-fired burners.
   https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex991.htm
-- UNITED STATES STEEL CORP (X) 4 hits, 10-K filed 2025-01-31 [buys it]
+- UNITED STATES STEEL CORP (reporting: terminated 2025-06-30 (15-12G 0001104659-25-063928); equity: delisted 2025-06-18 (25-NSE 0000876882-25-000016); former ticker X) 4 hits, 10-K filed 2025-01-31 [buys it]
   > Steel installed low NOx burners on three furnaces at Minntac and is currently obligated to install low NOx burners on the two other furnaces at Minntac pursuant to existing agreements and permits, the rule would require the installation of a low NOx burner on the one furnace at Keetac for which U.
   https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm
 
-Buyers (they say they purchase it): Recon Technology, Ltd (RCON); Vistra Corp. (VST); ALBEMARLE CORP (ALB, ALB-PA); FIDUS INVESTMENT Corp (FDUS); NIOCORP DEVELOPMENTS LTD (NB, NIOBW); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); VISTA GOLD CORP (VGZ)
+Buyers (they say they purchase it): Recon Technology, Ltd (RCON); Vistra Corp. (VST); ALBEMARLE CORP (ALB, ALB-PA (preferred)); FIDUS INVESTMENT Corp (FDUS); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); VISTA GOLD CORP (VGZ)
 
 ## Precision rotor grinding and machining centers
 
@@ -3455,7 +3455,7 @@ Standard minerals equipment
 - REPUBLIC SERVICES, INC. (RSG) 3 hits, 10-K filed 2026-02-18 [buys it]
   > For example, robotics and advanced sorting equipment, such as disk screens, magnets and optical sorters, identify and separate different kinds of paper, metals, plastics and other materials to increase efficiency and maximize our recycling efforts.
   https://www.sec.gov/Archives/edgar/data/1060391/000106039126000094/rsg-20251231.htm
-- Piedmont Lithium Inc. (PLL, PLLTL) 2 hits, 10-K filed 2025-02-26 [buys it]
+- Piedmont Lithium Inc. (reporting: terminated 2025-09-09 (15-12G 0001140361-25-034418); equity: delisted 2025-08-29 (25-NSE 0001354457-25-000859); former ticker PLL; formerly PLLTL (type unknown)) 2 hits, 10-K filed 2025-02-26 [buys it]
   > The optical sorters will reject roughly 132,000 tpy of waste material.
   https://www.sec.gov/Archives/edgar/data/1728205/000172820525000047/ex963s-k1300nalproject.htm
 - GFL Environmental Inc. (GFL) 1 hits, 40-F filed 2024-02-23 [buys it]
@@ -3481,7 +3481,7 @@ No suppliers found.
   Checked: fractional-hp vacuum pumps (Gast)
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
 
@@ -3489,9 +3489,9 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 
 ## Companies ranked by number of parts supplied, then size
 
-| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
+| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | [note kept private] | New to engine |
 |---|---|---|---|---|---|---|---|
-| ASML HOLDING NV | ASML, ASMLF | 20 | 6 | 106 | n/a | n/a | no |
+| ASML HOLDING NV | ASML, ASMLF (type unknown) | 20 | 6 | 106 | n/a | n/a | no |
 | VEECO INSTRUMENTS INC | VECO | 18 | 11 | 215 | $664.3M | n/a | no |
 | ENTEGRIS INC | ENTG | 13 | 10 | 163 | $3.2B | n/a | no |
 | APPLIED MATERIALS INC /DE | AMAT | 12 | 5 | 80 | $28.4B | n/a | no |
@@ -3502,30 +3502,30 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | COHERENT CORP. | COHR | 10 | 5 | 30 | $7.1B | n/a | no |
 | FORMFACTOR INC | FORM | 10 | 4 | 63 | $785.0M | n/a | no |
 | KLA CORP | KLAC | 9 | 5 | 107 | $13.6B | n/a | no |
-| UMC (United Microelectronics) | UMC | 9 | 3 | 48 | $7.1B | n/a | no |
+| UMC (United Microelectronics) | UMC, TWSE:2303 | 9 | 3 | 48 | $7.1B | n/a | no |
 | LAM RESEARCH CORP | LRCX | 8 | 7 | 43 | $23.2B | n/a | no |
 | IPG PHOTONICS CORP | IPGP | 8 | 4 | 29 | $1.0B | n/a | no |
 | NOVA LTD. | NVMI | 8 | 2 | 16 | $880.6M | n/a | no |
 | CORNING INC /NY | GLW | 7 | 4 | 42 | $15.6B | n/a | no |
-| Inrad Optics, Inc. | - | 7 | 3 | 14 | $12.9M | n/a | yes |
-| NOVANTA INC | NOVT, NOVTU | 6 | 5 | 45 | $980.6M | n/a | no |
+| Inrad Optics, Inc. | reporting: terminated 2024-07-02 (15-12G 0001104659-24-077108); equity: delisted 2024-07-02 (8-K 0001104659-24-077092) | 7 | 3 | 14 | $12.9M | n/a | yes |
+| NOVANTA INC | NOVT, NOVTU (type unknown) | 6 | 5 | 45 | $980.6M | n/a | no |
 | ICHOR HOLDINGS, LTD. | ICHR | 6 | 6 | 23 | $947.7M | n/a | no |
 | COHU INC | COHU | 6 | 3 | 37 | $453.0M | n/a | no |
+| SkyWater Technology, Inc | reporting: terminated 2026-08-10 (15-12G 0000950142-26-002290); equity: delisted 2026-07-31 (25-NSE 0001354457-26-000745); former ticker SKYT | 6 | 0 | 13 | $442.1M | n/a | no |
 | AMTECH SYSTEMS INC | ASYS | 6 | 4 | 33 | $85.7M | n/a | no |
 | LIGHTPATH TECHNOLOGIES INC | LPTH | 6 | 1 | 34 | $71.7M | n/a | yes |
 | AEHR TEST SYSTEMS | AEHR | 6 | 5 | 55 | $50.0M | n/a | no |
 | SCI Engineered Materials, Inc. | SCIA | 6 | 2 | 63 | $19.6M | n/a | no |
 | MICRON TECHNOLOGY INC | MU | 5 | 2 | 57 | $133.2B | n/a | no |
-| TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | TSM, TSMWF | 5 | 2 | 24 | $88.3B | n/a | no |
+| TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | TSM, TSMWF (type unknown), TWSE:2330 | 5 | 2 | 24 | $88.3B | n/a | no |
 | Lumentum Holdings Inc. | LITE | 5 | 2 | 32 | $3.0B | n/a | no |
 | TTM TECHNOLOGIES INC | TTMI | 5 | 0 | 36 | $2.9B | n/a | no |
 | TOWER SEMICONDUCTOR LTD | TSEM | 5 | 1 | 24 | $1.6B | n/a | no |
 | ACM Research, Inc. | ACMR | 5 | 3 | 39 | $901.3M | n/a | no |
-| SkyWater Technology, Inc | SKYT | 5 | 0 | 13 | $442.1M | n/a | no |
 | AXT INC | AXTI | 5 | 2 | 75 | $88.3M | n/a | yes |
 | TRIO-TECH INTERNATIONAL | TRT | 5 | 3 | 54 | $62.6M | n/a | yes |
-| Nuburu, Inc. | BURU, BURUW | 5 | 1 | 58 | $0 | n/a | yes |
-| SCHMID Group N.V. | SHMD, SHMDW | 5 | 2 | 16 | n/a | n/a | no |
+| Nuburu, Inc. | BURU, BURUW (type unknown) | 5 | 1 | 58 | $0 | n/a | yes |
+| SCHMID Group N.V. | SHMD, SHMDW (warrant) | 5 | 2 | 16 | n/a | n/a | no |
 | DuPont (Rohm and Haas Electronic Materials) | DD | 4 | 1 | 6 | $6.8B | n/a | no |
 | GlobalFoundries | GFS | 4 | 1 | 16 | $6.8B | n/a | no |
 | Huntsman CORP | HUN | 4 | 2 | 24 | $5.7B | n/a | no |
@@ -3534,11 +3534,11 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | KULICKE & SOFFA INDUSTRIES INC | KLIC | 4 | 2 | 13 | $1.2B | n/a | no |
 | AXCELIS TECHNOLOGIES INC | ACLS | 4 | 1 | 30 | $839.0M | n/a | no |
 | ALLIENT INC | ALNT | 4 | 3 | 34 | $554.5M | n/a | no |
-| INTEVAC INC | IVAC | 4 | 0 | 18 | $64.0M | n/a | yes |
-| Akoustis Technologies, Inc. | AKTS | 4 | 1 | 15 | $27.4M | n/a | yes |
+| INTEVAC INC | reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC | 4 | 0 | 18 | $64.0M | n/a | yes |
+| Akoustis Technologies, Inc. | reporting: reports not current (latest periodic report 10-Q 2024-11-14, 0001213900-24-097800; more than 15 months old); equity: delisted 2025-06-06 (25-NSE 0001354457-25-000512); former ticker AKTS | 4 | 1 | 15 | $27.4M | n/a | yes |
 | CVD EQUIPMENT CORP | CVV | 4 | 2 | 24 | $25.8M | n/a | no |
 | INTEL CORP | INTC | 3 | 1 | 8 | $52.9B | n/a | no |
-| STMicroelectronics N.V. | STM, STMEF | 3 | 1 | 18 | $11.8B | n/a | yes |
+| STMicroelectronics N.V. | STM, STMEF (type unknown) | 3 | 1 | 18 | $11.8B | n/a | yes |
 | MKS INSTRUMENTS INC | MKSI | 3 | 2 | 12 | $3.9B | n/a | no |
 | VISHAY INTERTECHNOLOGY INC | VSH | 3 | 2 | 18 | $3.1B | n/a | no |
 | Element Solutions Inc | ESI | 3 | 1 | 60 | $2.6B | n/a | no |
@@ -3548,8 +3548,9 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | VICOR CORP | VICR | 3 | 0 | 27 | $452.7M | n/a | no |
 | CPS TECHNOLOGIES CORP/DE/ | CPSH | 3 | 0 | 33 | $32.6M | n/a | yes |
 | Tungray Technologies Inc | TRSG | 3 | 2 | 27 | $15.6M | n/a | no |
-| Lasertec Corporation | 6920 | 3 | 0 | 0 | n/a | n/a | no |
-| Samsung Electronics | 005930 | 3 | 0 | 0 | n/a | n/a | no |
+| Lasertec Corporation | Tokyo Stock Exchange:6920, TSE:6920; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Lasertec Corporation/ADR (CIK 1822989); not verified as this company) | 3 | 0 | 0 | n/a | n/a | no |
+| Samsung Electronics | KRX:005930; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Shin-Etsu Chemical | SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line | 3 | 0 | 0 | n/a | n/a | no |
 | JABIL INC | JBL | 2 | 0 | 12 | $36.0B | n/a | no |
 | Aptiv PLC | APTV | 2 | 0 | 36 | $20.4B | n/a | yes |
 | CELESTICA INC | CLS | 2 | 1 | 10 | $12.4B | n/a | no |
@@ -3572,52 +3573,51 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | PDF SOLUTIONS INC | PDFS | 2 | 1 | 5 | $219.0M | n/a | yes |
 | INTEST CORP | INTT | 2 | 1 | 32 | $113.8M | n/a | no |
 | Innoviz Technologies Ltd. | INVZ | 2 | 0 | 4 | $55.1M | n/a | yes |
-| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW | 2 | 0 | 6 | $28.1M | n/a | yes |
+| SYNTEC OPTICS HOLDINGS, INC. | OPTX, OPTXW (type unknown) | 2 | 0 | 6 | $28.1M | n/a | yes |
 | SemiLEDs Corp | LEDS | 2 | 1 | 6 | $19.1M | n/a | yes |
-| META MATERIALS INC. | MMATQ | 2 | 0 | 2 | $8.0M | n/a | yes |
+| META MATERIALS INC. | reporting: reports not current (latest periodic report 10-Q 2024-05-13, 0000950170-24-058713; more than 15 months old); equity: delisted 2024-09-20 (25-NSE 0001354457-24-000709); former ticker MMAT; formerly MMATQ (type unknown) | 2 | 0 | 2 | $8.0M | n/a | yes |
 | Nano Labs Ltd | NA | 2 | 0 | 8 | $3.8M | n/a | yes |
 | ACTELIS NETWORKS INC | ASNS | 2 | 0 | 12 | $3.7M | n/a | yes |
 | Sintx Technologies, Inc. | SINT | 2 | 0 | 21 | $1.0M | n/a | yes |
-| APPLIED ENERGETICS, INC. | AERG, AERGP | 2 | 0 | 10 | $461,727 | n/a | yes |
+| APPLIED ENERGETICS, INC. | AERG, AERGP (type unknown) | 2 | 0 | 10 | $461,727 | n/a | yes |
 | Solidion Technology Inc. | STI | 2 | 0 | 4 | $13,350 | n/a | yes |
-| AGC Inc. | 5201 | 2 | 0 | 0 | n/a | n/a | no |
+| AGC Inc. | Tokyo Stock Exchange:5201, TSE:5201; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Carl Zeiss (Zeiss SMT / Semiconductor Manufacturing Technology) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Carl Zeiss SMT GmbH (Carl Zeiss AG, foundation-owned) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Ferrotec Holdings | 6890 | 2 | 0 | 0 | n/a | n/a | no |
-| HOYA Corporation | 7741 | 2 | 0 | 0 | n/a | n/a | no |
-| Hitachi High-Tech Corporation | - | 2 | 0 | 0 | n/a | n/a | no |
-| Mitsui Chemicals Inc. | 4183 | 2 | 0 | 0 | n/a | n/a | no |
+| Ferrotec Holdings | TSE:6890; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| HOYA Corporation | Tokyo Stock Exchange:7741, TSE:7741; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Hitachi High-Tech Corporation | parent TSE:6501 | 2 | 0 | 0 | n/a | n/a | no |
+| Mitsui Chemicals Inc. | MITUF (type unknown), Tokyo Stock Exchange:4183, TSE:4183; not registered for SEC periodic reports (F-6 POS 0001104659-26-002351 2026-01-09); no verified US equity line | 2 | 0 | 0 | n/a | n/a | no |
 | Momentive Technologies | - | 2 | 0 | 0 | n/a | n/a | no |
-| Resonac Holdings Corporation | 4004 | 2 | 0 | 0 | n/a | n/a | no |
-| Shin-Etsu Chemical (Shin-Etsu MicroSi) | 4063 | 2 | 0 | 0 | n/a | n/a | no |
-| Sibanye Stillwater Ltd | SBSW, SBYSF | 2 | 1 | 12 | n/a | n/a | yes |
-| Ushio Inc | 6925 | 2 | 0 | 0 | n/a | n/a | no |
+| Resonac Holdings Corporation | TSE:4004; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Sibanye Stillwater Ltd | SBSW, SBYSF (type unknown) | 2 | 1 | 12 | n/a | n/a | yes |
+| Ushio Inc | TSE:6925; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | NVIDIA CORP | NVDA | 1 | 0 | 6 | $215.9B | n/a | no |
 | CISCO SYSTEMS, INC. | CSCO | 1 | 0 | 6 | $63.3B | n/a | no |
-| RIO TINTO PLC | RIO, RTPPF | 1 | 0 | 2 | $57.6B | n/a | yes |
-| BHP Group Ltd | BHP, BHPLF | 1 | 0 | 12 | $51.3B | n/a | yes |
+| RIO TINTO PLC | RIO, RTPPF (type unknown) | 1 | 0 | 2 | $57.6B | n/a | yes |
+| BHP Group Ltd | BHP, BHPLF (type unknown) | 1 | 0 | 12 | $51.3B | n/a | yes |
 | Thermo Fisher Scientific (FEI) | TMO | 1 | 0 | 0 | $44.6B | n/a | no |
 | ADVANCED MICRO DEVICES INC | AMD | 1 | 0 | 5 | $34.6B | n/a | no |
-| BERKSHIRE HATHAWAY ENERGY CO | - | 1 | 0 | 5 | $26.2B | n/a | yes |
+| BERKSHIRE HATHAWAY ENERGY CO | reporting: current (10-Q 2026-11-09, 0001081316-26-000026); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-23-227676 (2023-09-01; item 2.01), 8-K 0001081316-14-000010 (2014-03-07; item 2.01), 8-K 0001081316-13-000038 (2013-12-19; item 2.01) | 1 | 0 | 5 | $26.2B | n/a | yes |
 | 3M CO | MMM | 1 | 0 | 2 | $24.9B | n/a | no |
 | REPUBLIC SERVICES, INC. | RSG | 1 | 0 | 3 | $19.0B | n/a | yes |
 | YPF SOCIEDAD ANONIMA | YPF | 1 | 0 | 6 | $18.4B | n/a | yes |
 | CNH Industrial N.V. | CNH | 1 | 0 | 6 | $18.1B | n/a | yes |
-| UNITED STATES STEEL CORP | X | 1 | 0 | 4 | $15.6B | n/a | yes |
+| UNITED STATES STEEL CORP | reporting: terminated 2025-06-30 (15-12G 0001104659-25-063928); equity: delisted 2025-06-18 (25-NSE 0000876882-25-000016); former ticker X | 1 | 0 | 4 | $15.6B | n/a | yes |
 | ANALOG DEVICES INC | ADI | 1 | 0 | 6 | $15.2B | n/a | no |
 | SANMINA CORP | SANM | 1 | 0 | 13 | $14.5B | n/a | no |
 | Air Products & Chemicals, Inc. | APD | 1 | 1 | 6 | $13.0B | n/a | no |
-| TENARIS SA | TNRSF, TS | 1 | 0 | 6 | $12.0B | n/a | yes |
+| TENARIS SA | TS, TNRSF (type unknown) | 1 | 0 | 6 | $12.0B | n/a | yes |
 | Marvell Technology, Inc. | MRVL | 1 | 0 | 6 | $8.2B | n/a | no |
 | Ingersoll Rand Inc. | IR | 1 | 1 | 10 | $7.7B | n/a | yes |
 | O-I Glass, Inc. /DE/ | OI | 1 | 0 | 4 | $6.4B | n/a | yes |
 | Chemours Co | CC | 1 | 0 | 7 | $5.8B | n/a | no |
 | ZEBRA TECHNOLOGIES CORP | ZBRA | 1 | 1 | 6 | $5.4B | n/a | yes |
 | CADENCE DESIGN SYSTEMS INC | CDNS | 1 | 0 | 4 | $5.3B | n/a | yes |
-| MICROCHIP TECHNOLOGY INC | MCHP, MCHPP | 1 | 0 | 5 | $4.7B | n/a | yes |
-| CHART INDUSTRIES INC | GTLS, GTLS-PB | 1 | 1 | 6 | $4.3B | n/a | yes |
-| Qorvo, Inc. | QRVO | 1 | 0 | 8 | $3.7B | n/a | yes |
-| BRUKER CORP | BRKR, BRKRP | 1 | 1 | 4 | $3.4B | n/a | no |
+| MICROCHIP TECHNOLOGY INC | MCHP, MCHPP (preferred) | 1 | 0 | 5 | $4.7B | n/a | yes |
+| CHART INDUSTRIES INC | reporting: terminated 2026-07-29 (15-12G 0001193125-26-322203); equity: delisted 2026-07-16 (25-NSE 0000876661-26-000623); former ticker GTLS; formerly GTLS-PB (type unknown) | 1 | 1 | 6 | $4.3B | n/a | yes |
+| Qorvo, Inc. | reporting: terminated 2026-10-15 (15-12G 0001104659-26-116241); equity: delisted 2026-10-05 (25-NSE 0001354457-26-000942); former ticker QRVO | 1 | 0 | 8 | $3.7B | n/a | yes |
+| BRUKER CORP | BRKR, BRKRP (preferred) | 1 | 1 | 4 | $3.4B | n/a | no |
 | TERADYNE, INC | TER | 1 | 0 | 4 | $3.2B | n/a | no |
 | EAGLE MATERIALS INC | EXP | 1 | 0 | 5 | $2.3B | n/a | yes |
 | QUAKER CHEMICAL CORP | KWR | 1 | 1 | 16 | $1.9B | n/a | yes |
@@ -3649,18 +3649,18 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | NETLIST INC | NLST | 1 | 0 | 7 | $188.6M | n/a | yes |
 | HURCO COMPANIES INC | HURC | 1 | 1 | 12 | $178.6M | n/a | yes |
 | Energy Recovery, Inc. | ERII | 1 | 0 | 3 | $135.0M | n/a | yes |
-| XINXU COPPER INDUSTRY TECHNOLOGY Ltd | XXC | 1 | 0 | 1 | $113.3M | n/a | yes |
-| Piedmont Lithium Inc. | PLL, PLLTL | 1 | 0 | 2 | $99.9M | n/a | yes |
-| Amprius Technologies, Inc. | AMPX, AMPX-WT | 1 | 0 | 12 | $73.0M | n/a | yes |
+| XINXU COPPER INDUSTRY TECHNOLOGY Ltd | reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing); formerly XXC (type unknown) | 1 | 0 | 1 | $113.3M | n/a | yes |
+| Piedmont Lithium Inc. | reporting: terminated 2025-09-09 (15-12G 0001140361-25-034418); equity: delisted 2025-08-29 (25-NSE 0001354457-25-000859); former ticker PLL; formerly PLLTL (type unknown) | 1 | 0 | 2 | $99.9M | n/a | yes |
+| Amprius Technologies, Inc. | AMPX, AMPX-WT (type unknown) | 1 | 0 | 12 | $73.0M | n/a | yes |
 | Ambiq Micro, Inc. | AMBQ | 1 | 0 | 9 | $72.5M | n/a | yes |
-| Techpoint, Inc. | THPTF | 1 | 0 | 4 | $70.6M | n/a | yes |
-| Dragonfly Energy Holdings Corp. | DFLI, DFLIW | 1 | 0 | 9 | $58.6M | n/a | yes |
+| Techpoint, Inc. | reporting: terminated 2025-06-02 (15-12G 0000950103-25-006765); equity: delisted 2025-06-02 (8-K 0001193125-25-132858); former ticker 0001556898; formerly THPTF (type unknown) | 1 | 0 | 4 | $70.6M | n/a | yes |
+| Dragonfly Energy Holdings Corp. | DFLI, DFLIW (warrant) | 1 | 0 | 9 | $58.6M | n/a | yes |
 | SEQUANS COMMUNICATIONS | SQNS | 1 | 0 | 6 | $48.3M | n/a | yes |
 | Navitas Semiconductor Corp | NVTS | 1 | 0 | 1 | $45.9M | n/a | yes |
 | Optex Systems Holdings Inc | OPXS | 1 | 0 | 6 | $41.3M | n/a | yes |
 | TANTECH HOLDINGS LTD | TANH | 1 | 0 | 6 | $38.4M | n/a | yes |
 | OMNIQ Corp. | OMQS | 1 | 1 | 11 | $32.7M | n/a | yes |
-| Enovix Corp | ENVX, ENVXW | 1 | 0 | 3 | $31.8M | n/a | yes |
+| Enovix Corp | ENVX, ENVXW (type unknown) | 1 | 0 | 3 | $31.8M | n/a | yes |
 | TECHPRECISION CORP | TPCS | 1 | 0 | 7 | $31.6M | n/a | yes |
 | Intchains Group Ltd | ICG | 1 | 0 | 3 | $31.6M | n/a | yes |
 | PRECISION OPTICS CORPORATION, INC. | POCI | 1 | 1 | 24 | $31.5M | n/a | yes |
@@ -3669,11 +3669,11 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | ASP Isotopes Inc. | ASPI | 1 | 1 | 6 | $23.8M | n/a | yes |
 | HUHUTECH International Group Inc. | HUHU | 1 | 1 | 2 | $21.4M | n/a | yes |
 | SONO TEK CORP | SOTK | 1 | 1 | 9 | $20.9M | n/a | yes |
-| SatixFy Communications Ltd. | SATX, STXYF | 1 | 0 | 4 | $20.6M | n/a | yes |
+| SatixFy Communications Ltd. | reporting: terminated 2025-07-08 (15F-12B 0001178913-25-002329); equity: delisted 2025-07-02 (25-NSE 0001143313-25-000042); former ticker SATX; formerly STXYF (type unknown) | 1 | 0 | 4 | $20.6M | n/a | yes |
 | SuperX AI Technology Ltd | SUPX | 1 | 0 | 4 | $20.3M | n/a | yes |
-| Wisekey International Holding S.A. | WQEY, WSKEF | 1 | 0 | 2 | $19.3M | n/a | yes |
+| Wisekey International Holding S.A. | WQEY, WSKEF (type unknown) | 1 | 0 | 2 | $19.3M | n/a | yes |
 | SEALSQ Corp | LAES | 1 | 0 | 2 | $18.3M | n/a | yes |
-| Transphorm, Inc. | - | 1 | 0 | 1 | $16.5M | n/a | yes |
+| Transphorm, Inc. | reporting: terminated 2024-07-01 (15-12G 0001193125-24-172822); equity: delisted 2024-06-20 (25-NSE 0001354457-24-000415); former ticker TGAN | 1 | 0 | 1 | $16.5M | n/a | yes |
 | INTERLINK ELECTRONICS INC | LINK | 1 | 0 | 6 | $11.9M | n/a | yes |
 | Mingteng International Corp Inc. | MTEN | 1 | 0 | 6 | $11.7M | n/a | yes |
 | Interactive Strength, Inc. | TRNR | 1 | 0 | 4 | $11.5M | n/a | yes |
@@ -3687,111 +3687,109 @@ Buyers (they say they purchase it): 908 Devices Inc. (MASS)
 | POET TECHNOLOGIES INC. | POET | 1 | 0 | 2 | $1.1M | n/a | yes |
 | SmartKem, Inc. | SMTK | 1 | 0 | 6 | $697,000 | n/a | yes |
 | Quantum Computing Inc. | QUBT | 1 | 0 | 2 | $682,000 | n/a | yes |
-| 5E Advanced Materials, Inc. | FEAM, FEAV | 1 | 0 | 2 | n/a | n/a | yes |
-| AMEC (Advanced Micro-Fabrication Equipment) | 688012 | 1 | 0 | 0 | n/a | n/a | no |
-| ASMPT | 0522 | 1 | 0 | 0 | n/a | n/a | no |
-| AT&S Austria Technologie & Systemtechnik AG | ATS | 1 | 0 | 0 | n/a | n/a | no |
+| 5E Advanced Materials, Inc. | FEAM, FEAV (type unknown) | 1 | 0 | 2 | n/a | n/a | yes |
+| AMEC (Advanced Micro-Fabrication Equipment) | SSE STAR:688012; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| ASMPT | HKEX:0522; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| AT&S Austria Technologie & Systemtechnik AG | Vienna:ATS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | ATSC Solartech | - | 1 | 0 | 0 | n/a | n/a | no |
-| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 1 | 0 | 4 | n/a | n/a | yes |
-| Ajinomoto Co., Inc. (Ajinomoto Fine-Techno makes the film) | 2802 | 1 | 0 | 0 | n/a | n/a | no |
-| Asahi Kasei (Asahi-Schwebel) | 3407 | 1 | 0 | 0 | n/a | n/a | no |
-| BE Semiconductor Industries (Besi) | BESI | 1 | 0 | 0 | n/a | n/a | no |
+| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW (warrant) | 1 | 0 | 4 | n/a | n/a | yes |
+| Ajinomoto Co., Inc. (Ajinomoto Fine-Techno makes the film) | TSE:2802; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Asahi Kasei (Asahi-Schwebel) | TSE:3407; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| BE Semiconductor Industries (Besi) | Euronext Amsterdam:BESI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | CAMECO CORP | CCJ | 1 | 0 | 4 | n/a | n/a | no |
-| CORETEC GROUP INC. | CRTG | 1 | 0 | 4 | $0 | n/a | yes |
+| CORETEC GROUP INC. | reporting: terminated 2026-09-17 (15-12G 0001493152-26-043010); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001437749-24-027592 (2024-08-22; item 2.01), 8-K 0001144204-16-127199 (2016-10-06; item 2.01), 8-A12G 0001144204-12-025784 (2012-05-03; a class registered under section 12(g)); formerly CRTG (type unknown) | 1 | 0 | 4 | $0 | n/a | yes |
 | Canatu | - | 1 | 0 | 0 | n/a | n/a | no |
 | ChangXin Memory Technologies (CXMT) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Chien Jung / Jian Rong (建榮, Baotek) | 5340 | 1 | 0 | 0 | n/a | n/a | no |
+| Chien Jung / Jian Rong (建榮, Baotek) | TPEx:5340 | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese 300 mm entrants (NSIG / National Silicon Industry Group, Zhonghuan Advanced, Gritek, Zing Semiconductor) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese and Korean entrants (e.g. Taiwan/China resin-film developers; Doosan, Kukdo-type epoxy houses) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese weavers (e.g. Honghe/Grace Fabric, China Jushi, Sinoma Science & Technology/Taishan Fiberglass) | - | 1 | 0 | 0 | n/a | n/a | no |
 | DPC Holdings PLC | DPC | 1 | 0 | 2 | n/a | n/a | yes |
 | Daeduck Electronics, Shennan Circuits, Zhen Ding, Simmtech, Korea Circuit, Victory Giant (not researched) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Denka Co., Ltd. | 4061 | 1 | 0 | 0 | n/a | n/a | no |
-| Disco Corporation | 6146 | 1 | 0 | 0 | n/a | n/a | no |
-| Dongjin Semichem | 005290 | 1 | 0 | 0 | n/a | n/a | no |
+| Denka Co., Ltd. | TSE:4061; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Disco Corporation | TSE:6146; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Disco Corporation/ADR (CIK 1671750); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Dongjin Semichem | KRX:005290; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | EV Group (EVG) | - | 1 | 0 | 0 | n/a | n/a | no |
 | EV Group, SUSS MicroTec, Toray Engineering, SET (France), Finetech, LG Electronics | - | 1 | 0 | 0 | n/a | n/a | no |
-| FST | 036810 | 1 | 0 | 0 | n/a | n/a | no |
-| Fujian Castech Crystals | 002222.SZ | 1 | 0 | 0 | n/a | n/a | no |
+| FST | KOSDAQ:036810; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FST Corp. (CIK 2014254); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Fujian Castech Crystals | SZSE:002222; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Fujifilm Electronic Materials | - | 1 | 0 | 0 | n/a | n/a | no |
-| Fulltech Fiber Glass (富喬 / Fu Chiao) | 1815 | 1 | 0 | 0 | n/a | n/a | no |
-| Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan | - | 1 | 0 | 0 | n/a | n/a | no |
+| Fulltech Fiber Glass (富喬 / Fu Chiao) | TWSE:1815; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Fulong Glass Fiber (福隆玻纖), Chiayi, Taiwan | parent TSE:3110 | 1 | 0 | 0 | n/a | n/a | no |
 | GFL Environmental Inc. | GFL | 1 | 0 | 1 | n/a | n/a | yes |
 | GRUPO SIMEC, S.A.B. de C.V. | SIM | 1 | 0 | 6 | n/a | n/a | yes |
-| GlobalWafers Co., Ltd. | 6488 | 1 | 0 | 0 | n/a | n/a | no |
+| GlobalWafers Co., Ltd. | TPEx:6488; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Graphene & Solar Technologies Ltd | GSTX | 1 | 0 | 1 | $0 | n/a | no |
-| Hamamatsu Photonics | 6965.T | 1 | 0 | 0 | n/a | n/a | no |
-| Hanmi Semiconductor | 042700 | 1 | 0 | 0 | n/a | n/a | no |
+| Hamamatsu Photonics | TSE:6965; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hanmi Semiconductor | KRX:042700; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Hanwha Semitech | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hemlock Semiconductor (Corning) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Henkel (Loctite) | HEN3 | 1 | 0 | 0 | n/a | n/a | no |
+| Henkel (Loctite) | XETRA:HEN3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Covantics (Heraeus Quarzglas) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heraeus Covantics / Heraeus Quarzglas | - | 1 | 0 | 0 | n/a | n/a | no |
 | IMS Nanofabrication (Intel majority-owned, Bain Capital minority; Austria) | - | 1 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 1 | 0 | 1 | n/a | n/a | yes |
-| Ibiden Co., Ltd. | 4062 | 1 | 0 | 0 | n/a | n/a | no |
-| JEOL Ltd. | 6951 | 1 | 0 | 0 | n/a | n/a | no |
+| Ibiden Co., Ltd. | TSE:4062; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| JEOL Ltd. | TSE:6951; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists JEOL LTD/ADR (CIK 2089509); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | JSR Corporation (Inpria subsidiary) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Jiangsu Pacific Quartz Co (Pacific Quartz) | 603688 | 1 | 0 | 0 | n/a | n/a | no |
-| Jingrui Electronic Materials (晶瑞电材) | 300655 | 1 | 0 | 0 | n/a | n/a | no |
-| Kinsus Interconnect Technology Corp. | 3189 | 1 | 0 | 0 | n/a | n/a | no |
+| Jiangsu Pacific Quartz Co (Pacific Quartz) | SSE:603688; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jingrui Electronic Materials (晶瑞电材) | SZSE:300655; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Kinsus Interconnect Technology Corp. | TWSE:3189; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Korean and Taiwanese specialists (Nextin, Park Systems, Muetec, Hermes Epitek, Machvision, Utechzone) and Chinese domestic makers (Skyverse, RSIC) | - | 1 | 0 | 0 | n/a | n/a | no |
-| LG Innotek | 011070 | 1 | 0 | 0 | n/a | n/a | no |
+| LG Innotek | KRX:011070; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Lianyungang Southeast Quartz | - | 1 | 0 | 0 | n/a | n/a | no |
 | Meiki Co., Ltd. | - | 1 | 0 | 0 | n/a | n/a | no |
-| Merck KGaA / EMD Electronics (AZ Electronic Materials) | MRK | 1 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Electric | 6503 | 1 | 0 | 0 | n/a | n/a | no |
-| Namics Corporation | 4971 | 1 | 0 | 0 | n/a | n/a | no |
-| Nan Ya Plastics | 1303 | 1 | 0 | 0 | n/a | n/a | no |
-| Nan Ya Printed Circuit Board Corp. | 8046 | 1 | 0 | 0 | n/a | n/a | no |
-| Nanda Optoelectronic (南大光电) | 300346 | 1 | 0 | 0 | n/a | n/a | no |
-| Naura Technology | 002371 | 1 | 0 | 0 | n/a | n/a | no |
+| Merck KGaA / EMD Electronics (AZ Electronic Materials) | XETRA:MRK | 1 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Namics Corporation | TSE:4971; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nan Ya Plastics | TWSE:1303; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nan Ya Printed Circuit Board Corp. | parent TWSE:8046 | 1 | 0 | 0 | n/a | n/a | no |
+| Nanda Optoelectronic (南大光电) | SZSE:300346; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Naura Technology | SZSE:002371; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Nhanced Semiconductors (being acquired by Quantum Computing Inc.) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nitto Boseki Co., Ltd. (Nittobo) | 3110 | 1 | 0 | 0 | n/a | n/a | no |
-| NuFlare Technology (Toshiba group) | - | 1 | 0 | 0 | n/a | n/a | no |
-| OCI Holdings | 010060 | 1 | 0 | 0 | n/a | n/a | no |
+| Nitto Boseki Co., Ltd. (Nittobo) | TSE:3110; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| NuFlare Technology (Toshiba group) | parent TSE:6502 | 1 | 0 | 0 | n/a | n/a | no |
+| OCI Holdings | KRX:010060; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Plasma-Therm | - | 1 | 0 | 0 | n/a | n/a | no |
 | Raith GmbH (private, Germany) | - | 1 | 0 | 0 | n/a | n/a | no |
-| S&S Tech | 101490 | 1 | 0 | 0 | n/a | n/a | no |
-| SASOL LTD | SASOF, SSL | 1 | 1 | 4 | n/a | n/a | yes |
-| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 1 | 0 | 3 | n/a | n/a | yes |
+| S&S Tech | KOSDAQ:101490; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| SASOL LTD | SSL, SASOF (type unknown) | 1 | 1 | 4 | n/a | n/a | yes |
+| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF; reporting: terminated 2024-12-04 (15-12G 0001437749-24-036644); equity: OTC:SCYYF (common; cover page 10-K 0001437749-24-010242) | 1 | 0 | 3 | n/a | n/a | yes |
 | SCHOTT AG | - | 1 | 0 | 0 | n/a | n/a | no |
-| SEMES | - | 1 | 0 | 0 | n/a | n/a | no |
-| SK Siltron | - | 1 | 0 | 0 | n/a | n/a | no |
-| SK hynix | 000660 | 1 | 0 | 0 | n/a | n/a | no |
-| SUMCO Corporation | 3436 | 1 | 0 | 0 | n/a | n/a | no |
-| SUSS MicroTec SE | SMHN | 1 | 0 | 0 | n/a | n/a | no |
-| Samsung Electro-Mechanics | 009150 | 1 | 0 | 0 | n/a | n/a | no |
+| SEMES | parent KRX:005930 | 1 | 0 | 0 | n/a | n/a | no |
+| SK Siltron | parent KRX:034730 | 1 | 0 | 0 | n/a | n/a | no |
+| SK hynix | SKHY (type unknown), HXSCL (type unknown), KRX:000660; no current SEC reports (no periodic report on file; registered: 8-A12B 0001193125-26-299071 2026-07-09); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
+| SUMCO Corporation | TSE:3436; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| SUSS MicroTec SE | XETRA:SMHN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Samsung Electro-Mechanics | KRX:009150; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Samsung SDI / Hanwha / Dongjin / Korean EMC makers | - | 1 | 0 | 0 | n/a | n/a | no |
 | Screen Holdings; Camtek; C. Uyemura; Han's Laser; Utechzone | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sekisui Chemical Co., Ltd. | 4204 | 1 | 0 | 0 | n/a | n/a | no |
-| Shin-Etsu Chemical | 4063 | 1 | 0 | 0 | n/a | n/a | no |
+| Sekisui Chemical Co., Ltd. | TSE:4204; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Shin-Etsu Quartz (Shin-Etsu Chemical) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shinko Electric Industries (Fujitsu group; taken private by JIC in 2025, hypothesis) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sibelco (Spruce Pine HPQ) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Silicon Box | - | 1 | 0 | 0 | n/a | n/a | no |
 | Siliconware Precision Industries (SPIL) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Siltronic AG | WAF | 1 | 0 | 0 | n/a | n/a | no |
-| SkyWater Technology | SKYT | 1 | 0 | 0 | n/a | n/a | no |
+| Siltronic AG | XETRA:WAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Sow Good Inc. | SOWG | 1 | 0 | 4 | $0 | n/a | yes |
-| Sumitomo Bakelite | 4203 | 1 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Chemical | 4005 | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Bakelite | TSE:4203; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Sumitomo Bakelite Co Limited/ADR (CIK 2087852); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Chemical | TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | TRUMPF (TRUMPF Lasersystems for Semiconductor Manufacturing) | - | 1 | 0 | 0 | n/a | n/a | no |
 | TRUMPF SE + Co. KG (CO2 drive laser) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Taiwan Glass Industry Corp. | 1802 | 1 | 0 | 0 | n/a | n/a | no |
+| Taiwan Glass Industry Corp. | TWSE:1802; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Tescan (private, Czech Republic) | - | 1 | 0 | 0 | n/a | n/a | no |
 | The Quartz Corp | - | 1 | 0 | 0 | n/a | n/a | no |
-| Tokuyama Corporation | 4043 | 1 | 0 | 0 | n/a | n/a | no |
-| Tokyo Electron | 8035 | 1 | 0 | 0 | n/a | n/a | no |
+| Tokuyama Corporation | TSE:4043; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Tokyo Electron | TSE:8035; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Tokyo Electron / Bruker / Cohu / PDF Solutions / Ebara etc. (secondary) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Tokyo Ohka Kogyo (TOK) | 4186 | 1 | 0 | 0 | n/a | n/a | no |
-| Tokyo Seimitsu (Accretech) | 7729 | 1 | 0 | 0 | n/a | n/a | no |
-| Tongcheng New Materials / Kempur (彤程新材) | 603650 | 1 | 0 | 0 | n/a | n/a | no |
-| Unimicron Technology Corp. | 3037 | 1 | 0 | 0 | n/a | n/a | no |
-| Unitika | 3103 | 1 | 0 | 0 | n/a | n/a | no |
-| VIA optronics AG | VIAOY | 1 | 0 | 2 | n/a | n/a | yes |
-| Vanguard International Semiconductor (VIS) | 5347 | 1 | 0 | 0 | n/a | n/a | no |
-| Wacker Chemie | WCH | 1 | 0 | 0 | n/a | n/a | no |
+| Tokyo Ohka Kogyo (TOK) | TSE:4186; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Tokyo Ohka Kogyo Co., Ltd./ADR (CIK 2066601); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
+| Tokyo Seimitsu (Accretech) | TSE:7729; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Tongcheng New Materials / Kempur (彤程新材) | SSE:603650 | 1 | 0 | 0 | n/a | n/a | no |
+| Unimicron Technology Corp. | TWSE:3037; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Unitika | TSE:3103; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| VIA optronics AG | reporting: terminated 2024-04-29 (15-12G 0001104659-24-053344); equity: delisted 2024-04-19 (25 0001104659-24-049065); formerly VIAOY (type unknown) | 1 | 0 | 2 | n/a | n/a | yes |
+| Vanguard International Semiconductor (VIS) | TWSE:5347; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Wacker Chemie | XETRA:WCH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Wallbox N.V. | WBX | 1 | 0 | 6 | n/a | n/a | yes |
 | Xanadu Quantum Technologies Ltd | XNDU | 1 | 0 | 2 | n/a | n/a | yes |
 | Zentek Ltd. | ZTEKF | 1 | 0 | 4 | n/a | n/a | yes |

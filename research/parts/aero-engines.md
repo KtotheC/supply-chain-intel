@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-178 parts searched, 105 with at least one SEC filer, 291 companies, 242 with a ticker.
+[note kept private]
 
 ## Fan module (fan blades, fan case, fan frame)
 
@@ -24,7 +24,7 @@ Rows of spinning blades and fixed vanes that squeeze air to about 27:1 (GE9X) be
 - RTX Corp (RTX) 4 hits, 10-K filed 2026-02-06 [makes it]
   Checked: high pressure compressor parts for Pratt & Whitney engines
   https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm
-- Global Crossing Airlines Group Inc. (JETBF, JETMF) 3 hits, 10-Q filed 2026-11-05 [buys it]
+- Global Crossing Airlines Group Inc. (JETMF (type unknown), JETBF (type unknown); reporting: current (10-Q 2026-11-05, 0001193125-26-449445); equity security unresolved) 3 hits, 10-Q filed 2026-11-05 [buys it]
   https://www.sec.gov/Archives/edgar/data/1846084/000119312526449445/jetmf-ex10_2.htm
 
 ## Combustor module (liner, fuel nozzles, dome)
@@ -48,7 +48,7 @@ The first turbine behind the combustor, spun by gas hotter than the metal melts.
 - RTX Corp (RTX) 4 hits, 10-K filed 2026-02-06 [makes it]
   Checked: high pressure turbine parts for Pratt & Whitney engines
   https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm
-- Global Crossing Airlines Group Inc. (JETBF, JETMF) 3 hits, 10-Q filed 2026-11-05 [buys it]
+- Global Crossing Airlines Group Inc. (JETMF (type unknown), JETBF (type unknown); reporting: current (10-Q 2026-11-05, 0001193125-26-449445); equity security unresolved) 3 hits, 10-Q filed 2026-11-05 [buys it]
   https://www.sec.gov/Archives/edgar/data/1846084/000119312526449445/jetmf-ex10_2.htm
 - DPC Holdings PLC (DPC) 2 hits, 10-Q filed 2026-11-12 [makes it]
   Checked: turbine airfoils (blades and vanes) for aerospace engines
@@ -59,7 +59,7 @@ The first turbine behind the combustor, spun by gas hotter than the metal melts.
   > For example, in November 2025, the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times in hot and harsh environments, surpassed 4,000 cycles.
   https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm
 
-Buyers (they say they purchase it): ARTELO BIOSCIENCES, INC. (ARTL); Spirit Airlines, Inc. (SAVE); JETBLUE AIRWAYS CORP (JBLU)
+Buyers (they say they purchase it): ARTELO BIOSCIENCES, INC. (ARTL); Spirit Airlines, Inc. (reporting: current (10-K 2026-03-16, 0001628280-26-018265); equity: delisted 2025-09-11 (25-NSE 0001143313-25-000064); former ticker SAVE); JETBLUE AIRWAYS CORP (JBLU)
 
 ## Low-pressure turbine module
 
@@ -75,7 +75,7 @@ Several stages of large turbine blades behind the HPT that drive the fan (and bo
   > Furthermore, in October 2025, a major inspection with life extension was performed, including works on: · A gas turbine rotor; · Compressor and turbine blades and vanes; 66 Table of Contents · A combustion chamber; · Excitation, protection and vibration monitoring systems; and · The combined cycle’s control system.
   https://www.sec.gov/Archives/edgar/data/1717161/000129281426002446/cepuform20f_2025.htm
 
-Buyers (they say they purchase it): ALGONQUIN POWER & UTILITIES CORP. (AGQPF, AQN, AQNB); Chilean Cobalt Corp. (COBA); Atlantica Sustainable Infrastructure plc (AY); ENTERGY CORP /DE/ (ETR); Eastern International Ltd. (ELOG); GENERAL ELECTRIC CO (GE); XERIANT, INC. (XERI)
+Buyers (they say they purchase it): ALGONQUIN POWER & UTILITIES CORP. (AQN, AGQPF (type unknown), AQNB (debt)); Chilean Cobalt Corp. (COBA); Atlantica Sustainable Infrastructure plc (reporting: terminated 2024-12-23 (15-12G 0001140361-24-050163); equity: delisted 2024-12-12 (25-NSE 0001354457-24-000935); former ticker AY); ENTERGY CORP /DE/ (ETR); Eastern International Ltd. (ELOG); GENERAL ELECTRIC CO (GE); XERIANT, INC. (XERI)
 
 ## Engine controls and fuel system (FADEC, fuel pump and metering, sensors, actuators)
 
@@ -96,7 +96,7 @@ The engine computer (FADEC) and the hydraulics that meter fuel, set variable van
 - SKYWEST INC (SKYW) 4 hits, 10-K filed 2026-02-17 [buys it]
   > For the purpose of this warranty, Engine shall mean the complete power plant system which comprises the engine, the nacelle including thrust reverser, the engine mounting structure, all systems inside the nacelle and their integration with the Aircraft, and the Full Authority Digital Engine Control (FADEC) unit.
   https://www.sec.gov/Archives/edgar/data/793733/000110465926016358/skyw-20251231xex10d6.htm
-- TRIUMPH GROUP INC (TGI) 3 hits, 10-K filed 2025-05-28 [makes it]
+- TRIUMPH GROUP INC (reporting: terminated 2025-08-04 (15-12G 0001140361-25-028573); equity: delisted 2025-07-25 (25-NSE 0000876661-25-000530); former ticker TGI) 3 hits, 10-K filed 2025-05-28 [makes it]
   Checked: fuel pumps, fuel metering units and FADEC fuel systems
   > 10-K false true FY 0001021162 http://fasb.org/us-gaap/2024#AssetsHeldForSaleNotPartOfDisposalGroupCurrent http://fasb.org/us-gaap/2024#OtherAssetsNoncurrent http://fasb.org/us-gaap/2024#AssetsHeldForSaleNotPartOfDisposalGroupCurrent http://fasb.org/us-gaap/2024#OtherAssetsNoncurrent http://fasb.org/us-gaap/2024#AssetsHeldForSaleNotPartOfDisposalGroupCurrent http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2024#AssetsHeldForSaleNotPartOfDisposalGroupCurrent http://fasb.org/us-gaap/2024#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2024#AssetsHeldForSaleNo...
   https://www.sec.gov/Archives/edgar/data/1021162/000095017025078408/tgi-20250331.htm
@@ -104,13 +104,13 @@ The engine computer (FADEC) and the hydraulics that meter fuel, set variable van
   > The NextGen Flight Deck enhanced avionics suite is available for integration into other business aircraft with full-authority digital engine control (“FADEC”) and non-FADEC engines.
   https://www.sec.gov/Archives/edgar/data/836690/000155837024000248/issc-20230930x10k.htm
 
-Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); TOYOTA MOTOR CORP/ (TM, TOYOF)
+Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); TOYOTA MOTOR CORP/ (TM, TOYOF (type unknown))
 
 ## Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts
 
 The aftermarket is everything done to keep a jet engine flying after delivery. Every 5 to 8 years an engine comes off the wing for a shop visit, where it is taken apart, inspected, repaired and rebuilt. Life-limited parts (disks, shafts, spools) have a legal cycle count and must be scrapped and replaced with new forgings when they reach it, and worn hot-section parts (turbine blades, vanes, combustor liners) are repaired or replaced. Repairs include re-coating, welding, brazing and re-machining. Third parties also make FAA-approved PMA copies of OEM parts. For the GE90 (777-200LR/300ER/Freighter) GE keeps most of the high-value work: its Services business holds the IP, the new parts and long power-by-the-hour contracts. Independents (MTU Maintenance, Lufthansa Technik, AFI KLM E&M, Emirates, HAECO) do work under licence or on their own, and PMA and repair specialists such as HEICO and Chromalloy compete on price. It is hard because the work needs OEM-approved repair schemes, test cells, and a supply of new castings and forgings that is already tight, since the same suppliers feed new-engine production. About 70% of the GE90 fleet has yet to have its second shop visit, so the next few years bring larger workscopes. The aftermarket draws on the same blade castings and disk forgings as new engines, and the same coating and repair shops serve power turbines (LM6000, LM9000).
 
-- Global Crossing Airlines Group Inc. (JETBF, JETMF) 32 hits, 10-Q filed 2026-11-05 [buys it]
+- Global Crossing Airlines Group Inc. (JETMF (type unknown), JETBF (type unknown); reporting: current (10-Q 2026-11-05, 0001193125-26-449445); equity security unresolved) 32 hits, 10-Q filed 2026-11-05 [buys it]
   > EX-10.2 3 jetmf-ex10_2.htm EX-10.2 EX-10.2 Exhibit 10.2 UMB Bank, N.A., not in its individual capacity but solely as owner trustee (Lessor) and Global Crossing Airlines, Inc. (Lessee) Operating Lease Agreement (MSN 6014) relating to one (1) Airbus aircraft bearing Manufacturer’s Serial Number 6014 Dated March 6, 2026 This Agreement has been executed in several counterparts. To the extent, if any, that this Lease Agreement constitutes chattel paper (as such term is defined in the Uniform Commercial Code as in effect in any applicable jurisdiction), no security interest in Lease Agreement may be...
   https://www.sec.gov/Archives/edgar/data/1846084/000119312526449445/jetmf-ex10_2.htm
 - BUTLER NATIONAL CORP (BUKS) 15 hits, 10-Q filed 2026-09-11 [unclear]
@@ -130,7 +130,7 @@ The aftermarket is everything done to keep a jet engine flying after delivery. E
   Checked: engine shop visits, spare parts and repairs
   > As a result, the impacts to our business may include lower volume related to shop visits, spare parts and spare engines and lower profitability of our long term contracts, as well as customer credit implications.
   https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm
-- AZUL SA (AZUL, AZUXY) 8 hits, 20-F filed 2026-04-03 [buys it]
+- AZUL SA (AZUL (type unknown), AZUXY (type unknown); reporting: current (20-F 2026-04-03, 0001628280-26-023423); equity: US ADS delisted 2025-05-30 (25-NSE 0000876661-25-000410); home-exchange listing not checked) 8 hits, 20-F filed 2026-04-03 [buys it]
   > Base airframe maintenance checks (which do not cover engine performance and overhaul shop visits) may normally take from one week to one month to be accomplished, depending on the manpower requirements of the work package, and typically are required approximately every 18 months.
   https://www.sec.gov/Archives/edgar/data/1432364/000162828026023423/azul-20251231.htm
 - TransDigm Group INC (TDG) 8 hits, 10-K filed 2026-11-10 [makes it]
@@ -140,7 +140,7 @@ The aftermarket is everything done to keep a jet engine flying after delivery. E
 - HEICO CORP (HEI, HEI-A) 6 hits, also in our research, 10-K filed 2025-12-22 [makes it]
   Checked: FAA-approved PMA jet engine replacement parts, repair and overhaul
   https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm
-- Spirit Airlines, Inc. (SAVE) 6 hits, 10-K filed 2024-02-09 [buys it]
+- Spirit Airlines, Inc. (reporting: current (10-K 2026-03-16, 0001628280-26-018265); equity: delisted 2025-09-11 (25-NSE 0001143313-25-000064); former ticker SAVE) 6 hits, 10-K filed 2024-02-09 [buys it]
   > These are directed toward the objective of ensuring cost-effective operation with acceptable post-repair test performance, providing engine reliability to achieve maximum time between shop visits, and minimizing the adverse effects to operation of inflight Page 34 of 34 shutdowns and delays/cancellations.
   https://www.sec.gov/Archives/edgar/data/1498710/000149871024000117/save-ex1045x20231231x10k.htm
 - DELTA AIR LINES, INC. (DAL) 4 hits, 10-K filed 2025-02-11 [buys it]
@@ -156,21 +156,21 @@ The aftermarket is everything done to keep a jet engine flying after delivery. E
   Checked: engine and component repair, PMA and Engineered Solutions, used serviceable material
   > ​ The FAA requires that aircraft operators maintain detailed records that log the utilization and condition of certain aircraft and engine life-limited parts.
   https://www.sec.gov/Archives/edgar/data/1754170/000110465926025574/asle-20251231x10k.htm
-- BARNES GROUP INC (B) 2 hits, 10-K filed 2024-02-26 [makes it]
+- BARNES GROUP INC (reporting: terminated 2025-02-06 (15-12G 0001140361-25-003281); equity: delisted 2025-01-27 (25-NSE 0000876661-25-000052); former ticker B) 2 hits, 10-K filed 2024-02-26 [makes it]
   Checked: aerospace aftermarket spare parts and engine component MRO
   https://www.sec.gov/Archives/edgar/data/9984/000000998424000051/b-20231231.htm
 - Chromalloy (no ticker) [research]
   > Turbine blade and vane repair, coatings and PMA-style repair for jet and power turbines (ownership not verified)
 - Emirates Engineering (Emirates Group) (no ticker) [research]
   > GE90 shop visits and new in-house piece-part repair
-- Lufthansa Technik (no ticker) [research]
+- Lufthansa Technik (parent XETRA:LHA) [research]
   > GE90 engine overhaul and component repair (own knowledge, hypothesis)
-- MTU Aero Engines (MTU Maintenance) (MTX) [research]
+- MTU Aero Engines (MTU Maintenance) (XETRA:MTX; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Independent GE90-110B/-115B overhaul (Fort Worth and elsewhere)
 - SIFCO Industries (SIF) [research]
   > Forgings for turbine engines; customers include turbine engine overhaul companies
 
-Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM); Sun Country Airlines Holdings, Inc. (SNCY); Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (CTTRF, VLRS); Frontier Group Holdings, Inc. (ULCC); RYANAIR HOLDINGS PLC (RYAAY, RYAOF); Baker Hughes Co (BKR)
+Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM (preferred)); Sun Country Airlines Holdings, Inc. (reporting: terminated 2026-05-26 (15-12G 0001140361-26-022766); equity: delisted 2026-05-13 (25-NSE 0001354457-26-000443); former ticker SNCY); Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (VLRS, CTTRF (type unknown)); Frontier Group Holdings, Inc. (ULCC); RYANAIR HOLDINGS PLC (RYAAY, RYAOF (type unknown)); Baker Hughes Co (BKR)
 
 ## Single-crystal high-pressure turbine blades and vanes for jet engines (casting and coatings)
 
@@ -183,7 +183,7 @@ The high-pressure turbine sits right behind the combustor and is hit by gas hott
   Checked: turbine airfoils (blades and vanes) and investment castings for aerospace engines
   > The Group produces a broad range of products including turbine airfoils and structural components for the aerospace market, as well as Industrial Gas Turbine (“IGT”) power systems for the energy market and turbocharger wheels for the automotive market.
   https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm
-- Anhui Yingliu Electromechanical (603308) [research]
+- Anhui Yingliu Electromechanical (SSE:603308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Superalloy investment castings, incl. gas turbine parts.
 - Chromalloy (Veritas Capital) (no ticker) [research]
   > Blade castings, repair and coatings, PMA.
@@ -191,7 +191,7 @@ The high-pressure turbine sits right behind the combustor and is hit by gas hott
   > Investment castings (airfoils, structurals) for aero and IGT.
 - PCC Airfoils / Precision Castparts (Berkshire Hathaway) (no ticker) [research]
   > Investment castings (airfoils and structurals); also owns Cannon-Muskegon (VIM alloys) and Special Metals.
-- PTC Industries / Aerolloy (PTCIL) [research]
+- PTC Industries / Aerolloy (NSE:PTCIL) [research]
   > VIM superalloy investment castings, titanium; aero and IGT.
 - Safran / Rolls-Royce / IHI / Kawasaki / MTU captive foundries (no ticker) [research]
   > In-house or partly captive blade casting and coating for own engines (CFM LEAP, Trent, etc.), my knowledge only.
@@ -212,13 +212,13 @@ A ceramic matrix composite is a ceramic reinforced with ceramic fibres so that i
   > Possible smaller makers of SiC fibre, CMC parts or precursor polymer. Listed from my own knowledge only; none was verified and ownership is unconfirmed.
 - NGS Advanced Fibers Co., Ltd. (Toyama, Japan) (no ticker) [research]
   > Hi-Nicalon / Nicalon continuous SiC fibre (NL, NLH, NLS grades) used in CMC for LEAP.
-- Nippon Carbon Co., Ltd. (5302) [research]
+- Nippon Carbon Co., Ltd. (TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Inventor and maker of Nicalon SiC fibre, through the 50%-owned NGS Advanced Fibers; also carbon and graphite products.
-- Precision Castparts (PCC), subsidiary of Berkshire Hathaway (BRK-B) [research]
+- Precision Castparts (PCC), subsidiary of Berkshire Hathaway (parent NYSE:BRK-B) [research]
   > PCC states it makes high-temperature carbon and ceramic composite components, including ceramic matrix composites, for next-generation aerospace engines.
-- Rolls-Royce plc (RR.) [research]
+- Rolls-Royce plc (LSE:RR.; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > CMC for its own engines (my knowledge, not found in a source this run).
-- Safran (Safran Ceramics, Safran Aircraft Engines) (SAF) [research]
+- Safran (Safran Ceramics, Safran Aircraft Engines) (Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > CMC parts and development for the LEAP and next-generation engines, and part owner of NGS fibre; co-owns CFM with GE.
 
 ## Turbine and compressor disks and shafts (life-limited parts): powder-metal and cast-and-wrought superalloy forgings
@@ -263,15 +263,15 @@ The fan is the huge front propeller of a jet engine; it moves most of the air an
   > Composite fan blades for GE and CFM engines (per my knowledge; Hexcel's 10-K lists CFAN as a customer)
 - GE Aerospace (captive composite fan blade and case operations, Batesville MS) (GE) [research]
   > GE90/GEnx/GE9X composite fan blades and fan cases made in-house (blades with bonded titanium leading edges)
-- Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento) (4188) [research]
+- Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento) (TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-end carbon fibre and prepreg; aerospace among target markets
 - Park Aerospace Corp. (PKE) [research]
   > Aerospace thermoset prepregs; its 10-K says the materials go into jet-engine structures. Not shown to be a fan blade supplier.
-- Syensqo (Cytec Solvay Group heritage) (SYENS) [research]
+- Syensqo (Cytec Solvay Group heritage) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Aerospace carbon fibre and prepreg (Cytec heritage); listed as a customer of Hexcel in its 10-K; fan-blade role not confirmed
-- Teijin (Teijin Carbon America / Tenax) (3401) [research]
+- Teijin (Teijin Carbon America / Tenax) (TSE:3401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Tenax aerospace carbon fibre and rapid-cure prepreg
-- Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America) (3402) [research]
+- Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America) (TSE:3402; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > World-leading aerospace carbon fibre and prepreg (mostly Boeing 787 and others); engine fan blade use not confirmed
 
 ## Main shaft bearings (aerospace bearing steels, ceramic rolling elements)
@@ -283,13 +283,13 @@ Main shaft bearings are the few very large, very precise bearings that hold the 
   https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm
 - 3M (Ceradyne silicon nitride bearing components) (MMM) [research]
   > Silicon nitride ball bearing components for hybrid and ceramic bearings.
-- AB SKF (SKF-B) [research]
+- AB SKF (Nasdaq Stockholm:SKF-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Aerospace bearings and hybrid silicon nitride bearings (SKF publication cites silicon nitride balls established in jet engines); engine position-specific supply not verified.
 - Carpenter Technology (bearing steels; includes Latrobe) (CRS) [research]
   > Vacuum-melted specialty bearing steels (M50 and Pyrowear-type) - supplier of the rings' raw material; it is a steel maker, not a bearing maker. Not verified in a filing in this session.
 - CoorsTek (Cerbec) (no ticker) [research]
   > Cerbec silicon nitride bearing balls, roller blanks and components, listed for aerospace powertrains and turbomachinery.
-- Schaeffler AG (FAG aerospace bearings) (SHA) [research]
+- Schaeffler AG (FAG aerospace bearings) (XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)) [research]
   > Aerospace main shaft and engine bearings (named as a key player by a low-quality market report; not verified from primary source).
 - The Timken Company (TKR) [research]
   > Precision aerospace cylindrical roller and ball bearings, including turbine engine main shaft bearings and ceramic hybrid bearings.
@@ -326,7 +326,7 @@ Gear pumps and valves that deliver exact fuel flow and move variable vanes, plus
   > These products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles, and thrust reverser actuation systems for turbine engines and nacelles, as well as flight deck controls, actuators, servocontrols, motors, and sensors for aircraft.
   https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm
 
-Buyers (they say they purchase it): AUTOZONE INC (AZO); DONALDSON Co INC (DCI); Dror Ortho-Design, Inc. (DROR); IMMERSION CORP (IMMR); SCHLUMBERGER LIMITED/NV (SLB); TAYLOR DEVICES, INC. (TAYD); ConnectM Technology Solutions, Inc. (CNTM); SAFE BULKERS, INC. (SB, SB-PC, SB-PD)
+Buyers (they say they purchase it): AUTOZONE INC (AZO); DONALDSON Co INC (DCI); Dror Ortho-Design, Inc. (DROR); IMMERSION CORP (IMMR); SCHLUMBERGER LIMITED/NV (SLB); TAYLOR DEVICES, INC. (TAYD); ConnectM Technology Solutions, Inc. (CNTM); SAFE BULKERS, INC. (SB, SB-PC (type unknown), SB-PD (type unknown))
 
 ## Aerospace titanium: sponge, ingot and billet for fan and compressor parts
 
@@ -350,13 +350,13 @@ Titanium is the light, strong metal used in the cold front half of a jet engine:
   Checked: titanium ingots and mill products
   > Engine Products Fastening Systems Engineered Structures Forged Wheels Ceramics Aluminum Alloys Aluminum Aluminum Cobalt Energy Energy Energy Energy Nickel Alloys and Stainless Steels Nickel Alloys Nickel Steels Titanium Scrap Platinum Titanium Alloys Titanium Sponge Superalloy materials Vanadium Alloys Titanium Generally, raw materials are purchased from third-party suppliers under competitively priced supply contracts or bidding arrangements.
   https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm
-- Elevra Lithium Ltd (ELVR, SYAXF) 4 hits, 20-F filed 2026-11-02 [only mentions it]
+- Elevra Lithium Ltd (ELVR, SYAXF (type unknown)) 4 hits, 20-F filed 2026-11-02 [only mentions it]
   > (formerly, NYSE: RTI), previously, a billion-dollar, vertically integrated global supplier of titanium mill products and fabricated metal components.
   https://www.sec.gov/Archives/edgar/data/1739016/000114036126041590/ef20075177_20f.htm
 - Redwire Corp (RDW) 4 hits, 10-K filed 2025-03-11 [only mentions it]
   > Redwire is currently building an in-space 3D printer, FabLab, capable of manufacturing electronics and equipment of myriad materials, including aerospace-grade titanium.
   https://www.sec.gov/Archives/edgar/data/1819810/000181981025000063/rdw-20241231.htm
-- Piedmont Lithium Inc. (PLL, PLLTL) 2 hits, 10-K filed 2025-02-26 [only mentions it]
+- Piedmont Lithium Inc. (reporting: terminated 2025-09-09 (15-12G 0001140361-25-034418); equity: delisted 2025-08-29 (25-NSE 0001354457-25-000859); former ticker PLL; formerly PLLTL (type unknown)) 2 hits, 10-K filed 2025-02-26 [only mentions it]
   > (formerly, NYSE: RTI), previously, a billion-dollar, vertically integrated global supplier of titanium mill products and fabricated metal components.
   https://www.sec.gov/Archives/edgar/data/1728205/000172820525000047/pll-20241231.htm
 - ATLAS CRITICAL MINERALS Corp (ATCX) 1 hits, 20-F filed 2026-02-20 [only mentions it]
@@ -371,22 +371,22 @@ Titanium is the light, strong metal used in the cold front half of a jet engine:
   > Sponge (Jinda, 20,000 t/yr aero project) and titanium alloy ingot (Western Metal 8,000 to 12,000 t); listed parents not verified.
 - Kazakhstan UKTMP (Ust-Kamenogorsk Titanium and Magnesium Plant) (no ticker) [research]
   > Titanium sponge and ingot; named qualified source by Argus and ATI (Kazakhstan).
-- Osaka Titanium Technologies Co., Ltd. (5726) [research]
+- Osaka Titanium Technologies Co., Ltd. (TSE:5726; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Aerospace-grade titanium sponge, ingot; exclusive marketing via Sumitomo Corporation.
 - Timet (Titanium Metals Corp) / PCC (no ticker) [research]
   > Titanium sponge-to-mill products, melt and forge for engines.
-- Toho Titanium Co., Ltd. (5727) [research]
+- Toho Titanium Co., Ltd. (TSE:5727; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Kroll titanium sponge (aerospace grades) and TiCl4; also catalysts and powders.
 - VSMPO-AVISMA (no ticker) [research]
   > Historic large titanium sponge/ingot/forging supplier; largely displaced for Western engines (hypothesis).
 
-Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
+Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
 
 ## Nickel superalloy ingot and remelt stock (VIM, VAR, ESR cast-and-wrought and master alloy)
 
 Superalloy melt stock is the raw metal that foundries and forges turn into jet engine turbine blades and disks. Nickel is melted with a precise recipe of about 10 other metals (chromium, cobalt, tungsten, tantalum, rhenium, hafnium, aluminium, titanium and others) inside a vacuum furnace, so no air gets in and spoils the alloy. The result is a bar or ingot, called remelt stock for foundries, that is later re-melted a second time and cast into a single-crystal blade, or, for disks, refined again and forged. A single-crystal blade works in gas hotter than its own melting point, so a few parts per million of impurity can ruin it. That is why only a handful of vacuum melters worldwide can make aerospace-approved stock. Engine makers also approve each melter and each alloy chemistry individually, which takes years. Since 2024 jet engine demand has outrun melt capacity: ATI, Carpenter and Doncasters are all building new vacuum furnaces, none of which will be running before late 2027. The same ingots feed power-turbine castings, so data center gas turbines compete for them.
 
-- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 5 hits, also in our research, 10-Q filed 2024-10-30 [makes it]
+- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP) 5 hits, also in our research, 10-Q filed 2024-10-30 [makes it]
   Checked: vacuum induction melted (VIM) premium alloy products
   > usap20240930_10q.htm 0000931584 UNIVERSAL STAINLESS & ALLOY PRODUCTS INC false --12-31 Q3 2024 34 34 0.001 0.001 1,980,000 1,980,000 0 0 0 0 0.001 0.001 20,000,000 20,000,000 9,307,550 9,185,307 3 6 1 1 0.2 7 false false false false Premium alloys represent all vacuum induction melted (VIM) products.
   https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/usap20240930_10q.htm
@@ -402,14 +402,14 @@ Superalloy melt stock is the raw metal that foundries and forges turn into jet e
   > VIM/VAR/ESR superalloy and steel ingots and forgings for Safran and Airbus.
 - Carpenter Technology Corp. (CRS) [research]
   > VIM and remelt specialty alloys including nickel superalloys; 7 VIM furnaces; Athens AL expansion adds a new VIM furnace and remelt.
-- Haynes International / VDM Metals (owned by Acerinox) (ANA) [research]
+- Haynes International / VDM Metals (owned by Acerinox) (parent BME:ANA) [research]
   > Wrought nickel and cobalt superalloys (Haynes 282, 230, 188) plus VDM high-temperature alloys; VIM + ESR/VAR melting.
 - Howmet Aerospace (captive melting; main buyer) (HWM) [research]
   > Mostly buys remelt stock for its own castings; is the leading customer, with a $70M Wichita Falls foundry expansion.
-- PCC Special Metals / Cannon-Muskegon (BRK.A) [research]
+- PCC Special Metals / Cannon-Muskegon (parent NYSE:BRK-A) [research]
   > Cannon-Muskegon makes VIM single-crystal and equiaxed alloy ingots and remelt stock; Special Metals makes Inconel/Waspaloy billet.
 
-Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); First Watch Restaurant Group, Inc. (FWRG); Sanara MedTech Inc. (SMTI); UNILEVER PLC (UL, UNLYF)
+Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); First Watch Restaurant Group, Inc. (FWRG); Sanara MedTech Inc. (SMTI); UNILEVER PLC (UL, UNLYF (type unknown))
 
 ## Powder-metal superalloy (gas-atomized nickel powder for disks)
 
@@ -429,20 +429,20 @@ Powder-metal superalloy is nickel alloy turned into a fine metal 'dust' (grains 
   > VIM-VAR and powder superalloy (for example Safran N18) and forged disks; a European source of disk powder for CFM LEAP/Safran.
 - Carpenter Technology Corp (Carpenter Additive / Powder Products) (CRS) [research]
   > Gas-atomized specialty alloy powders including nickel superalloys; Carpenter says it produces certain metal powders and parts.
-- Gaona Aero Material Co (CISRI / Beijing Gaona) (300034) [research]
+- Gaona Aero Material Co (CISRI / Beijing Gaona) (SZSE:300034; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Superalloy and PM superalloy materials for Chinese aero-engines (knowledge-based).
-- Linde Advanced Material Technologies (formerly Praxair Surface Technologies) (LIN) [research]
+- Linde Advanced Material Technologies (formerly Praxair Surface Technologies) (parent Nasdaq:LIN) [research]
   > Argon-atomized superalloy and other metal powders (Indianapolis, Indiana plant).
 - Powder Alloy Corporation (no ticker) [research]
   > Nickel and copper alloy powders (GRX-810, GRCop-42) for aerospace and propulsion; new VIM and atomisation capacity (Dec 2025).
 - Proterial Ltd (formerly Hitachi Metals) (no ticker) [research]
   > Superalloy powder and forged disk materials in Japan (hypothesis from industry knowledge).
-- Sandvik Osprey (Neath, UK) (SAND) [research]
+- Sandvik Osprey (Neath, UK) (parent Nasdaq Stockholm:SAND) [research]
   > Gas-atomized superalloy and stainless powders; Osprey spray-forming.
-- Special Metals / Cannon-Muskegon (PCC) (BRK.B) [research]
+- Special Metals / Cannon-Muskegon (PCC) (parent NYSE:BRK-B) [research]
   > Superalloy powder and VIM ingot; PCC Wyman-Gordon forges powder disks; Special Metals Corp makes alloys including powder-adjacent grades (hypothesis, my knowledge).
 
-Buyers (they say they purchase it): DATASEA INC. (DTSS); Papa Medical Inc. (PAPA); CENTURY ALUMINUM CO (CENX)
+Buyers (they say they purchase it): DATASEA INC. (reporting: current (10-Q 2026-02-12, 0001213900-26-015257); annual report overdue (no 10-K for the fiscal year ended 2026-06-30 on file; due by 2026-09-28); equity security unresolved: equity class delisted 2026-04-02 (8-K 0001213900-26-039327); former ticker DTSS; candidate successor CIK 2110423, DTSS (candidate, not verified: no 8-K12B or 8-K12G3 (successor issuer notice) filed by it; equity: DTSS typed ordinary on the cover page of 20-F 0001213900-26-106369)); Papa Medical Inc. (reporting: current (10-Q 2025-11-14, 0001213900-25-110264); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-25-121450 (2025-12-15; a registration statement withdrawn), RW 0001213900-25-121449 (2025-12-15; a registration statement withdrawn), 8-A12B 0001213900-25-065325 (2025-07-18; a class registered for an exchange listing); formerly PAPA (type unknown)); CENTURY ALUMINUM CO (CENX)
 
 ## Superalloy elements: nickel, cobalt, rhenium, hafnium, tantalum, chromium, tungsten
 
@@ -461,26 +461,26 @@ A jet engine's first turbine blades sit just behind the combustor in gas hotter 
   https://www.sec.gov/Archives/edgar/data/749098/000119312526128771/d20215dex9911.pdf
 - ATI Inc. (ATI) [research]
   > Hafnium (and zirconium, niobium) produced by the AA&S segment
-- Centerra Gold (Langeloth Metallurgical Facility) (CG, CGAU) [research]
+- Centerra Gold (Langeloth Metallurgical Facility) (CGAU, TSX:CG) [research]
   > Ability to produce ammonium perrhenate and rhenium metal pellets as by-product of molybdenum disulfide processing
 - Chepetsky Mechanical Plant (Rosatom) (no ticker) [research]
   > Hafnium
-- Framatome (EDF group) (no ticker) [research]
+- Framatome (EDF group) (parent EPA:EDF) [research]
   > Hafnium (by-product of zirconium at Jarrie)
 - Glencore / CMOC / Umicore / Sumitomo Metal Mining / Huayou (cobalt) (no ticker) [research]
   > Cobalt metal and intermediates (index entries)
 - Global Advanced Metals / Taniobis (JX) / Ningxia Orient Tantalum / AMG (tantalum) (no ticker) [research]
   > Superalloy-grade tantalum (index entries, unverified)
-- KGHM Polska Miedz (KGH) [research]
+- KGHM Polska Miedz (WSE:KGH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Rhenium from copper concentrate (index entry)
-- Molymet (Molibdenos y Metales) (MOLYMET) [research]
+- Molymet (Molibdenos y Metales) (Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Rhenium (ammonium perrhenate, metal pellets) recovered from molybdenum roasting; largest primary rhenium producer
 - Rhenium Alloys Inc. (no ticker) [research]
   > Rhenium metal, powder, wire and alloys
 - Westinghouse (Western Zirconium) (no ticker) [research]
   > Hafnium from zirconium refining (index entry)
 
-Buyers (they say they purchase it): AMERICAN BATTERY TECHNOLOGY Co (ABAT); QuantumScape Corp (QS); Sunrun Inc. (RUN); TXNM ENERGY INC (TXNM); Aqua Metals, Inc. (AQMS); Wheaton Precious Metals Corp. (WPM); AerCap Holdings N.V. (AER); New Horizon Aircraft Ltd. (HOVR, HOVRW)
+Buyers (they say they purchase it): AMERICAN BATTERY TECHNOLOGY Co (ABAT); QuantumScape Corp (QS); Sunrun Inc. (RUN); TXNM ENERGY INC (TXNM); Aqua Metals, Inc. (AQMS); Wheaton Precious Metals Corp. (WPM); AerCap Holdings N.V. (AER); New Horizon Aircraft Ltd. (HOVR, HOVRW (warrant))
 
 ## Silicon carbide fibre (Hi-Nicalon type) and boron-nitride interface
 
@@ -500,9 +500,9 @@ Silicon carbide (SiC) fibre is a ceramic thread about 12 microns wide (a fractio
   > SiC fibre for nuclear and defence, onshoring announced 2025-12-18
 - NGS Advanced Fibers Co., Ltd. (no ticker) [research]
   > Nicalon, Hi-Nicalon and Hi-Nicalon Type S SiC fibre, Toyama, Japan; joint venture of Nippon Carbon, GE and Safran (Herakles)
-- Nippon Carbon Co., Ltd. (5302) [research]
+- Nippon Carbon Co., Ltd. (TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > SiC fibre (Nicalon family) via NGS Advanced Fibers and own production; also carbon and graphite products and SiC products
-- UBE Corporation (4208) [research]
+- UBE Corporation (TSE:4208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Tyranno SiC fibre (Si-Ti-C-O and Zr-containing grades); chemicals, machinery
 
 ## Aerospace carbon fibre and epoxy prepreg
@@ -523,10 +523,10 @@ Carbon fibre is a thread thinner than a hair, made by baking an acrylic-based pl
   Checked: aerospace epoxy and other thermoset prepregs (buys PAN carbon fibre)
   > Reinforcement materials used to produce the Company’s products include polyacrylonitrile (“PAN”) based carbon fiber, E-glass (fiberglass), S2 glass, quartz, aramids, such as Kevlar® (“Kevlar” is a registered trademark of E.I.
   https://www.sec.gov/Archives/edgar/data/76267/000143774926018900/pke20260301_10k.htm
-- TPI COMPOSITES, INC (TPIC) 9 hits, 10-K filed 2026-03-25 [buys it]
+- TPI COMPOSITES, INC (reporting: terminated 2026-03-26 (15-12G 0001193125-26-126250); equity: delisted 2025-09-18 (25-NSE 0001354457-25-000923); former ticker TPICQ; formerly TPIC (type unknown)) 9 hits, 10-K filed 2026-03-25 [buys it]
   > With our culture of innovation and a collaborative “design for manufacturability” approach, we have the capability and expertise to manufacture wind blades of different designs, utilizing fiberglass, carbon fiber, or other advanced composite materials to meet unique customer specifications.
   https://www.sec.gov/Archives/edgar/data/1455684/000119312526124194/tpicq-20251231.htm
-- LEGGETT & PLATT INC (LEG) 8 hits, 10-Q filed 2024-11-07 [only mentions it]
+- LEGGETT & PLATT INC (reporting: terminated 2026-09-08 (15-12G 0001193125-26-384400); equity: delisted 2026-08-27 (25-NSE 0000876661-26-000712); former ticker LEG) 8 hits, 10-Q filed 2024-11-07 [only mentions it]
   > Replacing traditional steel components with high-strength steel, magnesium, aluminum alloys, carbon fiber, polymer composites, or post-consumer grade recycled nylon and plastics can directly reduce the weight of a vehicle's body and chassis and therefore reduce a vehicle's fuel consumption.
   https://www.sec.gov/Archives/edgar/data/58492/000005849224000648/leg-20240930.htm
 - ALBANY INTERNATIONAL CORP /DE/ (AIN) 6 hits, also in our research, 10-K filed 2026-02-27 [buys it]
@@ -558,16 +558,16 @@ Carbon fibre is a thread thinner than a hair, made by baking an acrylic-based pl
   https://www.sec.gov/Archives/edgar/data/886346/000088634626000018/kai-20260103.htm
 - CNBM / Zhongfu Shenying, Jilin Chemical Fibre and other Chinese makers (no ticker) [research]
   > Carbon fibre (large volume, mostly industrial and domestic aerospace)
-- Mitsubishi Chemical Group (Grafil, Mitsubishi Chemical Carbon Fiber and Composites) (4188) [research]
+- Mitsubishi Chemical Group (Grafil, Mitsubishi Chemical Carbon Fiber and Composites) (TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Pyrofil PAN carbon fibre and prepreg, Grafil (Sacramento, California)
-- Syensqo (ex-Solvay Cytec composite materials) (SYENS) [research]
+- Syensqo (ex-Solvay Cytec composite materials) (Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) [research]
   > Cytec/Syensqo aerospace epoxy prepreg and resins; buys fibre from Toray under a 5-year deal
-- Teijin Limited (Toho Tenax) (3401) [research]
+- Teijin Limited (Toho Tenax) (TSE:3401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Tenax carbon fibre and prepreg (Toho Tenax, Greenwood SC, Germany, Japan); Greenwood SC plant reportedly temporarily shut in early 2026
-- Toray Industries (3402) [research]
+- Toray Industries (TSE:3402; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > TORAYCA PAN carbon fibre (T300, T800, T1100) and prepreg; Toray Composite Materials America (Tacoma, Washington); Toray Carbon Fibers Europe (France)
 
-Buyers (they say they purchase it): Alphatec Holdings, Inc. (ATEC); CENTURY ALUMINUM CO (CENX); LOCKHEED MARTIN CORP (LMT); RELIANCE, INC. (RS); XERIANT, INC. (XERI); ZOOZ Power Ltd. (ZOOZ, ZOOZW); iWallet Corp (IWAL); Lianhe Sowell International Group Ltd (LHSW)
+Buyers (they say they purchase it): Alphatec Holdings, Inc. (ATEC); CENTURY ALUMINUM CO (CENX); LOCKHEED MARTIN CORP (LMT); RELIANCE, INC. (RS); XERIANT, INC. (XERI); ZOOZ Power Ltd. (ZOOZ, ZOOZW (warrant)); iWallet Corp (IWAL); Lianhe Sowell International Group Ltd (LHSW)
 
 ## Ceramic cores and investment shell systems for blade casting
 
@@ -593,14 +593,14 @@ A hollow turbine blade is cast around a sacrificial ceramic 'core', a small, int
   > Ceramic cores and shells made captive for its own jet engine and IGT airfoil castings; cores added/expanded at Whitehall MI and Morristown TN.
 - Lithoz (no ticker) [research]
   > Ceramic stereolithography printers and cores printed with them; possible additive core route.
-- Morgan Advanced Materials (Certech / Technical Ceramics) (MGAM) [research]
+- Morgan Advanced Materials (Certech / Technical Ceramics) (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Merchant injection-moulded ceramic cores (proprietary P-52 material) and wax patterns for aero and IGT blades, made in New Jersey and Pennsylvania (Wilkes-Barre).
 - Precision Castparts Corp. (PCC Airfoils) (no ticker) [research]
   > Investment castings for jet engines and power; ceramic cores presumed captive (not confirmed).
 - Remet / Ransom & Randolph / Paramelt / Blayson / Blasch / Chromalloy (no ticker) [research]
   > Shell binders, flours, waxes and investment casting consumables; Chromalloy captive cores (per engine index).
 
-Buyers (they say they purchase it): QuantumScape Corp (QS); BioCrude Technologies USA, Inc. (no ticker); HUMBL, INC. (RWAX); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); TOYOTA MOTOR CORP/ (TM, TOYOF); RPC INC (RES); Sabre Corp (SABR)
+Buyers (they say they purchase it): QuantumScape Corp (QS); BioCrude Technologies USA, Inc. (reporting: current (10-Q 2026-11-12, 0001731122-26-001431); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001615774-17-003854 (2017-07-27; a class registered under section 12(g))); HUMBL, INC. (RWAX); PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK (TLK); TOYOTA MOTOR CORP/ (TM, TOYOF (type unknown)); RPC INC (RES); Sabre Corp (SABR)
 
 ## Thermal barrier, bond and environmental barrier coatings
 
@@ -626,13 +626,13 @@ Hot-section jet engine parts run in gas hotter than the metal would survive. Coa
   > Specialty coatings and surface treatment (shot and laser peening, engineered coatings) on turbine engine fan blades and aircraft parts
 - GE Aerospace (captive, incl. CMC EBC) (GE) [research]
   > Captive coatings including EBC for its own CMC parts
-- Linde Advanced Material Technologies (formerly Praxair Surface Technologies) (LIN) [research]
+- Linde Advanced Material Technologies (formerly Praxair Surface Technologies) (parent Nasdaq:LIN) [research]
   > Thermal spray powders (MCrAlY, YSZ), EB-PVD and plasma TBC coating services, aluminide coatings
-- Oerlikon (Oerlikon Metco, Surface Solutions) (OERL) [research]
+- Oerlikon (Oerlikon Metco, Surface Solutions) (SIX Swiss Exchange:OERL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Thermal spray powders (YSZ, MCrAlY, rare-earth silicate), thermal spray equipment, and Nadcap-accredited coating services for turbine and aerospace parts
-- Saint-Gobain (Coating Solutions) (SGO) [research]
+- Saint-Gobain (Coating Solutions) (Euronext Paris:SGO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > YSZ and ceramic thermal spray powders
-- Sandvik (Osprey powders) (SAND) [research]
+- Sandvik (Osprey powders) (Nasdaq Stockholm:SAND; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Gas-atomised MCrAlY and superalloy powders for thermal spray
 
 Buyers (they say they purchase it): DALRADA FINANCIAL CORP (DHTI)
@@ -643,19 +643,19 @@ Jet-engine main shaft bearings carry the spinning shafts at very high speed, hea
 
 - 3M (Ceradyne) silicon nitride ball bearing component (MMM) [research]
   > Silicon nitride ball bearing components.
-- Aubert & Duval (Eramet group) (no ticker) [research]
+- Aubert & Duval (Eramet group) (parent Euronext Paris:ERA) [research]
   > Vacuum-melted steels and superalloys for aerospace; bearing steel is from the node's known makers list, not verified.
 - Carpenter Technology Corporation (CRS) [research]
   > CBS-50 NiL and other VIM-VAR aerospace bearing steels (company alloy page); M50-class grades also sold in the sector.
 - CoorsTek (private) (no ticker) [research]
   > Cerbec silicon nitride bearing balls, rollers and components.
-- Daido Steel (5471) [research]
+- Daido Steel (TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > M50NiL for aero-engine bearings (company journal listing) and special-melted steels; added VAR furnaces in 2024-25.
 - Ellwood Quality Steels (private, US) (no ticker) [research]
   > Premium forging and bearing steel melt (VAR and ESR, new VIM furnace in progress).
 - Toshiba Materials / Tsubaki Nakashima (no ticker) [research]
   > Silicon nitride bearing balls (named in a market report listing; not verified).
-- voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals) (no ticker) [research]
+- voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals) (parent Vienna:VOE) [research]
   > Vacuum-remelted high-performance steels; Böhler datasheet r250 appears for bearing steel (not opened).
 
 ## Titanium sponge (Kroll process) and TiCl4
@@ -675,7 +675,7 @@ Titanium sponge is the first solid form of titanium metal, a grey porous lump ma
 - Howmet Aerospace Inc. (HWM) 3 hits, 10-K filed 2026-02-12 [buys it]
   > Engine Products Fastening Systems Engineered Structures Forged Wheels Ceramics Aluminum Alloys Aluminum Aluminum Cobalt Energy Energy Energy Energy Nickel Alloys and Stainless Steels Nickel Alloys Nickel Steels Titanium Scrap Platinum Titanium Alloys Titanium Sponge Superalloy materials Vanadium Alloys Titanium Generally, raw materials are purchased from third-party suppliers under competitively priced supply contracts or bidding arrangements.
   https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm
-- NIOCORP DEVELOPMENTS LTD (NB, NIOBW) 3 hits, 10-K filed 2026-09-25 [only mentions it]
+- NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)) 3 hits, 10-K filed 2026-09-25 [only mentions it]
   > TiCl 4 Titanium tetrachloride, an input for the production of high-purity titanium oxides and compounds TiO 2 Titanium dioxide, a commercial form of refined titanium TREO Total Rare Earth Oxides, the sum of all rare earth element oxides in a mineral deposit Mineral Reserv es and Resources Information, including all mineral resource and mineral reserve estimates, concerning the Elk Creek Project in this Annual Report on Form 10-K has been prepared in accordance with the requirements of S-K 1300 and is based on the 2026 S-K 1300 Elk Creek Technical Report Summary, filed as Exhibit 96.1 to this A...
   https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm
 - ATLAS CRITICAL MINERALS Corp (ATCX) 1 hits, 20-F filed 2026-02-20 [only mentions it]
@@ -688,9 +688,9 @@ Titanium sponge is the first solid form of titanium metal, a grey porous lump ma
   > Titanium sponge at Yanbu, fed with TiCl4 by pipeline from Tronox
 - Chinese sponge makers (Zunyi Titanium, Pangang titanium, Chaoyang Jinda, Luoyang Shuangrui, Fushun and others) (no ticker) [research]
   > Kroll titanium sponge, mostly domestic; not qualified for Western critical rotating parts
-- Osaka Titanium Technologies Co., Ltd. (5726) [research]
+- Osaka Titanium Technologies Co., Ltd. (TSE:5726; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Aerospace-grade Kroll titanium sponge (Amagasaki), also ingot and polysilicon
-- Toho Titanium Co., Ltd. (5727) [research]
+- Toho Titanium Co., Ltd. (parent TSE:5727) [research]
   > Aerospace-grade titanium sponge (Wakamatsu, Chigasaki), TiCl4, nickel powder; 50% partner in ATTM Saudi JV
 - Ust-Kamenogorsk Titanium and Magnesium Plant (UKTMP) (no ticker) [research]
   > Titanium sponge, magnesium, ingot
@@ -701,11 +701,11 @@ Titanium sponge is the first solid form of titanium metal, a grey porous lump ma
 
 Engine disks are the heavy wheels that hold turbine and compressor blades and spin at very high speed. They start as a round billet of nickel superalloy that is squeezed into shape between dies. Conventional closed-die presses (very large hydraulic or screw presses) do this with hot metal and cooler dies. Isothermal presses keep the dies at about the same temperature as the metal (roughly 1,000 C or more, in a protective atmosphere), so hard-to-work powder-metal alloys can be pressed slowly into near-final shape without cracking. Ring mills roll hollow preforms into seamless rings for cases and seals. A press is a multi-year, custom-built asset costing hundreds of millions of dollars with its building (Pratt and Whitney quotes about 200 million dollars for one more press). Very few firms own isothermal presses, so press count is a pacing item for disk output. Public evidence is company statements and trade press; no tabulated global installed base was found.
 
-- Danieli (Danieli Breda) (DAN) [research]
+- Danieli (Danieli Breda) (Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Heavy forging lines and presses (supplied a new forging line to SMP)
 - Elmet Group Co. (CMC division, isothermal forging dies) (ELMT) [research]
   > Molybdenum-alloy isothermal forging dies and tungsten/moly products
-- Japan Steel Works (5631) [research]
+- Japan Steel Works (TSE:5631; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Very large forging presses and heavy forgings (hypothesis)
 - Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic) (PKOH) [research]
   > Large hydraulic and forging presses (Erie Press, Ajax-CECO) and induction heating systems for forging
@@ -721,10 +721,10 @@ Jet-engine fan, compressor and disk parts must be made from metal with no hidden
 - ATI INC (ATI) 3 hits, 10-K filed 2026-02-20 [buys it]
   > Domestic melting operations are located in Monroe and Bakers, NC, and Richland, WA (vacuum induction melting, vacuum arc re-melt, electro-slag re-melt, plasma melting, electron beam melting).
   https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm
-- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 2 hits, 10-K filed 2024-03-29 [buys it]
+- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP) 2 hits, 10-K filed 2024-03-29 [buys it]
   > We produce a wide variety of specialty steel grades using several manufacturing processes including vacuum induction melting (“VIM”), vacuum-arc remelting (“VAR”), electro-slag remelting (“ESR”) and argon oxygen decarburization (“AOD”).
   https://www.sec.gov/Archives/edgar/data/931584/000143774924010032/usap20231231c_10k.htm
-- ALD Vacuum Technologies (AMG Critical Materials) (AMG) [research]
+- ALD Vacuum Technologies (AMG Critical Materials) (parent Euronext Amsterdam:AMG) [research]
   > VAR, ESR, VIM, EB and plasma melting, vacuum heat treat and EB-PVD coaters
 - Centorr Vacuum Industries (no ticker) [research]
   > Vacuum induction and small VAR/hot furnaces; index says multiple VIM orders 1H26
@@ -734,9 +734,9 @@ Jet-engine fan, compressor and disk parts must be made from metal with no hidden
   > VAR, ESR, VIM, skull and EB melters; reported order from ATI Project Vulcan (1 x 18 t VIM, 2 x 20 t ESR, 2 x 20 t VAR)
 - INTECO melting and casting technologies (no ticker) [research]
   > ESR, VAR, VIM; used in Europe and Asia
-- SECO/WARWICK S.A. (Retech Systems) (SWG) [research]
+- SECO/WARWICK S.A. (Retech Systems) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > VAR consumable casters (titanium), EB and VIM furnaces; Castings Technology second VAR-CC (July 2026), two VIM casting systems (Mar 2026), 50 kg VIM for a European engine maker (Apr 2026)
-- ULVAC Inc. (6728) [research]
+- ULVAC Inc. (Tokyo:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum arc and electron-beam melting furnaces, vacuum induction furnaces; Japan titanium sponge producers' furnace supplier (unverified)
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
@@ -749,7 +749,7 @@ Needed to add coating lines; CVD Equipment supplies Si bond coat CVD systems.
   > We provide our customers a broad offering of ultrasonic spray coating equipment solutions custom suited for their requirements and we continually expand our offerings to address new applications.
   https://www.sec.gov/Archives/edgar/data/806172/000117152026000113/eps12623_sotk.htm
 
-Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW)
+Buyers (they say they purchase it): Forge Nano Holdings, Inc. (NANO, NANOW (warrant))
 
 ## CVI/CVD furnaces for CMC and fibre coating
 
@@ -829,11 +829,11 @@ No suppliers found.
 
 A rebuilt engine must run on a test stand before release; few stands can take GE90 thrust.
 
-- Spirit Airlines, Inc. (SAVE) 1 hits, 10-K filed 2024-02-09 [buys it]
+- Spirit Airlines, Inc. (reporting: current (10-K 2026-03-16, 0001628280-26-018265); equity: delisted 2025-09-11 (25-NSE 0001143313-25-000064); former ticker SAVE) 1 hits, 10-K filed 2024-02-09 [buys it]
   > The Maintenance Facilities Planning Service also provides consultant services which are specifically related to the development of engine test cells, and the adaptation of existing maintenance facilities to accommodate expanding production requirements and/or new or additional IAE models.
   https://www.sec.gov/Archives/edgar/data/1498710/000149871024000117/save-ex1045x20231231x10k.htm
 
-Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM); QuantumScape Corp (QS); Euronav NV (CMBT)
+Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM (preferred)); QuantumScape Corp (QS); Euronav NV (CMBT)
 
 ## Repair equipment: laser cladding, HVOF thermal spray, brazing furnaces, blade inspection
 
@@ -843,7 +843,7 @@ Needed to add piece-part repair capability, as Emirates is doing.
   > In doing so, we believe we will empower businesses to adopt radical new approach to design, produce, maintain and repair equipment utilizing cleaner, safer, energy efficient and more cost-effective laser-based technologies to outcompete and outperform competitors using obsolete 19th century technologies.
   https://www.sec.gov/Archives/edgar/data/1807887/000149315224036018/form10-ka.htm
 
-Buyers (they say they purchase it): Triton International Ltd (TRTN-PA, TRTN-PB, TRTN-PC, TRTN-PD, TRTN-PE, TRTN-PF, TRTN-PG); ProPetro Holding Corp. (PUMP); STERLING INFRASTRUCTURE, INC. (STRL); Arcos Dorados Holdings Inc. (ARCO); BLUE DOLPHIN ENERGY CO (BDCO)
+Buyers (they say they purchase it): Triton International Ltd (TRTN-PA (preferred), TRTN-PB (preferred), TRTN-PC (preferred), TRTN-PD (preferred), TRTN-PE (preferred), TRTN-PF (preferred), TRTN-PG (preferred); reporting: current (20-F 2026-02-20, 0001660734-26-000005); equity: delisted 2023-09-28 (25-NSE 0000876661-23-000801)); ProPetro Holding Corp. (PUMP); STERLING INFRASTRUCTURE, INC. (STRL); Arcos Dorados Holdings Inc. (ARCO); BLUE DOLPHIN ENERGY CO (BDCO)
 
 ## Precision ceramic core injection dies, presses and firing/leach equipment
 
@@ -903,7 +903,7 @@ Wax forms the pattern and organic binder carries the ceramic during injection.
 - STURM RUGER & CO INC (RGR) 2 hits, 10-K filed 2026-03-02 [buys it]
   > The Company manufactures and sells investment castings made from steel alloys and metal injection molding (“MIM”) parts for internal use in the firearms segment and has minimal sales to outside customers.
   https://www.sec.gov/Archives/edgar/data/95029/000117494726000243/rgr-20251231.htm
-- Desktop Metal, Inc. (DM) 1 hits, 10-K filed 2024-03-15 [only mentions it]
+- Desktop Metal, Inc. (reporting: terminated 2025-04-14 (15-12G 0001213900-25-031294); equity: delisted 2025-04-02 (25-NSE 0000876661-25-000253); former ticker DM) 1 hits, 10-K filed 2024-03-15 [only mentions it]
   > Digital Casting Additive Manufacturing Systems Our digital casting additive manufacturing systems comprise our S-Series platform and leverage binder jetting technology to print large-scale molds, mold cores, and investment casting patterns with high precision across a variety of sand materials for foundry applications to enable our customers to innovate through enhanced design solutions and improved turnaround times for their clients.
   https://www.sec.gov/Archives/edgar/data/1754820/000155837024003411/dm-20231231x10k.htm
 
@@ -924,7 +924,7 @@ Needed to verify core and wall thickness.
 - RICHARDSON ELECTRONICS, LTD. (RELL) 15 hits, 10-Q filed 2026-10-08 [unclear]
   https://www.sec.gov/Archives/edgar/data/355948/000035594826000019/rell-20260829.htm
 
-Buyers (they say they purchase it): ATOSSA THERAPEUTICS, INC. (ATOS); CEMTREX INC (CETX, CETXP); FLOTEK INDUSTRIES INC/CN/ (FTK); Warby Parker Inc. (WRBY); Rallybio Corp (AVZO); TRANSACT TECHNOLOGIES INC (TACT); Forte Biosciences, Inc. (FBRX); Kalaris Therapeutics, Inc. (KLRS)
+Buyers (they say they purchase it): ATOSSA THERAPEUTICS, INC. (ATOS); CEMTREX INC (CETX, CETXP (type unknown)); FLOTEK INDUSTRIES INC/CN/ (FTK); Warby Parker Inc. (WRBY); Rallybio Corp (AVZO); TRANSACT TECHNOLOGIES INC (TACT); Forte Biosciences, Inc. (reporting: terminated 2026-09-08 (15-12G 0001140361-26-035938); equity: delisted 2026-08-27 (25-NSE 0001354457-26-000824); former ticker FBRX); Kalaris Therapeutics, Inc. (KLRS)
 
 ## Hafnium recovered from nuclear-grade zirconium refining (Zr/Hf solvent extraction, Kroll reduction)
 
@@ -940,7 +940,7 @@ Sole route to primary rhenium
 No suppliers found.
 
 
-Buyers (they say they purchase it): OGE ENERGY CORP. (OGE); PNM RESOURCES INC (TXNM); Midwest Energy Emissions Corp. (BCHT); PUBLIC SERVICE CO OF COLORADO (no ticker); XCEL ENERGY INC (XEL, XELLL); AMERICAN ELECTRIC POWER CO INC (AEP); NORTHERN STATES POWER CO (no ticker); EURO TECH HOLDINGS CO LTD (CLWT)
+Buyers (they say they purchase it): OGE ENERGY CORP. (OGE); PNM RESOURCES INC (TXNM); Midwest Energy Emissions Corp. (BCHT); PUBLIC SERVICE CO OF COLORADO (reporting: current (10-Q 2026-10-29, 0000081018-26-000012); equity: not listed (no ticker in SEC company_tickers_exchange.json)); XCEL ENERGY INC (XEL, XELLL (type unknown)); AMERICAN ELECTRIC POWER CO INC (AEP); NORTHERN STATES POWER CO (reporting: current (10-Q 2026-10-29, 0001123852-26-000013); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 25-NSE 0000876661-07-000670 (2007-08-07; a class removed from an exchange), 8-A12B 0000950134-02-008347 (2002-07-10; a class registered for an exchange listing)); EURO TECH HOLDINGS CO LTD (CLWT)
 
 ## Rhenium and hafnium refining equipment: ion-exchange and scrubber plants, hydrogen reduction furnaces, solvent-extraction trains, electron-beam or crystal-bar refiners
 
@@ -1029,10 +1029,10 @@ CVI releases hydrochloric acid and chlorosilane by-products that need dry pumps,
 - IDEX CORP /DE/ (IEX) 6 hits, 10-K filed 2026-02-19 [unclear]
   > Performance Pneumatic Technologies is comprised of the following businesses: • Gast is a leading manufacturer of air-moving products, with a core technology around fractional horsepower (under 1 hp) air compressors, vacuum pumps and air motors.
   https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
-- Sibanye Stillwater Ltd (SBSW, SBYSF) 1 hits, 20-F filed 2026-04-24 [buys it]
+- Sibanye Stillwater Ltd (SBSW, SBYSF (type unknown)) 1 hits, 20-F filed 2026-04-24 [buys it]
   > EX-96.2 9 ssw_marikanaxoperationsx.htm EX-96.2 ssw_marikanaxoperationsx Exhibit 96.2 TECHNICAL REPORT SUMMARY ON THE MARIKANA OPERATION Situated near Brits, North West, South Africa 31 December 2025 Prepared by: Qualified Persons from Sibanye-Stillwater, PGM Operations i Important Notices Mineral Resources and Mineral Reserves are declared as attributable to Sibanye-Stillwater Ltd (registrant). For transparency and because it is not possible to accurately separate the non- attributable interests in these models, the Life-of-Mine plan and associated financial analyses are provided for the full....
   https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/ssw_marikanaxoperationsx.htm
 
@@ -1052,7 +1052,7 @@ Precise gas flow and pressure control through multi-day cycles.
 No suppliers found.
 
 
-Buyers (they say they purchase it): QuantumScape Corp (QS); CEMENTOS PACASMAYO SAA (CPAC); CENTURY ALUMINUM CO (CENX); GYRE THERAPEUTICS, INC. (GYRE); HERBALIFE LTD. (HLF); Helport AI Ltd (HPAI, HPAIW); Longwen Group Corp. (WYGC); NextDecade Corp (NEXT)
+Buyers (they say they purchase it): QuantumScape Corp (QS); CEMENTOS PACASMAYO SAA (CPAC); CENTURY ALUMINUM CO (CENX); GYRE THERAPEUTICS, INC. (GYRE); HERBALIFE LTD. (HLF); Helport AI Ltd (HPAI, HPAIW (warrant)); Longwen Group Corp. (WYGC); NextDecade Corp (NEXT)
 
 ## Custom high-temperature vacuum furnace builders (engineering and fabrication capacity)
 
@@ -1070,7 +1070,7 @@ Yttria is the stabiliser in YSZ TBC and a component in EBC silicates.
 - MP Materials Corp. / DE (MP) 2 hits, 10-K filed 2026-02-26 [only mentions it]
   > In this report, TREO is the sum of La 2 O 3 , CeO 2 , Pr 6 O 11 , Nd 2 O 3 , and Sm 2 O 3 and it excludes the heavier rare earth oxides and yttrium oxide.
   https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm
-- Semilux International Ltd. (SELX) 2 hits, 20-F filed 2025-11-10 [buys it]
+- Semilux International Ltd. (reporting: current (20-F 2025-11-10, 0001213900-25-108334); annual report overdue (no 20-F for the fiscal year ended 2025-12-31 on file; due by 2026-04-30); equity: delisted 2026-10-08 (25-NSE 0001354457-26-000963); former ticker SELX) 2 hits, 20-F filed 2025-11-10 [buys it]
   > The primary raw materials used in the Company’s optical components manufacturing include yttrium oxide powder, lutetium oxide powder, aluminum oxide powder, cerium oxide powder, zirconia bricks, high-refractive-index coating targets, low-refractive-index coating targets, aluminum substrates, and various packaging materials.
   https://www.sec.gov/Archives/edgar/data/1990950/000121390025108334/ea0262667-20f_semilux.htm
 
@@ -1092,11 +1092,11 @@ No suppliers found.
 
 Needed to convert oxide into sprayable powder.
 
-- Dragonfly Energy Holdings Corp. (DFLI, DFLIW) 6 hits, 10-K filed 2026-03-30 [buys it]
+- Dragonfly Energy Holdings Corp. (DFLI, DFLIW (warrant)) 6 hits, 10-K filed 2026-03-30 [buys it]
   https://www.sec.gov/Archives/edgar/data/1847986/000149315226013635/form10-k.htm
 - Sintx Technologies, Inc. (SINT) 4 hits, 10-K filed 2026-03-20 [buys it]
   https://www.sec.gov/Archives/edgar/data/1269026/000149315226011924/form10-k.htm
-- CureVac N.V. (CVAC) 1 hits, 20-F filed 2024-04-25 [only mentions it]
+- CureVac N.V. (reporting: terminated 2026-01-16 (15-12G 0001193125-26-014663); equity: delisted 2026-01-06 (25-NSE 0001354457-26-000010); formerly CVAC (type unknown)) 1 hits, 20-F filed 2024-04-25 [only mentions it]
   > Additionally, several of our European and Australian patents relating to intratumoral treatment, mRNA vaccination in combination with an anti-PD1/PD-L1 antibody, prime-boost regimens, lyophilization of RNA, spray-drying of RNA, spray-freeze-drying of RNA, an mRNA comprising a split poly(A) sequence, mRNA production comprising tangential flow filtration, and an improved method for plasmid production for in vitro transcription of mRNA are currently subject to opposition proceedings.
   https://www.sec.gov/Archives/edgar/data/1809122/000141057824000531/cvac-20231231x20f.htm
 
@@ -1228,12 +1228,12 @@ Heat the billet and dies.
   Checked: induction heating and melting systems for forging and foundry
   > pkoh-20251231 0000076282 FALSE 2025 FY P5Y P3Y http://www.pkoh.com/20251231#RestructuringAndOtherSpecialCharges http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations iso4217:USD xbrli:shares iso42...
   https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm
-- PARK OHIO INDUSTRIES INC/OH (no ticker) 9 hits, 10-K filed 2026-03-05 [makes it]
+- PARK OHIO INDUSTRIES INC/OH (reporting: current (10-Q 2026-11-05, 0001068148-26-000014); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-12-134501 (2012-03-27; item 2.01), 8-K 0001299933-10-003624 (2010-10-06; item 2.01), 8-K 0001299933-10-003292 (2010-09-03; item 2.01)) 9 hits, 10-K filed 2026-03-05 [makes it]
   Checked: induction heating and melting systems for forging and foundry
   > pkoh-20251231 PARK OHIO INDUSTRIES INC/OH 0001068148 FALSE 2025 FY — P5Y P3Y http://www.pkoh.com/20251231#RestructuringAndOtherSpecialCharges http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtCurrent http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2025#DebtAndCapitalLeaseObligations....
   https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm
 
-Buyers (they say they purchase it): AURA SYSTEMS INC (AUSI); Dyne Therapeutics, Inc. (DYN); AbbVie Inc. (ABBV); American Airlines Group Inc. (AAL); Compass Therapeutics, Inc. (CMPX); AC Immune SA (ACIU); ARTELO BIOSCIENCES, INC. (ARTL); Abivax S.A. (AAVXF, ABVX)
+Buyers (they say they purchase it): AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); Dyne Therapeutics, Inc. (DYN); AbbVie Inc. (ABBV); American Airlines Group Inc. (AAL); Compass Therapeutics, Inc. (CMPX); AC Immune SA (ACIU); ARTELO BIOSCIENCES, INC. (ARTL); Abivax S.A. (ABVX, AAVXF (type unknown))
 
 ## Primary magnesium metal (reductant for Kroll)
 
@@ -1254,7 +1254,7 @@ Needed to add any sponge capacity.
   > This includes molten salt electrolysis cells and metallothermic reduction furnaces for converting REE oxides/fluorides into high-purity metals; vacuum induction melting systems for producing custom alloy compositions to precise customer specifications; strip-casting lines that produce thin alloy flakes with optimized grain-boundary microstructure for subsequent hydrogen decrepitation and jet milling in sintered magnet production; and a full analytical laboratory with inductively coupled plasma spectrometry, X-ray fluorescence, and other characterization instruments to ensure product consistenc...
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 
-Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
+Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
 
 ## Metal-grade TiCl4 (chlorination of rutile or slag, purification)
 
@@ -1288,7 +1288,7 @@ VAR arcs run at 20-40 kA; need transformers, rectifiers and control software
   > Power Solutions and Protection Bel's power conversion products include internal and external AC/DC power supplies, DC/DC converters and DC/AC inverters.
   https://www.sec.gov/Archives/edgar/data/729580/000143774926005354/belfb20251231d_10k.htm
 
-Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); American Airlines Group Inc. (AAL); MICROPAC INDUSTRIES INC (MPAD); ACUITY BRANDS INC (AYI); AMERICAN STATES WATER CO (AWR); ARROW ELECTRONICS, INC. (ARW); KT CORP (KT); ON SEMICONDUCTOR CORP (ON)
+Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); American Airlines Group Inc. (AAL); MICROPAC INDUSTRIES INC (reporting: terminated 2024-12-30 (15-12G 0001214659-24-021150); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001493152-24-052497 (2024-12-30; item 2.01); formerly MPAD (type unknown)); ACUITY BRANDS INC (AYI); AMERICAN STATES WATER CO (AWR); ARROW ELECTRONICS, INC. (ARW); KT CORP (KT); ON SEMICONDUCTOR CORP (ON)
 
 ## Water-cooled copper crucibles, stingers and electron guns
 
@@ -1315,7 +1315,7 @@ No suppliers found.
 
 Needed to melt and remelt bearing steel; same machines as the node vim-var-esr-furnaces (already in this chain).
 
-- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 4 hits, 10-Q filed 2024-10-30 [buys it]
+- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP) 4 hits, 10-Q filed 2024-10-30 [buys it]
   > usap20240930_10q.htm 0000931584 UNIVERSAL STAINLESS & ALLOY PRODUCTS INC false --12-31 Q3 2024 34 34 0.001 0.001 1,980,000 1,980,000 0 0 0 0 0.001 0.001 20,000,000 20,000,000 9,307,550 9,185,307 3 6 1 1 0.2 7 false false false false Premium alloys represent all vacuum induction melted (VIM) products.
   https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/usap20240930_10q.htm
 - ATI INC (ATI) 3 hits, 10-K filed 2026-02-20 [buys it]
@@ -1381,7 +1381,7 @@ Hf is a by-product so Zr volumes set supply
 - SOUTHERN COPPER CORP/ (SCCO) 6 hits, 10-Q filed 2026-10-30 [buys it]
   > In the wet area, work to build the solvent extraction (SX) and electrodeposition (EW) facilities, among others, is progressing.
   https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm
-- TASEKO MINES LTD (TGB) 6 hits, 40-F filed 2026-03-31 [only mentions it]
+- TASEKO MINES LTD (TGB (type unknown); reporting: current (40-F 2026-03-31, 0001062993-26-001708); equity security unresolved) 6 hits, 40-F filed 2026-03-31 [only mentions it]
   > Solvent Extraction/ Electrowinning ("SX/EW") Solvent extraction is the technique of transferring a solute from one solution to another; for example, when copper oxide is dissolved into solution, copper becomes the solute.
   https://www.sec.gov/Archives/edgar/data/878518/000106299326001708/exhibit99-1.htm
 - CAMECO CORP (CCJ) 4 hits, 40-F filed 2026-03-19 [buys it]
@@ -1403,7 +1403,7 @@ Hf is a by-product so Zr volumes set supply
   > Copper Cathode will be produced via a standard solvent extraction and electrowinning circuit (SXEW) on the pregnant leach solutions, with the leach residue being processed to recover valuable secondary products including Au, Ag and sulfur.
   https://www.sec.gov/Archives/edgar/data/1322422/000106299326001648/exhibit99-1.htm
 
-Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BATTERY TECHNOLOGY Co (ABAT); NEWMONT Corp /DE/ (NEM, NEMCL); Wheaton Precious Metals Corp. (WPM); Cannabist Co Holdings Inc. (CBSTF); EMX Royalty Corp (EMX); ALBEMARLE CORP (ALB, ALB-PA); ANFIELD ENERGY INC. (AEC)
+Buyers (they say they purchase it): BIOHARVEST SCIENCES INC. (BHST); AMERICAN BATTERY TECHNOLOGY Co (ABAT); NEWMONT Corp /DE/ (NEM, NEMCL (type unknown)); Wheaton Precious Metals Corp. (WPM); Cannabist Co Holdings Inc. (reporting: current (10-Q 2025-11-10, 0001776738-25-000052); annual report overdue (no 10-K for the fiscal year ended 2025-12-31 on file; due by 2026-04-15); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001140361-26-020027 (2026-05-08; item 2.01), 8-K 0001140361-26-003933 (2026-02-06; item 2.01), 8-K 0001193125-24-204898 (2024-08-22; item 2.01); formerly CBSTF (type unknown)); EMX Royalty Corp (reporting: terminated 2025-12-08 (15-12G 0001104659-25-119328); equity: delisted 2025-11-13 (25-NSE 0001143313-25-000088); former ticker EMX); ALBEMARLE CORP (ALB, ALB-PA (preferred)); ANFIELD ENERGY INC. (AEC)
 
 ## High-pressure autoclave reactors and inert-atmosphere polymerisation equipment
 
@@ -1411,7 +1411,7 @@ Needed to scale polymer batches.
 
 - PARK AEROSPACE CORP (PKE) 3 hits, 10-K filed 2026-05-29 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/76267/000143774926018900/pke20260301_10k.htm
-- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF) 3 hits, 10-K filed 2024-04-01 [buys it]
+- SCANDIUM INTERNATIONAL MINING CORP. (SCYYF; reporting: terminated 2024-12-04 (15-12G 0001437749-24-036644); equity: OTC:SCYYF (common; cover page 10-K 0001437749-24-010242)) 3 hits, 10-K filed 2024-04-01 [buys it]
   > Lycopodium commenced work on select critical path components for the project, including design and specification engineering on the high-pressure autoclave unit, associated flash and splash vessels and several specialized high-pressure input pumps.
   https://www.sec.gov/Archives/edgar/data/1408146/000143774924010242/scy20231231_10k.htm
 
@@ -1428,7 +1428,7 @@ Needed to add recovery circuits to roasters (hypothesis)
   Checked: ion exchange resins (Purolite)
   https://www.sec.gov/Archives/edgar/data/31462/000155837024001581/ecl-20231231x10k.htm
 
-Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT)
+Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT (type unknown))
 
 ## Melt crucibles, tundish and nozzle ceramics
 
@@ -1453,7 +1453,7 @@ The process gas the furnace delivers and scrubs.
 No suppliers found.
 
 
-Buyers (they say they purchase it): AVISTA CORP (AVA); Via Renewables, Inc. (VIASP); CENTURY ALUMINUM CO (CENX); MDU RESOURCES GROUP INC (MDU); AMPCO PITTSBURGH CORP (AP); Delek Logistics Partners, LP (DKL); NISOURCE INC. (NI); NorthWestern Energy Group, Inc. (NWE)
+Buyers (they say they purchase it): AVISTA CORP (AVA); Via Renewables, Inc. (reporting: terminated 2026-07-01 (15-12G 0001606268-26-000040); equity: delisted 2024-06-13 (8-K 0001140361-24-030015); formerly VIASP (preferred; delisted)); CENTURY ALUMINUM CO (CENX); MDU RESOURCES GROUP INC (MDU); AMPCO PITTSBURGH CORP (AP); Delek Logistics Partners, LP (DKL); NISOURCE INC. (NI); NorthWestern Energy Group, Inc. (reporting: terminated 2026-11-16 (15-12G 0001993004-26-000073); equity: delisted 2026-11-13 (25-NSE 0001354457-26-001071); former ticker NWE)
 
 ## Vacuum pumps and chlorosilane exhaust scrubbing
 
@@ -1474,7 +1474,7 @@ Needed on every CVI reactor.
 - SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [only mentions it]
   > Selby (57) Senior Vice President - Human Resources and Public Affairs 2024 to Present Chief Operating Officer - Board & Brush Creative Studio (painting workshops) 2015 to 2024 Chief Human Resource Officer - Gardner Denver (manufacturer of compressors, blowers and vacuum pumps) 2014 to 2015 Vice President of International Human Resources - Regal Beloit (manufacturer of electric motors) 2011 to 2014 Vice President of Global Human Resources - A.
   https://www.sec.gov/Archives/edgar/data/91142/000009114226000008/aos-20251231.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
 
@@ -1534,7 +1534,7 @@ Buyers of HIP vessels; also a substitute for owning one
 No suppliers found.
 
 
-Buyers (they say they purchase it): Delek Logistics Partners, LP (DKL); HEALTHEQUITY, INC. (HQY); INTUIT INC. (INTU); RELIANCE, INC. (RS); Sabre Corp (SABR); Weave Communications, Inc. (WEAV); NCR Atleos Corp (NATL); PLAINS ALL AMERICAN PIPELINE LP (PAA, PAAPU)
+Buyers (they say they purchase it): Delek Logistics Partners, LP (DKL); HEALTHEQUITY, INC. (HQY); INTUIT INC. (INTU); RELIANCE, INC. (RS); Sabre Corp (SABR); Weave Communications, Inc. (reporting: terminated 2026-11-06 (15-12G 0001609151-26-000168); equity: delisted 2026-10-26 (25-NSE 0000876661-26-000860); former ticker WEAV); NCR Atleos Corp (NATL); PLAINS ALL AMERICAN PIPELINE LP (PAA, PAAPU (type unknown))
 
 ## Molybdenum or graphite hot zones, argon compressors and controls for HIP
 
@@ -1552,7 +1552,7 @@ Extrusion route needs the same press builders
   Checked: mechanical forging presses (engineered and installed)
   > ...oses • Wire harnesses • Clamps and fittings • Rubber and plastic components • Other Class C and MRO products • Fuel rails • Fuel filler assemblies • Extruded rubber and plastics • Molded rubber and plastics • Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses • Forged steel and machined products • Generators and transformers • Forming machines • Inverters SELECTED INDUSTRIES SERVED • Heavy-duty truck • Power sports and recreational equipment • Aerospace and defense • Semiconductor equipment • Electrical distribution and controls • Consume...
   https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm
-- PARK OHIO INDUSTRIES INC/OH (no ticker) 6 hits, 10-K filed 2026-03-05 [makes it]
+- PARK OHIO INDUSTRIES INC/OH (reporting: current (10-Q 2026-11-05, 0001068148-26-000014); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-12-134501 (2012-03-27; item 2.01), 8-K 0001299933-10-003624 (2010-10-06; item 2.01), 8-K 0001299933-10-003292 (2010-09-03; item 2.01)) 6 hits, 10-K filed 2026-03-05 [makes it]
   Checked: mechanical forging presses (engineered and installed)
   > ...oses • Wire harnesses • Clamps and fittings • Rubber and plastic components • Other Class C and MRO products • Fuel rails • Fuel filler assemblies • Extruded rubber and plastics • Molded rubber and plastics • Induction heating and melting systems • Pipe threading systems • Industrial oven systems • Forging presses • Forged steel and machined products • Generators and transformers • Forming machines • Inverters SELECTED INDUSTRIES SERVED • Heavy-duty truck • Power sports and recreational equipment • Aerospace and defense • Semiconductor equipment • Electrical distribution and controls • Consume...
   https://www.sec.gov/Archives/edgar/data/1068148/000106814826000003/pkoh-20251231.htm
@@ -1571,7 +1571,7 @@ Hypothesis; makers not identified
 No suppliers found.
 
 
-Buyers (they say they purchase it): NEWMONT Corp /DE/ (NEM, NEMCL); Benson Hill, Inc. (BHIL, BHILW)
+Buyers (they say they purchase it): NEWMONT Corp /DE/ (NEM, NEMCL (type unknown)); Benson Hill, Inc. (reporting: reports not current (latest periodic report 10-Q 2024-11-12, 0001830210-24-000153; more than 15 months old); equity: delisted 2025-03-25 (8-K 0001830210-25-000016); former ticker BHIL; formerly BHILW (type unknown))
 
 ## Isostatic graphite blocks (cold isostatic pressing, graphitisation, halogen purification)
 
@@ -1630,17 +1630,17 @@ Molybdenum powder is the starting material for sintered TZM.
 - HONEYWELL INTERNATIONAL INC (HON) 9 hits, 10-Q filed 2026-07-23 [buys it]
   > The cost of raw materials is a key element in the cost of our products, particularly in Process Automation and Technology (copper, tungsten salts, aluminum, and molybdenum).
   https://www.sec.gov/Archives/edgar/data/773840/000077384026000124/hon-20260630.htm
-- TECK RESOURCES LTD (TCKRF, TECK) 9 hits, 40-F filed 2026-02-19 [supplies inputs or tools]
+- TECK RESOURCES LTD (TECK, TCKRF (type unknown)) 9 hits, 40-F filed 2026-02-19 [supplies inputs or tools]
   Checked: molybdenum concentrate (by-product of copper mining)
   > We also produce lead, silver, molybdenum and various specialty and other metals, chemicals and fertilizers.
   https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm
 - Huadi International Group Co., Ltd. (HUDI) 8 hits, 20-F filed 2026-01-30 [buys it]
   > Stainless steel has more than 150 grades with varying chromium and molybdenum contents to suit the environment the alloy must endure, and this diversity offers extensive applications in various industries.
   https://www.sec.gov/Archives/edgar/data/1791725/000121390026010177/ea0274248-20f_huadiinter.htm
-- LEGGETT & PLATT INC (LEG) 8 hits, 10-K filed 2026-02-26 [only mentions it]
+- LEGGETT & PLATT INC (reporting: terminated 2026-09-08 (15-12G 0001193125-26-384400); equity: delisted 2026-08-27 (25-NSE 0000876661-26-000712); former ticker LEG) 8 hits, 10-K filed 2026-02-26 [only mentions it]
   > In addition, China has implemented export restrictions on several critical minerals, including rare earth elements like dysprosium, terbium, and samarium, as well as tungsten, tellurium, bismuth, indium, and molybdenum.
   https://www.sec.gov/Archives/edgar/data/58492/000005849226000107/leg-20251231.htm
-- BHP Group Ltd (BHP, BHPLF) 6 hits, 20-F filed 2026-08-18 [supplies inputs or tools]
+- BHP Group Ltd (BHP, BHPLF (type unknown)) 6 hits, 20-F filed 2026-08-18 [supplies inputs or tools]
   Checked: molybdenum as a by-product of copper mining (raw material)
   > Spence produces copper cathodes and copper concentrate, with by-products including gold, silver and molybdenum.
   https://www.sec.gov/Archives/edgar/data/811809/000119312526354647/bhp-20260630.htm
@@ -1651,7 +1651,7 @@ Molybdenum powder is the starting material for sintered TZM.
   > (3) Holds a 100% interest in the tungsten-molybdenum Northern Dancer Project in the Yukon, Canada.
   https://www.sec.gov/Archives/edgar/data/1400438/000106299326001778/exhibit99-1.htm
 
-Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); Wheaton Precious Metals Corp. (WPM); SKYWORKS SOLUTIONS, INC. (SWKS); Linear Minerals Corp (LINMF); AMARC RESOURCES LTD (AXREF); EMX Royalty Corp (EMX); NEWMONT Corp /DE/ (NEM, NEMCL); Osisko Development Corp. (OGG, OGGWZ, OSDVF)
+Buyers (they say they purchase it): TXNM ENERGY INC (TXNM); Wheaton Precious Metals Corp. (WPM); SKYWORKS SOLUTIONS, INC. (SWKS); Linear Minerals Corp (LINMF); AMARC RESOURCES LTD (AXREF); EMX Royalty Corp (reporting: terminated 2025-12-08 (15-12G 0001104659-25-119328); equity: delisted 2025-11-13 (25-NSE 0001143313-25-000088); former ticker EMX); NEWMONT Corp /DE/ (NEM, NEMCL (type unknown)); Osisko Development Corp. (OGG, OGGWZ (type unknown), OSDVF (type unknown))
 
 ## Ferrosilicon 75%
 
@@ -1705,7 +1705,7 @@ GE prints fuel nozzles; machine makers (Colibrium Additive, GE-owned; EOS privat
   Checked: metal powder-bed additive manufacturing systems
   > The Company designs and manufactures metal additive manufacturing systems (“3D Printers”), which it sells or leases to customers, and provides parts production services through its Rapid Production Solutions (“RPS”) business.
   https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-20260930.htm
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [supplies inputs or tools]
+- Nuburu, Inc. (BURU, BURUW (type unknown)) 8 hits, 10-K/A filed 2024-11-08 [supplies inputs or tools]
   Checked: blue laser light engines for metal additive manufacturing
   > The 3D printing portion is included in our calculation of SAM given our intent to penetrate this market with blue-laser based 3D printers.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
@@ -1719,7 +1719,7 @@ GE prints fuel nozzles; machine makers (Colibrium Additive, GE-owned; EOS privat
 - STRATASYS LTD. (SSYS) 6 hits, 20-F filed 2026-03-05 [only mentions it]
   > • As our patents expire, additional competitors using our technology could enter the market, which could offer competitive printers and consumables, require us to reduce our prices for our products and result in lost sales.
   https://www.sec.gov/Archives/edgar/data/1517396/000162828026015079/ssys-20251231.htm
-- Markforged Holding Corp (MKFG, MKFG-WT) 5 hits, 10-K filed 2025-03-28 [makes it]
+- Markforged Holding Corp (reporting: terminated 2025-05-09 (15-12G 0001193125-25-116476); equity: delisted 2025-04-25 (25-NSE 0000876661-25-000283); former ticker MKFG; formerly MKFG-WT (type unknown)) 5 hits, 10-K filed 2025-03-28 [makes it]
   Checked: metal and composite 3D printers with metal materials (FFF and binder-jet, not strictly laser powder-bed)
   > The Digital Forge combines precise and reliable 3D printers, proprietary metal and composite materials and cloud-based software to empower manufacturers to bring industrial production to the point of need on the factory floor.
   https://www.sec.gov/Archives/edgar/data/1816613/000095017025046869/mkfg-20241231.htm
@@ -1730,12 +1730,12 @@ GE prints fuel nozzles; machine makers (Colibrium Additive, GE-owned; EOS privat
 - Sidus Space Inc. (SIDU) 5 hits, 10-Q filed 2025-11-14 [buys it]
   > Our 3D printers enable us to provide rapid manufacturing with industrial micron-level laser scanning accuracy and 50 µm repeatability.
   https://www.sec.gov/Archives/edgar/data/1879726/000149315225023543/form10-q.htm
-- Desktop Metal, Inc. (DM) 4 hits, 10-Q filed 2024-10-31 [makes it]
+- Desktop Metal, Inc. (reporting: terminated 2025-04-14 (15-12G 0001213900-25-031294); equity: delisted 2025-04-02 (25-NSE 0000876661-25-000253); former ticker DM) 4 hits, 10-Q filed 2024-10-31 [makes it]
   Checked: metal additive manufacturing printers (binder jet, a powder-bed process) and materials
   > Across printers, parts, and materials, we intend to continue investing to advance our current technology portfolio and develop new technologies that allow us to serve a broader customer base and reach new verticals, thereby expanding our addressable market and driving adoption of Additive Manufacturing 2.0 .
   https://www.sec.gov/Archives/edgar/data/1754820/000155837024013999/dm-20240930x10q.htm
 
-Buyers (they say they purchase it): Blackwell 3D Construction Corp. (BDCC); KULR Technology Group, Inc. (KULR)
+Buyers (they say they purchase it): Blackwell 3D Construction Corp. (reporting: current (10-Q 2026-01-20, 0001477932-26-000259); annual report overdue (no 10-K for the fiscal year ended 2026-05-31 on file; due by 2026-08-29); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001477932-22-007897 (2022-10-25; item 2.01), 8-K 0001477932-22-007896 (2022-10-25; item 2.01), 8-K 0001477932-22-006908 (2022-09-15; item 2.01); formerly BDCC (type unknown)); KULR Technology Group, Inc. (KULR)
 
 ## 5-axis and linear-friction/milling and electrochemical machining equipment for blisks
 
@@ -1746,7 +1746,7 @@ Buyers (they say they purchase it): Blackwell 3D Construction Corp. (BDCC); KULR
 - Ferrari N.V. (RACE) 6 hits, 20-F filed 2026-02-19 [buys it]
   > It operates a modeling studio fully equipped with 5-axis milling machines with the capacity to develop various full-scale models (interior and exterior) in parallel.
   https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm
-- Spirit AeroSystems Holdings, Inc. (SPR) 4 hits, 10-K filed 2025-02-28 [buys it]
+- Spirit AeroSystems Holdings, Inc. (reporting: terminated 2025-12-18 (15-12G 0001193125-25-324804); equity: delisted 2025-12-08 (25-NSE 0000876661-25-000941); former ticker SPR) 4 hits, 10-K filed 2025-02-28 [buys it]
   > These capabilities are utilized for both internal and external sourcing and include the following: 6 Table of Contents Fabrication Description Machine Fabrication 5-axis machining capabilities: high-speed aluminum fabrication up to 23 feet, seat track machining, and extensive hard metal capabilities 3- and 4-axis machining capabilities: range of hard metal capabilities, multi-spindle machines, and manufactured parts Sheet Metal Fabrication Includes stretch and hydro forming, roll, hammer, profiling, gauge reduction of extrusions and aluminum heat treat, as well as subassemblies Chemical Proces...
   https://www.sec.gov/Archives/edgar/data/1364885/000162828025009088/spr-20241231.htm
 - 374Water Inc. (SCWO) 2 hits, 10-K filed 2026-03-31 [buys it]
@@ -1755,7 +1755,7 @@ Buyers (they say they purchase it): Blackwell 3D Construction Corp. (BDCC); KULR
   > We have also purchased machining equipment to expand our internal parts fabrication productivity, including a new 5-axis machine expected to arrive prior to April 30, 2026.
   https://www.sec.gov/Archives/edgar/data/15847/000001584726000003/buks-20260131.htm
 
-Buyers (they say they purchase it): Twin Vee PowerCats, Co. (VEEE); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA)
+Buyers (they say they purchase it): Twin Vee PowerCats, Co. (VEEE); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA (preferred))
 
 ## High-reliability engine-control electronics (microcontrollers, ASICs, PCBs, connectors)
 
@@ -1817,7 +1817,7 @@ Acceptance testing
   > Espey services include design and development to specification, build to specifications provided by the customer “build to print”, design services, design studies, environmental testing services, metal fabrication, painting services, and development of automatic testing equipment.
   https://www.sec.gov/Archives/edgar/data/33533/000117494726000891/esp-20260630.htm
 
-Buyers (they say they purchase it): Distribution Solutions Group, Inc. (DSGR); NEW PACIFIC METALS CORP (NEWP); CEMENTOS PACASMAYO SAA (CPAC); VISTA GOLD CORP (VGZ)
+Buyers (they say they purchase it): Distribution Solutions Group, Inc. (DSGR; reporting: terminated 2026-12-11 (15-12G 0001193125-26-494283); equity: Nasdaq:DSGR (common; cover page 10-Q 0000703604-26-000051)); NEW PACIFIC METALS CORP (NEWP); CEMENTOS PACASMAYO SAA (CPAC); VISTA GOLD CORP (VGZ)
 
 ## Titanium aluminide (TiAl) powder and billet
 
@@ -1833,7 +1833,7 @@ Avio runs about 50 for TiAl blades
 - TECHPRECISION CORP (TPCS) 14 hits, 10-Q filed 2026-12-03 [buys it]
   > In addition, Stadco features a large electron beam welding cell, and two NonDestructive Testing work cells, a unique mission-critical technology set.
   https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/tpcs-20260930x10q.htm
-- Nuburu, Inc. (BURU, BURUW) 8 hits, 10-K/A filed 2024-11-08 [only mentions it]
+- Nuburu, Inc. (BURU, BURUW (type unknown)) 8 hits, 10-K/A filed 2024-11-08 [only mentions it]
   > Lasers are the preferable option for the energy source because alternative methods, such as an electron beam, require the build volume to be in a vacuum.
   https://www.sec.gov/Archives/edgar/data/1814215/000095017024124234/buru-20231231.htm
 - MATERIALISE NV (MTLS) 6 hits, 20-F filed 2026-04-23 [only mentions it]
@@ -1843,7 +1843,7 @@ Avio runs about 50 for TiAl blades
   > 4 The processes supporting these include: ▪ Complex small / medium / large precision machining; ▪ Advanced metal joining, including vacuum chamber welding, electron beam welding, and brazing; ▪ Multi-axis robotic grinding for demanding applications such as turbine blades and scientific instruments; ▪ Complex clean room assembly and functional testing; ▪ Integration of major electromechanical assemblies; ▪ Large precision and industrial frame fabrication, welding, grinding, bead blasting, and powder coating; and ▪ Sheet metal forming, powder coating, and painting. Our Global Network Our operati...
   https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm
 
-Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); CITIUS ONCOLOGY, INC. (CTOR); Medicus Pharma Ltd. (MDCX, MDCXW); StandardAero, Inc. (SARO)
+Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); CITIUS ONCOLOGY, INC. (CTOR); Medicus Pharma Ltd. (MDCX, MDCXW (warrant)); StandardAero, Inc. (SARO)
 
 ## Five-axis blisk milling, ECM and inspection equipment
 
@@ -1851,17 +1851,17 @@ Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); CITIUS ONCO
   > The PRC operating entities currently have 11 lines of CRF production lines, 3 units of laser welding coupled with inspection equipment, 3 units for high frequency welding coupled with inspection equipment, 5 units for welding robots, 5 units for 3D laser cutting machines, 3 units for 3D CNC bending machines, a hydraulic press, 2 units of CNC machining and 2D laser cutting machines.
   https://www.sec.gov/Archives/edgar/data/1855557/000121390026055737/ea0289800-20f_hongli.htm
 
-Buyers (they say they purchase it): Danaos Corp (DAC); KNOT Offshore Partners LP (KNOP); Navios Maritime Partners L.P. (NMM); QUHUO Ltd (QH); Uxin Ltd (UXIN); Atlas Corp. (ATCO-PD, ATCO-PH, ATCOL); Ridgetech Inc. (RDGT); Summit Midstream Corp (SMC)
+Buyers (they say they purchase it): Danaos Corp (DAC); KNOT Offshore Partners LP (KNOP); Navios Maritime Partners L.P. (NMM); QUHUO Ltd (QH); Uxin Ltd (UXIN); Atlas Corp. (reporting: terminated 2025-11-10 (15-12G 0001193125-25-273550); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 25-NSE 0000876661-25-000810 (2025-10-30; a class removed from an exchange), 25-NSE 0000876661-25-000502 (2025-07-10; a class removed from an exchange), 25-NSE 0001354457-25-000614 (2025-07-03; a class removed from an exchange); formerly ATCO-PD (preferred; delisted), ATCO-PH (type unknown), ATCOL (debt; delisted)); Ridgetech Inc. (RDGT); Summit Midstream Corp (SMC)
 
 ## Acoustic silencers and inlet/exhaust ducting for engine test cells
 
 Largest sub-system by size; noise permits drive design.
 
-- Spirit Airlines, Inc. (SAVE) 1 hits, 10-K filed 2024-02-09 [buys it]
+- Spirit Airlines, Inc. (reporting: current (10-K 2026-03-16, 0001628280-26-018265); equity: delisted 2025-09-11 (25-NSE 0001143313-25-000064); former ticker SAVE) 1 hits, 10-K filed 2024-02-09 [buys it]
   > The Maintenance Facilities Planning Service also provides consultant services which are specifically related to the development of engine test cells, and the adaptation of existing maintenance facilities to accommodate expanding production requirements and/or new or additional IAE models.
   https://www.sec.gov/Archives/edgar/data/1498710/000149871024000117/save-ex1045x20231231x10k.htm
 
-Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM); QuantumScape Corp (QS); Euronav NV (CMBT)
+Buyers (they say they purchase it): FTAI Aviation Ltd. (FTAI, FTAIM (preferred)); QuantumScape Corp (QS); Euronav NV (CMBT)
 
 ## Thrust measurement load cells and engine data acquisition systems
 
@@ -1875,7 +1875,7 @@ Calibrated instrumentation needed for certified tests; public suppliers may exis
   > Our product lineup includes lifting chain, wire rope fittings, shackles, blocks and sheaves, load monitoring, wind and industrial tools, traction chain, shackles, digital load cells, crane camera systems and wind tools and other lifting products, which are essential tools in environments like warehouses, factories and construction sites.
   https://www.sec.gov/Archives/edgar/data/1005229/000100522926000022/cmco-20260331.htm
 
-Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW)
+Buyers (they say they purchase it): NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown))
 
 ## Precision machined hardened steel and aluminium pump and valve bodies, spools and sleeves
 
@@ -1904,7 +1904,7 @@ Housings and lapped spools are what the pumps and metering valves are made of.
   Checked: cold-drawn, turned, ground and polished steel bars for precision machined applications
   > These facilities produce cold-drawn, turned, ground and polished steel bars that are used extensively for shafting and other precision machined applications.
   https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm
-- BARNES GROUP INC (B) 5 hits, 10-Q filed 2024-10-29 [makes it]
+- BARNES GROUP INC (reporting: terminated 2025-02-06 (15-12G 0001140361-25-003281); equity: delisted 2025-01-27 (25-NSE 0000876661-25-000052); former ticker B) 5 hits, 10-Q filed 2024-10-29 [makes it]
   Checked: precision machined components and assemblies for turbine engines and nacelles
   > Aerospace is a global manufacturer of complex fabricated and precision machined components and assemblies for turbine engines, nacelles and structures for both commercial and defense-related aircraft.
   https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/b-20240930.htm
@@ -1915,7 +1915,7 @@ Housings and lapped spools are what the pumps and metering valves are made of.
 - CELESTICA INC (CLS) 4 hits, 10-K filed 2025-03-03 [unclear]
   > 10 Complex Mechanical Assembly We provide systems integration and precision machined components to our Capital Equipment customers.
   https://www.sec.gov/Archives/edgar/data/1030894/000103089425000014/cls-20241231.htm
-- INTEVAC INC (IVAC) 4 hits, 10-K filed 2025-02-14 [only mentions it]
+- INTEVAC INC (reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC) 4 hits, 10-K filed 2025-02-14 [only mentions it]
   > Valencia was Western Regional Sales Manager at Maine Machine, a manufacturer of high tolerance precision machined components and assemblies.
   https://www.sec.gov/Archives/edgar/data/1001902/000119312525027255/d847873d10k.htm
 - AUTOLIV INC (ALV) 3 hits, 10-Q filed 2026-04-17 [buys it]
@@ -1941,7 +1941,7 @@ This is the sensing element in engine pressure and temperature probes.
 No suppliers found.
 
 
-Buyers (they say they purchase it): ROKU, INC (ROKU); ALX ONCOLOGY HOLDINGS INC (ALXO); AMBARELLA INC (AMBA); Weave Communications, Inc. (WEAV); CEMENTOS PACASMAYO SAA (CPAC); Nautilus Biotechnology, Inc. (NAUT); 908 Devices Inc. (MASS); Eledon Pharmaceuticals, Inc. (ELDN)
+Buyers (they say they purchase it): ROKU, INC (reporting: terminated 2026-11-16 (15-12G 0001193125-26-463450); equity: delisted 2026-11-06 (25-NSE 0001354457-26-001058); former ticker ROKU); ALX ONCOLOGY HOLDINGS INC (ALXO); AMBARELLA INC (AMBA); Weave Communications, Inc. (reporting: terminated 2026-11-06 (15-12G 0001609151-26-000168); equity: delisted 2026-10-26 (25-NSE 0000876661-26-000860); former ticker WEAV); CEMENTOS PACASMAYO SAA (CPAC); Nautilus Biotechnology, Inc. (NAUT); 908 Devices Inc. (MASS); Eledon Pharmaceuticals, Inc. (ELDN)
 
 ## Precision grinding, lapping and honing machines and flow test benches
 
@@ -1993,7 +1993,7 @@ Core of CT inspection of repaired blades.
 - Sensus Healthcare, Inc. (SRTS) 6 hits, 10-K filed 2026-03-04 [buys it]
   > 4 The Company has a single preferred supplier for the x-ray tubes and other major components used in its products.
   https://www.sec.gov/Archives/edgar/data/1494891/000175392626000435/g085449_10k.htm
-- BRUKER CORP (BRKR, BRKRP) 4 hits, 10-K filed 2026-02-27 [buys it]
+- BRUKER CORP (BRKR, BRKRP (preferred)) 4 hits, 10-K filed 2026-02-27 [buys it]
   > We obtain some of the components included in our products from a limited group of suppliers or from a single-source supplier for items such as ceramics, charge coupled device area detectors, X-ray tubes, robotics, infrared optics, and others.
   https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/brkr-20251231.htm
 - Nano-X Imaging Ltd. (NNOX) 3 hits, 20-F filed 2026-04-30 [buys it]
@@ -2032,7 +2032,7 @@ Positions the torch or laser on the part.
   Checked: industrial robots (via Pathenbot)
   > Pathenbot’s primary products include logistics robots, food service robots, and industrial robots, and its services include localized data storage, after-sales support, and product development, research, and sales.
   https://www.sec.gov/Archives/edgar/data/1780785/000147793226005520/cney_20fa.htm
-- Wearable Devices Ltd. (WLDS, WLDSW) 4 hits, 20-F filed 2026-03-12 [only mentions it]
+- Wearable Devices Ltd. (WLDS, WLDSW (warrant)) 4 hits, 20-F filed 2026-03-12 [only mentions it]
   > The common use-cases include defining new input methods for industrial robots, drones, and other machines or devices.
   https://www.sec.gov/Archives/edgar/data/1887673/000121390026026977/ea0280234-20f_wearable.htm
 - Laser Photonics Corp (LASE) 3 hits, 10-K/A filed 2024-09-12 [buys it]
@@ -2050,7 +2050,7 @@ Positions the torch or laser on the part.
 - VIAVI SOLUTIONS INC. (VIAV) 1 hits, 10-K filed 2026-08-13 [only mentions it]
   > As advanced 3D sensing is increasingly deployed in advanced consumer electronics, automobiles and industrial robots, VIAVI’s OSP technologies continue to innovate to enable devices to feature thinner and smaller form factors and power consumption and lower device latency.
   https://www.sec.gov/Archives/edgar/data/912093/000162828026056765/viav-20260627.htm
-- Wisekey International Holding S.A. (WQEY, WSKEF) 1 hits, 20-F filed 2026-04-30 [only mentions it]
+- Wisekey International Holding S.A. (WQEY, WSKEF (type unknown)) 1 hits, 20-F filed 2026-04-30 [only mentions it]
   > As autonomous devices—from smart meters and drones to industrial robots and connected vehicles—increasingly require the ability to negotiate, execute, and settle transactions independently and without human intervention, the demand for hardware-rooted, quantum-resistant trust infrastructure for such transactions is expected to grow.
   https://www.sec.gov/Archives/edgar/data/1738699/000110465926053033/tmb-20251231x20f.htm
 
@@ -2232,7 +2232,7 @@ Consumable that captures perrhenate from scrubber liquor
   Checked: ion exchange resins, through its Purolite subsidiary
   https://www.sec.gov/Archives/edgar/data/31462/000155837024001581/ecl-20231231x10k.htm
 
-Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT)
+Buyers (they say they purchase it): i-80 Gold Corp. (IAUX, IAUX-WT (type unknown))
 
 ## Vacuum, hydrogen and electron-beam furnaces
 
@@ -2242,7 +2242,7 @@ Needed for rhenium hydrogen reduction and hafnium refining
   > New initiatives are being pursued that utilize our vacuum hot presses, cold isostatic press, and kilns for increased production and development projects, including specialty diffusion bonding processes.
   https://www.sec.gov/Archives/edgar/data/830616/000110465926088472/scia-20260630x10q.htm
 
-Buyers (they say they purchase it): C21 Investments Inc. (CWLXF); Altice USA, Inc. (OPTU); National Energy Services Reunited Corp. (NESR); 908 Devices Inc. (MASS); Alcoa Corp (AA); C3is Inc. (CISS); CHIPMOS TECHNOLOGIES INC (IMOS); Custom Truck One Source, Inc. (CTOS)
+Buyers (they say they purchase it): C21 Investments Inc. (CWLXF; reporting: terminated 2026-08-26 (15-12G 0001062993-26-004650); equity: OTC:CWLXF (common; cover page 20-F 0001062993-26-003168)); Altice USA, Inc. (OPTU); National Energy Services Reunited Corp. (NESR); 908 Devices Inc. (MASS); Alcoa Corp (AA); C3is Inc. (CISS); CHIPMOS TECHNOLOGIES INC (IMOS); Custom Truck One Source, Inc. (CTOS)
 
 ## Hydrometallurgy and solvent-extraction plant engineering
 
@@ -2254,7 +2254,7 @@ Builds scrubber, ion-exchange and mixer-settler circuits
 - AngloGold Ashanti PLC (AU) 3 hits, 20-F filed 2026-03-26 [buys it]
   > The concentrate, transported by aerial ropeway, is received at the Queiroz plant which is located in Nova Lima and comprises the refractory ore circuit (from Cuiabá or Lamego) with facilities for pyrometallurgy and hydrometallurgy.
   https://www.sec.gov/Archives/edgar/data/1973832/000197383226000066/au-20251231.htm
-- Foremost Lithium Resource & Technology Ltd. (FMST, FMSTW) 3 hits, 20-F filed 2026-06-30 [only mentions it]
+- Foremost Lithium Resource & Technology Ltd. (FMST, FMSTW (type unknown)) 3 hits, 20-F filed 2026-06-30 [only mentions it]
   > The project included a single stage Dense Media Separation (“DMS”), flotation, pyrometallurgy and hydrometallurgy.
   https://www.sec.gov/Archives/edgar/data/1935418/000117184326004369/fmst20260331_20f.htm
 - Almonty Industries Inc. (ALM) 1 hits, 40-F filed 2026-03-19 [only mentions it]
@@ -2265,13 +2265,13 @@ Builds scrubber, ion-exchange and mixer-settler circuits
   > Hydrometallurgy: The processes for the production of nickel, gold, and copper involve acids, high pressures, and high temperatures, and titanium-clad plates are used extensively for the construction of associated leaching and peripheral equipment such as autoclaves.
   https://www.sec.gov/Archives/edgar/data/34067/000003406726000009/boom-20251231.htm
 
-Buyers (they say they purchase it): AMERICAN BATTERY TECHNOLOGY Co (ABAT); Aqua Metals, Inc. (AQMS); Evolution Metals & Technologies Corp. (EMAT); NIOCORP DEVELOPMENTS LTD (NB, NIOBW); SOUTHERN COPPER CORP/ (SCCO); Sibanye Stillwater Ltd (SBSW, SBYSF)
+Buyers (they say they purchase it): AMERICAN BATTERY TECHNOLOGY Co (ABAT); Aqua Metals, Inc. (AQMS); Evolution Metals & Technologies Corp. (EMAT); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)); SOUTHERN COPPER CORP/ (SCCO); Sibanye Stillwater Ltd (SBSW, SBYSF (type unknown))
 
 ## Vacuum induction melting furnaces
 
 Revert is consumed in VIM charges; furnace capacity limits how much is reprocessed.
 
-- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (USAP) 4 hits, 10-Q filed 2024-10-30 [buys it]
+- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP) 4 hits, 10-Q filed 2024-10-30 [buys it]
   > usap20240930_10q.htm 0000931584 UNIVERSAL STAINLESS & ALLOY PRODUCTS INC false --12-31 Q3 2024 34 34 0.001 0.001 1,980,000 1,980,000 0 0 0 0 0.001 0.001 20,000,000 20,000,000 9,307,550 9,185,307 3 6 1 1 0.2 7 false false false false Premium alloys represent all vacuum induction melted (VIM) products.
   https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/usap20240930_10q.htm
 - ATI INC (ATI) 3 hits, 10-K filed 2026-02-20 [buys it]
@@ -2332,10 +2332,10 @@ The autoclave needs a cure-recipe controller and data logging for qualification.
 - SMITH A O CORP (AOS) 4 hits, 10-K filed 2026-02-10 [only mentions it]
   > Selby (57) Senior Vice President - Human Resources and Public Affairs 2024 to Present Chief Operating Officer - Board & Brush Creative Studio (painting workshops) 2015 to 2024 Chief Human Resource Officer - Gardner Denver (manufacturer of compressors, blowers and vacuum pumps) 2014 to 2015 Vice President of International Human Resources - Regal Beloit (manufacturer of electric motors) 2011 to 2014 Vice President of Global Human Resources - A.
   https://www.sec.gov/Archives/edgar/data/91142/000009114226000008/aos-20251231.htm
-- Glass House Brands Inc. (GLAS) 3 hits, 40-F filed 2026-03-24 [buys it]
+- Glass House Brands Inc. (GLAS (type unknown); reporting: current (40-F 2026-03-24, 0001848731-26-000015); equity security unresolved) 3 hits, 40-F filed 2026-03-24 [buys it]
   > • Post-processing/refinement lab : This room houses solvent reclamation equipment, hazardous/flammable material storage, vacuum ovens, vacuum pumps, small benchtop chillers, water heaters, heating mantels, distillation apparati, etc.
   https://www.sec.gov/Archives/edgar/data/1848731/000184873126000015/glas-20251231xex993.htm
-- ASML HOLDING NV (ASML, ASMLF) 2 hits, 20-F filed 2025-03-05 [buys it]
+- ASML HOLDING NV (ASML, ASMLF (type unknown)) 2 hits, 20-F filed 2025-03-05 [buys it]
   > Our factory also investigated HTPCW compatibility with pre-vacuum suppliers, leading to HTPCW compatibility of pre- vacuum pumps for all major suppliers.
   https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm
 
@@ -2399,7 +2399,7 @@ Controller regulates the arc current; an existing map node already exists
   > Power Solutions and Protection Bel's power conversion products include internal and external AC/DC power supplies, DC/DC converters and DC/AC inverters.
   https://www.sec.gov/Archives/edgar/data/729580/000143774926005354/belfb20251231d_10k.htm
 
-Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); American Airlines Group Inc. (AAL); MICROPAC INDUSTRIES INC (MPAD); ACUITY BRANDS INC (AYI); AMERICAN STATES WATER CO (AWR); ARROW ELECTRONICS, INC. (ARW); KT CORP (KT); ON SEMICONDUCTOR CORP (ON)
+Buyers (they say they purchase it): COGENT COMMUNICATIONS HOLDINGS, INC. (CCOI); American Airlines Group Inc. (AAL); MICROPAC INDUSTRIES INC (reporting: terminated 2024-12-30 (15-12G 0001214659-24-021150); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001493152-24-052497 (2024-12-30; item 2.01); formerly MPAD (type unknown)); ACUITY BRANDS INC (AYI); AMERICAN STATES WATER CO (AWR); ARROW ELECTRONICS, INC. (ARW); KT CORP (KT); ON SEMICONDUCTOR CORP (ON)
 
 ## High-current IGBT and SiC MOSFET power modules
 
@@ -2417,7 +2417,7 @@ Needed for next-generation low-ripple supplies. Thyristors are used in today's u
   Checked: packaging and assembly services for SiC high-power modules
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
+- STMicroelectronics N.V. (STM, STMEF (type unknown)) 6 hits, 20-F filed 2026-02-26 [makes it]
   Checked: SiC MOSFETs, IGBTs and power modules
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
@@ -2432,11 +2432,11 @@ Needed for next-generation low-ripple supplies. Thyristors are used in today's u
 - POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [only mentions it]
   > Our motor-driver ICs compete with power modules from such companies as ON Semiconductor, Infineon, STMicroelectronics, Mitsubishi and Sanken as well as discrete designs from a wide range of other suppliers.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [buys it]
+- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW (warrant)) 4 hits, 20-F filed 2025-05-12 [buys it]
   > Raw Materials and Suppliers ADSE sources primarily in European Union and Asia a number of key raw materials, parts and supplies for the assembly of its products including but not limited to semiconductors, power modules, battery cells, HVAC components, mechanical systems, electrical components, and electronic components, such as conductors, switches, fuses and DC-meters.
   https://www.sec.gov/Archives/edgar/data/1879248/000121390025041631/ea0239649-20f_adstec.htm
 
-Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
+Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
 
 ## Rectifier/induction power supply expertise (shared)
 
@@ -2486,7 +2486,7 @@ Dies are the load the heaters keep hot.
 
 Shell and water jackets are welded vessels
 
-- GERDAU S.A. (GGB) 4 hits, 20-F filed 2026-03-13 [supplies inputs or tools]
+- GERDAU S.A. (GGB (preferred); reporting: current (20-F 2026-03-13, 0001104659-26-027678); equity security unresolved) 4 hits, 20-F filed 2026-03-13 [supplies inputs or tools]
   Checked: heavy steel plate
   > Its product mix includes crude steel (slabs, blooms and billets), which is sold to rolling plants; finished products for the construction industry, such as rebar, wire-rods, structural shapes, hot-rolled coils and heavy plates; finished industrial products, such as commercial rolled-steel bars, light profiles and wires; and agricultural products, such as stakes, smooth wire and barbed-wire.
   https://www.sec.gov/Archives/edgar/data/1073404/000110465926027678/ggb-20251231x20f.htm
@@ -2494,7 +2494,7 @@ Shell and water jackets are welded vessels
   Checked: heavy steel plate (via affiliate Usiminas)
   > In addition, in Brazil, Usiminas obtains plates from conventional slabs in a hot-rolled heavy plate line.
   https://www.sec.gov/Archives/edgar/data/1342874/000134287426000020/tx-20251231.htm
-- ArcelorMittal (AMSYF, ARCXF, MT) 2 hits, 20-F filed 2024-02-28 [supplies inputs or tools]
+- ArcelorMittal (MT, AMSYF (type unknown), ARCXF (type unknown)) 2 hits, 20-F filed 2024-02-28 [supplies inputs or tools]
   Checked: heavy steel plate
   > The steel slabs are then transformed into heavy plates used for the manufacture of wind turbine towers, at ArcelorMittal’s heavy plate mill in Gijón, Spain.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342924000005/mt-20231231.htm
@@ -2515,7 +2515,7 @@ Raw frame and cylinder blanks.
 No suppliers found.
 
 
-Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (no ticker); FORD MOTOR CO (F, F-PB, F-PC, F-PD); Cloudflare, Inc. (NET)
+Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (reporting: current (10-Q 2026-11-12, 0001930054-26-000038); equity: not listed (no ticker in SEC company_tickers_exchange.json)); FORD MOTOR CO (F, F-PB (debt), F-PC (debt), F-PD (debt)); Cloudflare, Inc. (NET)
 
 ## High-pressure hydraulic pumps, valves and accumulators
 
@@ -2534,7 +2534,7 @@ Needed to machine and treat the frames and cylinders.
 No suppliers found.
 
 
-Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (no ticker); FORD MOTOR CO (F, F-PB, F-PC, F-PD); Cloudflare, Inc. (NET)
+Buyers (they say they purchase it): COMMUNITY HEALTH SYSTEMS INC (CYH); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); AMBARELLA INC (AMBA); H&R BLOCK INC (HRB); VISTEON CORP (VC); Blackstone Private Equity Strategies Fund L.P. (reporting: current (10-Q 2026-11-12, 0001930054-26-000038); equity: not listed (no ticker in SEC company_tickers_exchange.json)); FORD MOTOR CO (F, F-PB (debt), F-PC (debt), F-PD (debt)); Cloudflare, Inc. (NET)
 
 ## MFC sensors, piezo or solenoid valves and precision flow bodies
 
@@ -2571,7 +2571,7 @@ No suppliers found.
 
 ## Companies ranked by number of parts supplied, then size
 
-| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
+| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | [note kept private] | New to engine |
 |---|---|---|---|---|---|---|---|
 | Howmet Aerospace Inc. | HWM | 10 | 5 | 39 | $8.3B | n/a | no |
 | ATI INC | ATI | 9 | 4 | 35 | $4.6B | n/a | no |
@@ -2588,9 +2588,9 @@ No suppliers found.
 | RTX Corp | RTX | 4 | 3 | 16 | $88.6B | n/a | no |
 | 3M (Ceradyne silicon nitride bearing components) | MMM | 4 | 0 | 4 | $24.9B | n/a | no |
 | ALBANY INTERNATIONAL CORP /DE/ | AIN | 4 | 1 | 31 | $1.2B | n/a | no |
-| UNIVERSAL STAINLESS & ALLOY PRODUCTS INC | USAP | 4 | 1 | 15 | $285.9M | n/a | no |
+| UNIVERSAL STAINLESS & ALLOY PRODUCTS INC | reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP | 4 | 1 | 15 | $285.9M | n/a | no |
 | 374Water Inc. | SCWO | 4 | 0 | 8 | $215,037 | n/a | yes |
-| Aubert & Duval | - | 4 | 0 | 0 | n/a | n/a | no |
+| Aubert & Duval | parent Euronext Paris:ERA | 4 | 0 | 0 | n/a | n/a | no |
 | DPC Holdings PLC | DPC | 4 | 3 | 6 | n/a | n/a | no |
 | Elmet Group Co. (CMC division, isothermal forging dies) | ELMT | 4 | 2 | 3 | n/a | n/a | no |
 | SOUTHERN COPPER CORP/ | SCCO | 3 | 1 | 21 | $13.4B | n/a | yes |
@@ -2598,19 +2598,19 @@ No suppliers found.
 | Ingersoll Rand Inc. | IR | 3 | 3 | 30 | $7.7B | n/a | no |
 | AGILENT TECHNOLOGIES, INC. | A | 3 | 2 | 36 | $6.9B | n/a | yes |
 | Chemours (calcined zircon for investment casting) | CC | 3 | 1 | 12 | $5.8B | n/a | no |
-| Spirit Airlines, Inc. | SAVE | 3 | 0 | 8 | $4.9B | n/a | yes |
+| Spirit Airlines, Inc. | reporting: current (10-K 2026-03-16, 0001628280-26-018265); equity: delisted 2025-09-11 (25-NSE 0001143313-25-000064); former ticker SAVE | 3 | 0 | 8 | $4.9B | n/a | yes |
 | IDEX CORP /DE/ | IEX | 3 | 2 | 18 | $3.5B | n/a | yes |
 | Tronox Holdings plc | TROX | 3 | 3 | 96 | $2.9B | n/a | no |
 | MATERION Corp | MTRN | 3 | 0 | 33 | $1.8B | n/a | yes |
 | Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic) | PKOH | 3 | 2 | 15 | $1.6B | n/a | no |
-| Global Crossing Airlines Group Inc. | JETBF, JETMF | 3 | 0 | 38 | $246.3M | n/a | yes |
+| Global Crossing Airlines Group Inc. | JETMF (type unknown), JETBF (type unknown); reporting: current (10-Q 2026-11-05, 0001193125-26-449445); equity security unresolved | 3 | 0 | 38 | $246.3M | n/a | yes |
 | RICHARDSON ELECTRONICS, LTD. | RELL | 3 | 1 | 38 | $228.6M | n/a | yes |
 | SIFCO INDUSTRIES INC | SIF | 3 | 0 | 5 | $106.8M | n/a | no |
 | Park Aerospace Corp. | PKE | 3 | 1 | 12 | $73.3M | n/a | no |
 | ESPEY MFG & ELECTRONICS CORP | ESP | 3 | 0 | 23 | $46.1M | n/a | yes |
 | CVD EQUIPMENT CORP | CVV | 3 | 3 | 18 | $25.8M | n/a | no |
 | SCI Engineered Materials, Inc. | SCIA | 3 | 0 | 31 | $19.6M | n/a | yes |
-| ASML HOLDING NV | ASML, ASMLF | 3 | 0 | 6 | n/a | n/a | yes |
+| ASML HOLDING NV | ASML, ASMLF (type unknown) | 3 | 0 | 6 | n/a | n/a | yes |
 | Chromalloy | - | 3 | 0 | 0 | n/a | n/a | no |
 | CoorsTek (Cerbec) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Ferrari N.V. | RACE | 3 | 0 | 18 | n/a | n/a | yes |
@@ -2623,14 +2623,14 @@ No suppliers found.
 | Arista Networks, Inc. | ANET | 2 | 0 | 28 | $9.0B | n/a | yes |
 | DuPont de Nemours, Inc. | DD | 2 | 2 | 4 | $6.8B | n/a | yes |
 | Woodward, Inc. | WWD | 2 | 2 | 18 | $4.4B | n/a | no |
-| LEGGETT & PLATT INC | LEG | 2 | 0 | 16 | $4.1B | n/a | yes |
+| LEGGETT & PLATT INC | reporting: terminated 2026-09-08 (15-12G 0001193125-26-384400); equity: delisted 2026-08-27 (25-NSE 0000876661-26-000712); former ticker LEG | 2 | 0 | 16 | $4.1B | n/a | yes |
 | SMITH A O CORP | AOS | 2 | 0 | 8 | $3.8B | n/a | yes |
 | CABOT CORP | CBT | 2 | 0 | 8 | $3.7B | n/a | yes |
 | BENCHMARK ELECTRONICS INC | BHE | 2 | 0 | 6 | $2.7B | n/a | yes |
 | GRACO INC | GGG | 2 | 0 | 10 | $2.2B | n/a | no |
-| PARK OHIO INDUSTRIES INC/OH | - | 2 | 2 | 15 | $1.6B | n/a | yes |
-| BARNES GROUP INC | B | 2 | 2 | 7 | $1.5B | n/a | yes |
-| Centerra Gold (Langeloth Metallurgical Facility) | CGAU | 2 | 0 | 3 | $1.1B | n/a | no |
+| PARK OHIO INDUSTRIES INC/OH | reporting: current (10-Q 2026-11-05, 0001068148-26-000014); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-12-134501 (2012-03-27; item 2.01), 8-K 0001299933-10-003624 (2010-10-06; item 2.01), 8-K 0001299933-10-003292 (2010-09-03; item 2.01) | 2 | 2 | 15 | $1.6B | n/a | yes |
+| BARNES GROUP INC | reporting: terminated 2025-02-06 (15-12G 0001140361-25-003281); equity: delisted 2025-01-27 (25-NSE 0000876661-25-000052); former ticker B | 2 | 2 | 7 | $1.5B | n/a | yes |
+| Centerra Gold (Langeloth Metallurgical Facility) | CGAU, TSX:CG | 2 | 0 | 3 | $1.1B | n/a | no |
 | MATRIX SERVICE CO | MTRX | 2 | 0 | 20 | $873.6M | n/a | yes |
 | WOLFSPEED, INC. | WOLF | 2 | 1 | 17 | $757.6M | n/a | yes |
 | ALPHA & OMEGA SEMICONDUCTOR Ltd | AOSL | 2 | 1 | 21 | $678.9M | n/a | yes |
@@ -2638,7 +2638,7 @@ No suppliers found.
 | STRATASYS LTD. | SSYS | 2 | 0 | 12 | $551.1M | n/a | no |
 | STURM RUGER & CO INC | RGR | 2 | 0 | 4 | $546.1M | n/a | yes |
 | POWER INTEGRATIONS INC | POWI | 2 | 0 | 16 | $443.5M | n/a | yes |
-| Desktop Metal, Inc. | DM | 2 | 1 | 5 | $189.7M | n/a | yes |
+| Desktop Metal, Inc. | reporting: terminated 2025-04-14 (15-12G 0001213900-25-031294); equity: delisted 2025-04-02 (25-NSE 0000876661-25-000253); former ticker DM | 2 | 1 | 5 | $189.7M | n/a | yes |
 | INTEST CORP | INTT | 2 | 2 | 30 | $113.8M | n/a | no |
 | Nano Dimension Ltd. | NNDM | 2 | 1 | 7 | $102.4M | n/a | no |
 | BUTLER NATIONAL CORP | BUKS | 2 | 0 | 16 | $98.0M | n/a | yes |
@@ -2655,23 +2655,23 @@ No suppliers found.
 | Almonty Industries Inc. | ALM | 2 | 0 | 2 | n/a | n/a | yes |
 | Consolidated Precision Products (CPP) | - | 2 | 0 | 0 | n/a | n/a | no |
 | J-Star Holding Co., Ltd. | YMAT | 2 | 0 | 4 | n/a | n/a | yes |
-| Linde Advanced Material Technologies (formerly Praxair Surface Technologies) | LIN | 2 | 0 | 0 | n/a | n/a | no |
+| Linde Advanced Material Technologies (formerly Praxair Surface Technologies) | parent Nasdaq:LIN | 2 | 0 | 0 | n/a | n/a | no |
 | MATERIALISE NV | MTLS | 2 | 0 | 12 | n/a | n/a | yes |
-| Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento) | 4188 | 2 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Chemical Group (carbon fibre, Tokai and Sacramento) | TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | NGS Advanced Fibers Co., Ltd. (Toyama, Japan) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Nippon Carbon Co., Ltd. | 5302 | 2 | 0 | 0 | n/a | n/a | no |
-| Nuburu, Inc. | BURU, BURUW | 2 | 1 | 16 | $0 | n/a | yes |
-| Osaka Titanium Technologies Co., Ltd. | 5726 | 2 | 0 | 0 | n/a | n/a | no |
+| Nippon Carbon Co., Ltd. | TSE:5302; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Nuburu, Inc. | BURU, BURUW (type unknown) | 2 | 1 | 16 | $0 | n/a | yes |
+| Osaka Titanium Technologies Co., Ltd. | TSE:5726; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Sow Good Inc. | SOWG | 2 | 0 | 8 | $0 | n/a | yes |
-| Syensqo (Cytec Solvay Group heritage) | SYENS | 2 | 0 | 0 | n/a | n/a | no |
-| Teijin (Teijin Carbon America / Tenax) | 3401 | 2 | 0 | 0 | n/a | n/a | no |
-| Toho Titanium Co., Ltd. | 5727 | 2 | 0 | 0 | n/a | n/a | no |
-| Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America) | 3402 | 2 | 0 | 0 | n/a | n/a | no |
+| Syensqo (Cytec Solvay Group heritage) | Euronext Brussels:SYENS; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| Teijin (Teijin Carbon America / Tenax) | TSE:3401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Toho Titanium Co., Ltd. | TSE:5727; parent TSE:5727; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Toray Industries (incl. Toray Advanced Composites and Toray Composite Materials America) | TSE:3402; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | VSMPO-AVISMA | - | 2 | 0 | 0 | n/a | n/a | no |
 | WESTWATER RESOURCES, INC. | WWR | 2 | 0 | 2 | $0 | n/a | yes |
-| ArcelorMittal | AMSYF, ARCXF, MT | 1 | 1 | 2 | $68.7B | n/a | yes |
+| ArcelorMittal | MT, AMSYF (type unknown), ARCXF (type unknown) | 1 | 1 | 2 | $68.7B | n/a | yes |
 | DELTA AIR LINES, INC. | DAL | 1 | 0 | 4 | $63.4B | n/a | yes |
-| BHP Group Ltd | BHP, BHPLF | 1 | 1 | 6 | $51.3B | n/a | yes |
+| BHP Group Ltd | BHP, BHPLF (type unknown) | 1 | 1 | 6 | $51.3B | n/a | yes |
 | HONEYWELL INTERNATIONAL INC | HON | 1 | 0 | 9 | $37.4B | n/a | no |
 | NUCOR CORP | NUE | 1 | 1 | 6 | $32.5B | n/a | yes |
 | Baker Hughes Co | BKR | 1 | 0 | 3 | $27.7B | n/a | no |
@@ -2681,14 +2681,14 @@ No suppliers found.
 | SANMINA CORP | SANM | 1 | 1 | 13 | $14.5B | n/a | yes |
 | Alcoa Corp | AA | 1 | 0 | 6 | $12.8B | n/a | yes |
 | CELESTICA INC | CLS | 1 | 0 | 4 | $12.4B | n/a | yes |
-| STMicroelectronics N.V. | STM, STMEF | 1 | 1 | 6 | $11.8B | n/a | yes |
+| STMicroelectronics N.V. | STM, STMEF (type unknown) | 1 | 1 | 6 | $11.8B | n/a | yes |
 | AUTOLIV INC | ALV | 1 | 0 | 3 | $10.8B | n/a | yes |
 | JETBLUE AIRWAYS CORP | JBLU | 1 | 0 | 10 | $9.1B | n/a | yes |
 | NOV Inc. | NOV | 1 | 0 | 3 | $8.7B | n/a | yes |
 | DANA INC | DAN | 1 | 0 | 6 | $7.5B | n/a | no |
 | OLIN Corp | OLN | 1 | 1 | 15 | $6.8B | n/a | yes |
 | AMKOR TECHNOLOGY, INC. | AMKR | 1 | 1 | 6 | $6.7B | n/a | yes |
-| Spirit AeroSystems Holdings, Inc. | SPR | 1 | 0 | 4 | $6.3B | n/a | yes |
+| Spirit AeroSystems Holdings, Inc. | reporting: terminated 2025-12-18 (15-12G 0001193125-25-324804); equity: delisted 2025-12-08 (25-NSE 0000876661-25-000941); former ticker SPR | 1 | 0 | 4 | $6.3B | n/a | yes |
 | Huntsman CORP | HUN | 1 | 1 | 6 | $5.7B | n/a | no |
 | CADENCE DESIGN SYSTEMS INC | CDNS | 1 | 0 | 2 | $5.3B | n/a | yes |
 | Axalta Coating Systems Ltd. | AXTA | 1 | 0 | 6 | $5.1B | n/a | yes |
@@ -2699,7 +2699,7 @@ No suppliers found.
 | EnerSys | ENS | 1 | 0 | 10 | $3.8B | n/a | yes |
 | Nextpower Inc. | NXT | 1 | 0 | 2 | $3.6B | n/a | yes |
 | Curtiss-Wright (Surface Technologies) | CW | 1 | 0 | 0 | $3.5B | n/a | no |
-| BRUKER CORP | BRKR, BRKRP | 1 | 0 | 4 | $3.4B | n/a | yes |
+| BRUKER CORP | BRKR, BRKRP (preferred) | 1 | 0 | 4 | $3.4B | n/a | yes |
 | AAR CORP | AIR | 1 | 1 | 3 | $3.3B | n/a | yes |
 | ENTEGRIS INC | ENTG | 1 | 0 | 6 | $3.2B | n/a | no |
 | TERADYNE, INC | TER | 1 | 1 | 5 | $3.2B | n/a | yes |
@@ -2722,13 +2722,13 @@ No suppliers found.
 | Gentherm Inc | THRM | 1 | 0 | 6 | $1.5B | n/a | yes |
 | ESCO TECHNOLOGIES INC | ESE | 1 | 0 | 6 | $1.3B | n/a | yes |
 | Otter Tail Corp | OTTR | 1 | 0 | 2 | $1.3B | n/a | yes |
-| TRIUMPH GROUP INC | TGI | 1 | 1 | 3 | $1.3B | n/a | no |
+| TRIUMPH GROUP INC | reporting: terminated 2025-08-04 (15-12G 0001140361-25-028573); equity: delisted 2025-07-25 (25-NSE 0000876661-25-000530); former ticker TGI | 1 | 1 | 3 | $1.3B | n/a | no |
 | INNOVATE Corp. | VATE | 1 | 1 | 6 | $1.2B | n/a | yes |
 | COLUMBUS MCKINNON CORP | CMCO | 1 | 0 | 2 | $1.2B | n/a | yes |
 | SOLAREDGE TECHNOLOGIES, INC. | SEDG | 1 | 0 | 2 | $1.2B | n/a | yes |
 | KADANT INC | KAI | 1 | 0 | 6 | $1.1B | n/a | yes |
 | ICHOR HOLDINGS, LTD. | ICHR | 1 | 1 | 3 | $947.7M | n/a | no |
-| TPI COMPOSITES, INC | TPIC | 1 | 0 | 9 | $918.5M | n/a | yes |
+| TPI COMPOSITES, INC | reporting: terminated 2026-03-26 (15-12G 0001193125-26-126250); equity: delisted 2025-09-18 (25-NSE 0001354457-25-000923); former ticker TPICQ; formerly TPIC (type unknown) | 1 | 0 | 9 | $918.5M | n/a | yes |
 | HELIOS TECHNOLOGIES, INC. | HLIO | 1 | 1 | 6 | $839.0M | n/a | yes |
 | WILLIS LEASE FINANCE CORP | WLFC | 1 | 0 | 11 | $730.2M | n/a | yes |
 | OIL STATES INTERNATIONAL, INC | OIS | 1 | 0 | 2 | $669.0M | n/a | yes |
@@ -2743,21 +2743,21 @@ No suppliers found.
 | Vishay Precision Group, Inc. | VPG | 1 | 1 | 7 | $307.2M | n/a | yes |
 | CORE MOLDING TECHNOLOGIES INC | CMT | 1 | 0 | 6 | $273.8M | n/a | yes |
 | Energy Vault Holdings, Inc. | NRGV | 1 | 0 | 2 | $203.7M | n/a | yes |
-| Glass House Brands Inc. | GLAS | 1 | 0 | 3 | $182.0M | n/a | yes |
+| Glass House Brands Inc. | GLAS (type unknown); reporting: current (40-F 2026-03-24, 0001848731-26-000015); equity security unresolved | 1 | 0 | 3 | $182.0M | n/a | yes |
 | HURCO COMPANIES INC | HURC | 1 | 1 | 11 | $178.6M | n/a | yes |
 | TAT TECHNOLOGIES LTD | TATT | 1 | 1 | 10 | $178.0M | n/a | no |
 | BROADWIND, INC. | BWEN | 1 | 1 | 12 | $158.1M | n/a | yes |
 | IonQ, Inc. | IONQ | 1 | 0 | 3 | $130.0M | n/a | yes |
 | Largo Inc. | LGO | 1 | 0 | 6 | $109.9M | n/a | yes |
 | TIGO ENERGY, INC. | TYGO | 1 | 0 | 2 | $103.5M | n/a | yes |
-| Piedmont Lithium Inc. | PLL, PLLTL | 1 | 0 | 2 | $99.9M | n/a | yes |
-| Markforged Holding Corp | MKFG, MKFG-WT | 1 | 1 | 5 | $85.1M | n/a | yes |
+| Piedmont Lithium Inc. | reporting: terminated 2025-09-09 (15-12G 0001140361-25-034418); equity: delisted 2025-08-29 (25-NSE 0001354457-25-000859); former ticker PLL; formerly PLLTL (type unknown) | 1 | 0 | 2 | $99.9M | n/a | yes |
+| Markforged Holding Corp | reporting: terminated 2025-05-09 (15-12G 0001193125-25-116476); equity: delisted 2025-04-25 (25-NSE 0000876661-25-000283); former ticker MKFG; formerly MKFG-WT (type unknown) | 1 | 1 | 5 | $85.1M | n/a | yes |
 | INNOVATIVE SOLUTIONS & SUPPORT INC | IA | 1 | 0 | 2 | $84.3M | n/a | yes |
 | PRO DEX INC | PDEX | 1 | 1 | 3 | $77.5M | n/a | yes |
-| INTEVAC INC | IVAC | 1 | 0 | 4 | $64.0M | n/a | yes |
+| INTEVAC INC | reporting: terminated 2025-04-14 (15-12G 0001140361-25-013634); equity: delisted 2025-03-31 (25-NSE 0001354457-25-000257); former ticker IVAC | 1 | 0 | 4 | $64.0M | n/a | yes |
 | Huadi International Group Co., Ltd. | HUDI | 1 | 0 | 8 | $62.9M | n/a | yes |
 | EHang Holdings Ltd | EH | 1 | 0 | 6 | $59.8M | n/a | yes |
-| Dragonfly Energy Holdings Corp. | DFLI, DFLIW | 1 | 0 | 6 | $58.6M | n/a | yes |
+| Dragonfly Energy Holdings Corp. | DFLI, DFLIW (warrant) | 1 | 0 | 6 | $58.6M | n/a | yes |
 | CN ENERGY GROUP. INC. | CNEY | 1 | 1 | 4 | $35.6M | n/a | yes |
 | Luda Technology Group Ltd | LUD | 1 | 1 | 4 | $33.5M | n/a | yes |
 | TECHPRECISION CORP | TPCS | 1 | 0 | 14 | $31.6M | n/a | yes |
@@ -2766,25 +2766,25 @@ No suppliers found.
 | Sensus Healthcare, Inc. | SRTS | 1 | 0 | 6 | $27.5M | n/a | yes |
 | SONO TEK CORP | SOTK | 1 | 0 | 3 | $20.9M | n/a | yes |
 | Hongli Group Inc. | HLP | 1 | 0 | 6 | $19.6M | n/a | yes |
-| Wisekey International Holding S.A. | WQEY, WSKEF | 1 | 0 | 1 | $19.3M | n/a | yes |
+| Wisekey International Holding S.A. | WQEY, WSKEF (type unknown) | 1 | 0 | 1 | $19.3M | n/a | yes |
 | INLIF Ltd | INLF | 1 | 0 | 2 | $18.4M | n/a | yes |
 | Nano-X Imaging Ltd. | NNOX | 1 | 0 | 3 | $13.0M | n/a | yes |
-| Semilux International Ltd. | SELX | 1 | 0 | 2 | $3.7M | n/a | yes |
+| Semilux International Ltd. | reporting: current (20-F 2025-11-10, 0001213900-25-108334); annual report overdue (no 20-F for the fiscal year ended 2025-12-31 on file; due by 2026-04-30); equity: delisted 2026-10-08 (25-NSE 0001354457-26-000963); former ticker SELX | 1 | 0 | 2 | $3.7M | n/a | yes |
 | REALLOYS INC. | ALOY | 1 | 0 | 1 | $2.4M | n/a | yes |
 | Nano Nuclear Energy Inc. | NNE | 1 | 0 | 1 | $1.2M | n/a | yes |
 | Arbe Robotics Ltd. | ARBE | 1 | 0 | 4 | $1.0M | n/a | yes |
-| Wearable Devices Ltd. | WLDS, WLDSW | 1 | 0 | 4 | $647,000 | n/a | yes |
-| AB SKF | SKF-B | 1 | 0 | 0 | n/a | n/a | no |
-| ALD Vacuum Technologies (AMG Critical Materials) | AMG | 1 | 0 | 0 | n/a | n/a | no |
+| Wearable Devices Ltd. | WLDS, WLDSW (warrant) | 1 | 0 | 4 | $647,000 | n/a | yes |
+| AB SKF | Nasdaq Stockholm:SKF-B; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| ALD Vacuum Technologies (AMG Critical Materials) | parent Euronext Amsterdam:AMG | 1 | 0 | 0 | n/a | n/a | no |
 | ARES CAPITAL CORP | ARCC | 1 | 0 | 24 | n/a | n/a | yes |
 | ATS Corp /ATS | ATS | 1 | 0 | 4 | n/a | n/a | yes |
 | ATTM (AMIC and Toho Titanium JV) | - | 1 | 0 | 0 | n/a | n/a | no |
-| AZUL SA | AZUL, AZUXY | 1 | 0 | 8 | n/a | n/a | yes |
-| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 1 | 0 | 4 | n/a | n/a | yes |
+| AZUL SA | AZUL (type unknown), AZUXY (type unknown); reporting: current (20-F 2026-04-03, 0001628280-26-023423); equity: US ADS delisted 2025-05-30 (25-NSE 0000876661-25-000410); home-exchange listing not checked | 1 | 0 | 8 | n/a | n/a | yes |
+| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW (warrant) | 1 | 0 | 4 | n/a | n/a | yes |
 | Advanced Titanium (ATTM), Yanbu, Saudi Arabia | - | 1 | 0 | 0 | n/a | n/a | no |
 | Algoma Steel Group Inc. | ASTL | 1 | 0 | 6 | n/a | n/a | yes |
 | AngloGold Ashanti PLC | AU | 1 | 0 | 3 | n/a | n/a | yes |
-| Anhui Yingliu Electromechanical | 603308 | 1 | 0 | 0 | n/a | n/a | no |
+| Anhui Yingliu Electromechanical | SSE:603308; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Autoclave builders (e.g. Thermal Equipment Corp, Taricco, ASC Process Systems, Scholz) | - | 1 | 0 | 0 | n/a | n/a | no |
 | CAMECO CORP | CCJ | 1 | 0 | 4 | n/a | n/a | yes |
 | CENTRAL PUERTO S.A. | CEPU | 1 | 0 | 2 | n/a | n/a | yes |
@@ -2797,73 +2797,73 @@ No suppliers found.
 | Chinese builders (Shenyang Vacuum Technology, others) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese sponge makers (Zunyi Titanium, Pangang titanium, Chaoyang Jinda, Luoyang Shuangrui, Fushun and others) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Consarc Engineering (Inductotherm Group) | - | 1 | 0 | 0 | n/a | n/a | no |
-| CureVac N.V. | CVAC | 1 | 0 | 1 | n/a | n/a | yes |
+| CureVac N.V. | reporting: terminated 2026-01-16 (15-12G 0001193125-26-014663); equity: delisted 2026-01-06 (25-NSE 0001354457-26-000010); formerly CVAC (type unknown) | 1 | 0 | 1 | n/a | n/a | yes |
 | DENISON MINES CORP. | DNN | 1 | 0 | 3 | n/a | n/a | yes |
-| Daido Steel | 5471 | 1 | 0 | 0 | n/a | n/a | no |
-| Danieli (Danieli Breda) | DAN | 1 | 0 | 0 | n/a | n/a | no |
+| Daido Steel | TSE:5471; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Danieli (Danieli Breda) | Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Electra Battery Materials Corp | ELBM | 1 | 0 | 3 | n/a | n/a | yes |
-| Elevra Lithium Ltd | ELVR, SYAXF | 1 | 0 | 4 | n/a | n/a | yes |
+| Elevra Lithium Ltd | ELVR, SYAXF (type unknown) | 1 | 0 | 4 | n/a | n/a | yes |
 | Ellwood Quality Steels (private, US) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Emirates Engineering (Emirates Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Ero Copper Corp. | ERO | 1 | 0 | 3 | n/a | n/a | yes |
-| Foremost Lithium Resource & Technology Ltd. | FMST, FMSTW | 1 | 0 | 3 | n/a | n/a | yes |
-| Framatome (EDF group) | - | 1 | 0 | 0 | n/a | n/a | no |
+| Foremost Lithium Resource & Technology Ltd. | FMST, FMSTW (type unknown) | 1 | 0 | 3 | n/a | n/a | yes |
+| Framatome (EDF group) | parent EPA:EDF | 1 | 0 | 0 | n/a | n/a | no |
 | Free Form Fibers | - | 1 | 0 | 0 | n/a | n/a | no |
 | Free Form Fibers; COI Ceramics; Specialty Materials; Starfire Systems; IHI; Suzhou Saifei (China) | - | 1 | 0 | 0 | n/a | n/a | no |
 | GE Aerospace in-house equipment design and build (Huntsville AL and Asheville NC CMC plants) | - | 1 | 0 | 0 | n/a | n/a | no |
-| GERDAU S.A. | GGB | 1 | 1 | 4 | n/a | n/a | yes |
-| Gaona Aero Material Co (CISRI / Beijing Gaona) | 300034 | 1 | 0 | 0 | n/a | n/a | no |
+| GERDAU S.A. | GGB (preferred); reporting: current (20-F 2026-03-13, 0001104659-26-027678); equity security unresolved | 1 | 1 | 4 | n/a | n/a | yes |
+| Gaona Aero Material Co (CISRI / Beijing Gaona) | SZSE:300034; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | General Atomics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Glencore / CMOC / Umicore / Sumitomo Metal Mining / Huayou (cobalt) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Global Advanced Metals / Taniobis (JX) / Ningxia Orient Tantalum / AMG (tantalum) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Haynes International / VDM Metals (owned by Acerinox) | ANA | 1 | 0 | 0 | n/a | n/a | no |
+| Haynes International / VDM Metals (owned by Acerinox) | parent BME:ANA | 1 | 0 | 0 | n/a | n/a | no |
 | INTECO melting and casting technologies | - | 1 | 0 | 0 | n/a | n/a | no |
-| Japan Steel Works | 5631 | 1 | 0 | 0 | n/a | n/a | no |
-| KGHM Polska Miedz | KGH | 1 | 0 | 0 | n/a | n/a | no |
+| Japan Steel Works | TSE:5631; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| KGHM Polska Miedz | WSE:KGH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Kazakhstan UKTMP (Ust-Kamenogorsk Titanium and Magnesium Plant) | - | 1 | 0 | 0 | n/a | n/a | no |
 | LIGHTBRIDGE Corp | LTBR | 1 | 0 | 1 | $0 | n/a | yes |
 | Lithoz | - | 1 | 0 | 0 | n/a | n/a | no |
-| Lufthansa Technik | - | 1 | 0 | 0 | n/a | n/a | no |
-| MTU Aero Engines (MTU Maintenance) | MTX | 1 | 0 | 0 | n/a | n/a | no |
-| Molymet (Molibdenos y Metales) | MOLYMET | 1 | 0 | 0 | n/a | n/a | no |
-| Morgan Advanced Materials (Certech / Technical Ceramics) | MGAM | 1 | 0 | 0 | n/a | n/a | no |
-| NIOCORP DEVELOPMENTS LTD | NB, NIOBW | 1 | 0 | 3 | n/a | n/a | yes |
-| Oerlikon (Oerlikon Metco, Surface Solutions) | OERL | 1 | 0 | 0 | n/a | n/a | no |
+| Lufthansa Technik | parent XETRA:LHA | 1 | 0 | 0 | n/a | n/a | no |
+| MTU Aero Engines (MTU Maintenance) | XETRA:MTX; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Molymet (Molibdenos y Metales) | Santiago:MOLYMET; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Morgan Advanced Materials (Certech / Technical Ceramics) | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| NIOCORP DEVELOPMENTS LTD | NB, NIOBW (type unknown) | 1 | 0 | 3 | n/a | n/a | yes |
+| Oerlikon (Oerlikon Metco, Surface Solutions) | SIX Swiss Exchange:OERL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Otto Fuchs / Weber Metals; Saarschmiede (Saarstahl group); Doncasters (NYSE:DPC); Consolidated Precision Products; Japan Steel Works (TSE:5631); Kobe Steel (TSE:5406); Guizhou Hangyu (SSE STAR:688239); Gaona Aero (SZ:300034); MIDHANI (India); Bharat Forge (BSE:500493) | - | 1 | 0 | 0 | n/a | n/a | no |
 | PCC Airfoils / Precision Castparts (Berkshire Hathaway) | - | 1 | 0 | 0 | n/a | n/a | no |
-| PCC Special Metals / Cannon-Muskegon | BRK.A | 1 | 0 | 0 | n/a | n/a | no |
+| PCC Special Metals / Cannon-Muskegon | parent NYSE:BRK-A | 1 | 0 | 0 | n/a | n/a | no |
 | PCC Wyman-Gordon / Carlton Forge Works / Special Metals | - | 1 | 0 | 0 | n/a | n/a | no |
-| PTC Industries / Aerolloy | PTCIL | 1 | 0 | 0 | n/a | n/a | no |
+| PTC Industries / Aerolloy | NSE:PTCIL | 1 | 0 | 0 | n/a | n/a | no |
 | Powder Alloy Corporation | - | 1 | 0 | 0 | n/a | n/a | no |
 | Pratt & Whitney (RTX) in-house forging, Columbus GA | - | 1 | 0 | 0 | n/a | n/a | no |
-| Precision Castparts (PCC), subsidiary of Berkshire Hathaway | BRK-B | 1 | 0 | 0 | n/a | n/a | no |
+| Precision Castparts (PCC), subsidiary of Berkshire Hathaway | parent NYSE:BRK-B | 1 | 0 | 0 | n/a | n/a | no |
 | Precision Castparts Corp. (PCC Airfoils) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Proterial Ltd (formerly Hitachi Metals) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Remet / Ransom & Randolph / Paramelt / Blayson / Blasch / Chromalloy | - | 1 | 0 | 0 | n/a | n/a | no |
 | Rhenium Alloys Inc. | - | 1 | 0 | 0 | n/a | n/a | no |
-| Rolls-Royce plc | RR. | 1 | 0 | 0 | n/a | n/a | no |
-| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF | 1 | 0 | 3 | n/a | n/a | yes |
-| SECO/WARWICK S.A. (Retech Systems) | SWG | 1 | 0 | 0 | n/a | n/a | no |
-| Safran (Safran Ceramics, Safran Aircraft Engines) | SAF | 1 | 0 | 0 | n/a | n/a | no |
+| Rolls-Royce plc | LSE:RR.; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| SCANDIUM INTERNATIONAL MINING CORP. | SCYYF; reporting: terminated 2024-12-04 (15-12G 0001437749-24-036644); equity: OTC:SCYYF (common; cover page 10-K 0001437749-24-010242) | 1 | 0 | 3 | n/a | n/a | yes |
+| SECO/WARWICK S.A. (Retech Systems) | Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Safran (Safran Ceramics, Safran Aircraft Engines) | Euronext Paris:SAF; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Safran / Rolls-Royce / IHI / Kawasaki / MTU captive foundries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Saint-Gobain (Coating Solutions) | SGO | 1 | 0 | 0 | n/a | n/a | no |
-| Sandvik (Osprey powders) | SAND | 1 | 0 | 0 | n/a | n/a | no |
-| Sandvik Osprey (Neath, UK) | SAND | 1 | 0 | 0 | n/a | n/a | no |
-| Schaeffler AG (FAG aerospace bearings) | SHA | 1 | 0 | 0 | n/a | n/a | no |
+| Saint-Gobain (Coating Solutions) | Euronext Paris:SGO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sandvik (Osprey powders) | Nasdaq Stockholm:SAND; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sandvik Osprey (Neath, UK) | parent Nasdaq Stockholm:SAND | 1 | 0 | 0 | n/a | n/a | no |
+| Schaeffler AG (FAG aerospace bearings) | XETRA:SHA; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Schuler (Andritz) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sibanye Stillwater Ltd | SBSW, SBYSF | 1 | 0 | 1 | n/a | n/a | yes |
-| Special Metals / Cannon-Muskegon (PCC) | BRK.B | 1 | 0 | 0 | n/a | n/a | no |
-| TASEKO MINES LTD | TGB | 1 | 0 | 6 | n/a | n/a | yes |
-| TECK RESOURCES LTD | TCKRF, TECK | 1 | 1 | 9 | n/a | n/a | yes |
+| Sibanye Stillwater Ltd | SBSW, SBYSF (type unknown) | 1 | 0 | 1 | n/a | n/a | yes |
+| Special Metals / Cannon-Muskegon (PCC) | parent NYSE:BRK-B | 1 | 0 | 0 | n/a | n/a | no |
+| TASEKO MINES LTD | TGB (type unknown); reporting: current (40-F 2026-03-31, 0001062993-26-001708); equity security unresolved | 1 | 0 | 6 | n/a | n/a | yes |
+| TECK RESOURCES LTD | TECK, TCKRF (type unknown) | 1 | 1 | 9 | n/a | n/a | yes |
 | Timet (Titanium Metals Corp) / PCC | - | 1 | 0 | 0 | n/a | n/a | no |
 | Toshiba Materials / Tsubaki Nakashima | - | 1 | 0 | 0 | n/a | n/a | no |
-| UBE Corporation | 4208 | 1 | 0 | 0 | n/a | n/a | no |
-| ULVAC Inc. | 6728 | 1 | 0 | 0 | n/a | n/a | no |
+| UBE Corporation | TSE:4208; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| ULVAC Inc. | Tokyo:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Ust-Kamenogorsk Titanium and Magnesium Plant (UKTMP) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Vacuum furnace builders that could make CVI-type furnaces: SECO/WARWICK, Ipsen, PVA TePla, Centorr Vacuum Industries | - | 1 | 0 | 0 | n/a | n/a | no |
 | Westinghouse (Western Zirconium) | - | 1 | 0 | 0 | n/a | n/a | no |
 | ZenaTech, Inc. | ZENA | 1 | 0 | 12 | n/a | n/a | yes |
-| voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals) | - | 1 | 0 | 0 | n/a | n/a | no |
+| voestalpine BÖHLER Edelstahl (voestalpine High Performance Metals) | parent Vienna:VOE | 1 | 0 | 0 | n/a | n/a | no |
 
 ## Judged unrelated
 
@@ -3117,7 +3117,7 @@ No suppliers found.
 - Kura Oncology, Inc., Induction and resistance heating systems for billets and dies: Induction of cell differentiation in leukemia models.
 - Tungray Technologies Inc, Induction and resistance heating systems for billets and dies: Makes induction welding equipment, and the hit is a competitor named Xiamen Inker Induction; not billet heating.
 - Apogee Therapeutics, Inc., Induction and resistance heating systems for billets and dies: Induction dosing regimen in a clinical trial.
-- CBAK Energy Technology, Inc., Induction and resistance heating systems for billets and dies: Backward induction in a warrant valuation model.
+- CBAK Energy Technology, Inc., Induction and resistance heating systems for billets and dies: [note kept private]
 - FUELCELL ENERGY INC, Kroll retorts, vacuum distillation furnaces and MgCl2 electrolysis cells: Solid oxide electrolysis cells for hydrogen, unrelated to MgCl2 electrolysis.
 - O-I Glass, Inc. /DE/, High-capacity vacuum pump trains (roots blowers, dry/oil pumps) for melting furnaces: Glass melting furnaces (MAGMA program), not vacuum metal melting.
 - ULTRALIFE CORP, High-current DC power supplies and controls for VAR/ESR arcs: Batteries and uninterruptible power supplies, not high-current arc DC supplies.

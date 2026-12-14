@@ -1,0 +1,771 @@
+{
+ "note": "Read 2026-12-12 from SEC (EDGAR's R1.htm rendering of each filing's inline XBRL cover page) for tests: the classes of securities only.",
+ "covers": {
+  "0000009984-24-000136": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000136/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01 per share",
+     "symbols": [
+      "B"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000009984-24-000102": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/9984/000000998424000102/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01 per share",
+     "symbols": [
+      "B"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001755672-26-000035": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/30554/000175567226000035/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01 per share",
+     "symbols": [
+      "CTVA"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "$3.50 Series Preferred Stock",
+     "symbols": [
+      "CTAPRA"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "$4.50 Series Preferred Stock",
+     "symbols": [
+      "CTAPRB"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001437749-25-032860": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/R1.htm",
+   "classes": []
+  },
+  "0001437749-25-024025": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925024025/R1.htm",
+   "classes": []
+  },
+  "0001437749-26-032567": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/76267/000143774926032567/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $.10 per",
+     "symbols": [
+      "PKE"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001437749-26-023883": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/76267/000143774926023883/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $.10 per share",
+     "symbols": [
+      "PKE"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000814052-25-000036": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/814052/000081405225000036/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary Shares, nominal value 1.00 euro per share",
+     "symbols": [],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "American Depositary Shares, each representing oneOrdinary Share",
+     "symbols": [
+      "TEF"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2027",
+     "symbols": [
+      "TEF-27"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2036",
+     "symbols": [
+      "TEF-36"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2038",
+     "symbols": [
+      "TEF-38"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2047",
+     "symbols": [
+      "TEF-47"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2048",
+     "symbols": [
+      "TEF-48"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Fixed Rate Senior Notes Due 2049",
+     "symbols": [
+      "TEF-49"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000892553-26-000040": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000089255326000040/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01",
+     "symbols": [
+      "GTLS"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000892553-26-000027": {
+   "document_type": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000089255326000027/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01",
+     "symbols": [
+      "GTLS"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001437749-24-032576": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/931584/000143774924032576/R1.htm",
+   "classes": [
+    {
+     "title": "Preferred Stock Purchase Rights",
+     "symbols": [],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    },
+    {
+     "title": "Common Stock, par value $0.001 per share",
+     "symbols": [
+      "USAP"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001437749-24-024028": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/931584/000143774924024028/R1.htm",
+   "classes": [
+    {
+     "title": "Preferred Stock Purchase Rights",
+     "symbols": [],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    },
+    {
+     "title": "Common Stock, par value $0.001 per share",
+     "symbols": [
+      "USAP"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000944075-26-000088": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/944075/000094407526000088/R1.htm",
+   "classes": [
+    {
+     "title": "Common stock, $0.001 Par Value per Share",
+     "symbols": [
+      "SCKT"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001062231-26-000154": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000154/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01 per share",
+     "symbols": [
+      "DCH"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001062231-26-000139": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000139/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.01 per share",
+     "symbols": [
+      "DCH"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001232384-26-000015": {
+   "document_type": "40-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232384/000123238426000015/R1.htm",
+   "classes": [
+    {
+     "title": "Common Shares (including Rights under Shareholder Rights Plan) of TC Energy Corporation",
+     "symbols": [
+      "TRP"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001628280-26-067880": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/R1.htm",
+   "classes": [
+    {
+     "title": "Common stock, par value $0.001 per share",
+     "symbols": [
+      "UCTT"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001628280-26-052540": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026052540/R1.htm",
+   "classes": [
+    {
+     "title": "Common stock, par value $0.001 per share",
+     "symbols": [
+      "UCTT"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001493152-26-049387": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1317945/000149315226049387/R1.htm",
+   "classes": [
+    {
+     "title": "Common stock, par value $0.01 per share",
+     "symbols": [
+      "OFLX"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001345126-26-000071": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/R1.htm",
+   "classes": [
+    {
+     "title": "Shares representing beneficial interests in Compass Diversified Holdings",
+     "symbols": [
+      "CODI"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Series A Preferred Shares representing beneficial interests in Compass Diversified Holdings",
+     "symbols": [
+      "CODI-PA"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Series B Preferred Shares representing beneficial interests in Compass Diversified Holdings",
+     "symbols": [
+      "CODI-PB"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Series C Preferred Shares representing beneficial interests in Compass Diversified Holdings",
+     "symbols": [
+      "CODI-PC"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0000065984-26-000325": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000325/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, $0.01 Par Value",
+     "symbols": [
+      "ETR"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Common Stock, $0.01 Par Value",
+     "symbols": [
+      "ETR"
+     ],
+     "exchange": "NYSETX",
+     "section": "12b"
+    },
+    {
+     "title": "Mortgage Bonds, 4.875% Series due September 2066",
+     "symbols": [
+      "EAI"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Mortgage Bonds, 4.875% Series due September 2066",
+     "symbols": [
+      "ELC"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Mortgage Bonds, 4.90% Series due October 2066",
+     "symbols": [
+      "EMP"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Mortgage Bonds, 5.0% Series due December 2052",
+     "symbols": [
+      "ENJ"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Mortgage Bonds, 5.50% Series due April 2066",
+     "symbols": [
+      "ENO"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Common Stock, no par value",
+     "symbols": [],
+     "exchange": null,
+     "section": "12g"
+    },
+    {
+     "title": "5.375% Series A Preferred Stock, Cumulative, No Par Value (Liquidation Value $25 Per Share)",
+     "symbols": [
+      "ETI-P"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001628280-26-071136": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396814/000162828026071136/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.001 per share",
+     "symbols": [
+      "PCRX"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001628280-26-052635": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396814/000162828026052635/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.001 per share",
+     "symbols": [
+      "PCRX"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001406234-26-000002": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1406234/000140623426000002/R1.htm",
+   "classes": [
+    {
+     "title": "Limited Partnership Units",
+     "symbols": [
+      "BIP",
+      "BIP-UN"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Class A Preferred Limited Partnership Units, Series 13",
+     "symbols": [
+      "BIP-PA"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Class A Preferred Limited Partnership Units, Series 14",
+     "symbols": [
+      "BIP-PB"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "5.000% Subordinated Notes due 2081 (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPH"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "5.125% Perpetual Subordinated Notes (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPI"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "7.250% Subordinated Notes due 2084 (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPJ"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001628280-25-014380": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1406234/000162828025014380/R1.htm",
+   "classes": [
+    {
+     "title": "Limited Partnership Units",
+     "symbols": [
+      "BIP",
+      "BIP-UN"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Class A Preferred Limited Partnership Units, Series 13",
+     "symbols": [
+      "BIP-PA"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "Class A Preferred Limited Partnership Units, Series 14",
+     "symbols": [
+      "BIP-PB"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "5.000% Subordinated Notes due 2081 (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPH"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "5.125% Perpetual Subordinated Notes (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPI"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    },
+    {
+     "title": "7.250% Subordinated Notes due 2084 (and the subordinated guarantees related thereto)",
+     "symbols": [
+      "BIPJ"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001517302-26-000133": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000133/R1.htm",
+   "classes": [
+    {
+     "title": "Class A common stock, par value $0.01 per share",
+     "symbols": [
+      "APAM"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001517302-26-000114": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000114/R1.htm",
+   "classes": [
+    {
+     "title": "Class A common stock, par value $0.01 per share",
+     "symbols": [
+      "APAM"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001603923-26-000122": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603923/000160392326000122/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary shares, $0.001 par value per share",
+     "symbols": [
+      "WFRD"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001652535-26-000078": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000078/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary Shares, par value $0.0001",
+     "symbols": [
+      "ICHR"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001652535-26-000069": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000069/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary Shares, par value $0.0001",
+     "symbols": [
+      "ICHR"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001829126-25-009258": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912625009258/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.0001 per share",
+     "symbols": [
+      "ADNH"
+     ],
+     "exchange": null,
+     "section": "12b"
+    },
+    {
+     "title": "Warrants",
+     "symbols": [
+      "ADNHW"
+     ],
+     "exchange": null,
+     "section": "12b"
+    }
+   ]
+  },
+  "0001829126-25-006102": {
+   "document_type": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912625006102/R1.htm",
+   "classes": [
+    {
+     "title": "Common Stock, par value $0.0001 per share",
+     "symbols": [
+      "ADN"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    },
+    {
+     "title": "Warrants",
+     "symbols": [
+      "ADNWW"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001104659-26-033394": {
+   "document_type": "40-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/R1.htm",
+   "classes": [
+    {
+     "title": "Common Shares, no par value",
+     "symbols": [
+      "CGAU"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001104659-25-028841": {
+   "document_type": "40-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465925028841/R1.htm",
+   "classes": [
+    {
+     "title": "Common Shares, no par value",
+     "symbols": [
+      "CGAU"
+     ],
+     "exchange": "NYSE",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001213900-25-111691": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary shares, par value HK$0.0005 per share",
+     "symbols": [
+      "XXC"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001213900-25-108334": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1990950/000121390025108334/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary shares, par value of $0.0001 per share",
+     "symbols": [
+      "SELX"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  },
+  "0001213900-24-043666": {
+   "document_type": "20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1990950/000121390024043666/R1.htm",
+   "classes": [
+    {
+     "title": "Ordinary shares, par value of $0.0001 per share",
+     "symbols": [
+      "SELX"
+     ],
+     "exchange": "NASDAQ",
+     "section": "12b"
+    }
+   ]
+  }
+ }
+}

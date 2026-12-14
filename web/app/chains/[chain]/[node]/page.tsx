@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getChains, getPartsDatasets, relationText, money, chainName, chainColor, normName, tickerOf, confidenceLabel, confidenceRank, isConfirmed } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
+import { homeListingsByCik, makerListingText, partsTickerText, secExchangeText, withCompanyIdentity, cikDigits } from "@/lib/companies";
 import { Badge, Card, ChainTag, EvidenceBadge, Ext, PageHeader, PriorityBadge, Section, Empty, Muted, Table, Td, safeDecode } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
@@ -26,12 +27,16 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
   const makers = c.makers.filter((m) => m.node_id === n.id && m.verdict !== "drop")
     .sort((a, b) => confidenceRank(a.confidence) - confidenceRank(b.confidence) || isPub(a) - isPub(b) || a.name.localeCompare(b.name));
   const nConfirmed = makers.filter((m) => isConfirmed(m.confidence)).length;
+  // every home listing a maker row of any chain names for a CIK: a row that names none still shows the issuer's live listing
+  const homeByCik = homeListingsByCik(all.flatMap((x) => x.makers));
   const ds = getPartsDatasets().filter((d) => d.chain === c.chain);
   const parts = ds.map((d) => ({ d, p: d.parts.find((p) => p.node_id === n.id) })).filter((x) => x.p);
-  const secFor = (m: { name: string; listing?: string | null }): Supplier | undefined => {
-    const t = tickerOf(m.listing);
+  // the SEC row of a maker: same CIK, else a ticker SEC gives the maker's CIK, else the same name (never a symbol read from
+  // the listing text, which can be a parent's or a foreign listing)
+  const secFor = (m: { name: string; cik?: string | null; tickers?: string[] }): Supplier | undefined => {
+    const t = tickerOf(m), ck = m.cik ? m.cik.replace(/^0+/, "") : "";
     for (const { p } of parts) {
-      const hit = p!.suppliers.find((s) => s.source === "edgar" && ((t && s.tickers.map((x) => x.toUpperCase()).includes(t)) || normName(s.name) === normName(m.name)));
+      const hit = p!.suppliers.find((s) => s.source === "edgar" && ((ck && (s.cik || "").replace(/^0+/, "") === ck) || (t && s.tickers.map((x) => x.toUpperCase()).includes(t)) || normName(s.name) === normName(m.name)));
       if (hit) return hit;
     }
     return undefined;
@@ -94,9 +99,9 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
           <Table head={[{ label: "Company" }, { label: "Country" }, { label: "Listing" }, { label: "Market cap", num: true }, { label: "SEC filings say", hint: "Whether an SEC filing also ties the company to this part" }, { label: "What it makes" }, { label: "Source" }]}>
             {makers.map((m, i) => { const x = secFor(m); const weak = !isConfirmed(m.confidence); const fq = m.confidence === "filing" && m.confidence_quote ? m : null; return (
               <tr key={i}>
-                <Td first>{m.name}<div className="mt-1 flex flex-wrap items-center gap-1.5"><Badge title={m.confidence_basis || undefined}>{confidenceLabel(m.confidence)}</Badge></div>
-                  {m.conflict && <div className="mt-1 text-sm font-normal text-[var(--high-fg)]">Note: {m.conflict}</div>}
-                  {m.spot_check && !m.conflict && <div className="mt-1 text-sm font-normal text-ink-2">{m.spot_check}</div>}</Td><Td className={weak ? "text-muted" : undefined}>{m.country}</Td><Td className={"whitespace-nowrap" + (weak ? " text-muted" : "")}>{m.listing || m.status}</Td>
+                <Td first>{m.name}{m.label && <div className="mt-1 text-sm font-normal text-muted">Research row: {m.label}</div>}<div className="mt-1 flex flex-wrap items-center gap-1.5"><Badge title={m.confidence_basis || undefined}>{confidenceLabel(m.confidence)}</Badge></div>
+                  {m.conflict && <div className="mt-1 text-sm font-normal text-[var(--high-fg)]">Note: {secExchangeText(m.conflict, m)}</div>}
+                  {m.spot_check && !m.conflict && <div className="mt-1 text-sm font-normal text-ink-2">{secExchangeText(m.spot_check, m)}</div>}</Td><Td className={weak ? "text-muted" : undefined}>{m.country}</Td><Td className={"whitespace-nowrap" + (weak ? " text-muted" : "")}>{makerListingText(m, homeByCik.get(cikDigits(m.cik)))}</Td>
                 <Td num>{m.market_cap_usd != null ? <>{money(m.market_cap_usd)}<div className="text-sm text-muted">{m.market_cap_date}</div></> : <Muted>n/a</Muted>}</Td>
                 <Td className="min-w-[14rem]">{x ? <>{x.hits} sentences{x.quote && <div className="mt-1 border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{x.quote.slice(0, 160)}&rdquo;</div>}<Ext href={x.doc_url}>{x.form || "filing"}</Ext></>
                   : fq ? <>{<div className="border-l-[3px] border-line-strong pl-3 text-ink-2">&ldquo;{fq.confidence_quote!.slice(0, 160)}&rdquo;</div>}<Ext href={fq.confidence_url}>filing</Ext></> : <Muted>nothing found</Muted>}</Td>
@@ -119,14 +124,14 @@ export default async function NodePage({ params }: { params: Promise<{ chain: st
         {parts.length ? parts.map(({ d, p }) => (
           <div key={d.sector + d.chain} className="space-y-5">
             <p className="prose-measure text-[0.9375rem] text-muted">From the parts dataset built {d.generated}. Companies already in the table above are not repeated. A &quot;sentence&quot; is a filing sentence that mentions this part with the company; it counts mentions, not strength. These are keyword matches read by an automated step, not confirmed makers: in a spot check, fewer than half held up when our own research did not also name the company.</p>
-            {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="grid gap-3 lg:grid-cols-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => (
-              <Card key={i} className="!p-4"><div className="flex flex-wrap items-baseline gap-x-2"><b className="text-lg">{s.name}</b>{s.tickers.length > 0 && <span className="font-medium text-ink-2">{s.tickers.join(", ")}</span>}
+            {p!.suppliers.filter((s) => !matched.has(s)).length ? <div className="grid gap-3 lg:grid-cols-2">{p!.suppliers.filter((s) => !matched.has(s)).map((s, i) => { const tk = partsTickerText(withCompanyIdentity(s, d.companies)); return (
+              <Card key={i} className="!p-4"><div className="flex flex-wrap items-baseline gap-x-2"><b className="text-lg">{s.name}</b>{tk && <span className="font-medium text-ink-2">{tk}</span>}
                 {s.source === "research" && <Badge>research only</Badge>}</div>
                 <div className="mt-0.5 text-[0.9375rem] text-muted">{s.hits} sentences{s.cue ? `, ${s.cue}s it` : ""}</div>
                 {s.quote && <blockquote className="mt-3 border-l-[3px] border-line-strong pl-3 text-base text-ink-2">&ldquo;{s.quote}&rdquo;</blockquote>}
-                <div className="mt-2 text-[0.9375rem] text-muted">{s.form} {s.filed} <Ext href={s.doc_url}>{s.source === "edgar" ? "filing" : "research source"}</Ext></div></Card>))}</div> : <Muted>No further suppliers found.</Muted>}
+                <div className="mt-2 text-[0.9375rem] text-muted">{s.form} {s.filed} <Ext href={s.doc_url}>{s.source === "edgar" ? "filing" : "research source"}</Ext></div></Card>); })}</div> : <Muted>No further suppliers found.</Muted>}
             {p!.buyers.length > 0 && <div><h3 className="mb-2">Buyers of this part <span className="text-base font-normal text-muted">(customers, not makers)</span></h3>
-              <ul className="space-y-1.5 text-base">{p!.buyers.map((b, i) => <li key={i}>{b.name} {b.tickers.length > 0 && `(${b.tickers.join(", ")})`}, <span className="text-muted">{b.hits} sentences</span> <Ext href={b.doc_url}>filing</Ext></li>)}</ul></div>}
+              <ul className="space-y-1.5 text-base">{p!.buyers.map((b, i) => { const tk = partsTickerText(withCompanyIdentity(b, d.companies)); return <li key={i}>{b.name} {tk && `(${tk})`}, <span className="text-muted">{b.hits} sentences</span> <Ext href={b.doc_url}>filing</Ext></li>; })}</ul></div>}
           </div>))
           : null}
       </Section>}

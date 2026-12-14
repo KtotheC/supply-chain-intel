@@ -1,0 +1,208 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "mod-hpt": {
+   "makers": [
+    {
+     "name": "GE Aerospace (in-house, Avio Aero)",
+     "label": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+     "split_from": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "40545",
+     "ticker": "GE",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 40545 (GENERAL ELECTRIC CO) NYSE:GE [verified]"
+    },
+    {
+     "name": "Consolidated Precision Products (acquisition pending)",
+     "label": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+     "split_from": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+     "why": "[note kept private]",
+     "status": "private",
+     "country": "US"
+    },
+    {
+     "name": "Precision Castparts (PCC Airfoils)",
+     "cik": "0001067983",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Precision Castparts Corp. (PCC Airfoils)' (aero-engines/ceramic-cores-aero), which carries CIK 1067983"
+    }
+   ]
+  },
+  "mod-compressor": {
+   "makers": [
+    {
+     "name": "Rolls-Royce",
+     "label": "Rolls-Royce / Pratt & Whitney (RTX)",
+     "split_from": "Rolls-Royce / Pratt & Whitney (RTX)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "UK",
+     "ticker": "RR.",
+     "exchange": "LSE"
+    },
+    {
+     "name": "Pratt & Whitney (RTX)",
+     "label": "Rolls-Royce / Pratt & Whitney (RTX)",
+     "split_from": "Rolls-Royce / Pratt & Whitney (RTX)",
+     "why": "[note kept private]",
+     "status": "subsidiary",
+     "parent": "RTX Corporation (NYSE:RTX)",
+     "country": "US",
+     "ticker": "RTX",
+     "exchange": "NYSE",
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 101829 (RTX Corp) NYSE:RTX [verified]"
+    }
+   ]
+  },
+  "colloidal-silica-binders": {
+   "makers": [
+    {
+     "name": "Evonik",
+     "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Germany",
+     "ticker": "EVK",
+     "exchange": "XETRA",
+     "listing_check": "XETRA:EVK as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Merck KGaA",
+     "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Germany",
+     "ticker": "MRK",
+     "exchange": "XETRA",
+     "listing_check": "XETRA:MRK as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Wacker Chemie",
+     "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Germany",
+     "ticker": "WCH",
+     "exchange": "XETRA",
+     "listing_check": "XETRA:WCH as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "JGC Catalysts and Chemicals (Cataloid)",
+     "label": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
+     "split_from": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
+     "why": "[note kept private]",
+     "status": "subsidiary",
+     "parent": "JGC Holdings (TSE:1963)",
+     "country": "Japan",
+     "ticker": "1963",
+     "exchange": "TSE",
+     "listing_check": "JGC Holdings TSE:1963 (parent; the maker JGC Catalysts and Chemicals is a subsidiary), as the verifier gave it [hypothesis]"
+    }
+   ]
+  },
+  "ytterbium-oxide": {
+   "makers": [
+    {
+     "name": "Solvay",
+     "label": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+     "split_from": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SOLB",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Syensqo",
+     "label": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+     "split_from": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SYENS",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SYENS as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Linde Advanced Material Technologies",
+     "cik": "0001707925",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
+    }
+   ]
+  },
+  "heavy-rare-earth-separation-yttrium": {
+   "makers": [
+    {
+     "name": "Solvay",
+     "label": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+     "split_from": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SOLB",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Syensqo",
+     "label": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+     "split_from": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SYENS",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SYENS as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "mcraly-bond-coats": {
+   "makers": [
+    {
+     "name": "Curtiss-Wright Surface Technologies",
+     "cik": "0000026324",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Curtiss-Wright Surface Technologies' (gas-turbines/thermal-spray-equipment), which carries CIK 26324"
+    },
+    {
+     "name": "Linde Advanced Material Technologies",
+     "cik": "0001707925",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
+    }
+   ]
+  },
+  "plasma-spray-powder-agglomeration": {
+   "makers": [
+    {
+     "name": "Linde Advanced Material Technologies",
+     "cik": "0001707925",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
+    }
+   ]
+  },
+  "repair-equipment": {
+   "makers": [
+    {
+     "name": "Linde Advanced Material Technologies (Praxair Surface Technologies)",
+     "cik": "0001707925",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Linde Advanced Material Technologies (Praxair Surface Technologies)' (gas-turbines/thermal-spray-equipment), which carries CIK 1707925"
+    }
+   ]
+  },
+  "rhenium-hafnium-refining-equipment": {
+   "makers": [
+    {
+     "name": "LANXESS (Lewatit ion-exchange resins)",
+     "cik": "0001311307",
+     "cik_basis": "same issuer as another row: its research listing XETRA:LXS is a home listing of CIK 1311307 named on another row of the issuer"
+    }
+   ]
+  }
+ }
+}

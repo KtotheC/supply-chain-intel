@@ -38,7 +38,8 @@ def _cik(v):
     except (TypeError, ValueError): return None
 
 def _tickers(v):
-    """Upper-case ticker candidates; BRK.B and BRK-B become the same BRK-B."""
+    """Upper-case US ticker candidates (recursive._ticker_candidates): BRK.B and BRK-B become the same BRK-B; a foreign
+    listing (SOI.PA, 2330.TW, 4063.T) gives none."""
     if isinstance(v, (list, tuple)): v = " ".join(str(x) for x in v)
     return {t for t in R._ticker_candidates(v)}
 

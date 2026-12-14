@@ -36,6 +36,7 @@ import argparse, datetime, json, os, re, sys
 from engine import config
 from engine.ingestion.market_data import licensing as LIC
 from engine.ingestion.sec.http import fetch
+from engine.ingestion.sec import identity as ID
 from engine.discovery import product_search as ps
 
 TODAY = datetime.date.today().isoformat()
@@ -110,8 +111,12 @@ def add_maker(c, m):
     research maker whose own filing pairs the product with a maker verb becomes sec_candidate, and a
     drop stays a drop."""
     k = maker_key(m)
+    comp = split_entry(c, m.get("node_id"), m.get("name")) is not None and not m.get("split_from")
     for old in c["makers"]:
-        if maker_key(old) == k or (old.get("node_id") == m.get("node_id") and norm(old.get("name")) == norm(m.get("name"))):
+        if m.get("split_from") and not old.get("split_from") and norm(old.get("name")) == norm(m["split_from"]): continue
+        if comp and old.get("split_from"): continue     # a split composite never merges into one of its companies' rows
+        if maker_key(old) == k or (old.get("node_id") == m.get("node_id") and norm(old.get("name")) == norm(m.get("name"))) \
+                or (m.get("split_from") and old.get("node_id") == m.get("node_id") and same_company_name(old.get("name"), m.get("name"))):
             found = sorted(set(_as_list(old.get("found_by")) + _as_list(m.get("found_by"))))
             ro, rn = _is_research(old), _is_research(m)
             vo, vn = old.get("verdict"), m.get("verdict")
@@ -125,10 +130,104 @@ def add_maker(c, m):
                 old["evidence"] = _dedupe_ev(old.get("evidence", []) + m.get("evidence", []))
             old["verdict"] = vn if RANK.get(vn, 0) > RANK.get(vo, 0) else vo
             old["found_by"] = found
-            return old
+            return _register_split(c, old, m)
     m["found_by"] = _as_list(m.get("found_by"))
     c["makers"].append(m)
-    return m
+    return _register_split(c, m, m)
+
+def _name_words(s):
+    s = re.sub(r"\([^)]*\)", " ", (s or "").lower())
+    return [w for w in re.split(r"[^a-z0-9]+", re.sub(LEGAL, " ", s)) if w]
+
+def _bracket_words(s):
+    return {w for g in re.findall(r"\(([^)]*)\)", (s or "").lower()) for w in re.split(r"[\s/;,]+", g) if w}
+
+def same_company_name(a, b):
+    """Whether two maker names at one part name the same company, as a split record is matched to the rows a part already
+    has: the same words in any case once legal forms and brackets are left out, or one name the first words of the other
+    ("Senko" and "SENKO Advanced Components"), its first word at least four letters (a short first word, "GE", is not
+    enough)."""
+    x, y = _name_words(a), _name_words(b)
+    if not x or not y: return False
+    ba, bb = _bracket_words(a), _bracket_words(b)
+    if ba and bb and not ba & bb: return False     # both give a local name and they differ: 均豪精密 is not 志聖工業
+    if x == y: return True
+    short, long_ = (x, y) if len(x) <= len(y) else (y, x)
+    return len(short[0]) >= 4 and long_[:len(short)] == short
+
+def merge_split_duplicates(c):
+    """A split row (split_from) that duplicates a row the same part already has under a longer or differently cased name
+    (same_company_name) merges into that row: the row takes the split's label and split_from and its evidence and checks
+    (_inherit), the split row goes, and c["splits"] names the row. Returns the names merged."""
+    out = []
+    for r in [m for m in c["makers"] if m.get("split_from")]:
+        o = next((m for m in c["makers"] if m is not r and m.get("node_id") == r.get("node_id") and same_company_name(m.get("name"), r.get("name"))
+                  and m.get("split_from") in (None, r.get("split_from"))), None)
+        if o is None: continue
+        _inherit(o, r)
+        for k in ("split_from", "label"): o[k] = r.get(k) or o.get(k)
+        c["makers"] = [m for m in c["makers"] if m is not r]
+        sp = split_entry(c, r.get("node_id"), r.get("split_from"))
+        if sp is not None:
+            sp["into"] = list(dict.fromkeys(o.get("name") if norm(x) == norm(r.get("name")) else x for x in sp.get("into") or []))
+        out.append((r.get("name"), o.get("name")))
+    return out
+
+def _register_split(c, row, rec):
+    """Record in c["splits"] that rec (a hand record with split_from) is one company of a composite maker. The record may have
+    merged into a row the company already had on the node ("Siemens Energy service network"): that row is the split row."""
+    if rec.get("split_from"):
+        for k in ("split_from", "label"):
+            if rec.get(k): row[k] = rec[k]
+        sp = split_entry(c, row.get("node_id"), rec["split_from"])
+        if sp is None:
+            sp = dict(node_id=row.get("node_id"), name=rec["split_from"], into=[]); c.setdefault("splits", []).append(sp)
+        if norm(row.get("name")) not in [norm(x) for x in sp["into"]]: sp["into"].append(row.get("name"))
+    return row
+
+# ---------------------------------------------------------------- composite makers split into one row per company
+# A research row that names several companies ("Linde plc / Air Liquide / Air Products") is split by a hand record per
+# company carrying split_from (the composite's name) and label (the research display name it was published under). The
+# chain keeps c["splits"] = [{node_id, name, into}], so when a later import brings the composite back (a deepen file
+# re-imported), apply_splits moves it onto the companies' rows again. Each company's row keeps its own identity fields
+# (name, ticker, exchange, cik, country, status, parent, listing_check) and takes the composite's evidence and checks.
+SPLIT_INHERIT = ("makes", "position", "product_check", "product_evidence", "corrections", "confirmation", "confidence", "agreements",
+                 "agreement_checks", "verified_claims", "label")
+
+def split_entry(c, nid, name):
+    """The c["splits"] entry for a composite maker name at node nid, or None."""
+    k = norm(name)
+    return next((sp for sp in c.get("splits") or [] if sp.get("node_id") == nid and norm(sp.get("name")) == k), None) if k else None
+
+def split_rows(c, nid, name):
+    """The rows a composite maker at node nid was split into."""
+    k = norm(name)
+    return [m for m in c["makers"] if m.get("node_id") == nid and k and norm(m.get("split_from")) == k]
+
+def _inherit(row, comp):
+    """A split company's row takes the composite's evidence and checks it does not have itself. Idempotent."""
+    for k in SPLIT_INHERIT:
+        if comp.get(k) not in (None, "", []) and row.get(k) in (None, "", []): row[k] = json.loads(json.dumps(comp[k]))
+    row.setdefault("label", comp.get("name"))
+    row["evidence"] = _dedupe_ev(list(row.get("evidence") or []) + json.loads(json.dumps(comp.get("evidence") or [])))
+    if comp.get("class_corrections"):
+        row["class_corrections"] = sorted(set(_as_list(row.get("class_corrections")) + _as_list(comp["class_corrections"])))
+    row["found_by"] = sorted(set(_as_list(row.get("found_by")) + _as_list(comp.get("found_by"))))
+    if comp.get("verdict") == "drop" or not row.get("verdict"): row["verdict"] = comp.get("verdict") or "not_checked"
+
+def apply_splits(c):
+    """Replace every composite maker named in c["splits"] by the rows it was split into: each row inherits the composite's
+    evidence and checks (_inherit), and the composite row is removed. A composite with no split rows yet stays."""
+    for sp in c.get("splits") or []:
+        rows = split_rows(c, sp.get("node_id"), sp.get("name"))
+        if not rows: continue
+        k = norm(sp.get("name"))
+        comps = [m for m in c["makers"] if m.get("node_id") == sp.get("node_id") and not m.get("split_from") and norm(m.get("name")) == k]
+        for comp in comps:
+            for r in rows: _inherit(r, comp)
+        if comps: c["makers"] = [m for m in c["makers"] if not any(m is x for x in comps)]
+        sp["into"] = list(dict.fromkeys(r.get("name") for r in rows))
+    merge_split_duplicates(c)
 
 def is_dropped(c, m):
     """True when a verifier dropped this company for this node (match on CIK or normalized name)."""
@@ -187,14 +286,38 @@ def _us_listing(m):
     return not co or any(re.match(r"(?:US|USA|U\.S\.(?:A\.)?|UNITED STATES)\b", p) for p in co)
 
 def _ticker_candidates(t):
-    out = []
-    for x in re.split(r"[\s/,;]+", (t or "").upper()):
+    """US ticker candidates, in SEC's form, from a research ticker field. "X.Y" becomes "X-Y" only when Y is a one-letter
+    share class (BRK.B -> BRK-B, MOG.A -> MOG-A). A non-US listing gives no US candidate: a quote-site exchange suffix
+    (SOI.PA, 2330.TW, 3081.TWO, 4063.T, IQE.L, ASM.AS and the rest of identity.EXCHANGE_SUFFIXES), any other suffix, an
+    all-digit symbol, or an "EXCH:SYM" token on a non-US exchange (whose name can be several words: "Euronext Amsterdam:APAM"
+    gives none, "NYSE American:XYZ" gives XYZ). A placeholder ("n/a", "unverified") gives none. A
+    one-letter suffix that is also an exchange suffix (T, L, F, V) is a share class only when SEC's ticker file lists
+    "X-Y" (MKC.V -> MKC-V)."""
+    out, t = [], re.sub(r"\([^)]*\)", " ", t or "")             # a bracketed note is not a symbol: "6508 (unverified)"
+    if t.strip().upper() in ID.PLACEHOLDERS: return out
+    toks = []
+    for part in re.split(r"[/,;]+", t.upper()):
+        if ":" in part:                     # "EXCH:SYM", the exchange possibly several words ("Euronext Amsterdam:APAM")
+            ex, sym = part.rsplit(":", 1)
+            if ex.strip() and not ID.us_exchange(ex): continue
+            toks += sym.split()
+        else: toks += part.split()
+    for x in toks:
         x = x.strip("()")
-        if not re.search(r"[A-Z]", x): continue
-        if "." in x:       # SEC writes share classes as BRK-B; exchange suffixes (ASM.AS, IQE.L) never match
-            root, suf = x.rsplit(".", 1); x = f"{root}-{suf}"
+        if not re.search(r"[A-Z]", x) or x in ID.PLACEHOLDERS: continue
+        if "." in x:
+            root, suf = x.rsplit(".", 1)
+            if not root or not re.fullmatch(r"[A-Z]", suf): continue
+            # T, L, F and V are exchange suffixes, but also share classes: MKC.V is McCormick's MKC-V in SEC's file
+            if suf in ID.EXCHANGE_SUFFIXES and not _sec_lists(f"{root}-{suf}"): continue
+            x = f"{root}-{suf}"           # SEC writes share classes as BRK-B
         out.append(x)
     return out
+
+def _sec_lists(t):
+    """Whether SEC's ticker file lists ticker t (False when the file cannot be read)."""
+    try: return ID.default().owner(t) is not None
+    except ID.IdentityUnavailable: return False
 
 def _tokens(s):
     s = re.sub(r"\([^)]*\)", " ", (s or "").lower())
@@ -248,6 +371,7 @@ def import_research(sector, chain, path):
                 if n.get(k): nd[k] = n[k]
         for mk in n.get("makers", []):
             add_maker(c, resolve(dict(mk, node_id=nid, found_by="research")))
+    apply_splits(c)       # a composite maker split by records in this file (split_from) becomes one row per company
     for d in r.get("dropped", []):
         if not any(norm(x.get("name")) == norm(d.get("name")) and x.get("node_id") == d.get("node_id") for x in c["dropped"]):
             c["dropped"].append(d)
@@ -262,7 +386,8 @@ def import_research(sector, chain, path):
     elif r.get("reviews"):
         c["reviews"] = r["reviews"]
     if r.get("gaps"): c["gaps"] = r["gaps"]
-    c["runs"].append(dict(kind="research", date=TODAY, source=repo_path(path)))
+    run = dict(kind="research", date=TODAY, source=repo_path(path))
+    if run not in c["runs"]: c["runs"].append(run)     # the same file imported again on the same day is one run (rebuilds)
     save(sector, c)
     return c
 
@@ -441,12 +566,39 @@ def _find_maker(c, nid, name):
         if a and n and min(len(a), len(n)) >= 6 and (a.startswith(n) or n.startswith(a)): return m
     return None
 
+def _apply_split_check(c, m, ck, W):
+    """A verifier check on a composite that has been split, applied to one company's row: product, product evidence,
+    corrections, class corrections, agreements and verdict. Its listing and market cap were the composite's, not this
+    company's, and are not copied."""
+    nid = m.get("node_id")
+    warn = []
+    if ck.get("product"): m["product_check"] = ck["product"]
+    if isinstance(ck.get("product_evidence"), dict):
+        m["product_evidence"] = _cls_in(dict(ck["product_evidence"]), warn, f"{nid}.{m.get('name')}.product_evidence", need=False)
+    if ck.get("corrections"): m["corrections"] = ck["corrections"]
+    if ck.get("class_corrections"):
+        m["class_corrections"] = sorted(set(_as_list(m.get("class_corrections")) + list(ck["class_corrections"])))
+        _apply_class_corrections(c, m, nid, ck["class_corrections"], W, f"{nid}.{m.get('name')}")
+    if ck.get("agreements"):
+        have = {norm(a.get("counterparty")): a for a in m.get("agreement_checks") or []}
+        for a in ck["agreements"]: have[norm(a.get("counterparty"))] = a
+        m["agreement_checks"] = list(have.values())
+    W.extend(warn)
+    v = ck.get("verdict")
+    if v == "drop": m["verdict"] = "drop"
+    elif v in ("keep", "keep_flagged") and m.get("verdict") != "drop": m["verdict"] = v
+
 def apply_checks(c, checks, W):
     """Apply adversarial verifier checks (by node and company name): drop list, verdict, product check,
     listing, dated market cap, agreement checks, class corrections."""
     for ck in checks:
         nid, name = ck.get("node_id"), ck.get("name")
+        rows = split_rows(c, nid, name)
+        if rows and not any(m.get("node_id") == nid and not m.get("split_from") and norm(m.get("name")) == norm(name) for m in c["makers"]):
+            for m in rows: _apply_split_check(c, m, ck, W)       # the composite was split: its check holds for each company's row
+            continue
         m = _find_maker(c, nid, name)
+        if m is not None and m.get("split_from") and split_entry(c, nid, name) is not None: m = None
         if m is None:
             W.append(f"verifier check for {name} at {nid} matched no maker")
             m = {"node_id": nid, "name": name, "status": "public", "found_by": ["verifier"]}
@@ -508,13 +660,24 @@ def _add_investments(c, items):
                    and (x.get("date") or "") == (ci.get("date") or "") for x in c["customer_investments"]):
             c["customer_investments"].append(ci)
 
+def public_digest(r, path=None):
+    """A short sha1 of the public copy of a research file's object (licensing.public_copy), never of its private twin. With
+    the file's path the copy is the one its tracked file holds (frozen to the baseline text, engine.ingestion.market_data.
+    freeze), so the digest equals sha1 of json.dumps(<tracked file>, sort_keys=True, ensure_ascii=False)[:12]: a hash of
+    public text only."""
+    import hashlib
+    return hashlib.sha1(json.dumps(LIC.public_copy(r, path=path), sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
 def import_discovery(sector, chain, path):
     """Merge the output of the recursive-discovery workflow into the chain file, creating it when missing.
     Idempotent: importing the same file again changes nothing. Returns the chain; warnings are in the run record."""
     import hashlib
     raw = LIC.read_bytes(path)       # the full copy when the tracked research file has a private/ twin
     r = json.loads(raw)
-    digest = hashlib.sha1(raw).hexdigest()[:12]
+    # the run's digest is taken over the PUBLIC copy of the file, so the tracked chain file holds no hash of private
+    # content; a run recorded with the older digest of the full bytes counts as the same import and takes the new digest
+    digest = public_digest(r, path)
+    old = hashlib.sha1(raw).hexdigest()[:12]
     c = load(sector, chain)
     new = not os.path.exists(chain_path(sector, chain))
     W = []
@@ -537,6 +700,7 @@ def import_discovery(sector, chain, path):
         _add_investments(c, x.get("customer_investments") or [])
     for v in r.get("verify") or []:
         apply_checks(c, v.get("checks") or [], W)
+    apply_splits(c)       # a composite this file brings back is split again onto its companies' rows
     apply_drops(c)
     for n in c["nodes"]:          # a node with no research of its own explains itself with its map description
         if not n.get("explain") or n.get("explain_from") == "what":
@@ -550,14 +714,51 @@ def import_discovery(sector, chain, path):
     c["unexplored"] = [u for u in c["unexplored"] if not (node(c, u.get("id")) or {}).get("researched")]
     if r.get("shortlist"): _merge_shortlist(c, r["shortlist"], repo_path(path))
     src = repo_path(path)
+    for x in c["runs"]:
+        if x.get("kind") == "discovery" and x.get("digest") == old and old != digest: x["digest"] = digest
+    # R5: every other discovery run of the chain still recorded with the digest of its file's full (private) bytes takes the
+    # digest of that file's public copy too, so no tracked run keeps a hash of private content.
+    # LF3: so does a run whose digest is that of an earlier public copy (the licensing rules changed since) and matches
+    # nothing now: every run's digest is the digest of its file's current public copy (the run of this file takes this
+    # import's digest, so a re-import after a licensing change adds no second run); a run whose file is gone keeps none.
+    for x in c["runs"]:
+        s0 = x.get("source")
+        if x.get("kind") != "discovery" or not x.get("digest") or not isinstance(s0, str): continue
+        if s0 == src:
+            x["digest"] = digest
+            continue
+        p0 = s0 if os.path.isabs(s0) else os.path.join(config.ROOT, s0)
+        try: b0 = LIC.read_bytes(p0)
+        except OSError:
+            x.pop("digest"); continue
+        try: x["digest"] = public_digest(json.loads(b0), p0)
+        except ValueError: pass
     if not any(x.get("kind") == "discovery" and x.get("digest") == digest for x in c["runs"]):
         c["runs"].append(dict(kind="discovery", date=TODAY, source=src, digest=digest, new_chain=new, start=r.get("start"),
                               node_agents=r.get("node_agents"), nodes=len(done), warnings=W))
     save(sector, c)
     return c
 
-def node_attrs(c, n):
-    """The ten attributes of a researched node as [{n, label, items: [{text, cls, url}]}]; cls is an evidence class or ''."""
+def listed_line(m, idf):
+    """The listing a maker shows in a node's "listed:" summary, or None: only a listing of the maker's own equity. With a
+    CIK: its SEC equity line (equity_ticker: an exchange-listed or OTC common, ordinary, ADS or LP-unit class), or its home
+    listings outside the US when SEC's lines are no verified equity (EQUITY_UNRESOLVED) and it is not pending, delisted,
+    unlisted or deregistered. Without a CIK: only its research listings outside the US. Never a subsidiary's or acquired
+    maker's parent listing, a pending (proposed) symbol, or a US symbol SEC's files do not confirm."""
+    if str(m.get("status") or "").strip().lower() in ("subsidiary", "acquired", "private"): return None
+    idf = idf or {}
+    home = [x for x in idf.get("listings") or [] if ":" in x and not ID.us_exchange(x.split(":")[0]) and not ID.otc_venue(x.split(":")[0])]
+    if idf.get("cik"):
+        if idf.get("equity_ticker"): return listing(m, idf)
+        ls, rs = idf.get("listing_status") or {}, idf.get("reporting_status") or {}
+        if home and idf.get("equity_reason") == "EQUITY_UNRESOLVED" and ls.get("status") == "unresolved" and rs.get("status") != "terminated":
+            return " / ".join(home)
+        return None
+    return " / ".join(home) or None
+
+def node_attrs(c, n, ident=None):
+    """The ten attributes of a researched node as [{n, label, items: [{text, cls, url}]}]; cls is an evidence class or ''.
+    ident: the SEC identity the makers' "listed:" summary is checked against (default ID.default())."""
     def claim(o):
         if not isinstance(o, dict) or not o.get("value"): return []
         src = (o.get("sources") or [{}])[0] or {}
@@ -577,7 +778,8 @@ def node_attrs(c, n):
     mk = [m for m in c["makers"] if m.get("node_id") == n["id"] and m.get("verdict") != "drop"]
     tally = {}
     for m in mk: tally[m.get("verdict") or "unverified"] = tally.get(m.get("verdict") or "unverified", 0) + 1
-    pub = [f"{m['name']} ({listing(m)})" for m in mk if m.get("status") in ("public", "subsidiary")][:6]
+    ident = ident or ID.default()
+    pub = [f"{m['name']} ({x})" for m in mk for x in [listed_line(m, maker_identity(m, ident))] if x][:6]
     makers = [dict(text=f"{len(mk)} makers" + (": " + ", ".join(f"{v} {k}" for k, v in sorted(tally.items())) if tally else "") + ("; listed: " + ", ".join(pub) if pub else ""), cls="", url=None)] if mk else []
     def kids(lst):
         return [dict(text=f"{k.get('name')} ({k.get('kind') or 'kind unknown'}; constrained: {k.get('constrained') or 'unknown'}"
@@ -1040,10 +1242,340 @@ def money(v):
     if v is None: return "unknown"
     return f"${v/1e9:.2f}B" if v >= 1e9 else f"${v/1e6:.0f}M"
 
-def listing(m):
-    if m.get("exchange") and m.get("ticker"): return f"{m['exchange']}:{m['ticker']}"
-    if m.get("ticker"): return m["ticker"]
-    return m.get("status") or "unknown"
+def _sym_text(ex, sym):
+    """A listing's symbol as labels show it: a US one in SEC's form (BRK.B -> BRK-B), a non-US one without a quote-site suffix
+    (2330.TW on TWSE -> 2330)."""
+    return ID.sec_symbol(sym) if ID.us_exchange(ex) else ID.home_symbol(sym)
+
+def listing_label(m, tickers=()):
+    """EXCHANGE:SYMBOL listings a research record names, paired (identity.research_listings): "CG / CGAU" on "TSX / NYSE"
+    reads "TSX:CG / NYSE:CGAU", never the glued "TSX / NYSE:CG / CGAU". A record naming no venue gives its symbols ("AZAD");
+    one whose only venue is a placeholder ("unknown (US)") gives "AZAD (exchange not confirmed)"; one whose symbols and
+    venues cannot be paired (three symbols on two venues) gives the SEC tickers (tickers), else its symbols, and
+    "listings unpaired". None when the record names no symbol."""
+    pairs = ID.research_listings(m.get("ticker"), m.get("exchange"), m.get("listing"))
+    if not pairs: return None
+    venues = [e for e in ID._split(re.sub(r"\([^)]*\)", " ", str(m.get("exchange") or ""))) if not ID.placeholder_exchange(e)]
+    notes = " ".join(re.findall(r"\(([^)]*)\)", f"{m.get('ticker') or ''} {m.get('exchange') or ''}"))
+    flag = " (unverified)" if UNSURE.search(notes) else ""
+    if len(venues) > 1 and not all(ex for ex, _ in pairs):
+        # a quote-site suffix names the venue family: 2330.TW on "TWSE / NYSE" is TWSE:2330 (the NYSE line then has no symbol)
+        fam = lambda sym: [v for v in venues if ID.symbol_families(sym) & ID.exchange_families(v)]
+        if all(ex or len(fam(sym)) == 1 for ex, sym in pairs): pairs = [(ex or fam(sym)[0], sym) for ex, sym in pairs]
+    if all(ex for ex, _ in pairs): return " / ".join(f"{ex}:{_sym_text(ex, sym)}" for ex, sym in pairs) + flag
+    syms = " / ".join(dict.fromkeys(ID.home_symbol(sym) if ex is None else _sym_text(ex, sym) for ex, sym in pairs))
+    if len(venues) > 1: return f"{' / '.join(tickers) if tickers else syms} (listings unpaired: {' / '.join(venues)})" + flag
+    if m.get("exchange") and not venues: return f"{syms} (exchange not confirmed)"       # "unknown (US)" is not a venue
+    labeled = [f"{ex}:{_sym_text(ex, sym)}" if ex else sym for ex, sym in pairs]
+    return " / ".join(labeled) + flag
+
+# a bracketed note in a research ticker or exchange that says the listing was not checked
+UNSURE = re.compile(r"unverif|unconfirm|not confirmed|not checked|assum|tentative|uncertain|from (?:my )?knowledge", re.I)
+
+def parent_text(pl):
+    """A parent listing as a label shows it: each "VENUES:SYMBOL" piece whose several venues cannot be paired with its one
+    symbol reads as listing_label reads it ("Euronext Brussels/Athens:CENER" -> "CENER (listings unpaired: Euronext Brussels
+    / Athens)", R6: one form for the same company on every row); other pieces are kept."""
+    out = []
+    for x in re.split(r"\s+/\s+", str(pl or "").strip()):
+        ex, _, sym = x.rpartition(":")
+        venues = [v for v in ID._split(ex) if not ID.placeholder_exchange(v)] if ex else []
+        out.append(f"{sym.strip()} (listings unpaired: {' / '.join(venues)})" if len(venues) > 1 and sym.strip() else x)
+    return " / ".join(out)
+
+_GROUP_WORDS = re.compile(r"\b(?:makers|suppliers|builders|entrants|smelters|producers|vendors|majors|players|for example|e\.g\.|etc\.?|others?|various)\b", re.I)
+
+def group_name(name):
+    """True for a maker name that names a group of companies rather than one ("Toyo Tanso, Tokai Carbon, SGL, ...", "Glencore
+    / CMOC / ...", "In-house builders: ...", "Chinese rare-earth metal makers (for example ...)"): no listing or SEC coverage
+    reason is given to it."""
+    n = str(name or "")
+    out = re.sub(r"\([^()]*\)", " ", n)
+    if ":" in out or ";" in out or re.search(r"\s/\s", out) or _GROUP_WORDS.search(n): return True
+    pieces = [x for x in re.split(r",", out) if x.strip() and not re.fullmatch(r"\s*(?:inc|ltd|co|corp|plc|llc|s\.?a|n\.?v|ag|se)\.?\s*", x.strip(), re.I)]
+    return len(pieces) >= 3 or bool(re.search(r",\s*(?:and\s+)?[A-Z][\w&.-]+(?:\s+[A-Z][\w&.-]+)*\s*,", out))
+
+def unverified_listing(m, idf=None):
+    """"listing not verified (research names TSE)": the listing text of a maker the research calls public that has no CIK, no
+    listing, no related company's listing and no symbol it can be paired with (its symbol is a placeholder or a phrase:
+    "unverified", "(listed; code not verified, ...)"), naming only the venues the research gives that are known exchanges;
+    "listing not verified" when it gives none (R6: such a row never reads a bare "public"). None for any other maker."""
+    idf = idf or {}
+    if str(m.get("status") or "").strip().lower() not in ("public", "listed") or group_name(m.get("name")): return None
+    if idf.get("cik") or idf.get("listings") or idf.get("related_listings") or idf.get("parent_listing") or m.get("parent_listing"): return None
+    if listing_label(m, idf.get("tickers") or ()) or any(isinstance(o, dict) and o.get("listing") for o in m.get("other_listings") or []): return None
+    venues = []
+    for v in ID._split(re.sub(r"\([^)]*\)", " ", str(m.get("exchange") or ""))):
+        if not ID.placeholder_exchange(v) and ID.exchange_families(v) and v not in venues: venues.append(v)
+    return "listing not verified" + (f" (research names {' / '.join(venues)})" if venues else "")
+
+def listing(m, idf=None):
+    """How a maker's listing reads on the site and in reports. idf: the maker's identity (maker_identity) when at hand.
+      not investable          "not an investable equity (equity delisted 2025-01-23; reporting terminated 2025-02-03); parent
+                              Euronext Amsterdam:APAM" for a CIK with an eligibility reason (identity.short_note: the equity
+                              listing and the SEC reporting status, each with its date); a pending CIK reads "MKAR (proposed;
+                              no exchange or periodic report on file)"
+      a CIK with listings     its SEC-checked listings joined ("TSX:CG / NYSE:CGAU": the research listings paired by position,
+                              a US one only when SEC gives it to the CIK, then SEC's own; never a debt or preferred line);
+                              "parent NYSE:BRK-B / NYSE:BRK-A" for a subsidiary or acquired maker resolved to its owner's CIK
+      else                    listing_label: the research listings paired by position, "TICKER (exchange not confirmed)" for a
+                              placeholder venue, "... (listings unpaired: ...)" when they cannot be paired
+      no symbol               a subsidiary's "parent EXCH:SYM", "named companies Nasdaq:CEPL, NYSE:TGEN" for a group row with
+                              no listing of its own, else the status."""
+    idf = idf or {}
+    st = str(m.get("status") or "").strip().lower()
+    if idf.get("related_listings"):
+        # a private maker whose row carries another company's symbol (its buyer's): never its own listing
+        rel = re.findall(r"\b((?:being |to be )?acquired by|merging with|owned by|subsidiary of|part of|via)\s+([^,;()]+?)\s*(?=[,;()]|$)", str(m.get("name") or ""), re.I)
+        how = next((f"{a} {b}" for a, b in rel if re.search(r"acquired|merging|via", a, re.I)), f"{rel[-1][0]} {rel[-1][1]}" if rel else "")
+        rl = " / ".join(idf["related_listings"])
+        return f"{st or 'unknown'} ({how + ', ' + rl if how else 'listing of a related company: ' + rl})"
+    src = idf if idf.get("listing_status") else (m if isinstance(m.get("listing_status"), dict) else {})
+    ls, rs = src.get("listing_status") or {}, src.get("reporting_status") if isinstance(src.get("reporting_status"), dict) else None
+    if ls.get("status") == "pending":
+        return ID.status_note(ls)
+    codes = [e["code"] for e in ID.eligibility(rs, ls, src.get("equity_reason"))]
+    venues = f"; also listed on {', '.join(idf['other_venues'])} (symbol there not recorded)" if idf.get("other_venues") else ""
+    if codes and idf.get("cik"):
+        # the issuer's own live listings (its home exchanges; merge_identity puts another issuer's in parent_listing) stand,
+        # with the SEC facts as their coverage reason (identity.home_listing_text); "parent" only of a different issuer
+        own, parent = ID.own_listings(dict(idf, listings=list(idf.get("listings") or []) + list(idf.get("cik_home") or [])))
+        txt = ID.home_listing_text(own, rs, ls, src.get("equity_reason"))
+        if txt: return txt + (f"; parent {parent}" if parent else "")
+    home = [x for x in idf.get("listings") or [] if not ID.us_exchange(x.split(":")[0]) and not ID.otc_venue(x.split(":")[0])]
+    if codes and home and set(codes) <= {"NOT_REPORTING", "EQUITY_UNRESOLVED"} and (rs or {}).get("status") != "terminated" \
+            and ls.get("status") == "unresolved":
+        # a home-listed issuer whose SEC lines are no verified equity (an unsponsored ADR, a preferred ADS): its home listing
+        # stands; the SEC finding is US-scoped
+        sn = ID.short_note(rs, ls, src.get("equity_reason"))
+        return " / ".join(home) + " (no verified US equity line" + (f"; {sn.replace('equity security unresolved', '').strip('; ')}" if sn and sn != "equity security unresolved" else "") + ")"
+    if codes:
+        s = f"not an investable equity ({ID.short_note(rs, ls, src.get('equity_reason')) or ls.get('status')})"
+        pl = idf.get("parent_listing") or m.get("parent_listing")
+        return s + (f"; parent {pl}" if pl else "")
+    if idf.get("cik") and idf.get("listings"):
+        main = [x for x in idf["listings"] if not re.match(r"(?i)OTC", x)]      # an OTC line is shown only when it is the only one
+        # a subsidiary or acquired maker resolved to its owner's CIK (PCC to Berkshire Hathaway): the listing is the parent's
+        sub = str(m.get("status") or "").strip().lower() in ("subsidiary", "acquired")
+        return ("parent " if sub else "") + " / ".join(main or idf["listings"]) + venues
+    sub = str(m.get("status") or "").strip().lower() in ("subsidiary", "acquired")
+    if sub and (idf.get("parent_listing") or m.get("parent_listing")):
+        return f"parent {parent_text(idf.get('parent_listing') or m.get('parent_listing'))}"
+    lab = listing_label(m, idf.get("tickers") or ())
+    # a subsidiary's research symbol is its parent's ("parent CENER (listings unpaired: Euronext Brussels / Athens)")
+    if lab: return ("parent " if sub and "(listings unpaired: " in lab else "") + lab
+    if idf.get("listings"): return " / ".join(idf["listings"])
+    other = [o["listing"] for o in m.get("other_listings") or [] if isinstance(o, dict) and o.get("listing")]
+    if other: return "named companies " + ", ".join(other)      # a composite row with no listing of its own
+    return unverified_listing(m, idf) or m.get("status") or "unknown"
+
+# a blank-check company (SPAC) is not a maker's parent before its merger closes
+BLANK_CHECK = re.compile(r"\bACQUISITION\s+(?:CORP|CORPORATION|CO|COMPANY|INC|LTD|LIMITED|HOLDINGS?)\b|\bBLANK CHECK\b", re.I)
+
+def _name_variants(name):
+    """A research name and the company names inside it: the whole, a bracketed name ("Google (Alphabet)" -> Alphabet) and
+    each "/" or ";" part ("Doncasters / DPC Holdings" -> DPC Holdings)."""
+    s = str(name or "")
+    out = [s] + re.findall(r"\(([^)]*)\)", s) + re.split(r"\s*[/;]\s*", re.sub(r"\([^)]*\)", " ", s))
+    return list(dict.fromkeys(v.strip() for v in out if v and v.strip()))
+
+def _alias_match(variant, sec_name):
+    """Whether a research name is SEC's name for the company: the same words once legal forms are left out
+    (identity.name_key), one name the other's first words ("Modexus" and "MODEXUS SOLUTIONS, INC."), or a short first word
+    that is the initials of SEC's name ("GE Aerospace" and "GENERAL ELECTRIC CO"). A shared first word alone is not enough
+    ("Rain Carbon" is not "Rain Enhancement Technologies")."""
+    a, b = ID.name_key(variant).split(), ID.name_key(sec_name).split()
+    if not a or not b: return False
+    n = min(len(a), len(b))
+    if a[:n] == b[:n]: return True
+    return len(b) >= 2 and 2 <= len(a[0]) <= 4 and a[0] == "".join(w[0] for w in b)
+
+def _sec_names(ident, cik):
+    """SEC's current name for a CIK and its former names (submissions formerNames, when cached or readable)."""
+    out = [ident.identity(cik).get("name") or ""]
+    try: sub = ident.submissions(cik) or {}
+    except Exception: sub = {}
+    out += [x.get("name") or "" for x in sub.get("formerNames") or [] if isinstance(x, dict)]
+    return [x for x in out if x]
+
+def alias_cik(m, ident):
+    """(cik, basis) for a maker with no resolved CIK whose research names a US symbol that SEC's ticker file gives a company
+    with the maker's name, a name inside it, or a former SEC name of that company: "GE Aerospace" with NYSE:GE is CIK 40545
+    (GENERAL ELECTRIC CO), "Google (Alphabet)" with GOOGL is 1652044, "Doncasters (DPC Holdings)" with DPC is 2107018,
+    "Modine Manufacturing" with MOD is 67347 (MODEXUS SOLUTIONS, formerly MODINE MANUFACTURING CO). None when no symbol
+    matches, when the symbols point to more than one CIK, for a pending CIK, or for a blank-check company (BLANK_CHECK). A
+    subsidiary's symbol is its parent's and gives no CIK."""
+    if str(m.get("status") or "").strip().lower() in ("subsidiary", "acquired"): return None
+    hits = {}
+    for ex, sym in ID.research_listings(m.get("ticker"), m.get("exchange"), m.get("listing")):
+        if ex is not None and not ID.us_exchange(ex): continue
+        if ex is None and not _us_listing(m): continue
+        try: o = ident.owner(sym)
+        except ID.IdentityUnavailable: return None
+        if not o or o.get("pending") or BLANK_CHECK.search(o.get("name") or ""): continue
+        names = _sec_names(ident, o["cik"])
+        hit = next(((v, n) for v in _name_variants(m.get("name")) for n in names if _alias_match(v, n)), None)
+        if hit:
+            hits[str(int(o["cik"]))] = (f"{ID.TICKERS_SOURCE} gives {ID.sec_symbol(sym)} to CIK {int(o['cik'])} ({o['name']}); "
+                                        f"research name {hit[0]!r} matches SEC name {hit[1]!r}")
+    return next(iter(hits.items())) if len(hits) == 1 else None
+
+def _conflict_note(x, m, ident):
+    """The note of a research symbol that gives no CIK (D1): it names SEC's owner of the symbol as another company only when
+    the names are clearly unrelated; otherwise it says the symbol is listed for that CIK and the maker's CIK is not resolved."""
+    sym, ex = ID.sec_symbol(x.get("symbol")), x.get("exchange")
+    if not x.get("sec_owner_cik"):
+        venues = [v for v in ID._split(re.sub(r"\([^)]*\)", " ", str(m.get("exchange") or ""))) if not ID.placeholder_exchange(v)]
+        where = "" if ex else (f" and its exchanges ({' / '.join(venues)}) are not paired with it" if venues else " and no exchange is stated")
+        return f"{sym} is not in SEC's ticker file{where}; CIK not resolved for this maker"
+    own = f"CIK {int(x['sec_owner_cik'])} ({x.get('sec_owner_name')})"
+    related = any(_same_company(v, x.get("sec_owner_name")) or _same_company(x.get("sec_owner_name"), v) for v in _name_variants(m.get("name")))
+    if related or not x.get("sec_owner_name"):
+        return f"SEC's ticker file lists {sym} for {own}; CIK not resolved for this maker"
+    return f"SEC's ticker file gives {sym} to {own}, another company; CIK not resolved for this maker"
+
+_SEC_NAME = {}
+
+def spac_of_another(m, cik, ident):
+    """True when the CIK a maker carries is a blank-check company's (SEC's name: BLANK_CHECK, "Hall Chadwick Acquisition
+    Corp") and the maker's own name is not that company's (identity.name_key of the name before any bracket): the maker is a
+    company merging with the SPAC (REEcycle Holdings, Inc. via Hall Chadwick Acquisition Corp), whose CIK, tickers and
+    securities are never the maker's own before the merger closes (R6)."""
+    k = (id(ident), str(cik))
+    if k not in _SEC_NAME or _SEC_NAME[k][0] is not ident:  # SEC's name of the CIK, read once for each identity
+        try: _SEC_NAME[k] = (ident, ident.identity(cik).get("name") or "")
+        except Exception: return False
+    name = _SEC_NAME[k][1]
+    if not BLANK_CHECK.search(name): return False
+    head = re.split(r"[(/;,]", str(m.get("name") or ""), maxsplit=1)[0]
+    return not (ID.name_key(head) and ID.name_key(head) == ID.name_key(name))
+
+_CIK_HOME = {}
+def cik_home_listings(ident=None):
+    """{cik: [home listing]}: every listing outside the US (identity.home_listings) that any maker row of any chain names for
+    a CIK, so each row of the CIK shows the issuer's live listing (Infineon, CIK 1107457: XETRA:IFX, named on one row only).
+    Built once per process."""
+    ident = ident or ID.default()
+    if id(ident) in _CIK_HOME: return _CIK_HOME[id(ident)]
+    out = {}
+    for s_ in config.chain_sectors():
+        for c in chains(s_):
+            for m in c.get("makers") or []:
+                if m.get("verdict") == "drop": continue
+                idf = maker_identity(m, ident)
+                if not idf.get("cik"): continue
+                own, _ = ID.own_listings(idf)
+                for x in ID.home_listings(own):
+                    if x not in out.setdefault(idf["cik"], []): out[idf["cik"]].append(x)
+    _CIK_HOME[id(ident)] = out
+    return out
+
+def maker_identity(m, ident=None, conflicts=False):
+    """The SEC identity a maker carries on the site (D1), so pages never read a ticker out of the listing text:
+      cik             the maker's CIK (resolve()), digits without leading zeros, or None
+      tickers         only the US tickers SEC's company_tickers_exchange.json gives that CIK, the equity ticker first (none
+                      for a CIK SEC lists no ticker for, for a delisted, pending or unlisted equity, and for a maker without
+                      a CIK)
+      listings        EXCHANGE:SYMBOL of each known listing: the research record's non-US listings and SEC's own equity
+                      lines (a line typed preferred, debt, warrant, right or unit, or of unknown type, is not a listing)
+      parent_listing  a subsidiary's or acquired maker's parent listing ("Euronext Amsterdam:APAM"); never a ticker
+      securities      each SEC line of the CIK: ticker, exchange, listing, security_type and the filing that types it
+                      (identity.ticker_labels shows "GOOGM (preferred)", "GOOGN (type unknown)")
+      listing_status, reporting_status, equity_ticker, equity_reason
+                      identity.compact_record for a maker with a CIK (the equity class's listing, the issuer's SEC reporting,
+                      the quote key and why there is none), else None
+    Research symbols SEC gives another CIK, or does not list, are left out (engine.valuation.backlog.merge_identity, the
+    rule the backlog screen uses). Verified from SEC's files; no network request beyond the cached ticker file and
+    submissions. A maker resolve() gives no CIK takes the CIK SEC's ticker file gives its US symbol when SEC's name for that
+    company is the maker's own or a name inside it (alias_cik: GE Aerospace with NYSE:GE is CIK 40545); cik_basis then says
+    so. A symbol left out without a CIK is noted "CIK not resolved for this maker", naming SEC's owner as another company
+    only when the names are unrelated (_conflict_note).
+    conflicts: also return ticker_conflicts (those left-out symbols, for research/identity/conflicts.md)."""
+    from engine.valuation import backlog as BL
+    ident = ident or ID.default()
+    try: cik = str(int(resolve(dict(m)).get("cik")))
+    except (TypeError, ValueError): cik = None
+    basis = None
+    if not cik:
+        hit = alias_cik(m, ident)
+        if hit: cik, basis = hit
+    spac = cik if cik and spac_of_another(m, cik, ident) else None
+    if spac: cik = None                 # R6: a SPAC's CIK is never the maker's own (REEcycle and Hall Chadwick, CIK 2079013)
+    e = dict(tickers=list(ident.identity(cik)["tickers"]) if cik else [], listings=[], parent_listing=None, ticker_conflicts=[])
+    BL.merge_identity(e, m, cik, ident)
+    if spac and not e.get("related_listings"):
+        # the research names none of the SPAC's symbols: its SEC lines, each typed, as a related party's
+        idn = ident.identity(spac)
+        for t, x in zip(idn["tickers"], idn["exchanges"]):
+            e.setdefault("related_listings", []).append(f"{x or 'US'}:{t} (SPAC; {BL._line_type(ident, spac, t)})")
+    if e.get("related_listings") and not e["listings"] and (spac or str(m.get("status") or "").strip().lower() not in ("public", "subsidiary", "acquired")):
+        # the row's CIK is the company its symbol is marked as ("UUUU (buyer)": Energy Fuels for Vacuumschmelze): the maker
+        # has no CIK, ticker or listing of its own; the buyer's listing is kept as a related party's
+        out = dict(cik=None, tickers=[], listings=[], parent_listing=None, securities=[], listing_status=None, reporting_status=None,
+                   equity_ticker=None, equity_reason=None, related_listings=e["related_listings"])
+        return dict(out, ticker_conflicts=e["ticker_conflicts"]) if conflicts else out
+    if cik:
+        idn = ident.identity(cik)
+        for t, x in zip(idn["tickers"], idn["exchanges"]): BL._add_listing(e, x or "US", t)
+    else:
+        for x in e["ticker_conflicts"]:
+            if not str(x.get("note") or "").startswith("a subsidiary's"): x["note"] = _conflict_note(x, m, ident)
+    x = ID.compact_record(ident.record(cik)) if cik else {}
+    if x.get("equity_reason") in ("EQUITY_DELISTED", "EQUITY_PENDING", "EQUITY_NOT_LISTED"): e["tickers"] = []
+    # only the equity classes SEC's cover pages type common, ordinary, ADS or LP units are the company's listings (NYSE:BRK-B
+    # and NYSE:BRK-A); a line typed debt, preferred, warrant, right or unit (NYSE:CODI-PB), or one no cover page types
+    # (Nasdaq:GOOGN, Nasdaq:SMCIP), is not; a non-US listing from the research record stays
+    sec = [s for s in x.get("securities") or [] if s.get("ticker")]
+    other = {str(s["ticker"]).upper() for s in sec if s.get("security_type") not in ID.EQUITY_TYPES}
+    if other: e["listings"] = [l for l in e["listings"] if l.rpartition(":")[2].upper() not in other]
+    out = dict(cik=cik, tickers=e["tickers"], listings=e["listings"], parent_listing=e["parent_listing"],
+               # each SEC line with its type and the cover page or Form 25 that shows it, so a page labels every ticker
+               securities=[{k: s.get(k) for k in ("ticker", "exchange", "listing", "security_type", "source")} for s in sec] if cik else [],
+               **{k: x.get(k) for k in ("listing_status", "reporting_status", "equity_ticker", "equity_reason")})
+    if basis: out["cik_basis"] = basis
+    if e.get("other_venues"): out["other_venues"] = e["other_venues"]
+    return dict(out, ticker_conflicts=e["ticker_conflicts"]) if conflicts else out
+
+IDENTITY_ROW_KEYS = ("listing_status", "reporting_status", "securities", "equity_ticker", "equity_reason")
+_LEGACY_CHECK = re.compile(r"company_tickers(?:_exchange)?\.json|\b(?:deregistered|registration withdrawn|exchange not stated|"
+                           r"not listed|delisted|listed on|no ticker)\b|^\s*Filings:|"
+                           r"^\s*(?:[\w/-]+ \d{10}-\d{2}-\d{6} \(\d{4}-\d{2}-\d{2}\)[.;]?\s*)+$", re.I)
+
+ENGINE_CHECK = ("SEC: CIK", "SEC (read", "SEC SEC")
+
+def _sec_written(m):
+    """True for a maker row that carries SEC identity written by the engine: any A2 field, a legacy single listing_status,
+    or a listing_check the engine wrote ("SEC: CIK ...", or the older "SEC (read ...)" and "SEC SEC
+    company_tickers_exchange.json ..."). Research rows with no such field keep their own words."""
+    lc = str(m.get("listing_check") or "")
+    return any(m.get(k) is not None for k in IDENTITY_ROW_KEYS) or lc.startswith(ENGINE_CHECK)
+
+def sync_identity(c, ident=None, all_rows=False):
+    """Every maker row of chain c with a CIK and SEC identity written by the engine (_sec_written; every CIK row with
+    all_rows) carries SEC's identity in the A2 fields (identity.compact_record: the equity class's listing_status, the
+    issuer's reporting_status, its securities, equity_ticker and equity_reason), replacing a row written before them (one
+    listing_status for both facts: "deregistered" from a Form 15, "withdrawn" from an RW), and a listing_check that states
+    both facts with their filings. The research sentences of the old listing_check that are not about SEC's listing are kept
+    after it. Returns the number of rows changed."""
+    ident = ident or ID.default()
+    n = 0
+    for m in c["makers"]:
+        try: cik = str(int(m.get("cik")))
+        except (TypeError, ValueError): continue
+        if not (all_rows or _sec_written(m)): continue
+        rec = ident.record(cik)
+        x = ID.compact_record(rec)
+        new = {k: x.get(k) for k in IDENTITY_ROW_KEYS}
+        note = ID.identity_note(rec.get("reporting_status"), rec.get("listing_status"), rec.get("equity_reason")) or "no SEC identity found"
+        # no read date: the facts carry their filings, and the SEC files' vintage is recorded once per file (identity_source)
+        keep = [t for t in ID_SENTENCE.split(str(m.get("listing_check") or "")) if t.strip() and not _LEGACY_CHECK.search(t)
+                and not t.startswith(ENGINE_CHECK)]
+        check = f"SEC: CIK {cik} ({rec.get('name') or 'name unknown'}); {note}." + (" " + " ".join(keep) if keep else "")
+        if any(m.get(k) != v for k, v in new.items()) or m.get("listing_check") != check:
+            m.update(new); m["listing_check"] = check; n += 1
+    return n
+
+ID_SENTENCE = re.compile(r"(?<=[.;])\s+(?=[A-Z])")
 
 def small_caps(c, cap=2e9):
     out = []
@@ -1136,12 +1668,27 @@ def _connection_sections(c):
         L.append("")
     return L
 
+def listing_with_coverage(m, idf, ident=None):
+    """A maker's listing as the site's maker table shows it (web/lib/companies.ts makerListingText), for the chain reports:
+    listing() with the issuer's home listings for a CIK (cik_home_listings), and, for a row with no CIK that names a live
+    listing outside the US (or a public company whose listing is not verified), the SEC ticker file's coverage reason
+    (connections.row_coverage, R5 F3): "TSE:7011 (not in SEC's ticker file (...))", "EPA:SAF (not in ...)", "AZAD (listings
+    unpaired: NSE / BSE); not in ...", "listing not verified (research names TSE); not in ..." (R6)."""
+    from engine.discovery import connections as CN
+    idf = idf or {}
+    lab = listing(m, dict(idf, cik_home=cik_home_listings(ident).get(idf.get("cik"), [])) if idf.get("cik") else idf)
+    if idf.get("cik"): return lab
+    cov = CN.row_coverage(m, idf, ident)
+    if not cov: return lab
+    home = ID.home_listings(idf.get("listings") or [])
+    return " / ".join(home) + f" ({cov})" if home else f"{lab}; {cov}"
+
 def report(sector, chain):
     """research/chains/<chain>.md from the public copy of the chain, and the full report under private/."""
     c = load(sector, chain)
     out = os.path.join(config.ROOT, "research", "chains"); os.makedirs(out, exist_ok=True)
     p = os.path.join(out, f"{chain}.md")
-    LIC.write_text_split(p, _report_text(sector, chain, c), _report_text(sector, chain, LIC.scrub(c)))
+    LIC.write_text_split(p, _report_text(sector, chain, c), _report_text(sector, chain, LIC.public_copy(c)))
     return p
 
 def _report_text(sector, chain, c):
@@ -1170,10 +1717,16 @@ def _report_text(sector, chain, c):
     orphans = [n for n in c["nodes"] if n["id"] not in seen]
     for n in orphans: L.append(f"- L{n.get('level','?')} {n['name']} `{n['id']}` (parent not in tree: {n.get('parents')})")
     L += _connection_sections(c)
+    ident = ID.default()
+    idfs = {}
+    def lst(m):                    # the maker's listing checked against SEC's files (maker_identity), as the site shows it
+        k = id(m)
+        if k not in idfs: idfs[k] = maker_identity(m, ident)
+        return listing_with_coverage(m, idfs[k], ident)
     L += ["", "## Public small and unknown-cap makers (under $2B)", "", "| Company | Listing | Market cap (date) | Node | Verdict | Makes | Evidence |", "|---|---|---|---|---|---|---|"]
     for m in small_caps(c):
         ev = (m.get("product_evidence") or (m.get("evidence") or [{}])[0]) or {}
-        L.append(f"| {m['name']} | {listing(m)} | {money(m.get('market_cap_usd'))} ({m.get('market_cap_date') or '-'}) | {m['node_id']} | "
+        L.append(f"| {m['name']} | {lst(m)} | {money(m.get('market_cap_usd'))} ({m.get('market_cap_date') or '-'}) | {m['node_id']} | "
                  f"{m.get('verdict')} | {(m.get('makes') or '')[:120]} | {ev.get('url','')} |")
     L += ["", "## Makers by node", ""]
     for n in sorted(c["nodes"], key=lambda n: (n.get("level", 9), n["id"])):
@@ -1187,7 +1740,7 @@ def _report_text(sector, chain, c):
             L += ["", "| Company | Country | Listing | Market cap | Verdict | Position | Agreements |", "|---|---|---|---|---|---|---|"]
             for m in sorted(mk, key=lambda m: (m.get("verdict") == "drop", -(m.get("market_cap_usd") or 0))):
                 ag = "; ".join(f"{a.get('kind')} {a.get('counterparty')} {a.get('date') or ''} {a.get('value') or ''}".strip() for a in m.get("agreements") or [])
-                L.append(f"| {m['name']} | {m.get('country') or ''} | {listing(m)} | {money(m.get('market_cap_usd'))} | {m.get('verdict')} | "
+                L.append(f"| {m['name']} | {m.get('country') or ''} | {lst(m)} | {money(m.get('market_cap_usd'))} | {m.get('verdict')} | "
                          f"{(m.get('position') or '')[:80]} | {ag[:160]} |")
         L.append("")
     L += _discovery_sections(c)
@@ -1255,12 +1808,41 @@ def _symbol(t):
     t = t.split(":")[-1].strip()
     return re.sub(r"\..*$", "", t).upper()
 
+def _families(t, exchange=None):
+    """Exchange families of a verified record's ticker text ('TPEx:4971 (4971.TWO)' -> {TW}, 'SOI (Euronext Paris)' -> {FR},
+    'TSEM (NASDAQ; also listed on TASE)' -> {US, IL}) and of an exchange field; empty when none is named."""
+    t = t or ""
+    head = t.split("(")[0].strip()
+    fams = set(ID.exchange_families(exchange))
+    if ":" in head: fams |= ID.exchange_families(head.split(":")[0])
+    else:
+        p = re.match(r"[^(]*\(([^)]*)\)", t)
+        if p: fams |= ID.exchange_families(p.group(1))
+    for x in re.findall(r"[A-Za-z0-9]+\.[A-Za-z]{1,3}\b", t): fams |= ID.symbol_families(x)
+    return fams
+
+def _maker_listings(m):
+    """[(symbol without suffix, exchange families)] of a maker's ticker and exchange fields."""
+    out = []
+    for ex, sym in ID.research_listings(m.get("ticker"), m.get("exchange")):
+        out.append((re.sub(r"\..*$", "", sym).upper(), set(ID.exchange_families(ex)) | ID.symbol_families(sym)))
+    return out
+
 def _matches(m, v):
-    sym = _symbol(v.get("ticker"))
-    mt = re.sub(r"\..*$", "", (m.get("ticker") or "")).upper()
-    if sym and mt and sym == mt: return True
+    """Whether verified record v is about maker m. A symbol counts only on the same exchange family (a verified TPEx:4971
+    is not the TSE maker 4971; XETRA MTX is not NYSE MTX); when either side names no exchange the symbol is not compared
+    and the names decide: the same normalized name (or one a prefix of the other, six letters or more), or the same symbol
+    with names that are the same company (_same_company)."""
+    sym, fv = _symbol(v.get("ticker")), _families(v.get("ticker"), v.get("exchange"))
+    same_sym, ml = False, _maker_listings(m)
+    for mt, fm in ml if sym and len(ml) == 1 else ():          # a maker naming several symbols (a composite row) is matched by name
+        if mt != sym: continue
+        if fv and fm:
+            if fv & fm: return True
+        else: same_sym = True
     a, b = norm(m.get("name")), norm(v.get("name"))
-    return bool(a and b and (a == b or (min(len(a), len(b)) >= 6 and (a.startswith(b) or b.startswith(a)))))
+    if a and b and (a == b or (min(len(a), len(b)) >= 6 and (a.startswith(b) or b.startswith(a)))): return True
+    return same_sym and _same_company(m.get("name"), v.get("name"))
 
 def apply_verified(sector, path):
     """Merge a verification record (research/chains/verified_claims.json) into every chain's makers:
@@ -1303,7 +1885,8 @@ def _hypotheses(c):
 
 def _cand_maker(c, cand):
     if not cand: return None
-    return next((m for m in c["makers"] if _matches(m, dict(name=cand.get("name"), ticker=cand.get("ticker")))), None)
+    # the candidate's exchange goes along, so its symbol is compared on that exchange family (AMG on Euronext Amsterdam)
+    return next((m for m in c["makers"] if _matches(m, dict(name=cand.get("name"), ticker=cand.get("ticker"), exchange=cand.get("exchange")))), None)
 
 SHORT = {"optical": "Optical interconnect", "gas-turbines": "Gas turbines", "electrical-distribution": "Electrical distribution",
          "cooling": "Cooling", "ai-chips": "AI chips", "aero-engines": "Jet engines",
@@ -1314,9 +1897,11 @@ def _agreements(m):
     if isinstance(ag, str): return ag
     return "; ".join(" ".join(str(a.get(k) or "") for k in ("kind", "counterparty", "date", "value")).strip() for a in ag)
 
-def export_site(sector):
-    """Write sectors/<sector>/site/chains.json for the page: nodes, makers and reviewed hypotheses per chain."""
+def export_site(sector, ident=None):
+    """Write sectors/<sector>/site/chains.json for the page: nodes, makers and reviewed hypotheses per chain. ident: the SEC
+    identity for the makers' tickers and listing status (default ID.default())."""
     from engine.discovery import connections as CN
+    ident = ident or ID.default()
     allc = []
     for s in sorted(set(config.chain_sectors()) | {sector}):
         for c in chains(s):
@@ -1346,7 +1931,7 @@ def export_site(sector):
                               known_makers=[re.sub(r"\s*\[src\]", "", k) for k in n.get("known_makers") or []],
                               qualified_count=n.get("qualified_count"), makers=len(ms), makers_confirmed=confirmed.get(n["id"], 0),
                               researched=bool(n.get("researched")), kind=n.get("kind"), terminal=n.get("terminal"), class_counts=n.get("class_counts"),
-                              attrs=node_attrs(c, n) if n.get("researched") else [],
+                              attrs=node_attrs(c, n, ident) if n.get("researched") else [],
                               children=[dict(id=k["id"], name=k["name"], kind=k.get("kind"), terminal=bool((k.get("terminal") or {}).get("is_terminal")),
                                              terminal_reason=(k.get("terminal") or {}).get("reason"), researched=bool(k.get("researched")))
                                         for k in c["nodes"] if n["id"] in (k.get("parents") or [])],
@@ -1357,8 +1942,12 @@ def export_site(sector):
         makers = []
         for m, cf in zip(mk, conf):
             ev = m.get("product_evidence") or (m.get("evidence") or [{}])[0] or {}
+            idf = maker_identity(m, ident)
+            idf_l = dict(idf, cik_home=cik_home_listings(ident).get(idf.get("cik"), [])) if idf.get("cik") else idf
             makers.append(dict(confidence=cf["level"], confidence_basis=cf["basis"], confidence_url=cf["url"],
-                               confidence_quote=(cf["quote"] or "")[:300] or None, conflict=cf["conflict"], spot_check=cf.get("spot_check"), node_id=m.get("node_id"), name=m.get("name"), country=m.get("country"), listing=listing(m),
+                               confidence_quote=(cf["quote"] or "")[:300] or None, conflict=cf["conflict"], spot_check=cf.get("spot_check"), node_id=m.get("node_id"), name=m.get("name"),
+                               label=m.get("label") if m.get("split_from") else None, country=m.get("country"), listing=listing(m, idf_l),
+                               **idf,
                                status=m.get("status"), market_cap_usd=m.get("market_cap_usd"), market_cap_date=m.get("market_cap_date"),
                                market_cap_checked=m.get("market_cap_checked"), verified=len(m.get("verified_claims") or []),
                                verdict=m.get("verdict"), makes=m.get("makes") or m.get("position"), url=ev.get("url"), agreements=_agreements(m)))
@@ -1382,7 +1971,8 @@ def export_site(sector):
     p = os.path.join(config.sector_dir(sector), "site", "chains.json")
     from engine.discovery import candidates as CD      # imported here: candidates imports this module
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    LIC.write_split(p, dict(generated=TODAY, chains=out, candidates=CD.site_rows(),
+    # the SEC files the makers' identity comes from, with the day the ticker file was read: once here, never on a status
+    LIC.write_split(p, dict(generated=TODAY, identity_source=ID.identity_source(ident), chains=out, candidates=CD.site_rows(),
                             connections=dict(links=X["links"], pairs=X["pairs"], companies=X["companies"])), indent=1, ensure_ascii=False)
     return p
 

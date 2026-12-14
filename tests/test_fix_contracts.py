@@ -263,9 +263,14 @@ class TestDilution(unittest.TestCase):
         self.assertAlmostEqual(K.dilution(dict(dilutive=True, conversion_amount_usd=11.6e6), market_cap=100e6), 0.116)
 
     def test_svco_record_carries_the_conversion_terms(self):
-        rv = K.load_reviewed()
-        n = next(i for i in rv["customer_investments"] if i["id"] == "SVCO-MICRON-NOTE-2026")
-        self.assertIn("90% of fair market value", n["conversion"])
+        from engine.ingestion.market_data import licensing as LIC
+        p = os.path.join(config.ROOT, "research", "contracts", "contracts.json")
+        pub = next(i for i in K.load_reviewed()["customer_investments"] if i["id"] == "SVCO-MICRON-NOTE-2026")
+        # the public copy withholds the terms whole (they are in market words); the full copy, when there is one, keeps them
+        self.assertIn(pub["conversion"], (LIC.STUB,) + ((pub["conversion"],) if "90% of fair market value" in pub["conversion"] else ()))
+        n = next(i for i in LIC.read_json(p)["customer_investments"] if i["id"] == "SVCO-MICRON-NOTE-2026")
+        if os.path.exists(LIC.private_twin(p, create=False)):
+            self.assertIn("90% of fair market value", n["conversion"])
         self.assertEqual(n["treatment"]["conversion_price_max_vs_market"], 0.9)
         self.assertEqual(n["treatment"]["conversion_cap_vs_shares"], 0.2)
 

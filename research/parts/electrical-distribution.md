@@ -2,7 +2,7 @@
 
 Built 2026-12-11 from SEC EDGAR filings made 2023-12-12 to 2026-12-11. A filer is listed when its reports use the part's name near wording such as "we manufacture" or "we supply". "Hits" counts matching filings: more hits means the company talks about the part more often, not that it is bigger. Companies marked [research] come from our own research, which also covers firms that do not file with the SEC. Companies that only say they buy the part are listed separately as buyers.
 
-135 parts searched, 69 with at least one SEC filer, 463 companies, 308 with a ticker.
+[note kept private]
 
 ## AI data center electrical distribution demand (grid interconnection, on-site substations, white-space power)
 
@@ -15,7 +15,7 @@ End demand node: GW of new load at hyperscale campuses, each needing utility-sid
   > ...1 million, or 59.9%, to $1,203.9 million for the quarter ended September 28, 2026, from $752.7 million for the quarter ended September 29, 2025. The primary drivers of this increase were due to continued strong demand in our data center and networking end market driven by the continued build out of AI data centers and related applications, as well as strong growth in our medical, industrial, and instrumentation and aerospace and defense end markets. Total net sales increased $921.9 million, or 43.2%, to $3,053.9 million for the three quarters ended September 28, 2026, from $2,132.0 million for...
   https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm
 
-Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); INTUIT INC. (INTU); Oklo Inc. (OKLO); Cloudflare, Inc. (NET); AMJ Global Technology (AMJT, KGNR); Helport AI Ltd (HPAI, HPAIW); SYNOPSYS INC (SNPS); Aurora Mobile Ltd (JG)
+Buyers (they say they purchase it): ON SEMICONDUCTOR CORP (ON); INTUIT INC. (INTU); Oklo Inc. (OKLO); Cloudflare, Inc. (NET); AMJ Global Technology (reporting: current (10-Q 2026-05-08, 0001477932-26-002852); equity: not listed (no ticker in SEC company_tickers_exchange.json); formerly AMJT (type unknown), KGNR (type unknown)); Helport AI Ltd (HPAI, HPAIW (warrant)); SYNOPSYS INC (SNPS); Aurora Mobile Ltd (JG)
 
 ## Large power transformers and generator step-up units (>=100 MVA, 115-765 kV)
 
@@ -61,52 +61,52 @@ A large power transformer is a very big oil-filled steel tank holding copper win
 - BKV Corp (BKV) 1 hits, 10-Q filed 2026-05-07 [buys it]
   > “ GSU Transformer ” means that spare Generator Step-Up Transformer procured form MARS Transformers, LLC pursuant to Temple II’s Purchase Order PO-22-1251, dated as of September 28, 2022.
   https://www.sec.gov/Archives/edgar/data/1838406/000162828026032241/bkv-templeiiacquisitionxcr.htm
-- Baoding Tianwei Baobian Electric (600550) [research]
+- Baoding Tianwei Baobian Electric (SSE:600550; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to 500 kV
-- Bharat Heavy Electricals (BHEL) [research]
+- Bharat Heavy Electricals (NSE:BHEL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to 400-765 kV
-- CG Power and Industrial Solutions (CGPOWER) [research]
+- CG Power and Industrial Solutions (NSE:CGPOWER; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to 400-765 kV class
-- China XD Electric (601179) [research]
+- China XD Electric (SSE:601179; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > UHV transformers, switchgear
-- Elsewedy Electric (ELSE) [research]
+- Elsewedy Electric (EGX:ELSE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to about 500 kV class
-- Fuji Electric (6504) [research]
+- Fuji Electric (TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers to about 275 kV class
-- HD Hyundai Electric (267260) [research]
+- HD Hyundai Electric (KRX:267260; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Extra-high-voltage power transformers up to 765 kV; Ulsan, Montgomery Alabama
 - Hitachi Energy (no ticker) [research]
   > Large power transformers and GSUs up to 800 kV
-- Hitachi Energy India (POWERINDIA) [research]
+- Hitachi Energy India (parent NSE:POWERINDIA) [research]
   > Large power transformers, India plants
-- Hyosung Heavy Industries (298040) [research]
+- Hyosung Heavy Industries (KRX:298040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Extra-high-voltage power transformers incl. 765 kV; Changwon, Memphis TN
-- Iljin Electric (103590) [research]
+- Iljin Electric (KRX:103590; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Mid-size power transformers, exports to US
-- LS Electric (010120) [research]
+- LS Electric (KRX:010120; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > HV power transformers; large-LPT share smaller than Hyosung/HD (hypothesis)
-- Meidensha (6508) [research]
+- Meidensha (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to 500 kV class
-- Mitsubishi Electric (6503) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Large power transformers (Japan; US via MEPPI)
 - SGB-SMIT, Efacec, Tamini (Terna), Pennsylvania Transformer, JSHP (no ticker) [research]
   > Mid to large power transformers
-- Siemens Energy (ENR) [research]
+- Siemens Energy (XETRA:ENR; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
   > Large power transformers and GSUs; Charlotte NC plant from 2027
-- Sieyuan Electric (002028) [research]
+- Sieyuan Electric (SZSE:002028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformers and reactors up to 500 kV, switchgear
-- TBEA Co. (600089) [research]
+- TBEA Co. (SSE:600089; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > UHV and EHV transformers up to 1000 kV
 - Toshiba (private) (no ticker) [research]
   > Large power transformers in Japan
-- Transformers and Rectifiers (India) (TARIL) [research]
+- Transformers and Rectifiers (India) (NSE:TARIL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to 400 kV
 - Virginia Transformer (no ticker) [research]
   > Large power transformers, Rincon GA expansion
-- WEG (WEGE3) [research]
+- WEG (B3:WEGE3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power transformers up to about 400 kV, expanding in US/Mexico
 
-Buyers (they say they purchase it): CEMENTOS PACASMAYO SAA (CPAC); Innate Pharma SA (IPHA, IPHYF); SolarMax Technology, Inc. (SMXT); EDENOR (EDN)
+Buyers (they say they purchase it): CEMENTOS PACASMAYO SAA (CPAC); Innate Pharma SA (IPHA, IPHYF (type unknown)); SolarMax Technology, Inc. (SMXT); EDENOR (EDN)
 
 ## Substation and pad-mount distribution transformers, liquid-filled and dry-type (incl. data-center unit substations)
 
@@ -119,7 +119,7 @@ A distribution transformer steps grid voltage (for example 12-35 kV) down to the
 - AMERICAN SUPERCONDUCTOR CORP /DE/ (AMSC) 2 hits, also in our research, 10-K filed 2026-05-27 [makes it]
   Checked: oil-filled and dry-type distribution transformers via Comtrafo
   https://www.sec.gov/Archives/edgar/data/880807/000143774926018542/amsc20260331_10k.htm
-- ABB (ABBN) [research]
+- ABB (SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) [research]
   > Dry-type distribution transformers (sold liquid-filled business to Hitachi); data center electrification
 - Candidates for later verification (not confirmed) (no ticker) [research]
   > Fuji Electric 6504, Meidensha 6508, Toshiba, Mitsubishi Electric, Daihen 6622 (Japan); Voltamp Transformers, Transformers and Rectifiers India, Shilchar, Hitachi Energy India, CG Power, Bharat Bijlee, Hind Rectifiers (India); TBEA, Sieyuan 002028, Jinpan, China XD (China); Fortune Electric 1519, Chu
@@ -127,29 +127,33 @@ A distribution transformer steps grid voltage (for example 12-35 kV) down to the
   > Pad-mount and substation liquid-filled and dry-type transformers, unit substations
 - GE Vernova / Prolec GE (GEV) [research]
   > Power and distribution transformers via Prolec GE (acquired SPX Transformer Solutions; GE Vernova buying remaining Prolec stake)
-- HD Hyundai Electric (267260) [research]
+- HD Hyundai Electric (KRX:267260; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power and distribution transformers; Alabama plant
-- Hammond Power Solutions (HPS.A) [research]
+- Hammond Power Solutions (TSX:HPS.A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Dry-type transformers (Guelph, Mexico), liquid-filled via Hammond/ Southwest; data center focus
 - Hitachi Energy (no ticker) [research]
   > Distribution and power transformers (South Boston VA, Pennsylvania)
 - Hubbell Inc (Systems Control) (HUBB) [research]
   > Distribution/power transformers via Systems Control and utility products
-- Hyosung Heavy Industries (298040) [research]
+- Hyosung Heavy Industries (KRX:298040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Power and distribution transformers; Memphis plant; North America sales over 1 trillion won
-- Iljin Electric / Jeryong Electric / Kwangmyung Electric (017040, 033100, 103590) [research]
-  > Distribution transformers (pad-mount exports to US); small caps
-- LS Electric (010120) [research]
+- Iljin Electric (KRX:103590; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > [note kept private]
+- Jeryong Electric (KRX:033100; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > [note kept private]
+- Kwangmyung Electric (KRX:017040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > [note kept private]
+- LS Electric (KRX:010120; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformers and switchgear; Utah switchgear plant
 - Sanmina Corporation (SANM) [research]
   > Energy products incl. medium voltage distribution transformers, instrument transformers, switchgear (small share of revenue)
-- Schneider Electric (SU) [research]
+- Schneider Electric (Euronext Paris:SU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Dry-type and liquid-filled distribution transformers (Square D, Trihal cast resin)
-- Siemens Energy (ENR) [research]
+- Siemens Energy (XETRA:ENR; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
   > Power and distribution transformers (Weiz, Charlotte, Richland MS)
 - Virginia Transformer Corp (no ticker) [research]
   > Liquid-filled power and distribution transformers
-- WEG S.A. (WEGE3) [research]
+- WEG S.A. (B3:WEGE3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Distribution and power transformers (Brazil, Mexico, US via Transformers Business)
 
 Buyers (they say they purchase it): SILVERCORP METALS INC (SVM)
@@ -175,40 +179,40 @@ Switchgear is a set of heavy steel cabinets that takes power from the utility or
   https://www.sec.gov/Archives/edgar/data/1449792/000149315224029269/form10-k.htm
 - Sigma Lithium Corp (SGML) 1 hits, 40-F filed 2025-03-31 [buys it]
   https://www.sec.gov/Archives/edgar/data/1848309/000117184325001837/ex_796089.htm
-- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (XXC) 1 hits, 20-F filed 2025-11-18 [supplies inputs or tools]
+- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing); formerly XXC (type unknown)) 1 hits, 20-F filed 2025-11-18 [supplies inputs or tools]
   Checked: copper busbars used in switchgear
   https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/ea0265744-20f_xinxu.htm
-- ABB (ABBN) [research]
+- ABB (SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) [research]
   > MV switchgear (UniGear, ZX, SafeGear), vacuum breakers
 - AZZ Inc (AZZ) [research]
   > Custom switchgear, enclosures, MV/HV bus duct (Infrastructure Solutions)
-- Beijing Creative Distribution Automation (Kelin) (002350) [research]
+- Beijing Creative Distribution Automation (Kelin) (SZSE:002350; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear and ring main units
-- CG Power and Industrial Solutions (CGPOWER) [research]
+- CG Power and Industrial Solutions (NSE:CGPOWER; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear
 - COL Group (to be acquired by Eaton) (no ticker) [research]
   > MV SF6-free switchgear, grid automation, modular power; Turin, Milan, Bergamo, Catania
 - Eaton (ETN) [research]
   > MV and LV switchgear, vacuum interrupters and breakers; buying COL Group
-- Fuji Electric (6504) [research]
+- Fuji Electric (TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear, power distribution
 - GE Vernova (incl. Prolec GE) (GEV) [research]
   > Switchgear in Power Transmission and substation solutions
-- HD Hyundai Electric (267260) [research]
+- HD Hyundai Electric (KRX:267260; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV/HV switchgear and transformers
-- Hitachi Energy (Hitachi Ltd) (6501) [research]
+- Hitachi Energy (Hitachi Ltd) (parent TSE:6501) [research]
   > MV and HV switchgear incl. AirPlus SF6-free GIS
-- Hyosung Heavy Industries (298040) [research]
+- Hyosung Heavy Industries (KRX:298040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV/HV switchgear, GIS and transformers
-- LS Electric (010120) [research]
+- LS Electric (KRX:010120; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV/LV switchgear, e-houses, busway
-- Larsen & Toubro (Electrical and Automation) (LT) [research]
+- Larsen & Toubro (Electrical and Automation) (NSE:LT; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV and LV switchgear
-- Meidensha (6508) [research]
+- Meidensha (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear and vacuum interrupters
 - Mission Critical Group; Toshiba; Ormazabal (Velatia); Lucy Electric; Alfanar; Terasaki; Tavrida (no ticker) [research]
   > MV/LV switchgear and e-houses (privately held; names from knowledge, group entry)
-- Mitsubishi Electric (6503) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear and vacuum interrupters
 - Powell Industries (POWL) [research]
   > Metal-clad and arc-resistant MV switchgear, MV breakers, PCRs, e-houses, bus duct
@@ -216,13 +220,13 @@ Switchgear is a set of heavy steel cabinets that takes power from the utility or
   > Paralleling and transfer switchgear (low and medium voltage)
 - Riot Platforms (ESS Metron) (RIOT) [research]
   > ESS Metron makes low and medium voltage switchgear and PDUs, mainly captive
-- Schneider Electric (SU) [research]
+- Schneider Electric (Euronext Paris:SU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV switchgear (SM6, RM6, Premset, SF6-free), LV switchboards
-- Siemens AG (SIE) [research]
+- Siemens AG (XETRA:SIE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
   > MV switchgear (NXAIR, 8DJH, Blue GIS), Virginia plant with Jabil
-- Sieyuan Electric (002028) [research]
+- Sieyuan Electric (SZSE:002028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > MV/HV switchgear, GIS
-- Zhejiang Chint Electrics (601877) [research]
+- Zhejiang Chint Electrics (SSE:601877; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > LV and MV switchgear and breakers
 - nVent Electric (Electrical Products Group) (NVT) [research]
   > Switchgear, enclosures and bus systems from Avail EPG
@@ -255,21 +259,21 @@ After the site transformer and main switchgear bring power to the building, this
   Checked: busway and modular power infrastructure (SmartRun)
   > Our SmartRun overhead infrastructure portfolio accelerates data center build-outs through pre-engineered and modular power, busway, and integrated infrastructure solutions, enabling faster installation, improved quality, and greater scalability.
   https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm
-- Snap One Holdings Corp. (no ticker) 2 hits, 10-K filed 2024-03-08 [only mentions it]
+- Snap One Holdings Corp. (reporting: terminated 2024-06-24 (15-12G 0001104659-24-074070); equity: delisted 2024-06-14 (25-NSE 0001354457-24-000406); former ticker SNPO) 2 hits, 10-K filed 2024-03-08 [only mentions it]
   > Many vendors have emerged, and may continue to emerge, to provide point products with advanced functionality for use in home and commercial applications, such as thermostats, lighting, power distribution units, doorbells, or surveillance systems that can be controlled by an application on a smartphone or control panel.
   https://www.sec.gov/Archives/edgar/data/1856430/000185643024000016/snpo-20231229.htm
 - Accelevation Holdings Corp. (ACCV) 1 hits, also in our research, 10-Q filed 2026-11-13 [makes it]
   Checked: custom power distribution units and remote power panels
   > This acquisition enhances the Company’s data center power offerings, adding the design, manufacture, and installation of custom power distribution units, remote power panels, and other UL-certified power distribution solutions to the Company’s portfolio of Power Products and solutions.
   https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm
-- AirJoule Technologies Corp. (AIRJ, AIRJW) 1 hits, also in our research, 10-Q filed 2026-11-16 [makes it]
+- AirJoule Technologies Corp. (AIRJ, AIRJW (warrant)) 1 hits, also in our research, 10-Q filed 2026-11-16 [makes it]
   Checked: power distribution units, switchboards
   > Its products include closed-loop dry coolers for liquid cooling, UL-listed switchboards and control panels, coolant distribution units, power distribution units, server rack systems and modular solutions that integrate cooling and power equipment.
   https://www.sec.gov/Archives/edgar/data/1855474/000185547426000006/airj-20260930.htm
 - Telesat Corp (TSAT) 1 hits, 20-F filed 2024-03-28 [buys it]
   > Some of our operations require continuous power supply, and, as a result, current and past operations at our earth stations and other technical facilities include fuel storage, and batteries for back -up generators and uninterruptible power systems.
   https://www.sec.gov/Archives/edgar/data/1845840/000121390024026869/f20f2023_telesatcorp.htm
-- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (XXC) 1 hits, 20-F filed 2025-11-18 [supplies inputs or tools]
+- XINXU COPPER INDUSTRY TECHNOLOGY Ltd (reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing); formerly XXC (type unknown)) 1 hits, 20-F filed 2025-11-18 [supplies inputs or tools]
   Checked: copper busbar used in busway enclosures
   > In electrical power distribution, a copper busbar is used within various applications such as switchgear, panel boards and busway enclosures for the purpose of local high current power distribution.
   https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/ea0265744-20f_xinxu.htm
@@ -277,7 +281,7 @@ After the site transformer and main switchgear bring power to the building, this
   > Hypothesis only: UPS, busway or low-voltage distribution; not verified in this pass (no search budget). Tickers are from my knowledge and unverified.
 - IES Holdings (custom engineered solutions) (IESC) [research]
   > Metal-enclosed bus duct, custom power distribution equipment (mainly a contractor; manufacturing is a segment)
-- Legrand (Starline busway, Raritan PDUs, UPS) (LR) [research]
+- Legrand (Starline busway, Raritan PDUs, UPS) (Euronext Paris:LR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Starline track busway, rack PDUs, UPS
 - Pioneer Power Solutions (PPSI) [research]
   > Power electronics incl. UPS and e-Boost; transformers/switchgear
@@ -285,12 +289,12 @@ After the site transformer and main switchgear bring power to the building, this
   > Switchgear, bus duct (isolated phase/non-segregated), power control rooms with PDUs; data center share of backlog rising
 - Riot Platforms (ESS Metron, captive) (RIOT) [research]
   > LV/MV switchgear and PDUs, mostly for own use
-- Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) (SU) [research]
+- Schneider Electric (APC, Galaxy UPS, I-Line busway, Motivair) (Euronext Paris:SU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > UPS, busway, PDUs, switchgear
 - nVent Electric (NVT) [research]
   > Data center power distribution, racks, enclosures
 
-Buyers (they say they purchase it): CoreWeave, Inc. (CRWV); Rackspace Technology, Inc. (RXT); EDENOR (EDN); Corvex, Inc. (MOVE); Scage Future (SCAG, SCAGW); VivoPower PLC (VIVO)
+Buyers (they say they purchase it): CoreWeave, Inc. (CRWV); Rackspace Technology, Inc. (RXT); EDENOR (EDN); Corvex, Inc. (MOVE); Scage Future (SCAG, SCAGW (warrant)); VivoPower PLC (VIVO)
 
 ## Laminated transformer cores (cut, stacked, step-lap)
 
@@ -304,11 +308,11 @@ A transformer core is the iron backbone that channels magnetic flux between the 
   > The sole US GOES and amorphous-adjacent steel supplier. Core shop (Butler lamination) status not verified.
 - Forgent Power Solutions (FPS) [research]
   > Transformers. Core steel is bought. In-house core cutting is not verified.
-- HD Hyundai Electric (267260) [research]
+- HD Hyundai Electric (KRX:267260; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Captive core cutting and stacking, automated in its Ulsan plant
-- Hyosung Heavy Industries (298040) [research]
+- Hyosung Heavy Industries (KRX:298040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Captive core processing (inferred, not verified)
-- Ilijin Electric (103590) [research]
+- Ilijin Electric (KRX:103590; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformers using GOES cores, with captive core work (inferred)
 - Mangal Electrical Industries (no ticker) [research]
   > CRGO slit coils and cut-to-length step-lap and mitred laminations
@@ -321,7 +325,7 @@ A transformer core is the iron backbone that channels magnetic flux between the 
 - Zhongneng Xingong Power Technology (Wuhan) (no ticker) [research]
   > Silicon-steel slitting and cross-cutting for transformer cores
 
-Buyers (they say they purchase it): Equinox Gold Corp. (EQX); BHP Group Ltd (BHP, BHPLF); First Mining Gold Corp. (FFMGF); Integra Resources Corp. (ITRG); Osisko Development Corp. (OGG, OGGWZ, OSDVF); Aura Minerals Inc. (AUGO); RIO TINTO PLC (RIO, RTPPF); SOUTHERN COPPER CORP/ (SCCO)
+Buyers (they say they purchase it): Equinox Gold Corp. (EQX); BHP Group Ltd (BHP, BHPLF (type unknown)); First Mining Gold Corp. (FFMGF); Integra Resources Corp. (ITRG); Osisko Development Corp. (OGG, OGGWZ (type unknown), OSDVF (type unknown)); Aura Minerals Inc. (AUGO (type unknown); reporting: current (20-F 2026-04-01, 0001171843-26-002127); equity security unresolved); RIO TINTO PLC (RIO, RTPPF (type unknown)); SOUTHERN COPPER CORP/ (SCCO)
 
 ## Grain-oriented electrical steel (GOES), especially high-permeability domain-refined grades
 
@@ -330,27 +334,27 @@ Silicon steel with a Goss texture and insulating coating; sets transformer no-lo
 - CLEVELAND-CLIFFS INC. (CLF) 48 hits, also in our research, 10-Q filed 2026-10-20 [makes it]
   Checked: grain-oriented electrical steel (GOES)
   https://www.sec.gov/Archives/edgar/data/764065/000076406526000115/clf-20260930.htm
-- Baoshan Iron & Steel (Baosteel, China Baowu) (600019) [research]
+- Baoshan Iron & Steel (Baosteel, China Baowu) (SSE:600019; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Hi-B GOES; listed by Zhiyan as a main listed GOES maker
-- Hunan Valin Steel (Hunan Hualing) (000932) [research]
+- Hunan Valin Steel (Hunan Hualing) (SZSE:000932; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Reported new GOES lines: phase 1 100 kt, phase 2 H1 2027
-- JFE Steel (JFE Holdings) (5411) [research]
+- JFE Steel (JFE Holdings) (TSE:5411; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > GOES in Japan; with JSW in India, targeting 350 kt/yr
-- JSW Steel (JSW Electrical Steel JV with JFE) (JSWSTEEL) [research]
+- JSW Steel (JSW Electrical Steel JV with JFE) (JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > GOES at Vijayanagar and Nashik, jointly with JFE Steel
 - NLMK / VIZ-Stal; Aperam South America (Timoteo); Acciai Speciali Terni; Tata Steel; Jiugang; Baotou Weifeng; Puyang (no ticker) [research]
   > Named in hint or search results as GOES makers. Not verified.
-- Nippon Steel Corporation (5401) [research]
+- Nippon Steel Corporation (TSE:5401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Hi-B and domain-refined GOES; owner of US Steel, which plans a GOES line at Big River
-- POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV) (005490, PKX) [research]
+- POSCO Holdings (POSCO, POSCO-Poggenamp Electrical Steel India JV) (PKX, KRX:005490) [research]
   > GOES at Pohang; 20-F lists POSCO-Poggenamp Electrical Steel Pvt (India). Product detail not read.
 - Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic induction heating) (PKOH) [research]
   > Induction heating and melting equipment; the filing names 'electrical steel processing' and 'electrical steel and power infrastructure' as end markets of its Engineered Products segment. Whether it supplies GOES annealing or coating line furnaces is not confirmed.
-- Shougang Co., Ltd (Shougang Zhixin / Qian'an) (000959) [research]
+- Shougang Co., Ltd (Shougang Zhixin / Qian'an) (SZSE:000959; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Hi-B and laser-refined GOES (Qian'an); named in the Zhiyan list
-- Stalprodukt S.A. (STP) [research]
+- Stalprodukt S.A. (WSE:STP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Named in the node hint as a GOES maker; not confirmed by any source I read
-- thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) (TKA) [research]
+- thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) (parent XETRA:TKA) [research]
   > Hi-B GOES (Powercore, Isovac)
 
 Buyers (they say they purchase it): BICYCLE THERAPEUTICS PLC (BCYC); TTEC Holdings, Inc. (TTEC); TXNM ENERGY INC (TXNM); ACUITY INC. (DE) (AYI); Kalaris Therapeutics, Inc. (KLRS); BROADRIDGE FINANCIAL SOLUTIONS, INC. (BR); Direct Digital Holdings, Inc. (DRCT); Mosaic ImmunoEngineering Inc. (CPMV)
@@ -368,14 +372,14 @@ Amorphous metal ribbon is an iron-boron-silicon alloy cast as a very thin foil, 
 - M2i Global, Inc. (MTWO) 1 hits, 10-K filed 2025-02-27 [only mentions it]
   > The full list of critical materials includes aluminum, cobalt, copper*, dysprosium, electrical steel* (grain-oriented electrical steel, non-grain-oriented electrical steel, and amorphous steel), fluorine, gallium, iridium, lithium, magnesium, natural graphite, neodymium, nickel, platinum, praseodymium, terbium, silicon*, and silicon carbide* (asterisked materials are unique to the critical materials list).
   https://www.sec.gov/Archives/edgar/data/1753373/000149315225008533/form10-k.htm
-- Advanced Technology & Materials Co. (AT&M, Antai Technology) (000969) [research]
+- Advanced Technology & Materials Co. (AT&M, Antai Technology) (Shenzhen:000969; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Amorphous and nanocrystalline ribbon and strip; AT&M's ownership is by China Iron & Steel Research Institute (CISRI) and its ticker 000969 comes from my knowledge, not from a source I read
 - Proterial, Ltd. (Metglas Inc., Conway SC) (no ticker) [research]
   > Metglas Fe-based amorphous ribbon for transformer cores (casting in Japan and the US; India plant planned)
-- Qingdao Yunlu Advanced Materials Technology Co. (688190) [research]
+- Qingdao Yunlu Advanced Materials Technology Co. (Shanghai STAR:688190; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Amorphous and nanocrystalline ribbon, strips and cores (identified from the map and the engine's known list; Yunlu's own product page not opened)
 
-Buyers (they say they purchase it): VICTORY CLEAN ENERGY, INC. (VYEY)
+Buyers (they say they purchase it): VICTORY CLEAN ENERGY, INC. (reporting: reports not current (latest periodic report 10-Q 2024-11-19, 0001079973-24-001590; more than 15 months old); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001079973-24-000028 (2024-01-05; item 2.01), 8-K 0001213900-18-010101 (2018-08-02; item 2.01), 8-A12G 0001628280-18-007077 (2018-05-23; a class registered under section 12(g)); formerly VYEY (type unknown))
 
 ## Windings: copper magnet wire, paper-insulated wire and continuously transposed cable (CTC)
 
@@ -384,34 +388,34 @@ Every transformer is two or more coils of insulated metal wire wound around an i
 - Polar Power, Inc. (POLA) 6 hits, 10-K filed 2026-04-15 [buys it]
   > ...ions and meet all UL2200 standards. To maximize operational life, we incorporate (over and above our competition) the following: ● all aluminum, powder coated, enclosure with stainless hardware, which is lightweight and corrosion resistant; ● 105 C rated signal wire, tinned copper strands; ● stainless steel braided covering hoses for fuel and coolant lines; ● Class 220 C magnet wire for alternator windings; ● watertight connectors in place of terminal strips and other non-sealed connectors; and ● our proprietary Supra Controller™ modules that are environmentally sealed............................
   https://www.sec.gov/Archives/edgar/data/1622345/000149315226016671/form10-k.htm
-- Apar Industries (APARINDS) [research]
+- Apar Industries (APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > CTC and transformer winding wire (conductors segment), with enamelled wire
 - Elektrisola (no ticker) [research]
   > Fine and enamelled wire, CTC
-- Furukawa Electric (owner of Essex Furukawa Magnet Wire) (5801) [research]
+- Furukawa Electric (owner of Essex Furukawa Magnet Wire) (TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Magnet wire (Furukawa Magnet Wire, Essex Furukawa) incl. rectangular wire for transformers
-- Jinbei Electric (金杯电工) (002533) [research]
+- Jinbei Electric (金杯电工) (Shenzhen:002533; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Flat magnet wire for transformers and EV motors, cables
-- Precision Wires India (PRECWIRE) [research]
+- Precision Wires India (PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Winding wires and CTC (my knowledge, unverified)
 - Proterial (formerly Hitachi Metals) (no ticker) [research]
   > Magnet wire (rectangular and enamelled)
-- Prysmian (Essex/Encore) (PRY) [research]
+- Prysmian (Essex/Encore) (PRYMF (type unknown), Borsa Italiana:PRY; not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) [research]
   > Magnet wire and building wire (Encore); mainly cable
-- Ram Ratna Wires (RAMRAT) [research]
+- Ram Ratna Wires (RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Winding wires (my knowledge, unverified)
 - Southwire (no ticker) [research]
   > Magnet wire (map says private)
-- Sumitomo Electric Industries (5802) [research]
+- Sumitomo Electric Industries (TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company)) [research]
   > Enamelled and magnet wire (Sumitomo Electric Wintec)
-- WEG S.A. (WEGE3) [research]
+- WEG S.A. (B3:WEGE3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Enamelled wire for own transformers and motors (captive; my knowledge)
-- Zhejiang Hongyuan (Hongyuan Co., 宏远股份) (920018) [research]
+- Zhejiang Hongyuan (Hongyuan Co., 宏远股份) (Beijing Stock Exchange:920018; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformer magnet wire, CTC (transposed conductor), paper-insulated wire
 - von Roll / Isovolta (no ticker) [research]
   > Paper-insulated conductors and CTC, insulation systems
 
-Buyers (they say they purchase it): Kontoor Brands, Inc. (KTB); UPAY (UPYY); Despegar.com, Corp. (DESP); ITC Holdings Corp. (no ticker); NORFOLK SOUTHERN CORP (NSC); NORTHWEST BIOTHERAPEUTICS INC (NWBO); PENNANTPARK INVESTMENT CORP (PNNT); PennantPark Floating Rate Capital Ltd. (PFLA, PFLT)
+Buyers (they say they purchase it): Kontoor Brands, Inc. (KTB); UPAY (UPYY); Despegar.com, Corp. (reporting: terminated 2025-05-27 (15F-12B 0000950103-25-006429); equity: delisted 2025-05-15 (25-NSE 0000876661-25-000335); former ticker DESP); ITC Holdings Corp. (reporting: current (10-Q 2026-11-03, 0001317630-26-000022); equity: delisted 2016-10-14 (8-K 0001104659-16-150305)); NORFOLK SOUTHERN CORP (NSC); NORTHWEST BIOTHERAPEUTICS INC (NWBO); PENNANTPARK INVESTMENT CORP (PNNT); PennantPark Floating Rate Capital Ltd. (PFLT, PFLA (debt))
 
 ## Transformer board, pressboard and insulation paper (cellulose)
 
@@ -427,9 +431,9 @@ Every large oil-filled transformer is wrapped in layers of specially made paper 
   > Electrical insulation papers and pressboard; adding new pressboard machine
 - DuPont (Nomex aramid paper; substitute, not cellulose) (DD) [research]
   > Nomex aramid insulation paper
-- Hitachi Energy (in-house pressboard plants incl. Ludvika, Mysore; Ontario planned) (6501) [research]
+- Hitachi Energy (in-house pressboard plants incl. Ludvika, Mysore; Ontario planned) (parent TSE:6501) [research]
   > Captive and some merchant pressboard and insulation for own transformers
-- Nippon Kodoshi Corporation (3891 (UNVERIFIED)) [research]
+- Nippon Kodoshi Corporation (TSE:3891; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Cellulose specialty and electrical insulating papers; transformer role unverified (own knowledge)
 - Weidmann Electrical Technology (Weidmann Holding AG) (no ticker) [research]
   > Transformerboard, pressboard, insulating paper and moulded insulation components; plants in Switzerland, US, China, India and elsewhere
@@ -444,9 +448,9 @@ Insulated feed-throughs that carry HV leads out of the tank.
   https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm
 - BHEL (no ticker) [research]
   > OIP condenser bushings 52-525 kV
-- CG Power and Industrial Solutions (no ticker) [research]
+- CG Power and Industrial Solutions (listing not verified; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > RIP bushings (claims ~650% capacity increase in 12 months)
-- Hitachi Energy (6501) [research]
+- Hitachi Energy (parent TSE:6501) [research]
   > OIP, RIP and dry bushings to 800 kV AC and HVDC; also captive supply for its transformers
 - Standex International (Grid Technologies) (SXI) [research]
   > Instrument transformers, current sensors and bushings (small grid-tech segment)
@@ -499,28 +503,30 @@ Mechanisms that change turns ratio under load; a mechanical component whose reli
 - FORTUNA SILVER MINES INC (FSM) 1 hits, 40-F filed 2024-03-28 [buys it]
   > Energy requirements at the operation are provided by a State power line of 115 kV which supplies two power transformers of 7 to 8 MVA capacity.
   https://www.sec.gov/Archives/edgar/data/1341335/000155837024004237/tmb-20231231xex99d1.htm
-- ABB / Mitsubishi Electric (vacuum interrupters) (SIX:ABBN, TSE:6503) [research]
+- ABB (SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) [research]
   > Vacuum interrupters; Mitsubishi lists interrupters for OLTC
 - Elprom Heavy Industries (no ticker) [research]
   > OLTCs (named in market report listing as major global maker)
 - Hitachi Energy (ABB Power Grids heritage; owned by Hitachi) (no ticker) [research]
   > UZ/VUCG tap changers (own brand) for in-house and third-party transformers
-- Hyosung Heavy Industries (tap changers) (no ticker) [research]
+- Hyosung Heavy Industries (tap changers) (listing not verified (research names KRX); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > OLTCs (mentioned as capturing regional procurement share)
 - Maschinenfabrik Reinhausen GmbH (MR) (no ticker) [research]
   > OLTCs (vacuum and oil), drives, motor-drives, monitoring; ~50% global share per broker snippet
-- Shandong/Jiangsu Huaming Power Equipment (华明装备) (002270) [research]
+- Mitsubishi Electric (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > Vacuum interrupters; Mitsubishi lists interrupters for OLTC
+- Shandong/Jiangsu Huaming Power Equipment (华明装备) (SZSE:002270; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > On-load tap changers (core business, incl. vacuum OLTCs), de-energized tap changers, transformer accessories
 - Suzhou Silver Technology (no ticker) [research]
   > OLTCs (named in market report)
 
-Buyers (they say they purchase it): CEMENTOS PACASMAYO SAA (CPAC); Innate Pharma SA (IPHA, IPHYF); SolarMax Technology, Inc. (SMXT); EDENOR (EDN)
+Buyers (they say they purchase it): CEMENTOS PACASMAYO SAA (CPAC); Innate Pharma SA (IPHA, IPHYF (type unknown)); SolarMax Technology, Inc. (SMXT); EDENOR (EDN)
 
 ## Tanks, radiators and heavy steel fabrication (transformer tanks, covers, conservators)
 
 A power transformer is a steel core and copper windings sitting in a sealed, welded steel box (the tank) filled with insulating oil. The tank holds the oil and active part, carries the weight and short-circuit forces, and must be leak-tight for 30-40 years. Radiators (banks of thin pressed-steel panels or corrugated fins bolted or welded to the tank) shed the heat the oil carries away; the cover, conservator (an oil expansion drum) and fittings complete the enclosure. They are made by cutting and bending carbon-steel plate and sheet, welding with certified procedures, stress-relieving large tanks, then vacuum, pressure and leak testing and painting. The work is low-tech compared with cores or windings but needs large floor space, cranes, skilled welders and QA. Most big transformer OEMs (Hitachi Energy, Siemens Energy, GE Vernova/Prolec, Hyosung, HD Hyundai Electric, LS Electric, Chinese majors) fabricate in house; independent tank and radiator shops (India, Turkey, Eastern Europe, US Midwest) supply smaller OEMs and overflow. It is rarely the hardest bottleneck but can be a local one when welders and heavy-fab floor space are short. Evidence on this node is thin; most maker information below is hypothesis.
 
-- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [only mentions it]
+- ArcelorMittal (MT, AMSYF (type unknown), ARCXF (type unknown)) 6 hits, 20-F filed 2026-03-06 [only mentions it]
   > Its products are mainly used in the automotive industry and in household appliances, tubes, containers, radiators and construction.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm
 - MODINE MANUFACTURING CO (MOD) 6 hits, 10-K filed 2026-05-27 [makes it]
@@ -529,16 +535,16 @@ A power transformer is a steel core and copper windings sitting in a sealed, wel
   https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm
 - Ares Group (no ticker) [research]
   > Transformer tanks (Turkey, Serbia planned) and transformer cooling fans
-- Atlanta Electricals Ltd (ATLANTA (UNVERIFIED)) [research]
+- Atlanta Electricals Ltd (ATLANTA (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformer tanks and radiators (robotic facility) alongside power and distribution transformers; may be mainly captive
 - Hi-Tech Radiators (no ticker) [research]
   > Transformer radiators and tanks
 - Hitachi Energy / Siemens Energy / GE Vernova-Prolec / Hyosung Heavy / HD Hyundai Electric / LS Electric (no ticker) [research]
   > Captive tank and radiator fabrication for their own transformers (hypothesis from industry practice)
-- Sieyuan Electric (002028) [research]
+- Sieyuan Electric (SZSE:002028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Transformers; tanks presumed in-house
 
-Buyers (they say they purchase it): Kingfish Holding Corp (no ticker); AUTOZONE INC (AZO); IES Holdings, Inc. (IESC); Solaris Energy Infrastructure, Inc. (SEI)
+Buyers (they say they purchase it): Kingfish Holding Corp (reporting: current (10-Q 2026-08-14, 0001477932-26-005001); equity: delisted 2010-01-15 (8-K 0001165527-10-000043)); AUTOZONE INC (AZO); IES Holdings, Inc. (IESC); Solaris Energy Infrastructure, Inc. (SEI)
 
 ## Insulating oil: naphthenic mineral oil, natural esters and synthetic esters
 
@@ -547,7 +553,7 @@ Insulating oil fills the tank of a liquid-filled transformer. It insulates betwe
 - KOREA ELECTRIC POWER CORP (KEP) 3 hits, 20-F filed 2026-04-29 [buys it]
   > For example, under the Persistent Organic Pollutants Management Act enacted in 2007, we are required to remove polychlorinated biphenyl, or PCBs, a toxin, from the insulating oil of our transformers by 2027.
   https://www.sec.gov/Archives/edgar/data/887225/000119312526190113/d86100d20f.htm
-- PUBLIC SERVICE ENTERPRISE GROUP INC (PEG) 1 hits, 10-K filed 2024-02-26 [only mentions it]
+- [note kept private]
   > Jersey City, New Jersey Subsurface Feeder Cable Matter In October 2016, a discharge of dielectric fluid from subsurface feeder cables located in the Hudson River near Jersey City, New Jersey, was identified and reported to the NJDEP.
   https://www.sec.gov/Archives/edgar/data/788784/000162828024006885/pseg-20231231.htm
 - Calumet, Inc. (CLMT) [research]
@@ -563,7 +569,7 @@ Insulating oil fills the tank of a liquid-filled transformer. It insulates betwe
 - Petro-Canada Lubricants (HF Sinclair) (no ticker) [research]
   > Paraffinic and some naphthenic-type electrical oils (hypothesis)
 - Shell, Idemitsu, ENEOS, Sinopec, PetroChina Kunlun, Apar Industries, Gandhar Oil, Savita Oil (no ticker) [research]
-  > Transformer oil from my knowledge (not verified here); candidates for follow-up with tickers and market caps
+  > [note kept private]
 
 Buyers (they say they purchase it): CONSOLIDATED EDISON INC (ED); NextDecade Corp (NEXT); CLEVELAND-CLIFFS INC. (CLF); Worthington Steel, Inc. (WS); AMTECH SYSTEMS INC (ASYS); GoPro, Inc. (GPRO); Liberty Energy Inc. (LBRT); PURE CYCLE CORP (PCYO)
 
@@ -575,22 +581,22 @@ Sealed contact bottles that break MV current.
   Checked: medium-voltage vacuum circuit breakers and switchgear
   > For example, Powell’s expertise in vacuum circuit breaker engineering is internationally recognized, and leveraging this expertise in the development of new products will help us expand into a broader range of application spaces and industry sectors.
   https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm
-- ABB Ltd (ABBN) [research]
-  > Vacuum interrupters for its own VCBs. Large cap.
-- Chengdu Xuguang Electronics (旭光电子) (600353) [research]
+- ABB Ltd (SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) [research]
+  > [note kept private]
+- Chengdu Xuguang Electronics (旭光电子) (SSE:600353; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters and ceramic parts (named in market-report vendor lists). Ticker and listing come from my own knowledge, not from the search.
 - Eaton Corporation plc (ETN) [research]
-  > Vacuum interrupters for its VCBs and Cooper OLTCs. Large cap, one line only.
+  > [note kept private]
 - Maschinenfabrik Reinhausen (MR) (no ticker) [research]
   > Its own OLTC-specific vacuum interrupters ('Advanced Interrupter Technology') used in VACUTAP. Captive supply.
-- Meidensha Corporation (6508) [research]
+- Meidensha Corporation (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters and vacuum circuit breakers (including 'green' SF6-free HV VCBs). Sells interrupters externally from North America.
-- Mitsubishi Electric Corporation (6503) [research]
-  > Vacuum interrupters for its own VCBs. Large cap.
-- Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) (600379) [research]
+- Mitsubishi Electric Corporation (TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > [note kept private]
+- Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) (SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters (MV, with 126 kV and 252 kV in development). Largest Chinese maker by its own claim.
-- Siemens AG (SIE) [research]
-  > Vacuum interrupters (in-house for switchgear). Large cap.
+- Siemens AG (XETRA:SIE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
+  > [note kept private]
 - Toshiba (private since 2023) (no ticker) [research]
   > Vacuum interrupters named in market lists. Ownership statement is from my own knowledge.
 - Wuhan Feite (no ticker) [research]
@@ -607,13 +613,13 @@ Switchgear is the heavy electrical equipment that switches and protects power ci
 - EVERSOURCE ENERGY (ES) 2 hits, 10-K filed 2026-02-17 [buys it]
   > ...ssions from 2018 through 2024 from initiatives including improved energy efficiency at our buildings, utilizing alternative fuels and introducing more hybrid and electric vehicles into the company fleet, reducing emissions of methane by replacing leak-prone natural gas pipes, improving maintenance of SF6 gas-insulated electrical equipment and piloting innovative SF6-free technologies thereby reducing SF6 emissions, and supporting the overall interconnection of clean energy to the region thereby helping reduce the carbon intensity of line losses across the electric grid............................
   https://www.sec.gov/Archives/edgar/data/72741/000162828026008461/es-20251231.htm
-- ABB (ABBN) [research]
+- ABB (SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company)) [research]
   > SF6-free MV switchgear using dry air (UniSec Air, SafeRing Air)
 - GE Vernova (GEV) [research]
   > SF6-free GIS using g3 (fluoronitrile/CO2/O2) gas mixture; finished switchgear, not the additive chemical
 - Hitachi Energy (AirPlus) (no ticker) [research]
   > SF6-free GIS using AirPlus (C5-FK/CO2/O2) mixture; finished switchgear
-- Siemens Energy (ENR) [research]
+- Siemens Energy (XETRA:ENR; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
   > Blue GIS (clean air, vacuum interrupter) HV switchgear; Siemens AG also dry-air MV
 
 Buyers (they say they purchase it): GE Vernova Inc. (GEV)
@@ -640,15 +646,15 @@ Copper and aluminum conductor stock is the metal that carries current inside tra
 - KADANT INC (KAI) 16 hits, 10-Q filed 2026-11-10 [only mentions it]
   > Department of Commerce has imposed tariffs of 50% on numerous categories of steel, aluminum, and copper products, under Section 232 of the Trade Expansion Act of 1962, and has expanded these tariffs to include certain derivative products subject to a 25% tariff.
   https://www.sec.gov/Archives/edgar/data/886346/000088634626000064/kai-20261003.htm
-- Aurubis (NDA) [research]
+- Aurubis (Xetra:NDA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Copper wire rod and shapes (busbar profiles), per IEA note on rod fabrication.
 - Freeport-McMoRan (FCX) [research]
   > Continuous cast copper rod from its own cathode (Freeport Copper Products).
-- KGHM Polska Miedz (KGH) [research]
+- KGHM Polska Miedz (WSE:KGH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Copper wire rod (Cu-OFE and ETP) from own cathode (knowledge).
 - Mueller Industries (MLI) [research]
   > Copper and brass bar, rod and shapes (from knowledge; not verified in this pass).
-- Prysmian (incl. Encore Wire) (PRY) [research]
+- Prysmian (incl. Encore Wire) (PRYMF (type unknown), Borsa Italiana:PRY; not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line) [research]
   > Copper rod in-house for wire and cable (Encore rod mill in Texas, from knowledge).
 - Southern Copper (SCCO) [research]
   > Refined copper rod from a copper rod plant in Mexico; also lists copper busbar in an exhibit.
@@ -658,16 +664,16 @@ Copper and aluminum conductor stock is the metal that carries current inside tra
   > Operates a copper rod manufacturing facility (per management bio in 10-K; scale unknown).
 - Wieland-Werke (no ticker) [research]
   > Copper bar, rod and busbar stock (knowledge).
-- Xinxu Copper Industry Technology (Anhui Xinxu) (XXC) [research]
+- Xinxu Copper Industry Technology (Anhui Xinxu) (reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing)) [research]
   > T2 copper busbars, tin-plated copper bars, copper rods, electrolytic copper and aluminum bar; direct busbar maker.
 
-Buyers (they say they purchase it): Lucid Group, Inc. (LCID); RELIANCE, INC. (RS); Star Gold Corp. (SRGZ); AURA SYSTEMS INC (AUSI); Ryerson Holding Corp (RYZ); Greenwave Technology Solutions, Inc. (GWAV); STANDEX INTERNATIONAL CORP/DE/ (SXI); ZHEN DING RESOURCES INC. (RBTK)
+Buyers (they say they purchase it): Lucid Group, Inc. (LCID); RELIANCE, INC. (RS); Star Gold Corp. (SRGZ); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); Ryerson Holding Corp (RYZ); Greenwave Technology Solutions, Inc. (GWAV); STANDEX INTERNATIONAL CORP/DE/ (SXI); ZHEN DING RESOURCES INC. (RBTK)
 
 ## High-voltage porcelain, alumina ceramic and silicone-rubber housings
 
 This is the hard outer shell that lets high voltage pass into or out of a transformer or breaker without leaking to ground. It must not conduct, must shed water and pollution, survive arcing and temperature swings, and not crack under pressure. Porcelain is made by shaping a clay, feldspar and quartz mix, glazing it and firing it in a kiln for days; large hollow pieces often crack, so yield is the cost driver. Vacuum interrupter envelopes are higher-purity alumina with a metal coating, brazed to copper end caps so a vacuum holds for decades. Composite housings mould silicone rubber over a glass-fibre tube, are lighter and shatter-resistant, and are the main substitute. NGK of Japan is the best-known porcelain name; Kyocera and CoorsTek lead technical alumina; a large Chinese industry (Jiangxi, Liaoning) supplies volume. It is hard because of long kiln cycles, yield losses and type-testing rather than scarce materials. Most of this is from my own knowledge, not primary sources (hypothesis).
 
-- Bharat Heavy Electricals (BHEL) (BHEL) [research]
+- Bharat Heavy Electricals (BHEL) (NSE:BHEL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Insulators at its Jagdishpur plant (from knowledge)
 - CeramTec (no ticker) [research]
   > Technical ceramics
@@ -675,17 +681,17 @@ This is the hard outer shell that lets high voltage pass into or out of a transf
   > Porcelain and composite insulators; listing status unknown
 - CoorsTek (no ticker) [research]
   > Technical alumina ceramics
-- Grasim Industries (Aditya Birla Insulators) (GRASIM) [research]
+- Grasim Industries (Aditya Birla Insulators) (NSE:GRASIM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Porcelain and disc insulators (from knowledge)
 - Hubbell Inc (HUBB) [research]
   > Porcelain and polymer insulators and bushing-related hardware via Hubbell Power Systems (from knowledge)
-- Kyocera Corp (6971) [research]
+- [note kept private]
   > Metallized alumina ceramic components; likely interrupter envelopes (hypothesis, from knowledge)
-- Morgan Advanced Materials (Wesgo/Technical Ceramics) (MGAM) [research]
+- Morgan Advanced Materials (Wesgo/Technical Ceramics) (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Metallized alumina ceramic and ceramic-to-metal parts, possibly interrupter envelopes (hypothesis)
-- NGK Insulators (NGK Corporation) (5333) [research]
+- NGK Insulators (NGK Corporation) (TSE:5333; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Porcelain suspension, post and hollow insulators and bushing porcelain; world's largest HV porcelain maker (hypothesis)
-- Pfisterer Holding SE (no ticker) [research]
+- Pfisterer Holding SE (listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Composite insulators and cable accessories (from knowledge; listed in Frankfurt 2025, ticker unconfirmed)
 - Preformed Line Products (PLPC) [research]
   > Polymer (composite) insulators and string hardware for utilities
@@ -726,7 +732,7 @@ Inside a large power transformer, copper or aluminium conductor is wound into bi
 - Virginia Transformer (no ticker) [research]
   > In-house transformer testing in the US
 
-Buyers (they say they purchase it): Verde Clean Fuels, Inc. (VGAS, VGASW); PERPETUA RESOURCES CORP. (PPTA); Tactical Resources Corp. (TREO)
+Buyers (they say they purchase it): Verde Clean Fuels, Inc. (VGAS, VGASW (warrant)); PERPETUA RESOURCES CORP. (PPTA); Tactical Resources Corp. (TREO)
 
 ## Transformer monitoring, DGA sensors, protection relays
 
@@ -752,39 +758,39 @@ A large power transformer is filled with insulating oil. When it starts to fail 
   > Transformer monitoring, bushing monitors, sensors, fault recorders
 - Schweitzer Engineering Laboratories (SEL), Camlin, Beckwith, Basler, Siemens, ABB, Eaton, Littelfuse (relays) (no ticker) [research]
   > Protection relays and monitoring; SEL is employee-owned private; Littelfuse (NASDAQ:LFUS) makes protection and monitoring relays
-- Vaisala (VAIAS) [research]
+- Vaisala (Nasdaq Helsinki:VAIAS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Optimus OPT100 online multi-gas DGA monitor, hydrogen and moisture sensors
 
 ## Crepe/kraft paper cores and condenser foils plus epoxy for RIP/RIS impregnation
 
 Condenser core materials for HV bushings: (a) crepe paper (RIP) or polyester-based synthetic fabric/mat (RIS) wound with aluminium grading foils, vacuum-impregnated with epoxy; (b) kraft paper for OIP cores (oil-impregnated); (c) bushing-grade cycloaliphatic/anhydride-cured epoxy casting systems. Specification: low partial discharge, low tan delta, void-free impregnation up to 245-800 kV class.
 
-- CG Power and Industrial Solutions (CGPOWER) [research]
+- CG Power and Industrial Solutions (CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > RIP bushings, with capacity reportedly up about 650% in 12 months. Whether it makes its own cores is unknown.
 - GE Vernova (GEV) [research]
   > RIP/RIS dry bushings up to 245 kV (Sesto San Giovanni)
-- Hitachi Energy (ABB heritage) (no ticker) [research]
+- Hitachi Energy (ABB heritage) (parent TSE:6501) [research]
   > OIP, RIP and RIS bushings, with cores made in-house
 - Hubbell Inc (HUBB) [research]
-  > Utility T&D components including bushings. Large cap, one line only; not confirmed as HV condenser bushing maker.
+  > [note kept private]
 - Huntsman Corporation (Advanced Materials, Araldite) (HUN) [research]
   > Epoxy and polyurethane insulating materials; the 10-K names insulating materials for motors, generators, switchgear, distribution and instrument transformers, and insulators and bushings for electrical power applications.
 - Pfiffner Group (Moser Glaser) (no ticker) [research]
   > Originated RIP in 1958; developed RIS (polyester). Makes DURESCA RIP/RIS bushings.
-- Sieyuan Electric (002028) [research]
+- Sieyuan Electric (SZSE:002028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > 420 kV RIP bushings (Greek national grid project press release); core supply chain unknown.
-- Yash Highvoltage Ltd (544310) [research]
+- Yash Highvoltage Ltd (BSE:544310; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > RIP/RIS and other HV transformer bushings. It is a core consumer rather than a core maker today; it plans in-house RIP/RIS cores at the new Vadodara plant.
 
 ## High-temperature box annealing, decarburization and coating line furnaces for GOES
 
 Process furnaces for GOES: (a) high-temperature annealing (secondary recrystallisation, c.1,150-1,200 C, hydrogen/nitrogen atmosphere) as batch box/bell furnaces or, newer, continuous tunnel furnaces; (b) continuous decarburizing/nitriding and MgO/insulation-coating lines (typically ~100 kt/yr per line); (c) annealing/pickling and flattening/coating lines. Large custom-engineered, multi-year turnkey lines.
 
-- Andritz (Andritz Metals) (ANDR) [research]
+- Andritz (Andritz Metals) (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Annealing/coating lines and a new furnace concept for electrical steel, mainly NGO
-- Chugai Ro (1964) [research]
+- Chugai Ro (TSE:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Industrial furnaces incl. annealing lines; GOES capability unconfirmed
-- Danieli (DAN) [research]
+- Danieli (Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Electrical steel processing equipment (not confirmed for GOES in this research)
 - Fives Group (Fives Stein / Fives Pillard) (no ticker) [research]
   > Complete electrical-steel processing lines: GO decarburizing and coating, annealing/pickling, annealing furnaces (Sanbao, Yongfeng, JSW)
@@ -792,7 +798,7 @@ Process furnaces for GOES: (a) high-temperature annealing (secondary recrystalli
   > High-temperature tunnel furnaces for GOES annealing (JSW JFE Nashik)
 - Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) (PKOH) [research]
   > Induction heating/melting equipment; no evidence found of GOES annealing furnaces
-- Primetals Technologies (no ticker) [research]
+- Primetals Technologies (parent TSE:7011) [research]
   > ESP line for GO/NGO grades (Shanxi Jingang); electrical steel lines
 - SMS group (no ticker) [research]
   > Electrical steel lines (not confirmed for GOES)
@@ -820,7 +826,7 @@ Reactive, low-impurity MgO powder (citric acid activity CAA, hydration and slurr
   > Magnesia and magnesium hydroxide products in the US. No evidence found of electrical-steel-grade MgO. Listed only as a possible Western maker.
 - Shanxi Yinsheng Technology (no ticker) [research]
   > Silicon-steel-grade MgO annealing separator. It is reported to hold more than 70% of the Chinese domestic market and to supply top steelmakers.
-- Tateho Chemical Industries Co., Ltd. (UNVERIFIED) [research]
+- Tateho Chemical Industries Co., Ltd. (listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Electrical-steel-grade MgO for annealing separators, made from bittern (seawater magnesium). Its recruitment page says it makes MgO for electrical steel sheet. Likely MgO for annealing separators, listed from my training knowledge and not confirmed by any source here. It is one of the Japanese high-
 
 ## Specialist crepe paper, synthetic (polyester) substrate and aluminium grading foil for condenser cores
@@ -842,30 +848,30 @@ CuCr contact discs/cups (typically Cr 25-50 wt%, e.g. CuCr25/CuCr50) for vacuum 
 
 - Doduco (Germany) (no ticker) [research]
   > Electrical contact materials incl. CuCr (not confirmed in this research)
-- Meidensha (Japan) (6508 (UNVERIFIED)) [research]
+- Meidensha (Japan) (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters with in-house CuCr; claim of ultra-high-purity CuCr from a vendor sales page only
-- Modison Metals Limited (no ticker) [research]
+- Modison Metals Limited (listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Copper chromium discs for MV/HV; powder metallurgy or melt-alloyed in house
 - Plansee Group (Plansee SE) (no ticker) [research]
   > CuCr switching contacts (Plansee Shanghai CuCr production since 2013 from Swiss plant know-how) for 1-245 kV VCBs
-- Shaanxi Sirui Advanced Materials (斯瑞新材) (688102) [research]
+- Shaanxi Sirui Advanced Materials (斯瑞新材) (SSE STAR:688102; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > CuCr and CuW medium/high-voltage contact products (contact discs) plus high-strength high-conductivity copper alloys, optical module bases, space thrust-chamber parts
-- Zhejiang Baoguang (宝光股份, Baoguang Co.) (600379) [research]
+- Zhejiang Baoguang (宝光股份, Baoguang Co.) (SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters and vacuum switchgear, reportedly with in-house CuCr (full chain control per engine notes)
 
 ## Metallized alumina ceramic insulator envelopes (95% Al2O3, Mo-Mn metallization)
 
 Tubular 92-96% Al2O3 ceramic cylinders (often glazed) with Mo-Mn (moly-manganese) metallized ends plus Ni plating, hermetic and vacuum-tight, brazed to Cu/stainless end caps to form the vacuum interrupter envelope. Rated roughly 0.38 kV to 252 kV (Baoguang) or about 6-80 kV (Kyocera MV tubes). Needs tight dimensional tolerance and leak-free metallization.
 
-- Carborundum Universal Ltd (CUMI) - Murugappa Group (CARBORUNIV) [research]
+- Carborundum Universal Ltd (CUMI) - Murugappa Group (NSE:CARBORUNIV; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-purity alumina metallized ceramic cylinders for vacuum interrupters (Mo-Mn plus Ni plating); self-described world no. 2 supplier
 - CeramTec GmbH (no ticker) [research]
   > Listed by the task as a known maker of metallized ceramics for vacuum interrupters; not confirmed in this run
 - CoorsTek (no ticker) [research]
   > Named in a market report as a ceramic vacuum interrupter participant; unverified
-- Kyocera Corp (6971) [research]
+- [note kept private]
   > Ceramic insulator tubes (metallized) for vacuum interrupters, MV switchgear about 6-80 kV, with dedicated mass-production line
-- Shaanxi Baoguang Vacuum Electric Device (宝光股份) (600379) [research]
+- Shaanxi Baoguang Vacuum Electric Device (宝光股份) (SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Metallized alumina ceramic envelopes for vacuum interrupters (0.38-252 kV) alongside its own vacuum interrupters; powder, forming, sintering, metallization and vacuum brazing in-house; extending to CT/X-ray tube and semiconductor-equipment ceramics
 - Xiamen Innovacera Advanced Materials (no ticker) [research]
   > High-purity alumina metallized ceramic cylinders (self-described lead supplier)
@@ -889,7 +895,7 @@ Fine silicon-steel-grade MgO powder (from calcined Mg(OH)2 or seawater/brine mag
   > Magnesia-based products; no GOES separator link found.
 - Shanxi Yinsheng Technology (no ticker) [research]
   > Silicon-steel-grade MgO and additives for GOES high-temperature annealing separator; 13 rotary-kiln lines; reportedly over 70% of China domestic share (unverified).
-- Tateho Chemical Industries Co., Ltd. (UNVERIFIED) [research]
+- Tateho Chemical Industries Co., Ltd. (listing not verified (research names Tokyo); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Silicon-steel-grade MgO for annealing separators (patent filing for MgO for annealing separators and GOES, JP6472767B2 per task); also MLCC-grade MgO, where a vendor report says it leads.
 
 Buyers (they say they purchase it): FTAI Infrastructure Inc. (FIP); ADURO CLEAN TECHNOLOGIES INC. (ADUR); Aqua Metals, Inc. (AQMS); NuCana plc (NCNA); Ocuphire Pharma, Inc. (IRD); AMERICAN BATTERY TECHNOLOGY Co (ABAT); BioNexus Gene Lab Corp (BGLC); Birchtech Corp. (BCHT)
@@ -904,7 +910,7 @@ Grain-oriented electrical steel (GOES) is the thin silicon steel that forms the 
 - Algoma Steel Group Inc. (ASTL) 6 hits, 40-F filed 2026-03-12 [buys it]
   > We also operate Canada’s only discrete plate rolling mill, which is 166 inches wide, as well as discrete plate heat treating.
   https://www.sec.gov/Archives/edgar/data/1860805/000119312526102628/d92446dex991.htm
-- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [buys it]
+- ArcelorMittal (MT, AMSYF (type unknown), ARCXF (type unknown)) 6 hits, 20-F filed 2026-03-06 [buys it]
   > Plans at ArcelorMittal Calvert include an annealing pickling line, cold-rolling mill, annealing coating line, packaging and slitter line, and ancillary equipment needed for operations.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm
 - CONSTELLIUM SE (CSTM) 6 hits, 10-K filed 2026-02-25 [buys it]
@@ -913,7 +919,7 @@ Grain-oriented electrical steel (GOES) is the thin silicon steel that forms the 
 - GRUPO SIMEC, S.A.B. de C.V. (SIM) 6 hits, 20-F filed 2026-07-31 [only mentions it]
   > Steel manufacturing processes are dependent on critical steel-making equipment, such as furnaces, continuous casters, rolling mills and electrical equipment (such as transformers), and such equipment may incur downtime as a result of unanticipated failures or other events, such as fires, explosions, furnace breakdowns or as a result of natural disasters, accidents, epidemics or pandemics or severe weather conditions.
   https://www.sec.gov/Archives/edgar/data/887153/000121390026083889/ea0299895-20f_grupo.htm
-- TENARIS SA (TNRSF, TS) 6 hits, 20-F filed 2026-03-31 [only mentions it]
+- TENARIS SA (TS, TNRSF (type unknown)) 6 hits, 20-F filed 2026-03-31 [only mentions it]
   > ...realize anticipated synergies could harm our growth, competitive position, and profitability. 20 Annual Report 2025 Disruptions to our manufacturing processes could adversely impact our operations, affect customer service levels or our reputation, or expose us to liability and, consequently, adversely affect our financial results Our steel pipe manufacturing processes depend on the operation of critical steelmaking equipment, such as EAF, continuous casters, rolling mills, heat treatment and various operations that support them, such as our power generation facilities............................
   https://www.sec.gov/Archives/edgar/data/1190723/000155485526000490/ts-20251231.htm
 - Ternium S.A. (TX) 6 hits, 20-F filed 2026-03-31 [buys it]
@@ -925,7 +931,7 @@ Grain-oriented electrical steel (GOES) is the thin silicon steel that forms the 
 - COMMERCIAL METALS Co (CMC) 4 hits, 10-K filed 2026-10-16 [buys it]
   > 4 Our steel mill operations consist of six EAF mini mills, four EAF micro mills and one rerolling mill.
   https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm
-- GERDAU S.A. (GGB) 4 hits, 20-F filed 2026-03-13 [only mentions it]
+- GERDAU S.A. (GGB (preferred); reporting: current (20-F 2026-03-13, 0001104659-26-027678); equity security unresolved) 4 hits, 20-F filed 2026-03-13 [only mentions it]
   > These interruptions result from: (i) unpredictable/periodic equipment failures, which are essential to the development of the production processes of Gerdau, such as steelmaking equipment, its electric arc furnaces, continuous casters, gas-fired reheat furnaces, rolling mills and electrical equipment, including high-output transformers; and/or (ii) unanticipated events such as fires, explosions or severe weather conditions.
   https://www.sec.gov/Archives/edgar/data/1073404/000110465926027678/ggb-20251231x20f.htm
 - SOUTHERN COPPER CORP/ (SCCO) 3 hits, 10-K filed 2026-02-27 [buys it]
@@ -934,81 +940,81 @@ Grain-oriented electrical steel (GOES) is the thin silicon steel that forms the 
 - STEEL DYNAMICS INC (STLD) 3 hits, 10-K filed 2026-02-27 [buys it]
   > ​ 10 Table of Contents Steel Operations Segment ​ Our steel operations consist of electric arc furnace steel mills that produce steel from ferrous scrap and scrap substitutes, using continuous casting and automated rolling mills, along with numerous steel coating, processing, and warehouse operations.
   https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm
-- Andritz AG (ANDR) [research]
+- Andritz AG (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Reversing cold rolling mill and S6-high cold mill for electrical steel, plus annealing coating lines
 - Chinese mill makers (CERI, Taiyuan Heavy Industry SSE:600169, China First Heavy / Erzhong, others) (no ticker) [research]
   > Domestic 20-high and reversing cold mills for silicon steel (my knowledge, not searched)
-- Danieli & C. (DAN) [research]
+- Danieli & C. (Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Cold rolling tandem mills (6-high) for non-oriented silicon steel; also reversing mills (hypothesis)
 - Fives Group (DMS 20Hi EcoMill) (no ticker) [research]
   > 20-high cold mills (DMS 20Hi EcoMill) for electrical steel
-- Primetals Technologies (7011) [research]
+- Primetals Technologies (parent TSE:7011) [research]
   > Sendzimir-type and split-type 20-high mills and tandem cold mills for silicon steel, with annealing lines
 - SMS group GmbH (no ticker) [research]
   > Reversing cold mills for grain-oriented steel; automation upgrade on the thyssenkrupp Electrical Steel mill
 - Sendzimir (Sendzimir Inc., licensor of the 20-high design) (no ticker) [research]
   > Original 20-high mill design and licences; current owner not verified
 
-Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP); Greenwave Technology Solutions, Inc. (GWAV); HAYNES INTERNATIONAL INC (HAYN)
+Buyers (they say they purchase it): AMPCO PITTSBURGH CORP (AP); Greenwave Technology Solutions, Inc. (GWAV); HAYNES INTERNATIONAL INC (reporting: terminated 2024-12-02 (15-12G 0000950142-24-002866); equity: delisted 2024-11-21 (25-NSE 0001354457-24-000884); former ticker HAYN)
 
 ## Low-carbon silicon steel slabs with inhibitors (AlN/MnS), hot-rolled bands
 
 Grain-oriented electrical steel (GOES) is the special steel in transformer cores. Its magnetic quality depends on crystal grains all lining up in one direction. That alignment is set up at the very start: the steel is made with about 3% silicon and exact trace amounts of aluminium, nitrogen, manganese and sulfur, which form microscopic particles (inhibitors) that later steer grain growth. The steel is cast into slabs, heated near its melting range to dissolve the particles, hot-rolled into a coil (hot band), and cooled so the particles re-form at the right size. Each integrated GOES producer does this in its own steel plant; I found no merchant market selling these slabs or hot band. It is hard because the chemistry window is narrow, the very high slab reheat temperature is unusual, and the know-how is guarded by a handful of firms (Nippon Steel, JFE, POSCO, Cleveland-Cliffs, Baowu, thyssenkrupp). Capacity is therefore the same as GOES capacity, not a separately purchased constraint.
 
-- Aperam (Timoteo, Brazil) (APAM) [research]
+- Aperam (Timoteo, Brazil) (Euronext Amsterdam:APAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > GOES slab/hot band at Timoteo (hypothesis)
-- Baoshan Iron & Steel (Baosteel, China Baowu) (600019) [research]
+- Baoshan Iron & Steel (Baosteel, China Baowu) (SSE:600019; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house GOES slab and hot band, Shanghai
 - Baotou Steel Weifeng; Acciai Speciali Terni; Wuhan iron and steel (WISCO) (no ticker) [research]
   > GOES makers possibly with captive slab (hypothesis)
 - Cleveland-Cliffs Inc. (CLF) [research]
   > Melts, casts and hot-rolls GOES slabs/hot band at Butler Works, PA (sole US GOES maker)
-- Hunan Valin Steel (Hualing) (000932) [research]
+- Hunan Valin Steel (Hualing) (SZSE:000932; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > GOES chain, slab captive (unverified)
-- JFE Holdings (JFE Steel) (5411) [research]
+- JFE Holdings (JFE Steel) (TSE:5411; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house GOES slab and hot band; JV JSW JFE Electrical Steel India
-- JSW JFE Electrical Steel (India JV) (no ticker) [research]
+- JSW JFE Electrical Steel (India JV) (parent NSE:JSWSTEEL) [research]
   > GOES JV; slab likely from JSW
-- NLMK (VIZ-Stal, Lipetsk) (NLMK) [research]
+- NLMK (VIZ-Stal, Lipetsk) (MOEX:NLMK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > GOES slab and hot band in house at Lipetsk
-- Nippon Steel Corporation (5401) [research]
+- Nippon Steel Corporation (TSE:5401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house GOES slab and hot band (Hi-B GOES)
-- POSCO Holdings (005490, PKX) [research]
+- POSCO Holdings (PKX, KRX:005490) [research]
   > In-house GOES slab and hot band at Pohang
-- Shougang Co., Ltd (Qian'an) (000959) [research]
+- Shougang Co., Ltd (Qian'an) (SZSE:000959; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house GOES slab/hot band
-- thyssenkrupp Electrical Steel (no ticker) [research]
+- thyssenkrupp Electrical Steel (parent XETRA:TKA) [research]
   > GOES at Gelsenkirchen and Isbergues; hot band source (own or from group) unverified
 
 ## Porcelain and silicone-composite housings for bushings
 
 A transformer bushing is the insulated pipe that lets a high-voltage conductor pass through the steel tank wall. The housing is its outer weather shell: a hollow, ribbed tube standing in open air that keeps rain, dirt and ice from causing a short circuit and holds the bushing's insulating core. Traditional housings are glazed porcelain, made by shaping clay, feldspar and alumina, drying, glazing and firing in large kilns; very tall (UHV) pieces are hard because they crack or warp during drying and firing. The alternative is a composite housing: a glass-fibre-and-epoxy tube covered with moulded silicone-rubber sheds, which is lighter and shatter-resistant. A few specialist insulator makers (NGK, European houses such as PPC/Lapp, Hubbell in the US) plus a large Chinese base dominate. Evidence is thin: SEC search found almost no filers and only one web search was available, so most maker entries come from prior knowledge (hypothesis).
 
-- Bharat Heavy Electricals (BHEL) [research]
+- Bharat Heavy Electricals (NSE:BHEL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Porcelain insulators (insulator plant, prior knowledge)
-- China XD Electric (601179) [research]
+- China XD Electric (SSE:601179; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > UHV bushings and porcelain housings (Xi'an)
 - CoorsTek (no ticker) [research]
   > Technical ceramics (alumina); housing role unconfirmed
-- Dalian Insulator Group (002606) [research]
+- Dalian Insulator Group (SZSE:002606; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Porcelain and composite insulators and hollow housings
 - Hitachi Energy (no ticker) [research]
   > Bushings with in-house or sourced housings
 - Hubbell Inc (HUBB) [research]
   > Porcelain and polymer insulators (Ohio Brass, Lapp lines)
-- Jiangsu Shemar Electric (603530) [research]
+- Jiangsu Shemar Electric (SSE:603530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Composite hollow insulators and bushing housings
 - Lapp Insulators (no ticker) [research]
   > Porcelain and composite insulators and bushing housings
-- NGK Insulators (5333) [research]
+- NGK Insulators (TSE:5333; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Porcelain bushing housings and HV insulators
 - PPC Insulators (no ticker) [research]
   > Porcelain and composite hollow insulators
-- Pinggao Electric (600312) [research]
+- Pinggao Electric (SSE:600312; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > UHV bushings, porcelain housings
 - Seves Group (Sediver) (no ticker) [research]
   > Insulators including porcelain bushing housings
-- Siemens Energy (ENR) [research]
+- Siemens Energy (XETRA:ENR; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company)) [research]
   > Bushings for own transformers (captive)
 
 ## UHV impulse/dielectric test and impregnation-curing equipment
@@ -1021,7 +1027,7 @@ High-voltage bushings are the insulated feed-throughs that carry current through
   > Impulse voltage generators up to 3,000 kV for transformers and reactors. Listing not confirmed.
 - Hubbell Incorporated (Hipotronics / Haefely Hipotronics brand) (HUBB) [research]
   > AC/DC high-voltage test sets, partial-discharge systems and impulse generators (Hipotronics line).
-- Nissin Electric Co., Ltd. (UHV test products) (6641) [research]
+- Nissin Electric Co., Ltd. (UHV test products) (TSE:6641; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-voltage test products (impulse and AC test equipment); also shown in the engine's aero-engines chain.
 
 ## Copper-chromium contact material and ceramic envelopes for interrupters
@@ -1030,21 +1036,21 @@ A vacuum interrupter is the sealed bottle inside a medium-voltage circuit breake
 
 - CeramTec (no ticker) [research]
   > Metallized alumina ceramic envelopes (unverified)
-- Chengdu Xuguang Electronics (no ticker) [research]
+- Chengdu Xuguang Electronics (listing not verified (research names SSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters with in-house ceramic parts
 - Doduco (Germany) (no ticker) [research]
   > Electrical contact materials incl. CuCr (unverified)
-- Kyocera (6971) [research]
+- [note kept private]
   > Metallized alumina ceramic envelopes (unverified)
-- Luvata (copper components for vacuum interrupters) (no ticker) [research]
+- Luvata (copper components for vacuum interrupters) (parent TSE:5711) [research]
   > Copper components for vacuum interrupters
-- Meidensha (6508) [research]
+- Meidensha (TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters (in-house contacts, likely)
 - Plansee Group (Plansee Shanghai) (no ticker) [research]
   > CuCr and CuW contact material for vacuum interrupters
-- Shaanxi Baoguang Vacuum Electric Device (Baoguang) (600379) [research]
+- Shaanxi Baoguang Vacuum Electric Device (Baoguang) (SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum interrupters with in-house CuCr and ceramic chain (map says it claims full-chain control)
-- Shaanxi Sirui Advanced Materials (688102) [research]
+- Shaanxi Sirui Advanced Materials (SSE STAR:688102; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Copper-chromium contact material (listing unverified)
 
 ## Precision contact, insulating-cylinder and drive components (insulation laminates, silver-plated contacts)
@@ -1053,13 +1059,13 @@ An on-load tap changer lets a power transformer change its output voltage in sma
 
 - Doduco (Doduco Solutions) (no ticker) [research]
   > Silver and copper-tungsten electrical contacts and contact assemblies (candidate merchant contact supplier)
-- Hitachi Energy (6501) [research]
+- Hitachi Energy (parent TSE:6501) [research]
   > OLTCs and transformer insulation components (laminates, pressboard) in-house
-- Hyosung HICO (no ticker) [research]
+- Hyosung HICO (parent KRX:298040) [research]
   > OLTCs; components presumed in-house
 - Maschinenfabrik Reinhausen (MR) (no ticker) [research]
   > OLTCs and in-house contacts, drives and glass-fibre epoxy insulating tubes (sold externally as ROTAFIL)
-- Shanghai Huaming Power Equipment (Huaming) (002270) [research]
+- Shanghai Huaming Power Equipment (Huaming) (SZSE:002270; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > OLTCs including components in-house (contacts, insulating cylinders, drives)
 - Weidmann Electrical Technology (no ticker) [research]
   > Transformer insulation board and laminated insulation components (candidate supplier of OLTC cylinders)
@@ -1072,7 +1078,7 @@ An on-load tap changer (OLTC) is the switch inside a big transformer that adjust
 
 - Baoding Huazheng Electric (and other Chinese OLTC tester vendors) (no ticker) [research]
   > Portable OLTC testers (HZYA-3Z) measuring transition time, resistance, synchronization
-- Doble Engineering (ESCO Technologies) (ESE) [research]
+- Doble Engineering (ESCO Technologies) (parent NYSE:ESE) [research]
   > Transformer and tap-changer diagnostic and test instruments (field OLTC testers, dielectric and partial-discharge tools); not endurance rigs
 - Maschinenfabrik Reinhausen (in-house rigs) (no ticker) [research]
   > In-house OLTC endurance and dielectric rigs for own type testing
@@ -1081,7 +1087,7 @@ An on-load tap changer (OLTC) is the switch inside a big transformer that adjust
 - Omicron electronics (no ticker) [research]
   > Transformer and tap-changer test systems (from my knowledge)
 
-Buyers (they say they purchase it): Elite Performance Holding Corp (no ticker); PROSPECT CAPITAL CORP (PSEC, PSEC-PA); Bain Capital Private Credit (no ticker); Bain Capital Specialty Finance, Inc. (BCSF); Pangaea Logistics Solutions Ltd. (PANL); Boot Barn Holdings, Inc. (BOOT); CHIPMOS TECHNOLOGIES INC (IMOS); Full Truck Alliance Co. Ltd. (YMM)
+Buyers (they say they purchase it): Elite Performance Holding Corp (reporting: current (10-Q 2026-11-16, 0001477932-26-007042); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001477932-25-006758 (2025-09-15; a registration statement withdrawn), 8-A12G 0001477932-23-006776 (2023-09-11; a class registered under section 12(g)), 8-A12G 0001753681-19-000064 (2019-06-12; a class registered under section 12(g))); PROSPECT CAPITAL CORP (PSEC, PSEC-PA (preferred)); Bain Capital Private Credit (reporting: current (10-Q 2026-11-12, 0001193125-26-458581); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001104659-23-010539 (2023-02-03; a class registered under section 12(g))); Bain Capital Specialty Finance, Inc. (BCSF); Pangaea Logistics Solutions Ltd. (PANL); Boot Barn Holdings, Inc. (BOOT); CHIPMOS TECHNOLOGIES INC (IMOS); Full Truck Alliance Co. Ltd. (YMM)
 
 ## Bushing-grade epoxy resin, hardener and filler casting systems
 
@@ -1103,7 +1109,7 @@ A bushing is the insulated pass-through that lets a high-voltage lead leave a tr
   https://www.sec.gov/Archives/edgar/data/1423221/000142322125000100/nx-20251031.htm
 - Huntsman Corporation (Advanced Materials, Araldite) (HUN) [research]
   > Araldite epoxy casting and impregnation systems; states it is a leading supplier of insulating materials for switchgear, transformers, insulators and bushings.
-- Nan Ya Plastics (1303) [research]
+- Nan Ya Plastics (TWSE:1303; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Commodity and specialty epoxy resins (map record from another chain); no bushing link found.
 - Nippon Steel Chemical & Material (no ticker) [research]
   > Epoxy resins (Epotohto); no bushing link found.
@@ -1112,7 +1118,7 @@ A bushing is the insulated pass-through that lets a high-voltage lead leave a tr
 
 A high-voltage bushing is the insulated feed-through that carries power out of a transformer tank. Its core is made by winding special paper (or synthetic fabric) onto a spindle together with thin aluminium foils that spread out the electric field, like layers of an onion. The wound core is then dried in a vacuum, flooded with liquid epoxy under vacuum so no air bubbles remain, and baked in an oven until the epoxy hardens. The equipment that does this is a winding lathe, a vacuum impregnation chamber with resin mixing and degassing, and curing ovens or autoclaves. Almost no one sells this as a catalogue product: dedicated winding machines are made by a few niche transformer-machinery builders (for example Tuboly-Astronic), vacuum impregnation plants by generic vacuum-furnace and VPI plant builders, and the large bushing makers (Hitachi Energy, Trench, CG Power, Chinese makers) often design or customise their lines in house. It is hard because the process know-how (winding tension, resin chemistry, cure cycle) matters more than the steel, and a voided core fails in service. Nothing here was verified beyond a single web search; the findings are hypothesis.
 
-- CG Power and Industrial Solutions (in-house line) (CGPOWER) [research]
+- CG Power and Industrial Solutions (in-house line) (CGPOWER (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Operates its own automated winding, resin processing and curing line for RIP bushings (captive, not sold as equipment)
 - Mosizolyator (Moscow insulator maker) (no ticker) [research]
   > Captive winding machine, curing chambers and impregnation equipment for 40.5-172 kV RIP cores
@@ -1125,40 +1131,44 @@ A high-voltage bushing is the insulated feed-through that carries power out of a
 
 Grain-oriented electrical steel (GOES), the core material of grid and site transformers, gets its magnetic properties in a final anneal at about 1,150-1,200 C lasting many hours in a hydrogen/nitrogen atmosphere. The furnace therefore needs three sub-parts: a gas-tight inner chamber with controlled hydrogen/nitrogen supply (industrial gases plus gas mixing and safety systems); heat-resistant brick, castable and ceramic-fibre linings (refractories, based on alumina, magnesia and silica-alumina); and heating elements or radiant tubes that survive 1,200 C (iron-chrome-aluminium alloys such as Kanthal, silicon carbide, molybdenum disilicide). They are built into furnaces by a few specialist furnace builders; the sub-parts come from mature, fragmented suppliers (refractory majors, industrial-gas majors, heating-element specialists). The scarce item is the whole turnkey furnace line and the GOES it produces, not these sub-parts. This record is mostly knowledge-based (hypothesis); little could be verified with the 1-search budget.
 
+- Air Liquide (Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > Industrial hydrogen and nitrogen gases and on-site supply
+- Air Products and Chemicals (APD) [research]
+  > Industrial hydrogen and nitrogen gases and on-site supply
 - Ebner Industrieofenbau (Austria, private) (no ticker) [research]
   > HITT bell annealer, up to 100% hydrogen, 1,150 C
-- Krosaki Harima Corp. (5352) [research]
+- Krosaki Harima Corp. (TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Refractories for steel and furnaces
-- Linde plc / Air Liquide / Air Products (AI, APD, LIN) [research]
+- Linde plc (LIN) [research]
   > Industrial hydrogen and nitrogen gases and on-site supply
 - Minerals Technologies Inc (Minteq refractories) (MTX) [research]
   > Monolithic and pre-cast refractory products for steel; GOES furnace use not confirmed
-- Morgan Advanced Materials (MGAM) [research]
+- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Ceramic fibre insulation and thermal ceramics for high-temperature furnaces
-- Puyang Refractories Group (002225) [research]
+- Puyang Refractories Group (SZSE:002225; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Refractories, magnesia (listing and furnace relevance from knowledge only)
-- RHI Magnesita N.V. (RHIM) [research]
+- RHI Magnesita N.V. (LSE:RHIM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Refractory bricks and monolithics (magnesia, alumina) incl. for industrial furnaces
-- SECO/WARWICK S.A. (SWG) [research]
+- SECO/WARWICK S.A. (WSE:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Furnaces including for electrical steels (builder of the furnace system)
-- Shinagawa Refractories (5351) [research]
+- Shinagawa Refractories (TSE:5351; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Alumina/silica-alumina refractories for steel and industrial furnaces
-- Taiyo Nippon Sanso (Nippon Sanso Holdings) (4091) [research]
+- Taiyo Nippon Sanso (Nippon Sanso Holdings) (TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Industrial hydrogen and nitrogen gases
 - Tenova LOI Thermprocess (Techint Group, private) (no ticker) [research]
   > Bell and ACL annealing furnaces for silicon steel
-- Vesuvius plc (VSVS) [research]
+- Vesuvius plc (LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Refractory and flow-control products (steelmaking; annealing-furnace relevance unverified)
 
 ## Turnkey continuous decarburizing/coating lines
 
 Grain-oriented electrical steel (GOES) is the special silicon steel inside large power-transformer cores. After cold rolling, the thin strip passes through a continuous decarburizing line (DCL): a long furnace that heats the strip in a wet hydrogen/nitrogen atmosphere to remove carbon and grow a thin oxide layer, often with a nitriding step, followed by coating with magnesium oxide (MgO). Coils then go to high-temperature box annealing and a flattening-and-coating line. The DCL is a custom-engineered plant (about 80-100 kt/yr per line) with tight control of atmosphere, dew point and strip tension, sold as a turnkey package by a handful of steel-plant engineering houses (Fives, Tenova/LOI Thermprocess, SMS group, Primetals, Andritz). Few have GOES-proven references, so any steelmaker adding GOES capacity must buy from this small club, and delivery takes years. Nearly all vendors are private or divisions of larger groups; the only clearly listed one is Andritz.
 
-- Andritz AG (Andritz Metals) (ANDR) [research]
+- Andritz AG (Andritz Metals) (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Annealing and coating lines for electrical steel (NOES shown at AM/NS Calvert; GOES DCL not confirmed)
 - Fives Group (Fives Stein) (no ticker) [research]
   > Turnkey DCL and flattening/coating lines for GOES (Sanbao 2026; TISCO 2020)
-- Primetals Technologies (no ticker) [research]
+- Primetals Technologies (parent TSE:7011) [research]
   > Electrical steel rolling and processing lines; the order seen (Shanxi Jingang ESP) is casting/hot rolling, not DCL
 - SMS group (no ticker) [research]
   > Silicon steel lines incl. APL, DCL, FCL (company page describes GO sequence; no specific order found)
@@ -1170,8 +1180,8 @@ Grain-oriented electrical steel (GOES) is the special silicon steel inside large
 A fibre laser makes light by pumping an optical fibre doped with ytterbium using many semiconductor diode lasers; the glass fibre acts as the amplifier, so the beam is clean and efficient. In a grain-oriented electrical steel (GOES) line, the laser beam is swept across the moving steel strip by fast mirrors (scanner) to etch fine stress lines every few millimetres, which cuts core loss in transformers. The laser is only a small, generic industrial part of the whole scribing machine. It is made by assembling pump diodes, specialty doped fibre, fibre combiners and gratings, and power supplies and cooling; the leaders are IPG Photonics (US/Germany/Russia), Coherent and TRUMPF in the West, and since about 2020 Chinese makers (Raycus, Maxphotonics, Han's, JPT) who now lead the Chinese market on price. It is not hard to buy: the product is mature, multiple qualified suppliers exist, and the real scarcity in this chain lies in the steel and the scribing systems, not the laser source.
 
 - Coherent Corp. (COHR) [research]
-  > Industrial fibre and solid-state lasers (large cap, one line)
-- Han's Laser Technology Industry Group (002008) [research]
+  > [note kept private]
+- Han's Laser Technology Industry Group (SZSE:002008; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Laser equipment and own fibre lasers (mostly integrated systems)
 - IPG Photonics (IPGP) [research]
   > Yb fibre lasers 0.5 to 120 kW, fibre amplifiers, diode lasers and laser systems
@@ -1183,7 +1193,7 @@ A fibre laser makes light by pumping an optical fibre doped with ytterbium using
   > Fibre lasers, claims #1 by China volume in 2024 (unverified)
 - TRUMPF (no ticker) [research]
   > Disk and fibre lasers, scanner optics
-- Wuhan Raycus Fiber Laser Technologies (300747) [research]
+- Wuhan Raycus Fiber Laser Technologies (SZSE:300747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Pulsed and CW fibre lasers up to tens of kW; domestic Chinese leader
 - nLIGHT (LASR) [research]
   > High-power semiconductor lasers and fibre lasers sold to system builders
@@ -1230,42 +1240,42 @@ Transformer cores are made of grain-oriented electrical steel, a thin silicon st
   https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm
 - Ecolab (Nalco Water / Colloidal Technologies Group) (ECL) [research]
   > Colloidal silica sols. GOES use unconfirmed.
-- Fuso Chemical Co. (4368) [research]
+- Fuso Chemical Co. (TSE:4368; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Colloidal silica. GOES use unconfirmed.
 - ICL Group (ICL) [research]
   > Phosphate chemicals. Candidate for coating phosphates.
 - Innophos (American Securities) (no ticker) [research]
   > Phosphates, including aluminium and magnesium phosphate. Candidate.
-- Ishihara Sangyo Kaisha (4028) [research]
+- Ishihara Sangyo Kaisha (TSE:4028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Fine TiO2 (anatase and rutile) grades. Candidate for additive TiO2. GOES supply unconfirmed.
 - Kronos Worldwide (KRO) [research]
   > TiO2 pigment. Candidate only.
-- Neo Performance Materials (NEO) [research]
+- Neo Performance Materials (TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Rare-earth separated oxides and compounds. Candidate.
-- Nippon Chemical Industrial Co., Ltd. (4092) [research]
+- Nippon Chemical Industrial Co., Ltd. (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Specialty inorganic chemicals including phosphates (possible phosphate coating feed). GOES use not confirmed.
-- Nissan Chemical Corporation (4021) [research]
+- Nissan Chemical Corporation (TSE:4021; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Colloidal silica (Snowtex), the sol used in tension-insulation coatings. Use in GOES coating is not confirmed.
-- Rio Tinto (US Borax) (RIO) [research]
+- Rio Tinto (US Borax) (RIO, RTPPF (type unknown)) [research]
   > Boric acid and borates, a candidate for B-compound additive.
-- Sakai Chemical Industry Co. (4078) [research]
+- Sakai Chemical Industry Co. (TSE:4078; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Fine TiO2 and strontium and barium compounds. Candidate for Sr and Ti additives, unconfirmed.
-- Shin-Etsu Chemical (4063) [research]
+- Shin-Etsu Chemical (SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) [research]
   > Rare-earth oxides and compounds, a candidate source of rare-earth additives.
 - Tateho Chemical Industries (no ticker) [research]
   > MgO for GOES (TATEHOMAG), and likely mixed separators. Its additives are in-house blending, not confirmed.
-- Titan Kogyo K.K. (4098) [research]
+- Titan Kogyo K.K. (TSE:4098; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Titanium dioxide and related fine powders. GOES use unconfirmed.
 
-Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (FRSPF, PHOS); Haleon plc (HLN, HLNCF)
+Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (reporting: terminated 2025-03-31 (15-12G 0001628280-25-015611); equity: delisted 2025-07-16 (25-NSE 0001354457-25-000682); former ticker CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (PHOS (type unknown), FRSPF (type unknown); reporting: terminated 2025-04-30 (15F-12G 0001753926-25-000715); equity security unresolved); Haleon plc (HLN, HLNCF (type unknown))
 
 ## High-purity MgO calcining kilns, milling and classification, and slurry-coating lines
 
 This is the factory equipment that turns magnesium raw material (magnesium hydroxide or carbonate from brine or magnesite) into the special fine MgO powder that grain-oriented electrical steel (GOES) needs. Transformer cores are made from GOES. Before the final high-temperature anneal, the steel strip is coated with a water slurry of this powder. The powder reacts with a silica surface layer to form the glassy forsterite film. A kiln first heats the raw material to a controlled temperature, which sets how reactive the powder is. Mills and air classifiers then grind it to a tight particle-size range, and washing, additive-dosing and slurry-mixing equipment prepares it. Strip-coating rollers at the steel mill apply the slurry. The kilns are mostly standard industrial machines: rotary or multi-hearth kilns, and lined furnaces with tight atmosphere and temperature control. Fine milling and classification equipment comes from a small number of powder-processing vendors. The hard part is process know-how and iron-free, low-contamination construction, not the machines themselves. The MgO makers (Tateho, Konoshima, Japanese and Chinese specialists, steel mills' in-house units) mostly build or customise their own lines. I found no source naming a single vendor of these systems and no lead-time data. Which makers supply it is unverified. The map record said 'makers not identified', and this pass could not close that gap.
 
-- Konoshima Chemical Co., Ltd. (no ticker) [research]
+- Konoshima Chemical Co., Ltd. (listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Magnesia and MgO powders. The engine lists it as a GOES MgO maker (ticker unverified). Whether it builds its own lines is not verified.
-- Tateho Chemical Industries Co., Ltd. (no ticker) [research]
+- Tateho Chemical Industries Co., Ltd. (listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-purity MgO powders, including GOES annealing-separator grades. Whether it builds its own calcining and milling lines is not verified. It is already in the engine (the ticker is unverified there).
 
 ## Vacuum brazing and bake-out furnaces and high-vacuum pump and leak-test systems
@@ -1275,13 +1285,13 @@ A vacuum interrupter is a sealed ceramic bottle that holds copper-chromium conta
 - ICHOR HOLDINGS, LTD. (ICHR) 3 hits, 10-K filed 2026-02-20 [buys it]
   > We offer a wide range of specialty joining technologies including orbital, tungsten inert gas, e‑beam, and laser welding, as well as hydrogen and vacuum brazing.
   https://www.sec.gov/Archives/edgar/data/1652535/000165253526000012/ichr-20251226.htm
-- ALD Vacuum Technologies GmbH (no ticker) [research]
+- ALD Vacuum Technologies GmbH (parent Euronext Amsterdam:AMG) [research]
   > Vacuum furnaces. Use in interrupter brazing is the map's inference and is unverified.
 - Ipsen (no ticker) [research]
   > Vacuum furnaces. Use for interrupters is unverified.
-- PVA TePla AG (TPE) [research]
+- PVA TePla AG (Frankfurt:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > VI.Braze vacuum brazing furnace for vacuum interrupter production, and contract vacuum brazing services with 14 furnaces.
-- SECO/WARWICK S.A. (SWG) [research]
+- SECO/WARWICK S.A. (Warsaw:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vector UHV, a horizontal single-chamber vacuum furnace dedicated to brazing vacuum interrupters and circuit breakers.
 - TAV Vacuum Furnaces (no ticker) [research]
   > Vacuum brazing furnaces for copper, nickel and stainless steel, and for aero-engine and gas-turbine parts. A tie to interrupters was not found.
@@ -1316,7 +1326,7 @@ A vacuum interrupter is a sealed bottle in which two copper contacts open and cl
 - Omega Flex, Inc. (OFLX) 12 hits, 10-Q filed 2026-10-30 [only mentions it]
   > The residential and commercial construction market also utilizes corrugated stainless steel tubing (“CSST”) primarily for flexible gas piping.
   https://www.sec.gov/Archives/edgar/data/1317945/000149315226049387/form10-q.htm
-- MRC GLOBAL INC. (MRC) 10 hits, 10-Q filed 2025-11-05 [buys it]
+- MRC GLOBAL INC. (reporting: terminated 2025-11-17 (15-12G 0001193125-25-283903); equity: delisted 2025-11-06 (25-NSE 0000876661-25-000846); former ticker MRC) 10 hits, 10-Q filed 2025-11-05 [buys it]
   > ...r 30, September 30, September 30, September 30, Type 2025 2024 2025 2024 Line Pipe $ 79 $ 99 $ 245 $ 337 Carbon Fittings and Flanges 80 96 276 294 Total Carbon Pipe, Fittings and Flanges 159 195 521 631 Valves, Automation, Measurement and Instrumentation 252 275 823 838 Gas Products 198 193 594 573 Stainless Steel and Alloy Pipe and Fittings 26 51 100 124 General Products 43 57 150 181 $ 678 $ 771 $ 2,188 $ 2,347 NOTE 11 – FAIR VALUE MEASUREMENTS With the exception of long-term debt, the fair values of our financial instruments, including cash and cash equivalents, accounts receivable, trade a...
   https://www.sec.gov/Archives/edgar/data/1439095/000143774925033127/mrc20250930_10q.htm
 - TRIMAS CORP (TRS) 10 hits, 10-Q filed 2025-10-28 [buys it]
@@ -1330,16 +1340,16 @@ A vacuum interrupter is a sealed bottle in which two copper contacts open and cl
   > Vacuum bellows by electrodeposition, hydroforming and edge-welding
 - Metal-Flex Welded Bellows Inc (no ticker) [research]
   > Edge welded bellows from 0.2 inch ID to 14 inch OD
-- Nippon Pillar Packing (6490) [research]
+- Nippon Pillar Packing (TSE:6490; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Metal bellows and expansion joints (my own knowledge, unverified)
-- Senior plc (Senior Flexonics) (SNR) [research]
+- Senior plc (Senior Flexonics) (LSE:SNR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Flexible metal bellows and expansion joints (flexonics); interrupter supply unverified
 - Sigmanetics (no ticker) [research]
   > Stainless bellows for vacuum interrupters and adjustable capacitors
 - Witzenmann GmbH (no ticker) [research]
   > Metal hoses, bellows and expansion joints (Pforzheim, Germany); interrupter supply unverified
 
-Buyers (they say they purchase it): Greenwave Technology Solutions, Inc. (GWAV); RELIANCE, INC. (RS); Capstone Energy Plus, Inc. (CEPL); FRIEDMAN INDUSTRIES INC (FRD); Alphatec Holdings, Inc. (ATEC); BRP Inc. (DOO); Kingfish Holding Corp (no ticker); LGI Homes, Inc. (LGIH)
+Buyers (they say they purchase it): Greenwave Technology Solutions, Inc. (GWAV); RELIANCE, INC. (RS); Capstone Energy Plus, Inc. (CEPL); FRIEDMAN INDUSTRIES INC (FRD); Alphatec Holdings, Inc. (ATEC); BRP Inc. (DOO); Kingfish Holding Corp (reporting: current (10-Q 2026-08-14, 0001477932-26-005001); equity: delisted 2010-01-15 (8-K 0001165527-10-000043)); LGI Homes, Inc. (LGIH)
 
 ## Creping and fine-paper machines for electrotechnical grades
 
@@ -1349,9 +1359,9 @@ Bushing and condenser-core paper is made from very clean softwood kraft pulp on 
   Checked: creping doctor blades (and paper-machine equipment)
   > – Doctor blades: We manufacture doctor and scraper blades made of a variety of materials including metal, bi-metal, reinforced composites, and synthetic materials that perform a variety of functions including cleaning, creping, web removal, flaking, and applying coatings.
   https://www.sec.gov/Archives/edgar/data/886346/000088634626000018/kai-20260103.htm
-- Andritz AG (ANDR) [research]
+- Andritz AG (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Tissue machines and PrimeDry Steel Yankee dryers
-- Valmet Oyj (VALMT) [research]
+- Valmet Oyj (Nasdaq Helsinki:VALMT; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Paper and tissue machines including Yankee dryers; no evidence it supplies electrotechnical-grade lines specifically
 - Voith GmbH (including Toscotec and BTG) (no ticker) [research]
   > Tissue and paper machines, steel Yankee dryers via Toscotec, creping technology via BTG
@@ -1360,24 +1370,24 @@ Bushing and condenser-core paper is made from very clean softwood kraft pulp on 
 
 Grain-oriented electrical steel is the thin silicon steel used for transformer cores. Its magnetic regions (domains) are wide, so each AC cycle wastes some energy as heat. Domain refinement cuts those regions into narrower ones by scribing very fine lines across the strip. A laser does this by making a line of tiny heated spots that leave a thin strain line (permanent or heat-resistant refinement). Mechanical grooving and electron beams are alternatives. The equipment sits at the end of the steel coating line. It needs a high-power laser source, scanning optics that must stay clean despite steel dust, and strip-handling control. The few steelmakers making premium low-loss grades (Nippon Steel, JFE, POSCO, Baosteel, Cogent/Cleveland-Cliffs) mostly build these systems in-house on patents and know-how. Laser sources come from generic industrial laser makers. I found no merchant vendor of turnkey GOES scribing lines. The value is in the steelmaker's recipe (scribe pitch, power, post-heat treatment), not in the laser.
 
-- Han's Laser Technology (002008) [research]
+- Han's Laser Technology (SZSE:002008; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > General industrial laser systems; whether it sells GOES scribing machines is unconfirmed.
 
 ## Phosphate/colloidal-silica tension insulation coating chemistry
 
 Transformer cores are stacks of very thin steel sheets. Each sheet carries a micron-thin glass-like skin that does two jobs: it stops electricity jumping between sheets (which would cause wasteful eddy currents and heat) and, because it shrinks slightly as it cools on the steel, it keeps the sheet under tension, which lowers the energy lost each time the magnetism flips. The skin is made from a water-based liquid of metal phosphate and tiny silica particles (colloidal silica), sometimes with chromium compounds or modern chromium-free substitutes, which is rolled onto the strip in the final continuous line and baked on. The ingredients are commodity-like chemicals; the hard part is the recipe (ratios, additives, baking schedule) matched to each mill's steel and base glass film, which is why the big steelmakers (Nippon Steel, JFE, POSCO, Baosteel, Cleveland-Cliffs) hold it as in-house know-how and patents. Our search found no evidence of an independent, listed pure-play supplier of GOES tension coatings; I could not confirm third-party suppliers, so they are hypotheses. By weight the coating is tiny (a fraction of one percent of the steel), so it is a know-how input rather than a volume bottleneck.
 
-- Baoshan Iron & Steel (Baosteel) (600019) [research]
+- Baoshan Iron & Steel (Baosteel) (SSE:600019; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house insulation coating on its GOES (about 500 kt of China's 620 kt per the map record snippet).
 - Cleveland-Cliffs Inc. (CLF) [research]
   > The only US GOES producer; applies insulation coating in its own lines (hypothesis; coating not named in filings I read).
-- JFE Steel (JFE Holdings) (5411) [research]
+- JFE Steel (JFE Holdings) (TSE:5411; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house tension insulation coating for its GOES, including the JSW JFE India JV (hypothesis).
-- Nippon Steel Corporation (5401) [research]
+- Nippon Steel Corporation (TSE:5401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > In-house tension insulation coating applied to its Hi-B/domain-refined GOES (inference from being a GOES maker; the coating is not sold separately).
 - Other GOES mills (Hualing/Valin 000932, Jiugang 600307, Shougang, thyssenkrupp Electrical Steel, Aperam Imphy, Tata/Cogent, JSW JFE) (no ticker) [research]
   > Each coats its own GOES; no coating-specific evidence found.
-- POSCO Holdings (POSCO) (005490, PKX) [research]
+- POSCO Holdings (POSCO) (PKX, KRX:005490) [research]
   > In-house tension insulation coating for its GOES (hypothesis from being a GOES maker).
 - Third-party surface-treatment chemical houses (Henkel Bonderite, Chemetall/BASF-origin, Nihon Parkerizing TSE:4095, Nippon Paint Surf Chemicals) as possible coating-liquid suppliers (no ticker) [research]
   > Unconfirmed: they sell phosphate-type metal pretreatments and may sell electrical-steel insulation coatings; no source found (the single web search returned only patents).
@@ -1397,10 +1407,10 @@ Chromium powder is the grey metal powder that is mixed with copper powder, then 
   > Chromium metal (aluminothermic) and possibly powder; not confirmed for CuCr
 - Plansee Group (Plansee SE) (no ticker) [research]
   > CuCr contacts from high-purity Cu and Cr powders. Whether it makes the Cr powder itself is unknown.
-- Shaanxi Sirui Advanced Materials (斯瑞新材) (688102) [research]
+- Shaanxi Sirui Advanced Materials (斯瑞新材) (SSE STAR:688102; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-performance metal chromium powder (used internally for CuCr contacts, also sold for superalloy and targets), plus CuCr contacts
 
-Buyers (they say they purchase it): Strategic Environmental & Energy Resources, Inc. (SENR); Inspira Technologies OXY B.H.N. Ltd (QTEX); NIOCORP DEVELOPMENTS LTD (NB, NIOBW); NaturalShrimp Inc (SHMP)
+Buyers (they say they purchase it): Strategic Environmental & Energy Resources, Inc. (reporting: terminated 2026-08-19 (15-12G 0001493152-26-039154); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001387131-17-003824 (2017-08-01; item 2.01), RW 0001387131-13-002378 (2013-06-28; a registration statement withdrawn); formerly SENR (type unknown)); Inspira Technologies OXY B.H.N. Ltd (QTEX); NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)); NaturalShrimp Inc (SHMP)
 
 ## Vacuum sintering/infiltration furnaces and vacuum arc melting furnaces
 
@@ -1412,29 +1422,29 @@ These are large sealed steel ovens that remove nearly all the air and then heat 
 - O-I Glass, Inc. /DE/ (OI) 4 hits, 10-K filed 2026-02-12 [buys it]
   > The MAGMA program was the name given to the Company’s investments in modular glass melting furnaces and melting, fining, raw material and forming technologies, which sought to reduce the amount of capital required to install, rebuild and operate glass manufacturing lines and improve the ability to easily turn on and off glass manufacturing lines and adjust based on seasonality.
   https://www.sec.gov/Archives/edgar/data/812074/000110465926014319/oi-20251231x10k.htm
-- ALD Vacuum Technologies GmbH (no ticker) [research]
+- ALD Vacuum Technologies GmbH (parent Euronext Amsterdam:AMG) [research]
   > Vacuum induction and arc melting furnaces, vacuum sintering furnaces (general; not CuCr-specific in sources read)
 - Centorr Vacuum Industries (no ticker) [research]
   > High-temperature vacuum and controlled atmosphere sintering furnaces
 - Chinese vacuum furnace builders (e.g. Shanghai Chenhua Science Technology) (no ticker) [research]
   > Vacuum sintering furnaces, listed on an industry directory
-- Chugai Ro Co., Ltd. (1964) [research]
+- Chugai Ro Co., Ltd. (Tokyo Stock Exchange:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Industrial furnaces including vacuum furnaces (prior knowledge; not verified for CuCr)
 - Consarc (Inductotherm Group) (no ticker) [research]
   > Vacuum arc remelting and induction melting furnaces
 - Ipsen International (no ticker) [research]
   > Vacuum heat treatment and brazing furnaces
-- JTEKT Thermo Systems (JTEKT Corp) (no ticker) [research]
+- JTEKT Thermo Systems (JTEKT Corp) (parent TSE:6473) [research]
   > Industrial heat treatment equipment incl. vacuum furnaces
 - Nabertherm / Carbolite Gero (no ticker) [research]
   > High-temperature and vacuum furnaces
-- PVA TePla AG (TPE) [research]
+- PVA TePla AG (Xetra:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum sintering and brazing furnaces; its VI.Braze is marketed for vacuum interrupter production
-- SECO/WARWICK S.A. (incl. Retech) (SWG) [research]
+- SECO/WARWICK S.A. (incl. Retech) (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum furnaces including vacuum melting (Retech) and sintering
-- Shimadzu Corporation (7701) [research]
+- Shimadzu Corporation (Tokyo Stock Exchange:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
   > Vacuum sintering and heat treatment furnaces (PHS and VESTA series per search snippet)
-- ULVAC, Inc. (6728) [research]
+- ULVAC, Inc. (Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > FSC series vacuum sintering furnaces and other vacuum furnaces
 
 Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT)
@@ -1452,9 +1462,9 @@ A vacuum interrupter, the switch inside medium-voltage breakers and switchgear, 
   > High-temperature vacuum furnaces (unverified for brazing).
 - Ipsen (no ticker) [research]
   > Vacuum furnaces including brazing.
-- PVA TePla AG (TPE) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-end vacuum brazing and sintering furnaces (named by Chinese industry portal).
-- SECO/WARWICK S.A. (SWG) [research]
+- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vector-series vacuum furnaces including vacuum brazing (VAB chamber furnaces); group includes Retech.
 - Shanghai Gehang Vacuum (no ticker) [research]
   > Vacuum brazing furnaces.
@@ -1474,13 +1484,15 @@ This is the white ceramic powder that is pressed and fired into the hollow tube 
   > Calcined, reactive and tabular alumina incl. ceramic-grade powders (own knowledge; owned by Platinum Equity)
 - Baikowski (Polaris Capital) (no ticker) [research]
   > High-purity fine alumina powders (SM8, Baikalox) for ceramics
-- Nippon Light Metal Holdings (5703) [research]
-  > Calcined and low-soda alumina powders and alumina chemicals
-- Sasol Limited (Advanced Materials, Germany) (SSL) [research]
-  > High-purity alumina from its aluminium-alkoxide (Ziegler) route, plus boehmite/alumina hydrates; Sasol mentions high-purity alumina in its 20-F
-- Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang (600379) [research]
+- Chengdu Xuguang (no ticker) [research]
   > Prepare ceramic body powder in-house for their own envelopes (captive, per map)
-- Sumitomo Chemical (4005) [research]
+- Nippon Light Metal Holdings (TSE:5703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > Calcined and low-soda alumina powders and alumina chemicals
+- Sasol Limited (Advanced Materials, Germany) (SSL, SASOF (type unknown)) [research]
+  > High-purity alumina from its aluminium-alkoxide (Ziegler) route, plus boehmite/alumina hydrates; Sasol mentions high-purity alumina in its 20-F
+- Shaanxi Baoguang (SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > Prepare ceramic body powder in-house for their own envelopes (captive, per map)
+- Sumitomo Chemical (TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > AKP-series high-purity fine alumina powders (4N+), also calcined alumina
 - Sumitomo/other: Tokuyama, Tosoh, Resonac, Hindalco, Nabaltec, Alteo, Sinocera, Chalco (not verified) (no ticker) [research]
   > Candidate alumina powder makers named from knowledge; none confirmed for body grade
@@ -1495,19 +1507,19 @@ A ceramic tube cannot be soldered to metal directly, because molten braze beads 
   Checked: molybdenum powder
   > Our CMC division revenues for the three months ended October 2, 2026, increased $28.1 million, or 64.7%, compared to the three months ended September 30, 2025, driven by increases in molybdenum powder products in our medical end market, increased shipments with key missile programs Javelin and Hellfire and favorable pricing impacts associated with tungsten products in general.
   https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm
-- A.L.M.T. Corp. (no ticker) [research]
+- A.L.M.T. Corp. (parent TSE:5802) [research]
   > Molybdenum and tungsten powder and products
-- Chengdu Xuguang Electronics (600353) [research]
+- Chengdu Xuguang Electronics (SSE:600353; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Captive Mo-Mn metallization for ceramic parts (inferred)
-- Jinduicheng Molybdenum Group (601958) [research]
+- Jinduicheng Molybdenum Group (SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Molybdenum oxide, powder and products (Mo powder by knowledge)
-- Kyocera Corp (6971) [research]
+- [note kept private]
   > Mo-Mn metallization made in-house for its own alumina ceramic parts (captive)
-- Maruwa Co (5344) [research]
+- Maruwa Co (TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company)) [research]
   > Metallized ceramics, captive paste (unverified)
-- Morgan Advanced Materials (MGAM) [research]
+- Morgan Advanced Materials (LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Mo-Mn metallising of ceramics, captive
-- Noritake Co (5331) [research]
+- Noritake Co (TSE:5331; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Thick-film metallizing and electronic pastes; Mo-Mn paste not confirmed
 - Plansee Group (Global Tungsten & Powders, US) (no ticker) [research]
   > Molybdenum powder and mo/W powder products (powder input)
@@ -1517,7 +1529,7 @@ A ceramic tube cannot be soldered to metal directly, because molten braze beads 
   > Molybdenum-manganese paste (part 65H-1805) for AlN, SiN and Al2O3
 - Xiamen Innovacera Advanced Materials (no ticker) [research]
   > Proprietary thick-film Mo/Mn and Mo/Mn/W paints on ceramic substrates (captive paste, metallized parts)
-- Xiamen Tungsten (600549) [research]
+- Xiamen Tungsten (SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Tungsten and molybdenum powders and products (Mo by knowledge)
 
 ## Isostatic/dry presses, high-temperature sintering kilns, precision grinding
@@ -1531,21 +1543,21 @@ This is the factory machinery used to turn alumina (aluminium oxide) powder into
   > Hot and cold isostatic presses
 - Fuji Dempa Kogyo (no ticker) [research]
   > Hot isostatic and gas-pressure sintering furnaces (engine aero-engines record)
-- Kobe Steel (Kobelco isostatic presses) (5406) [research]
+- Kobe Steel (Kobelco isostatic presses) (TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Hot and cold isostatic presses, including equipment for ceramics
 - Nabertherm (no ticker) [research]
   > High-temperature ceramic kilns and furnaces
-- PVA TePla AG (TPE) [research]
+- PVA TePla AG (XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > High-pressure and vacuum sintering furnaces
 - Quintus Technologies (no ticker) [research]
   > Isostatic presses
-- SECO/WARWICK S.A. (SWG) [research]
+- SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Vacuum furnaces; ceramic sintering furnaces not verified
 - Schunk Technical Ceramics (no ticker) [research]
   > Ceramic tubes for furnaces (a component, not the kilns)
 - Shanghai Chenhua Science Technology (no ticker) [research]
   > Spark plasma, hot-press, gas-pressure and vacuum sintering furnaces
-- Shimadzu (7701) [research]
+- Shimadzu (TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) [research]
   > Hot press furnaces for fine ceramics (small lab and production scale)
 
 ## Filled epoxy resin and anhydride hardener for vacuum impregnation
@@ -1569,27 +1581,27 @@ This is the plastic that turns a wound roll of polyester fabric and aluminium fo
 - HEXCEL CORP /DE/ (HXL) 3 hits, 10-K filed 2026-02-11 [only mentions it]
   > ....various aerospace, defense and industrial applications Fabrics, Multi-axials and Specialty Reinforcements  Raw materials for prepregs  Composites and components used in aerospace, defense, automotive and other industrial applications Prepregs, Other Fiber-Reinforced Matrix Materials and Resins  Epoxy resin systems  Composite structures  Commercial and military aircraft  Aero-engines  Rotorcraft  Unmanned aerial vehicles  Satellites and launchers  Automotive  Bicycles and hockey sticks Structural Adhesives  Bonding of metals, honeycomb and composite materials Honeycomb  Composite....
   https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm
-- Atul Ltd (ATUL) [research]
+- Atul Ltd (NSE:ATUL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Epoxy resins and hardeners (India). Hypothesis.
-- DIC Corporation (4631) [research]
+- DIC Corporation (TSE:4631; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Epoxy resins (Epiclon). Hypothesis.
-- Daicel Corporation (Celloxide cycloaliphatic epoxy) (4202) [research]
+- Daicel Corporation (Celloxide cycloaliphatic epoxy) (TSE:4202; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Cycloaliphatic epoxy resins (Celloxide). Hypothesis.
 - Hexion Inc. (no ticker) [research]
   > Epoxy resins and formulations. Hypothesis.
 - Huntsman Corporation (Advanced Materials, Araldite) (HUN) [research]
   > Basic and advanced epoxy resins and formulations, including bushing insulating materials; the existing map names Huntsman as bushing epoxy maker. Also makes maleic anhydride.
-- Kingboard Holdings / Kingboard Chemical (0148) [research]
+- Kingboard Holdings / Kingboard Chemical (HKEX:0148) [research]
   > Epoxy resin (captive, for laminates). Hypothesis.
-- Kukdo Chemical (007690) [research]
+- Kukdo Chemical (KRX:007690; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Epoxy resins and hardeners (large Korean producer). Bushing grades not confirmed.
-- Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) (4188) [research]
+- Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) (TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Epoxy resins (jER). Hypothesis.
-- Nagase & Co (Nagase ChemteX, Denacol) (8012) [research]
+- Nagase & Co (Nagase ChemteX, Denacol) (TSE:8012; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company)) [research]
   > Specialty epoxy resins (Denacol) through Nagase ChemteX. Hypothesis.
-- Nan Ya Plastics (1303) [research]
+- Nan Ya Plastics (TWSE:1303; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Epoxy resins (large Asian producer). Bushing grades not confirmed.
-- Nippon Steel Chemical & Material (Epotohto) (no ticker) [research]
+- Nippon Steel Chemical & Material (Epotohto) (parent TSE:5401) [research]
   > Epoxy resins (Epotohto, Phenotohto). Bushing grades not confirmed.
 - Polynt, Lonza, New Japan Chemical, Dixie Chemical (anhydride hardener makers) (no ticker) [research]
   > Phthalic-type and hexahydrophthalic anhydrides used as epoxy hardeners. Named from my knowledge only. Ownership and listing not checked.
@@ -1600,7 +1612,7 @@ A spunbond line turns plastic chips into a fabric in one continuous run. Polyest
 
 - A.T.E. Enterprises (no ticker) [research]
   > Spunbond and meltblown nonwoven lines
-- Andritz (ANDR) [research]
+- Andritz (Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Nonwoven lines, mainly spunlace, needlepunch and hygiene; spunbond capability not confirmed
 - CL Nonwoven (no ticker) [research]
   > Complete nonwoven lines, mainly spunbond
@@ -1614,7 +1626,7 @@ A spunbond line turns plastic chips into a fabric in one continuous run. Polyest
   > Spunbond non-woven production lines (JW series)
 - Nordson (fiber/melt blown and spunbond dies, hypothesis) (NDSN) [research]
   > Components (dies, spin beams, filament systems) rather than whole lines; from own knowledge, not verified
-- Oerlikon (Oerlikon Barmag / Nonwoven) (OERL) [research]
+- Oerlikon (Oerlikon Barmag / Nonwoven) (SIX:OERL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Spunbond and meltblown equipment and components; Barmag spinning systems. Current status of nonwoven business not verified.
 - Reifenhauser Group (Reicofil) (no ticker) [research]
   > Complete Reicofil spunbond, meltblown and composite lines
@@ -1635,21 +1647,21 @@ The steel sheets inside power transformers are coated with a thin layer of magne
 - IPERIONX Ltd (IPX) 1 hits, 20-F filed 2026-09-29 [only mentions it]
   > Most global synthetic rutile production relies on the Becher process, which uses coal as a reductant and operates rotary kilns at temperatures above 1,100°C before removing metallic iron through an aerated salt-solution process.
   https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm
-- U.S. SILICA HOLDINGS, INC. (no ticker) 1 hits, 10-K filed 2024-02-27 [buys it]
+- U.S. SILICA HOLDINGS, INC. (reporting: terminated 2024-08-12 (15-12G 0001193125-24-198944); equity: delisted 2024-08-01 (25-NSE 0000876661-24-000615); former ticker SLCA) 1 hits, 10-K filed 2024-02-27 [buys it]
   > The Middleton facility surface-mines montmorillonite clay, a high calcium bentonite, and has two rotary kilns that have a capacity of roughly 150,000 tons per year.
   https://www.sec.gov/Archives/edgar/data/1524741/000152474124000007/slca-20231231.htm
-- CITIC Heavy Industries Co. (601608) [research]
+- CITIC Heavy Industries Co. (SSE:601608; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Large rotary kilns and mineral-processing equipment (from knowledge, not verified)
-- FLSmidth & Co. (FLS) [research]
-  > Rotary kilns and calciners for minerals (large-cap, one line)
+- FLSmidth & Co. (FLS, Nasdaq Copenhagen:FLS) [research]
+  > [note kept private]
 - Fives Group (no ticker) [research]
   > Rotary kilns and calciners for minerals (from knowledge)
-- Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) (6277) [research]
+- Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) (TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Jet mills, air classifiers and powder-processing systems (Alpine jet mills, ATP classifiers). Hosokawa Alpine is a subsidiary.
-- Kurimoto, Ltd. (5602) [research]
+- Kurimoto, Ltd. (TSE:5602; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Industrial machinery including rotary kilns and powder-processing equipment (from knowledge)
-- Metso Corporation (METSO) [research]
-  > Kilns, calciners and grinding and classifying equipment for minerals (large-cap, one line)
+- Metso Corporation (Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
+  > [note kept private]
 - Nara Machinery Co. (no ticker) [research]
   > Powder processing equipment, dryers and calciners, mills (from knowledge)
 - Netzsch Group (no ticker) [research]
@@ -1658,7 +1670,7 @@ The steel sheets inside power transformers are coated with a thin layer of magne
   > Jet mills and classifiers (from knowledge)
 - Nisshin Engineering (no ticker) [research]
   > Jet mills and air classifiers (from knowledge)
-- Tsukishima Kikai Co. (6332) [research]
+- Tsukishima Kikai Co. (TSE:6332; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Process plants and equipment including rotary kilns, dryers and calcination equipment (from knowledge; not confirmed for MgO)
 - thyssenkrupp Polysius (thyssenkrupp Industrial Solutions) (no ticker) [research]
   > Rotary kilns, calciners and grinding systems for cement and minerals (from knowledge)
@@ -1673,23 +1685,23 @@ When grain-oriented electrical steel (the special silicon steel in transformer c
   > TiO2 (Ti-Pure), a commodity grade; supply to GOES separator not confirmed
 - Eti Maden (no ticker) [research]
   > Boric acid and borates (largest global boron producer)
-- Hunan Gold Corp (002155) [research]
+- Hunan Gold Corp (SZSE:002155; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Antimony products (hypothesis)
 - ICL Group Ltd (ICL) [research]
   > Borate salts and boric acid (some product lines)
-- Ishihara Sangyo Kaisha (4028) [research]
+- Ishihara Sangyo Kaisha (TSE:4028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > TiO2 including specialty grades (hypothesis; not confirmed for this use)
-- LB Group (Lomon Billions) (002601) [research]
+- LB Group (Lomon Billions) (SZSE:002601; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > TiO2 (largest Chinese producer; commodity grades)
-- Nippon Chemical Industrial Co (4092) [research]
+- Nippon Chemical Industrial Co (TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Specialty inorganic chemicals, possibly including strontium or other metal compounds (hypothesis)
-- Rio Tinto plc (borates) (RIO) [research]
+- Rio Tinto plc (borates) (RIO, RTPPF (type unknown)) [research]
   > Boric acid and borates (Rio Tinto Borates)
 - SQM (Sociedad Quimica y Minera) (SQM) [research]
   > Boric acid (produced at Salar de Atacama, though a minor line)
-- Tayca Corp (4027) [research]
+- Tayca Corp (TSE:4027; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Fine TiO2 and other fine inorganic powders (hypothesis)
-- Titan Kogyo (4098) [research]
+- Titan Kogyo (TSE:4098; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) [research]
   > Fine TiO2 and titanium-based inorganic powders (hypothesis)
 - Tronox Holdings plc (TROX) [research]
   > TiO2 pigment (commodity titanium dioxide; additive-grade supply to separator makers not confirmed)
@@ -1710,7 +1722,7 @@ Needed to bring oxygen and gas content below specification.
 No suppliers found.
 
 
-Buyers (they say they purchase it): ENTERGY CORP /DE/ (ETR); Allego N.V. (no ticker); Axsome Therapeutics, Inc. (AXSM); Castor Maritime Inc. (CTRM); Mereo BioPharma Group plc (MREO); NORDIC AMERICAN TANKERS Ltd (NAT); Pyxis Tankers Inc. (PXS); ARGAN INC (AGX)
+Buyers (they say they purchase it): ENTERGY CORP /DE/ (ETR); Allego N.V. (reporting: reports not current (latest periodic report 20-F 2025-04-30, 0001874474-25-000006; more than 15 months old); equity: delisted 2024-08-12 (25 0001193125-24-198451); former ticker ALLG); Axsome Therapeutics, Inc. (AXSM); Castor Maritime Inc. (CTRM); Mereo BioPharma Group plc (MREO); NORDIC AMERICAN TANKERS Ltd (NAT); Pyxis Tankers Inc. (PXS); ARGAN INC (AGX)
 
 ## High-vacuum pumps and helium leak detectors for furnaces
 
@@ -1773,7 +1785,7 @@ Buyers (they say they purchase it): CLOROX CO /DE/ (CLX); PNM RESOURCES INC (TXN
 
 Hold busbars at voltage
 
-- Tri-State Generation & Transmission Association, Inc. (no ticker) 1 hits, 10-Q filed 2025-05-09 [buys it]
+- Tri-State Generation & Transmission Association, Inc. (reporting: current (10-Q 2026-11-06, 0001637880-26-000052); equity: not listed (no ticker in SEC company_tickers_exchange.json)) 1 hits, 10-Q filed 2025-05-09 [buys it]
   > Solar Projects Construction Construction of the 145 MW Axial Basin Solar project, located in northwestern Colorado near the Colowyo Mine, continues to progress with module installation and inverter cable terminations in process.
   https://www.sec.gov/Archives/edgar/data/1637880/000163788025000019/tris-20250331.htm
 
@@ -1785,7 +1797,7 @@ Type certification
   > This offering will also provide a bridge during the rigorous process of grid interconnect certification from nationally recognized test laboratories.
   https://www.sec.gov/Archives/edgar/data/1009759/000155837025008930/cgeh-20250331x10k.htm
 
-Buyers (they say they purchase it): Envoy Medical, Inc. (COCH, COCHW); ioneer Ltd (GSCCF, IONR); i-80 Gold Corp. (IAUX, IAUX-WT)
+Buyers (they say they purchase it): Envoy Medical, Inc. (COCH, COCHW (warrant)); ioneer Ltd (IONR, GSCCF (type unknown)); i-80 Gold Corp. (IAUX, IAUX-WT (type unknown))
 
 ## CNC laser, punch, press-brake and powder-coat lines
 
@@ -1807,7 +1819,7 @@ Insulation layers
 - Smurfit Westrock plc (SW) 5 hits, 10-K filed 2026-02-27 [unclear]
   > We also produce other grades of board, such as solidboard, kraft paper, and graphic board, as well as other packaging products such as solidboard packaging, paper sacks and bag-in-box.
   https://www.sec.gov/Archives/edgar/data/2005951/000162828026012555/smur-20251231.htm
-- INTERNATIONAL PAPER CO /NEW/ (INPAP, IP) 4 hits, 10-Q filed 2026-11-04 [only mentions it]
+- INTERNATIONAL PAPER CO /NEW/ (IP, INPAP (type unknown)) 4 hits, 10-Q filed 2026-11-04 [only mentions it]
   > (f) Includes charges related to the sale of our kraft paper bag business and the sale of the Company's box plant in Chile.
   https://www.sec.gov/Archives/edgar/data/51434/000005143426000154/ip-20260930.htm
 - Millennium Group International Holdings Ltd (MGIH) 3 hits, 20-F filed 2026-10-29 [buys it]
@@ -1817,7 +1829,7 @@ Insulation layers
   > These risks include, but are not limited to: • our inability to secure a sufficient supply of paper to meet our production requirements; • the impact of rising prices on production inputs, including labor, energy, and freight on our results of operations; • the impact of the price of kraft paper on our results of operations; • our reliance on third party suppliers; • geopolitical conflicts and other social and political unrest or change; • the high degree of competition and continued consolidation in the markets in which we operate; • consumer sensitivity to increases in the prices of our prod...
   https://www.sec.gov/Archives/edgar/data/1712463/000095017024031390/pack-20231231.htm
 
-Buyers (they say they purchase it): Forafric Global PLC (AFRI, AFRIW); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA)
+Buyers (they say they purchase it): Forafric Global PLC (AFRI, AFRIW (type unknown)); Babcock & Wilcox Enterprises, Inc. (BW, BW-PA (preferred))
 
 ## Flat wire rolling/drawing, enamelling ovens and CTC transposing machines
 
@@ -1826,14 +1838,14 @@ Required to add capacity
 - CHINA YUCHAI INTERNATIONAL LTD (CYD) 1 hits, 20-F filed 2026-04-29 [buys it]
   > (c) Full Electric Power Systems Pure electric box drive For commercial vehicle heavy-duty trucks and non-road mining truck box drives applications, Yuchai Simlan has developed high-speed flat wire motors, reducers and gearbox products.
   https://www.sec.gov/Archives/edgar/data/932695/000119312526191559/ck0000932695-20251231.htm
-- XPENG INC. (XPEV, XPNGF) 1 hits, 20-F filed 2024-04-17 [buys it]
+- XPENG INC. (XPEV, XPNGF (type unknown)) 1 hits, 20-F filed 2024-04-17 [buys it]
   https://www.sec.gov/Archives/edgar/data/1810997/000119312524098519/d650931d20f.htm
 
-Buyers (they say they purchase it): ASIA PACIFIC WIRE & CABLE CORP LTD (APWC); Scage Future (SCAG, SCAGW)
+Buyers (they say they purchase it): ASIA PACIFIC WIRE & CABLE CORP LTD (APWC); Scage Future (SCAG, SCAGW (warrant))
 
 ## Copper and aluminium busbar, bar and sheet
 
-Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says busbars serve switchgear, panel boards and busway.
+[note kept private]
 
 - Koppers Holdings Inc. (KOP) 24 hits, 10-Q filed 2026-11-06 [only mentions it]
   > The primary risks that we manage by using derivative instruments are commodity price risk associated with copper, fuel oil, foreign currency exchange risk and interest rate risk associated with variable rate borrowings.
@@ -1847,7 +1859,7 @@ Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says bus
 - KAISER ALUMINUM CORP (KALU) 21 hits, 10-Q filed 2026-10-22 [only mentions it]
   > ...d EBITDA Earnings before interest, taxes, depreciation and amortization adjusted for non-run-rate items Aero/HS Products 2000, 7000 and certain 6000 series alloy products used in the Aerospace, Defense, Space and other end markets requiring high strength applications Alloy(s) Certain metals such as copper, zinc, magnesium, manganese and silicon added to primary aluminum to obtain certain attributes AOCI Accumulated other comprehensive income (loss) ASC Accounting Standards Codification ASU Accounting Standards Update Automotive Extrusions 6000 series extruded aluminum products used in automoti...
   https://www.sec.gov/Archives/edgar/data/811596/000119312526429090/kalu-20260930.htm
-- Novelis Inc. (no ticker) 21 hits, 10-Q filed 2026-11-05 [only mentions it]
+- Novelis Inc. (reporting: current (10-Q 2026-11-05, 0001304280-26-000042); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001193125-24-234460 (2024-10-08; a registration statement withdrawn), 8-A12B 0001193125-24-154119 (2024-06-04; a class registered for an exchange listing), 8-K 0001304280-22-000057 (2022-09-06; item 2.01)) 21 hits, 10-Q filed 2026-11-05 [only mentions it]
   > ...gnatedMember 2026-03-31 0001304280 us-gaap:NondesignatedMember nvl:AluminumFowardSalesContractsMember srt:MaximumMember 2026-09-30 0001304280 us-gaap:DesignatedAsHedgingInstrumentMember nvl:AluminumFowardSalesContractsMember srt:MaximumMember 2026-09-30 0001304280 us-gaap:NondesignatedMember nvl:LMECopperAndZincForwardContractsMember 2026-09-30 0001304280 us-gaap:NondesignatedMember nvl:LMECopperAndZincForwardContractsMember 2026-03-31 0001304280 us-gaap:NondesignatedMember nvl:MidwestPremiumMWPContractsMember 2026-09-30 0001304280 us-gaap:NondesignatedMember nvl:MidwestPremiumMWPContractsMemb...
   https://www.sec.gov/Archives/edgar/data/1304280/000130428026000042/nvl-20260930.htm
 - Shoals Technologies Group, Inc. (SHLS) 20 hits, 10-Q filed 2026-11-04 [buys it]
@@ -1860,7 +1872,7 @@ Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says bus
   > Department of Commerce has imposed tariffs of 50% on numerous categories of steel, aluminum, and copper products, under Section 232 of the Trade Expansion Act of 1962, and has expanded these tariffs to include certain derivative products subject to a 25% tariff.
   https://www.sec.gov/Archives/edgar/data/886346/000088634626000064/kai-20261003.htm
 
-Buyers (they say they purchase it): Lucid Group, Inc. (LCID); RELIANCE, INC. (RS); Star Gold Corp. (SRGZ); AURA SYSTEMS INC (AUSI); Ryerson Holding Corp (RYZ); Greenwave Technology Solutions, Inc. (GWAV); STANDEX INTERNATIONAL CORP/DE/ (SXI); ZHEN DING RESOURCES INC. (RBTK)
+Buyers (they say they purchase it): Lucid Group, Inc. (LCID); RELIANCE, INC. (RS); Star Gold Corp. (SRGZ); AURA SYSTEMS INC (AUSI (type unknown); reporting: current (10-Q 2026-10-20, 0001213900-26-111064); equity security unresolved); Ryerson Holding Corp (RYZ); Greenwave Technology Solutions, Inc. (GWAV); STANDEX INTERNATIONAL CORP/DE/ (SXI); ZHEN DING RESOURCES INC. (RBTK)
 
 ## IGBT/SiC power modules and film capacitors for UPS
 
@@ -1878,7 +1890,7 @@ Reuse existing ai-chips node.
   Checked: packaging/assembly services for high-power SiC and GaN modules
   > We collaborate closely with leading semiconductor companies and OEMs to co-develop innovative solutions, including wafer-level fan-out (“WLFO”), Silicon Photonics (“SiPh”), Co-Packaged Optics (“CPO”) and high-power modules incorporating gallium nitride (“GaN”) and silicon carbide (“SiC”) devices.
   https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm
-- STMicroelectronics N.V. (STM, STMEF) 6 hits, 20-F filed 2026-02-26 [makes it]
+- STMicroelectronics N.V. (STM, STMEF (type unknown)) 6 hits, 20-F filed 2026-02-26 [makes it]
   Checked: IGBTs, SiC MOSFETs and power modules
   > We combine a full range of packaging options with innovative die bonding technologies, utilizing both 36 silicon and wide bandgap materials Our portfolio includes silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules as well as a wide range of power bipolar transistors.
   https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm
@@ -1896,11 +1908,11 @@ Reuse existing ai-chips node.
 - POWER INTEGRATIONS INC (POWI) 5 hits, 10-K filed 2026-02-06 [only mentions it]
   > Our motor-driver ICs compete with power modules from such companies as ON Semiconductor, Infineon, STMicroelectronics, Mitsubishi and Sanken as well as discrete designs from a wide range of other suppliers.
   https://www.sec.gov/Archives/edgar/data/833640/000083364026000037/powi-20251231x10k.htm
-- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW) 4 hits, 20-F filed 2025-05-12 [buys it]
+- Ads-Tec Energy Public Ltd Co (ADSE, ADSEW (warrant)) 4 hits, 20-F filed 2025-05-12 [buys it]
   > Raw Materials and Suppliers ADSE sources primarily in European Union and Asia a number of key raw materials, parts and supplies for the assembly of its products including but not limited to semiconductors, power modules, battery cells, HVAC components, mechanical systems, electrical components, and electronic components, such as conductors, switches, fuses and DC-meters.
   https://www.sec.gov/Archives/edgar/data/1879248/000121390025041631/ea0239649-20f_adstec.htm
 
-Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
+Buyers (they say they purchase it): Ideal Power Inc. (IPWR); Enphase Energy, Inc. (ENPH); Venus Concept Inc. (reporting: terminated 2026-02-09 (15-12G 0001140361-26-004292); equity: delisted 2026-01-30 (25 0001140361-26-002892); former ticker VERO); GPODS, INC. (GPOD); ON SEMICONDUCTOR CORP (ON)
 
 ## Low-voltage circuit breakers and tap-off switches
 
@@ -1995,10 +2007,10 @@ Feed for mineral transformer oil
 - Calumet, Inc. /DE (CLMT) 6 hits, 10-Q filed 2026-11-06 [unclear]
   > With a significant portion of global Group III base oils supply trapped within the Persian gulf or having been removed from the market, we are experiencing increased demand as consumers substitute into Group I and Group II base oils where possible.
   https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm
-- Cosan S.A. (CSANY) 6 hits, 20-F filed 2026-04-10 [buys it]
+- Cosan S.A. (CSANY (type unknown); reporting: current (20-F 2026-04-10, 0001554855-26-000590); equity: US ADS delisted 2026-09-08 (25 0000950103-26-013642); former ticker CSAN; home-exchange listing not checked) 6 hits, 20-F filed 2026-04-10 [buys it]
   > ...illion liters) 2.6 3.2 3.1 Volume of fuel sold (in million liters) 35,259.0 34,567.0 35,295.4 Volume loaded (Rumo) (in million tons) — — — Transported volume (Rumo) (in million RTK) 84,198.0 79,847.0 77,258.4 Natural gas (Compass) (in million m³) 5,277.3 5,104.0 4,926.7 Volume of finished goods and base oil sold (in million liters) 596.7 644.0 665.5 ( 1 ) Net Debt consists of current and non-current debt (including preferred shareholders payable in subsidiaries), net of cash and cash equivalents, current and non-current marketable securities and derivatives on debt recorded in our consolidated...
   https://www.sec.gov/Archives/edgar/data/1430162/000155485526000590/csan-20251231.htm
-- Shell plc (RYDAF, SHEL) 6 hits, 20-F filed 2026-03-12 [unclear]
+- [note kept private]
   > In addition to making premium lubricants for conventional vehicles, we also make Shell E-Fluids from base oils made from natural gas at the Pearl gas-to-liquids (GTL) plant in Qatar.
   https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm
 - NEWMARKET CORP (NEU) 5 hits, 10-K filed 2026-02-12 [buys it]
@@ -2007,13 +2019,13 @@ Feed for mineral transformer oil
 - Celanese Corp (CE) 4 hits, 10-K filed 2025-02-21 [only mentions it]
   > • HMD • Adipic acid • Formaldehyde • DMT • BDO • Ethylene • Fiberglass • Polypropylene • Acetic anhydride • Propylene • Ethylene propylene diene monomer • Base Oil • PA6 • PA66 • Para-dichlorobenzene • Diketene • TPEE • PTMEG • Flame Retardants • DDDA • PTA • Methyl acrylate • Precious metals • PET • Overview Our Engineered Materials segment includes our engineered materials business and certain strategic affiliates.
   https://www.sec.gov/Archives/edgar/data/1306830/000130683025000027/ce-20241231.htm
-- EQUINOR ASA (EQNR, STOHF) 4 hits, 20-F filed 2026-03-19 [only mentions it]
+- EQUINOR ASA (EQNR, STOHF (type unknown)) 4 hits, 20-F filed 2026-03-19 [only mentions it]
   > The following highlights selected cases from 2025 that demonstrate how we managed these impacts 2025 case Overview Outcomes Repurposing drilling chemicals For oil-based drilling fluids we facilitate the reuse of the base oil and upcycle the remaining materials—primarily consisting of drill cuttings— into ingredients for our cement chemicals.
   https://www.sec.gov/Archives/edgar/data/1140625/000114062526000013/exhibit154equinor2025ann.htm
-- Vertex Energy Inc. (VTNR) 4 hits, 10-Q filed 2024-08-08 [only mentions it]
+- Vertex Energy Inc. (reporting: terminated 2025-02-03 (15-12G 0001999371-25-001104); equity: delisted 2025-01-29 (25-NSE 0001354457-25-000050); former ticker VTNR) 4 hits, 10-Q filed 2024-08-08 [only mentions it]
   > • “Base oil” is a lubricant grade oil initially produced from refining crude oil or through chemical synthesis used in manufacturing lubricant products such as lubricating greases, motor oil, and metal processing fluids.
   https://www.sec.gov/Archives/edgar/data/890447/000162828024035766/vtnr-20240630.htm
-- BP PLC (BP, BPAQF, BPPFF) 3 hits, 20-F filed 2025-03-06 [only mentions it]
+- BP PLC (BP, BPAQF (type unknown), BPPFF (type unknown)) 3 hits, 20-F filed 2025-03-06 [only mentions it]
   > ...activity; the timing and volume of refinery additions and outages; the timing of bringing new fields onstream; the timing, quantum and nature of certain acquisitions and divestments; future levels of industry product supply, demand and pricing, including supply growth in North America and continued base oil and additive supply shortages; OPEC+ quota restrictions; PSA and TSC effects; operational and safety problems; potential lapses in product quality; economic and financial market conditions generally or in various countries and regions; political stability and economic growth in relevant are...
   https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm
 - Phillips 66 (PSX) 3 hits, 10-K filed 2026-02-20 [unclear]
@@ -2025,12 +2037,12 @@ Feed for mineral transformer oil
 - CHEVRON CORP (CVX) 2 hits, 10-K filed 2026-02-24 [unclear]
   > The company markets base oil globally under the Chevron and Nexbase brands and markets lubricant and coolant products under the Chevr on, Texaco and Caltex brands.
   https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm
-- Calumet Specialty Products Partners, L.P. (no ticker) 2 hits, 10-K filed 2024-02-29 [makes it]
+- Calumet Specialty Products Partners, L.P. (reporting: terminated 2024-08-01 (15-12G 0001193125-24-191642); equity: delisted 2024-07-10 (8-K 0001193125-24-177303); former ticker CLMT; now CIK 2013745, CLMT (verified: successor issuer: 8-K12B 0001193125-24-177313 (2024-07-10); equity: CLMT typed common on the cover page of 10-Q 0002013745-26-000036)) 2 hits, 10-K filed 2024-02-29 [makes it]
   Checked: specialty lubricating oils incl. base oils and transformer oils (naphthenic specialty refining)
   > ...eral oils, compressor lubricants and natural petroleum sulfonates Cotton Valley Louisiana 1995 4,743 Specialty solvents used principally in the manufacture of paints, cleaners, automotive products and drilling fluids Princeton Louisiana 1990 4,896 Specialty lubricating oils, including process oils, base oils, transformer oils, refrigeration oils, and asphalt Shreveport Louisiana 2001 42,400 Specialty lubricating oils and waxes, gasoline, diesel, jet fuel and asphalt Montana Refining Montana 2012 13,399 Specialty asphalt, gasoline, diesel, and jet fuel Montana Renewables Montana 2021 6,188 Rene...
   https://www.sec.gov/Archives/edgar/data/1340122/000134012224000015/clmt-20231231x10k.htm
 
-Buyers (they say they purchase it): NORTHERN STATES POWER CO /WI/ (no ticker); PUBLIC SERVICE CO OF COLORADO (no ticker); SOUTHWESTERN PUBLIC SERVICE CO (no ticker); XCEL ENERGY INC (XEL, XELLL); NORTHERN STATES POWER CO (no ticker); Delixy Holdings Ltd (DLXY); VALVOLINE INC (VVV)
+Buyers (they say they purchase it): NORTHERN STATES POWER CO /WI/ (reporting: current (10-Q 2026-10-29, 0000072909-26-000013); equity: not listed (no ticker in SEC company_tickers_exchange.json)); PUBLIC SERVICE CO OF COLORADO (reporting: current (10-Q 2026-10-29, 0000081018-26-000012); equity: not listed (no ticker in SEC company_tickers_exchange.json)); SOUTHWESTERN PUBLIC SERVICE CO (reporting: current (10-Q 2026-10-29, 0000092521-26-000012); equity: not listed (no ticker in SEC company_tickers_exchange.json)); XCEL ENERGY INC (XEL, XELLL (type unknown)); NORTHERN STATES POWER CO (reporting: current (10-Q 2026-10-29, 0001123852-26-000013); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 25-NSE 0000876661-07-000670 (2007-08-07; a class removed from an exchange), 8-A12B 0000950134-02-008347 (2002-07-10; a class registered for an exchange listing)); Delixy Holdings Ltd (DLXY); VALVOLINE INC (VVV)
 
 ## Hydrotreating/hydrofinishing refinery units
 
@@ -2045,7 +2057,7 @@ Needed to expand naphthenic oil output
 - PBF Energy Inc. (PBF) 3 hits, 10-K filed 2026-02-12 [buys it]
   > Delaware City Refinery Units Nameplate Capacity Crude Distillation Unit 180,000 Vacuum Distillation Unit 105,000 Fluid Catalytic Cracking Unit 82,000 Hydrotreating Units 180,000 Hydrocracking Unit 24,000 Catalytic Reforming Unit 43,000 Benzene / Toluene Extraction Unit 15,000 Butane Isomerization Unit 6,000 Alkylation Unit 12,500 Polymerization Unit 16,000 Fluid Coking Unit 54,500 Paulsboro Refinery Units Nameplate Capacity Crude Distillation Units 155,000 Vacuum Distillation Units 86,000 Fluid Catalytic Cracking Unit Idled Hydrotreating Units 102,000 Catalytic Reforming Unit 29,000 Alkylation...
   https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm
-- PBF Holding Co LLC (no ticker) 3 hits, 10-K filed 2026-02-23 [buys it]
+- PBF Holding Co LLC (reporting: current (10-Q 2026-11-03, 0001566011-26-000012); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001140361-22-043682 (2022-11-30; item 2.01), 8-K 0001534504-20-000023 (2020-02-06; item 2.01), 8-K 0001534504-19-000024 (2019-06-04; item 2.01)) 3 hits, 10-K filed 2026-02-23 [buys it]
   > Delaware City Refinery Units Nameplate Capacity Crude Distillation Unit 180,000 Vacuum Distillation Unit 105,000 Fluid Catalytic Cracking Unit 82,000 Hydrotreating Units 180,000 Hydrocracking Unit 24,000 Catalytic Reforming Unit 43,000 Benzene / Toluene Extraction Unit 15,000 Butane Isomerization Unit 6,000 Alkylation Unit 12,500 Polymerization Unit 16,000 Fluid Coking Unit 54,500 12 Paulsboro Refinery Units Nameplate Capacity Crude Distillation Units 155,000 Vacuum Distillation Units 86,000 Fluid Catalytic Cracking Unit Idled Hydrotreating Units 102,000 Catalytic Reforming Unit 29,000 Alkylat...
   https://www.sec.gov/Archives/edgar/data/1566011/000156601126000003/pbfh-20251231.htm
 - ICAHN ENTERPRISES L.P. (IEP) 2 hits, 10-K filed 2026-02-26 [buys it]
@@ -2054,7 +2066,7 @@ Needed to expand naphthenic oil output
 - TotalEnergies SE (TTE) 2 hits, 20-F filed 2025-03-31 [only mentions it]
   > Last, decommissioned facilities operated by the Company (i.e., chemical plants, service stations, mud pits or lagoons resulting from hydrocarbon extraction operations, wasteland on the site of decommissioned refinery units, etc.) impact the landscape and may, despite all the precautions taken, be sources of chronic or accidental pollution.
   https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231xex15d1.htm
-- Vertex Energy Inc. (VTNR) 2 hits, 10-K filed 2024-03-07 [buys it]
+- Vertex Energy Inc. (reporting: terminated 2025-02-03 (15-12G 0001999371-25-001104); equity: delisted 2025-01-29 (25-NSE 0001354457-25-000050); former ticker VTNR) 2 hits, 10-K filed 2024-03-07 [buys it]
   > Planned turnaround activities vary in frequency dependent on refinery units, and follow the deferral method of accounting.
   https://www.sec.gov/Archives/edgar/data/890447/000162828024009495/vtnr-20231231.htm
 
@@ -2073,7 +2085,7 @@ Arcing contact material
   > These housings and packages may include MMC components; they may include components made of more traditional materials such as aluminum, copper-tungsten, and others.
   https://www.sec.gov/Archives/edgar/data/814676/000143774926036016/cpsh20260926_10q.htm
 
-Buyers (they say they purchase it): Desert Hawk Gold Corp. (no ticker); Guardian Metal Resources PLC (GMTL); Mako Mining Corp. (MAKO)
+Buyers (they say they purchase it): Desert Hawk Gold Corp. (reporting: terminated 2025-01-03 (15-15D 0001213900-25-000640); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001213900-19-004056 (2019-03-13; item 2.01)); Guardian Metal Resources PLC (GMTL); Mako Mining Corp. (MAKO)
 
 ## High-voltage impulse and AC dielectric test sources
 
@@ -2127,7 +2139,7 @@ They are consumable parts of a vacuum furnace.
   > Our Sealing Technologies segment uses PTFE, aramid fibers, specialty elastomers, elastomeric compounds, graphite and carbon, common, exotic and precious metals, cold-rolled steel, leather, aluminum die castings, powdered metal components, electronic assemblies, various fibers, resins, chemicals and powders.
   https://www.sec.gov/Archives/edgar/data/1164863/000162828026009798/npo-20251231.htm
 
-Buyers (they say they purchase it): BIOGEN INC. (BIIB); FORD MOTOR CO (F, F-PB, F-PC, F-PD); Greenwave Technology Solutions, Inc. (GWAV); Lucent, Inc. (LUCN); QuantumScape Corp (QS); Wheaton Precious Metals Corp. (WPM); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Ace Green Recycling, Inc. (AGXIW)
+Buyers (they say they purchase it): BIOGEN INC. (BIIB); FORD MOTOR CO (F, F-PB (debt), F-PC (debt), F-PD (debt)); Greenwave Technology Solutions, Inc. (GWAV); Lucent, Inc. (LUCN (type unknown); reporting: terminated 2025-06-20 (15-12G 0001139020-25-000178); equity security unresolved); QuantumScape Corp (QS); Wheaton Precious Metals Corp. (WPM); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Ace Green Recycling, Inc. (AGXIW (type unknown); reporting: terminated 2026-12-09 (15-15D 0001753926-26-002362); equity security unresolved)
 
 ## Anhydride hardeners and silica/alumina fillers
 
@@ -2156,7 +2168,7 @@ Marx impulse generators and measuring systems for test halls; makers (e.g. Haefe
   > We also serve applications in aerospace and aviation, defense electronics, satellites, factory automation, instrumentation, test equipment, transportation, telecommunications and networking infrastructure, and vehicles (notably in the autonomous driving, electric vehicle, and hybrid vehicle niches of the vehicle segment).
   https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm
 
-Buyers (they say they purchase it): CALIX, INC (CALX); Ballard Power Systems Inc. (BLDP); Distribution Solutions Group, Inc. (DSGR); CCO HOLDINGS LLC (no ticker); CHARTER COMMUNICATIONS, INC. /MO/ (CHTR, CHTRP); CHIPMOS TECHNOLOGIES INC (IMOS); COGNEX CORP (CGNX); MKS INSTRUMENTS INC (MKSI)
+Buyers (they say they purchase it): CALIX, INC (CALX); Ballard Power Systems Inc. (BLDP); Distribution Solutions Group, Inc. (DSGR; reporting: terminated 2026-12-11 (15-12G 0001193125-26-494283); equity: Nasdaq:DSGR (common; cover page 10-Q 0000703604-26-000051)); CCO HOLDINGS LLC (reporting: current (10-Q 2026-11-06, 0001271833-26-000018); equity: delisted 2009-03-31 (8-K 0001091667-09-000055)); CHARTER COMMUNICATIONS, INC. /MO/ (CHTR, CHTRP (preferred)); CHIPMOS TECHNOLOGIES INC (IMOS); COGNEX CORP (CGNX); MKS INSTRUMENTS INC (MKSI)
 
 ## Precision cutting knives, servo drives and stacking robots/controls
 
@@ -2187,7 +2199,7 @@ No suppliers found.
 
 Thin hard strip wears the small work rolls fast, so roll supply matters for output.
 
-- Novelis Inc. (no ticker) 6 hits, 10-K filed 2026-05-19 [buys it]
+- Novelis Inc. (reporting: current (10-Q 2026-11-05, 0001304280-26-000042); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001193125-24-234460 (2024-10-08; a registration statement withdrawn), 8-A12B 0001193125-24-154119 (2024-06-04; a class registered for an exchange listing), 8-K 0001304280-22-000057 (2022-09-06; item 2.01)) 6 hits, 10-K filed 2026-05-19 [buys it]
   > Supporting machinery and equipment, including automation and work rolls, have useful lives of 2 to 15 years.
   https://www.sec.gov/Archives/edgar/data/1304280/000130428026000019/nvl-20260331.htm
 
@@ -2203,20 +2215,20 @@ Needed for 0.18-0.35 mm accuracy; supplied mostly by the mill builders themselve
 - TELEDYNE TECHNOLOGIES INC (TDY) 19 hits, 10-Q filed 2026-10-23 [only mentions it]
   > These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging, and pharmaceutical research.
   https://www.sec.gov/Archives/edgar/data/1094285/000109428526000059/tdy-20260927.htm
-- LEGGETT & PLATT INC (LEG) 18 hits, 10-Q filed 2026-08-06 [buys it]
+- LEGGETT & PLATT INC (reporting: terminated 2026-09-08 (15-12G 0001193125-26-384400); equity: delisted 2026-08-27 (25-NSE 0000876661-26-000712); former ticker LEG) 18 hits, 10-Q filed 2026-08-06 [buys it]
   > When we do compete on cost, we typically remain price competitive in most of our business units, even versus many foreign manufacturers, as a result of our efficient operations, automation, vertical integration in steel rod and wire, logistics and distribution efficiencies, and large-scale purchasing of raw materials and commodities.
   https://www.sec.gov/Archives/edgar/data/58492/000005849226000430/leg-20260630.htm
 - LEAR CORP (LEA) 15 hits, 10-Q filed 2026-10-30 [buys it]
   > We continue to build on our reputation for operational excellence through organic and inorganic investments in automation and other advanced manufacturing technologies and the digital transformation of both our operations and administrative functions.
   https://www.sec.gov/Archives/edgar/data/842162/000084216226000092/lear-20261003.htm
 
-Buyers (they say they purchase it): Alarm.com Holdings, Inc. (ALRM); CORPAY, INC. (CPAY); HUBSPOT INC (HUBS); TRANSACT TECHNOLOGIES INC (TACT); Quad/Graphics, Inc. (QUAD); CEMTREX INC (CETX, CETXP); ROKU, INC (ROKU); INTUIT INC. (INTU)
+Buyers (they say they purchase it): Alarm.com Holdings, Inc. (ALRM); CORPAY, INC. (CPAY); HUBSPOT INC (HUBS); TRANSACT TECHNOLOGIES INC (TACT); Quad/Graphics, Inc. (QUAD); CEMTREX INC (CETX, CETXP (type unknown)); ROKU, INC (reporting: terminated 2026-11-16 (15-12G 0001193125-26-463450); equity: delisted 2026-11-06 (25-NSE 0001354457-26-001058); former ticker ROKU); INTUIT INC. (INTU)
 
 ## Heavy steel castings and forgings for mill housings
 
 One-piece housings of 20-high mills need heavy forging or casting capacity, which overlaps with the gas turbine chain.
 
-- ArcelorMittal (AMSYF, ARCXF, MT) 6 hits, 20-F filed 2026-03-06 [only mentions it]
+- ArcelorMittal (MT, AMSYF (type unknown), ARCXF (type unknown)) 6 hits, 20-F filed 2026-03-06 [only mentions it]
   > DHS Group DHS - Dillinger Hütte Saarstahl AG (“DHS Group”), incorporated and located in Germany, is a leading producer of heavy steel plates, cast slag pots and semi-finished products, such as pressings, pressure vessel heads and shell sections in Europe.
   https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm
 
@@ -2298,7 +2310,7 @@ Main additive named in separator patents.
   > We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually, and these are used by major global consumer products companies for sunscreens and skin health-focused personal care products.
   https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm
 
-Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (FRSPF, PHOS); Haleon plc (HLN, HLNCF)
+Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (reporting: terminated 2025-03-31 (15-12G 0001628280-25-015611); equity: delisted 2025-07-16 (25-NSE 0001354457-25-000682); former ticker CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (PHOS (type unknown), FRSPF (type unknown); reporting: terminated 2025-04-30 (15F-12G 0001753926-25-000715); equity security unresolved); Haleon plc (HLN, HLNCF (type unknown))
 
 ## Rare-earth oxides (Ce, La, Y)
 
@@ -2312,14 +2324,14 @@ Rare-earth additive named in patents.
   https://www.sec.gov/Archives/edgar/data/1385849/000138584926000021/efr-20260331.htm
 - Tronox Holdings plc (TROX) 8 hits, 10-Q filed 2026-11-05 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm
-- Critical Metals Corp. (CRML, CRMLW, CRTMF) 5 hits, 20-F filed 2026-09-25 [only mentions it]
+- Critical Metals Corp. (CRML, CRMLW (warrant), CRTMF (type unknown)) 5 hits, 20-F filed 2026-09-25 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1951089/000121390026103607/ea0302128-20f_critical.htm
 - Chemours Co (CC) 4 hits, 10-K filed 2026-02-24 [supplies inputs or tools]
   Checked: monazite feed for rare earth oxide extraction
   https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm
 - USA Rare Earth, Inc. (USAR) 4 hits, 10-Q filed 2026-05-14 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1970622/000197062226000038/usar-20260331.htm
-- NIOCORP DEVELOPMENTS LTD (NB, NIOBW) 3 hits, 10-K filed 2026-09-25 [only mentions it]
+- NIOCORP DEVELOPMENTS LTD (NB, NIOBW (type unknown)) 3 hits, 10-K filed 2026-09-25 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm
 - REALLOYS INC. (ALOY) 3 hits, 10-Q filed 2026-11-13 [buys it]
   https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm
@@ -2331,7 +2343,7 @@ Rare-earth additive named in patents.
 - Mag Magna Corp (MGNC) 1 hits, 10-K filed 2026-10-07 [only mentions it]
   https://www.sec.gov/Archives/edgar/data/1949864/000168316826007689/magmagna_i10k-043026.htm
 
-Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); APEX CRITICAL METALS CORP. (APXC, APXCF); Chilwa Minerals Ltd (CHWM); LUXFER HOLDINGS PLC (LXFR); Tactical Resources Corp. (TREO)
+Buyers (they say they purchase it): Evolution Metals & Technologies Corp. (EMAT); APEX CRITICAL METALS CORP. (APXC, APXCF (type unknown)); Chilwa Minerals Ltd (CHWM); LUXFER HOLDINGS PLC (reporting: terminated 2026-11-30 (15-12G 0002077096-26-000369); equity: delisted 2026-11-19 (25-NSE 0000876661-26-000936); former ticker LXFR); Tactical Resources Corp. (TREO)
 
 ## Aluminium and magnesium phosphate coating solutions
 
@@ -2340,7 +2352,7 @@ Insulating coat base.
 No suppliers found.
 
 
-Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO, DGEAF); Hafnia Ltd (HAFN); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Allied Gold Corp (AAUC); Blue Moon Metals Inc. (BMM); CROWN HOLDINGS, INC. (CCK); Cadeler A/S (CDLR)
+Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO, DGEAF (type unknown)); Hafnia Ltd (HAFN); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Allied Gold Corp (AAUC); Blue Moon Metals Inc. (BMM); CROWN HOLDINGS, INC. (CCK); Cadeler A/S (reporting: current (20-F 2026-03-24, 0001978867-26-000022); equity security unresolved: equity class delisted 2026-11-05 (25-NSE 0000876661-26-000891); former ticker CDLR; candidate successor CIK 2063345, CDLR (candidate, not verified: successor issuer: 8-K12B 0001104659-26-122941 (2026-11-05); no cover page types CDLR as its equity))
 
 ## Colloidal silica sol
 
@@ -2360,7 +2372,7 @@ Sr and Sb additives.
   > Zeolite has shown a strong ability to selectively remove strontium, cesium, radium, uranium, and various other radioactive isotopes from solution.
   https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm
 
-Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); Lucent, Inc. (LUCN); RED METAL RESOURCES, LTD. (RMESF); ioneer Ltd (GSCCF, IONR); ALBEMARLE CORP (ALB, ALB-PA); ANFIELD ENERGY INC. (AEC); Blue Moon Metals Inc. (BMM); Lithium Argentina AG (LAR)
+Buyers (they say they purchase it): CHIPMOS TECHNOLOGIES INC (IMOS); Lucent, Inc. (LUCN (type unknown); reporting: terminated 2025-06-20 (15-12G 0001139020-25-000178); equity security unresolved); RED METAL RESOURCES, LTD. (reporting: terminated 2026-05-14 (15F-12G 0001062993-26-002596); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-A12G 0001358654-06-000011 (2006-06-15; a class registered under section 12(g)); formerly RMESF (type unknown)); ioneer Ltd (IONR, GSCCF (type unknown)); ALBEMARLE CORP (ALB, ALB-PA (preferred)); ANFIELD ENERGY INC. (AEC); Blue Moon Metals Inc. (BMM); Lithium Argentina AG (LAR)
 
 ## Rotary and multi-hearth calcining kilns and controlled-atmosphere furnaces
 
@@ -2373,7 +2385,7 @@ Needed to calcine Mg(OH)2 or MgCO3 to controlled-reactivity MgO. No vendor was n
   > Clair Lime Company Built 1st Rotary Kiln (KVS) 1971 St.
   https://www.sec.gov/Archives/edgar/data/82020/000155837024002201/uslm-20231231xex96d4.htm
 
-Buyers (they say they purchase it): StandardAero, Inc. (SARO); LOCKHEED MARTIN CORP (LMT); Kimbell Royalty Partners, LP (KRP); New Horizon Aircraft Ltd. (HOVR, HOVRW); Frontier Group Holdings, Inc. (ULCC); L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX); Linear Minerals Corp (LINMF); National Energy Services Reunited Corp. (NESR)
+Buyers (they say they purchase it): StandardAero, Inc. (SARO); LOCKHEED MARTIN CORP (LMT); Kimbell Royalty Partners, LP (KRP); New Horizon Aircraft Ltd. (HOVR, HOVRW (warrant)); Frontier Group Holdings, Inc. (ULCC); L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX); Linear Minerals Corp (LINMF); National Energy Services Reunited Corp. (NESR)
 
 ## Contamination-free fine mills and air classifiers for MgO
 
@@ -2412,7 +2424,7 @@ No suppliers found.
 
 ## High-alumina and magnesia refractory bricks, castables and ceramic fibre
 
-- RIO TINTO PLC (RIO, RTPPF) 2 hits, 20-F filed 2025-02-20 [unclear]
+- [note kept private]
   https://www.sec.gov/Archives/edgar/data/863064/000162828025006642/rio-20241231.htm
 
 ## FeCrAl, SiC and MoSi2 heating elements and radiant tubes
@@ -2432,7 +2444,7 @@ Key know-how content of a DCL; suppliers not identified
 No suppliers found.
 
 
-Buyers (they say they purchase it): ACCURAY INC (ARAY); GPODS, INC. (GPOD); Immunome Inc. (IMNM); Research Solutions, Inc. (RSSS); Surrozen, Inc./DE (SRZN); Biomea Fusion, Inc. (BMEA); CEMTREX INC (CETX, CETXP); CytomX Therapeutics, Inc. (CTMX)
+Buyers (they say they purchase it): ACCURAY INC (ARAY); GPODS, INC. (GPOD); Immunome Inc. (IMNM); Research Solutions, Inc. (RSSS); Surrozen, Inc./DE (SRZN); Biomea Fusion, Inc. (BMEA); CEMTREX INC (CETX, CETXP (type unknown)); CytomX Therapeutics, Inc. (CTMX)
 
 ## Anhydride hardener (hexahydrophthalic / methyl-hexahydrophthalic anhydride) and accelerator
 
@@ -2445,7 +2457,7 @@ No suppliers found.
 
 Used by bushing makers, not by the resin producer.
 
-- TPI COMPOSITES, INC (TPICQ) 2 hits, 10-K filed 2026-03-25 [buys it]
+- TPI COMPOSITES, INC (reporting: terminated 2026-03-26 (15-12G 0001193125-26-126250); equity: delisted 2025-09-18 (25-NSE 0001354457-25-000923); former ticker TPICQ) 2 hits, 10-K filed 2026-03-25 [buys it]
   https://www.sec.gov/Archives/edgar/data/1455684/000119312526124194/tpicq-20251231.htm
 
 ## Aluminium / magnesium / calcium phosphate solutions (mono-aluminium phosphate)
@@ -2455,7 +2467,7 @@ Phosphate binder gives the film its insulation and tension.
 No suppliers found.
 
 
-Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO, DGEAF); Hafnia Ltd (HAFN); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Allied Gold Corp (AAUC); Blue Moon Metals Inc. (BMM); CROWN HOLDINGS, INC. (CCK); Cadeler A/S (CDLR)
+Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO, DGEAF (type unknown)); Hafnia Ltd (HAFN); AMERICAN BATTERY TECHNOLOGY Co (ABAT); Allied Gold Corp (AAUC); Blue Moon Metals Inc. (BMM); CROWN HOLDINGS, INC. (CCK); Cadeler A/S (reporting: current (20-F 2026-03-24, 0001978867-26-000022); equity security unresolved: equity class delisted 2026-11-05 (25-NSE 0000876661-26-000891); former ticker CDLR; candidate successor CIK 2063345, CDLR (candidate, not verified: successor issuer: 8-K12B 0001104659-26-122941 (2026-11-05); no cover page types CDLR as its equity))
 
 ## Titanium dioxide, fine powder grade
 
@@ -2506,7 +2518,7 @@ Buyers (they say they purchase it): CENTURY ALUMINUM CO (CENX); DIAGEO PLC (DEO,
   > We continue to manufacture and supply hundreds of metric tons of surface engineered zinc oxide and titanium dioxide ingredients to our customers annually, and these are used by major global consumer products companies for sunscreens and skin health-focused personal care products.
   https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm
 
-Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (FRSPF, PHOS); Haleon plc (HLN, HLNCF)
+Buyers (they say they purchase it): SolarWindow Technologies, Inc. (WNDW); CUTERA INC (reporting: terminated 2025-03-31 (15-12G 0001628280-25-015611); equity: delisted 2025-07-16 (25-NSE 0001354457-25-000682); former ticker CUTR); Chilwa Minerals Ltd (CHWM); First Phosphate Corp. (PHOS (type unknown), FRSPF (type unknown); reporting: terminated 2025-04-30 (15F-12G 0001753926-25-000715); equity security unresolved); Haleon plc (HLN, HLNCF (type unknown))
 
 ## Antimony sulfate and oxychloride
 
@@ -2536,7 +2548,7 @@ Composite housing sheds and core
 - PARK OHIO HOLDINGS CORP (PKOH) 2 hits, 10-K filed 2024-03-06 [only mentions it]
   > Our largest exposures to commodity prices relate to metal, rubber compound and natural gas prices, which have fluctuated widely in recent years.
   https://www.sec.gov/Archives/edgar/data/76282/000007628224000013/pkoh-20231231.htm
-- PARK OHIO INDUSTRIES INC/OH (no ticker) 2 hits, 10-K filed 2024-03-06 [only mentions it]
+- PARK OHIO INDUSTRIES INC/OH (reporting: current (10-Q 2026-11-05, 0001068148-26-000014); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-12-134501 (2012-03-27; item 2.01), 8-K 0001299933-10-003624 (2010-10-06; item 2.01), 8-K 0001299933-10-003292 (2010-09-03; item 2.01)) 2 hits, 10-K filed 2024-03-06 [only mentions it]
   > Our largest exposures to commodity prices relate to metal, rubber compound and natural gas prices, which have fluctuated widely in recent years.
   https://www.sec.gov/Archives/edgar/data/1068148/000106814824000003/pkoh-20231231.htm
 
@@ -2561,9 +2573,9 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 
 ## Companies ranked by number of parts supplied, then size
 
-| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | Market cap | New to engine |
+| Company | Ticker | Parts | Confirmed parts | Hits | Revenue | [note kept private] | New to engine |
 |---|---|---|---|---|---|---|---|
-| Hitachi Energy | - | 13 | 0 | 0 | n/a | n/a | no |
+| Hitachi Energy | parent TSE:6501 | 13 | 0 | 0 | n/a | n/a | no |
 | Cleveland-Cliffs Inc. | CLF | 9 | 2 | 120 | $18.6B | n/a | no |
 | GE Vernova Inc. | GEV | 7 | 1 | 8 | $38.1B | n/a | no |
 | Huntsman CORP | HUN | 7 | 1 | 30 | $5.7B | n/a | no |
@@ -2573,28 +2585,29 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | Chemours Co | CC | 5 | 3 | 49 | $5.8B | n/a | no |
 | Tronox Holdings plc | TROX | 5 | 2 | 80 | $2.9B | n/a | no |
 | Forgent Power Solutions, Inc. | FPS | 5 | 3 | 34 | $1.4B | n/a | no |
-| Andritz (Andritz Metals) | ANDR | 5 | 0 | 0 | n/a | n/a | no |
-| CG Power and Industrial Solutions | CGPOWER | 5 | 0 | 0 | n/a | n/a | no |
-| Hyosung Heavy Industries | 298040 | 5 | 0 | 0 | n/a | n/a | no |
-| Meidensha | 6508 | 5 | 0 | 0 | n/a | n/a | no |
-| POSCO HOLDINGS INC. | PKX | 5 | 1 | 6 | n/a | n/a | no |
-| SECO/WARWICK S.A. | SWG | 5 | 0 | 0 | n/a | n/a | no |
+| ABB | SIX:ABBN; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists ABB LTD (CIK 1091587); not verified as this company) | 5 | 0 | 0 | n/a | n/a | no |
+| Andritz (Andritz Metals) | Vienna:ANDR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| CG Power and Industrial Solutions | NSE:CGPOWER; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| Hyosung Heavy Industries | KRX:298040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| Meidensha | TSE:6508; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
+| POSCO HOLDINGS INC. | PKX, KRX:005490 | 5 | 1 | 6 | n/a | n/a | no |
+| SECO/WARWICK S.A. | WSE:SWG, Warsaw:SWG, Warsaw Stock Exchange:SWG; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 5 | 0 | 0 | n/a | n/a | no |
 | AMKOR TECHNOLOGY, INC. | AMKR | 4 | 1 | 60 | $6.7B | n/a | no |
 | KADANT INC | KAI | 4 | 1 | 59 | $1.1B | n/a | no |
 | ENERGY FUELS INC | UUUU | 4 | 1 | 44 | $65.9M | n/a | yes |
-| ABB | ABBN | 4 | 0 | 0 | n/a | n/a | no |
 | Fives Group (Fives Stein / Fives Pillard) | - | 4 | 0 | 0 | n/a | n/a | no |
-| HD Hyundai Electric | 267260 | 4 | 0 | 0 | n/a | n/a | no |
-| Kyocera Corp | 6971 | 4 | 0 | 0 | n/a | n/a | no |
+| HD Hyundai Electric | KRX:267260; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Kyocera Corp | [note kept private] | 4 | 0 | 0 | n/a | n/a | no |
 | Maschinenfabrik Reinhausen (MR) | - | 4 | 0 | 0 | n/a | n/a | no |
-| PVA TePla AG | TPE | 4 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Electric | TSE:6503; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| PVA TePla AG | Frankfurt:TPE, Xetra:TPE, XETRA:TPE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
 | Plansee Group (Plansee SE) | - | 4 | 0 | 0 | n/a | n/a | no |
-| Siemens Energy | ENR | 4 | 0 | 0 | n/a | n/a | no |
-| Sieyuan Electric | 002028 | 4 | 0 | 0 | n/a | n/a | no |
-| Tateho Chemical Industries Co., Ltd. | UNVERIFIED | 4 | 0 | 0 | n/a | n/a | no |
+| Siemens Energy | XETRA:ENR; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company) | 4 | 0 | 0 | n/a | n/a | no |
+| Sieyuan Electric | SZSE:002028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
+| Tateho Chemical Industries Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 4 | 0 | 0 | n/a | n/a | no |
 | Virginia Transformer | - | 4 | 0 | 0 | n/a | n/a | no |
-| ArcelorMittal | AMSYF, ARCXF, MT | 3 | 0 | 18 | $68.7B | n/a | yes |
-| Rio Tinto (US Borax) | RIO, RTPPF | 3 | 0 | 2 | $57.6B | n/a | no |
+| ArcelorMittal | MT, AMSYF (type unknown), ARCXF (type unknown) | 3 | 0 | 18 | $68.7B | n/a | yes |
+| Rio Tinto (US Borax) | RIO, RTPPF (type unknown) | 3 | 0 | 2 | $57.6B | n/a | no |
 | LyondellBasell Industries N.V. | LYB | 3 | 0 | 18 | $30.2B | n/a | yes |
 | EVERSOURCE ENERGY | ES | 3 | 0 | 18 | $13.5B | n/a | yes |
 | MOSAIC CO | MOS | 3 | 0 | 21 | $12.1B | n/a | yes |
@@ -2608,29 +2621,28 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | GRAFTECH INTERNATIONAL LTD | EAF | 3 | 0 | 27 | $504.1M | n/a | yes |
 | AMERICAN SUPERCONDUCTOR CORP /DE/ | AMSC | 3 | 2 | 14 | $299.2M | n/a | no |
 | NL INDUSTRIES INC | NL | 3 | 0 | 36 | $158.3M | n/a | yes |
-| XINXU COPPER INDUSTRY TECHNOLOGY Ltd | XXC | 3 | 2 | 2 | $113.3M | n/a | no |
+| XINXU COPPER INDUSTRY TECHNOLOGY Ltd | reporting: current (20-F 2025-11-18, 0001213900-25-111691); annual report overdue (no 20-F for the fiscal year ended 2026-06-30 on file; due by 2026-10-31); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001213900-26-052849 (2026-05-06; a registration statement withdrawn), RW 0001213900-26-007637 (2026-01-26; a registration statement withdrawn), 8-A12B 0001213900-25-093513 (2025-09-30; a class registered for an exchange listing); formerly XXC (type unknown) | 3 | 2 | 2 | $113.3M | n/a | no |
 | Largo Inc. | LGO | 3 | 0 | 18 | $109.9M | n/a | yes |
 | SOLESENCE, INC. | SLSN | 3 | 1 | 18 | $62.1M | n/a | yes |
-| Baoshan Iron & Steel (Baosteel, China Baowu) | 600019 | 3 | 0 | 0 | n/a | n/a | no |
-| Bharat Heavy Electricals | BHEL | 3 | 0 | 0 | n/a | n/a | no |
-| Chengdu Xuguang Electronics (旭光电子) | 600353 | 3 | 0 | 0 | n/a | n/a | no |
+| Baoshan Iron & Steel (Baosteel, China Baowu) | SSE:600019; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Bharat Heavy Electricals | NSE:BHEL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Chengdu Xuguang Electronics (旭光电子) | SSE:600353; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
 | CoorsTek | - | 3 | 0 | 0 | n/a | n/a | no |
 | Doduco (Germany) | - | 3 | 0 | 0 | n/a | n/a | no |
 | IPERIONX Ltd | IPX | 3 | 0 | 17 | n/a | n/a | yes |
-| LS Electric | 010120 | 3 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Electric | 6503 | 3 | 0 | 0 | n/a | n/a | no |
-| Morgan Advanced Materials (Wesgo/Technical Ceramics) | MGAM | 3 | 0 | 0 | n/a | n/a | no |
-| Nippon Steel Corporation | 5401 | 3 | 0 | 0 | n/a | n/a | no |
-| Primetals Technologies | - | 3 | 0 | 0 | n/a | n/a | no |
-| Schneider Electric | SU | 3 | 0 | 0 | n/a | n/a | no |
-| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | 600379 | 3 | 0 | 0 | n/a | n/a | no |
-| Shaanxi Sirui Advanced Materials (斯瑞新材) | 688102 | 3 | 0 | 0 | n/a | n/a | no |
+| LS Electric | KRX:010120; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Morgan Advanced Materials (Wesgo/Technical Ceramics) | LSE:MGAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Nippon Steel Corporation | TSE:5401; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Primetals Technologies | parent TSE:7011 | 3 | 0 | 0 | n/a | n/a | no |
+| Schneider Electric | Euronext Paris:SU; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Shaanxi Baoguang Vacuum Electric Device Co. (宝光股份) | SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
+| Shaanxi Sirui Advanced Materials (斯瑞新材) | SSE STAR:688102; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 3 | 0 | 0 | n/a | n/a | no |
 | Weidmann Electrical Technology (Weidmann Holding AG) | - | 3 | 0 | 0 | n/a | n/a | no |
 | Vale S.A. | VALE | 2 | 0 | 6 | $48.8B | n/a | yes |
 | QUANTA SERVICES, INC. | PWR | 2 | 1 | 10 | $28.5B | n/a | no |
 | FLEX LTD. | FLEX | 2 | 2 | 6 | $27.9B | n/a | no |
 | HF Sinclair Corp | DINO | 2 | 0 | 46 | $26.9B | n/a | yes |
-| Novelis Inc. | - | 2 | 0 | 27 | $18.4B | n/a | yes |
+| Novelis Inc. | reporting: current (10-Q 2026-11-05, 0001304280-26-000042); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: RW 0001193125-24-234460 (2024-10-08; a registration statement withdrawn), 8-A12B 0001193125-24-154119 (2024-06-04; a class registered for an exchange listing), 8-K 0001304280-22-000057 (2022-09-06; item 2.01) | 2 | 0 | 27 | $18.4B | n/a | yes |
 | Steel Dynamics | STLD | 2 | 0 | 3 | $18.2B | n/a | no |
 | Ecolab (Nalco Water / Colloidal Technologies Group) | ECL | 2 | 1 | 6 | $16.1B | n/a | no |
 | Southern Copper | SCCO | 2 | 0 | 3 | $13.4B | n/a | no |
@@ -2644,7 +2656,7 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | ITT INC. | ITT | 2 | 0 | 46 | $3.9B | n/a | yes |
 | nVent Electric (Electrical Products Group) | NVT | 2 | 0 | 0 | $3.9B | n/a | no |
 | MODINE MANUFACTURING CO | MOD | 2 | 1 | 21 | $3.2B | n/a | no |
-| Vertex Energy Inc. | VTNR | 2 | 0 | 6 | $3.2B | n/a | yes |
+| Vertex Energy Inc. | reporting: terminated 2025-02-03 (15-12G 0001999371-25-001104); equity: delisted 2025-01-29 (25-NSE 0001354457-25-000050); former ticker VTNR | 2 | 0 | 6 | $3.2B | n/a | yes |
 | SPX Technologies, Inc. | SPXC | 2 | 0 | 8 | $2.3B | n/a | yes |
 | Koppers Holdings Inc. | KOP | 2 | 0 | 48 | $1.9B | n/a | yes |
 | Enpro Inc. (Technetics Group) | NPO | 2 | 0 | 6 | $1.1B | n/a | no |
@@ -2660,63 +2672,64 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | United States Antimony Corp | UAMY | 2 | 1 | 4 | $39.3M | n/a | no |
 | PIONEER POWER SOLUTIONS, INC. | PPSI | 2 | 1 | 2 | $27.6M | n/a | no |
 | USA Rare Earth, Inc. | USAR | 2 | 0 | 5 | $1.6M | n/a | yes |
-| ALD Vacuum Technologies GmbH | - | 2 | 0 | 0 | n/a | n/a | no |
+| ALD Vacuum Technologies GmbH | parent Euronext Amsterdam:AMG | 2 | 0 | 0 | n/a | n/a | no |
 | Ahlstrom (electrotechnical papers) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Centorr Vacuum Industries | - | 2 | 0 | 0 | n/a | n/a | no |
 | CeramTec | - | 2 | 0 | 0 | n/a | n/a | no |
-| China XD Electric | 601179 | 2 | 0 | 0 | n/a | n/a | no |
-| Chugai Ro | 1964 | 2 | 0 | 0 | n/a | n/a | no |
+| China XD Electric | SSE:601179; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Chugai Ro | TSE:1964, Tokyo Stock Exchange:1964; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Enel Chile S.A. | ENIC | 2 | 0 | 4 | n/a | n/a | yes |
-| Fuji Electric | 6504 | 2 | 0 | 0 | n/a | n/a | no |
-| Hunan Valin Steel (Hunan Hualing) | 000932 | 2 | 0 | 0 | n/a | n/a | no |
+| Fuji Electric | TSE:6504; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Hunan Valin Steel (Hunan Hualing) | SZSE:000932; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Iljin Electric | KRX:103590; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Ipsen | - | 2 | 0 | 0 | n/a | n/a | no |
-| Ishihara Sangyo Kaisha | 4028 | 2 | 0 | 0 | n/a | n/a | no |
-| JFE Steel (JFE Holdings) | 5411 | 2 | 0 | 0 | n/a | n/a | no |
+| Ishihara Sangyo Kaisha | TSE:4028; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| JFE Steel (JFE Holdings) | TSE:5411; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Megger Group | - | 2 | 0 | 0 | n/a | n/a | no |
 | NATIONAL STEEL CO | SID | 2 | 0 | 16 | n/a | n/a | yes |
-| NGK Insulators (NGK Corporation) | 5333 | 2 | 0 | 0 | n/a | n/a | no |
-| Nan Ya Plastics | 1303 | 2 | 0 | 0 | n/a | n/a | no |
-| Nippon Chemical Industrial Co., Ltd. | 4092 | 2 | 0 | 0 | n/a | n/a | no |
-| Nippon Steel Chemical & Material | - | 2 | 0 | 0 | n/a | n/a | no |
+| NGK Insulators (NGK Corporation) | TSE:5333; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Nan Ya Plastics | TWSE:1303; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Nippon Chemical Industrial Co., Ltd. | TSE:4092; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Nippon Steel Chemical & Material | parent TSE:5401 | 2 | 0 | 0 | n/a | n/a | no |
 | Proterial, Ltd. (Metglas Inc., Conway SC) | - | 2 | 0 | 0 | n/a | n/a | no |
-| Prysmian (Essex/Encore) | PRY | 2 | 0 | 0 | n/a | n/a | no |
+| Prysmian (Essex/Encore) | PRYMF (type unknown), Borsa Italiana:PRY; not registered for SEC periodic reports (F-6EF 0001104659-25-119950 2025-12-10); no verified US equity line | 2 | 0 | 0 | n/a | n/a | no |
 | SMS group | - | 2 | 0 | 0 | n/a | n/a | no |
 | SOLV Energy, Inc. | MWH | 2 | 0 | 4 | n/a | n/a | yes |
 | Seves Group (Sediver, Lapp-related) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Shanxi Yinsheng Technology | - | 2 | 0 | 0 | n/a | n/a | no |
-| Shimadzu Corporation | 7701 | 2 | 0 | 0 | n/a | n/a | no |
-| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | 000959 | 2 | 0 | 0 | n/a | n/a | no |
-| Siemens AG | SIE | 2 | 0 | 0 | n/a | n/a | no |
+| Shimadzu Corporation | Tokyo Stock Exchange:7701, TSE:7701; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
+| Shougang Co., Ltd (Shougang Zhixin / Qian'an) | SZSE:000959; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
+| Siemens AG | XETRA:SIE; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Siemens Healthineers AG/ADR (CIK 1738519); lists Siemens Energy AG/ADR (CIK 1830056); not verified as this company) | 2 | 0 | 0 | n/a | n/a | no |
 | Southwire | - | 2 | 0 | 0 | n/a | n/a | no |
 | TAV Vacuum Furnaces | - | 2 | 0 | 0 | n/a | n/a | no |
 | Tenova (Techint Group) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Toshiba (private) | - | 2 | 0 | 0 | n/a | n/a | no |
 | Tuboly-Astronic AG | - | 2 | 0 | 0 | n/a | n/a | no |
-| WEG S.A. | WEGE3 | 2 | 0 | 0 | n/a | n/a | no |
+| WEG S.A. | B3:WEGE3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 2 | 0 | 0 | n/a | n/a | no |
 | Xiamen Innovacera Advanced Materials | - | 2 | 0 | 0 | n/a | n/a | no |
-| Yash Highvoltage | - | 2 | 0 | 0 | n/a | n/a | no |
-| thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) | TKA | 2 | 0 | 0 | n/a | n/a | no |
-| Shell plc | RYDAF, SHEL | 1 | 0 | 6 | $266.9B | n/a | yes |
-| BP PLC | BP, BPAQF, BPPFF | 1 | 0 | 3 | $192.5B | n/a | yes |
+| Yash Highvoltage | BSE:544310 | 2 | 0 | 0 | n/a | n/a | no |
+| thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues) | parent XETRA:TKA | 2 | 0 | 0 | n/a | n/a | no |
+| Shell plc | SHEL, RYDAF (type unknown) | 1 | 0 | 6 | $266.9B | n/a | yes |
+| BP PLC | BP, BPAQF (type unknown), BPPFF (type unknown) | 1 | 0 | 3 | $192.5B | n/a | yes |
 | CHEVRON CORP | CVX | 1 | 0 | 2 | $189.0B | n/a | yes |
 | TotalEnergies SE | TTE | 1 | 0 | 2 | $149.1B | n/a | yes |
 | Phillips 66 | PSX | 1 | 0 | 3 | $132.4B | n/a | yes |
-| EQUINOR ASA | EQNR, STOHF | 1 | 0 | 4 | $106.5B | n/a | yes |
+| EQUINOR ASA | EQNR, STOHF (type unknown) | 1 | 0 | 4 | $106.5B | n/a | yes |
 | GENERAL ELECTRIC CO | GE | 1 | 1 | 4 | $45.9B | n/a | yes |
 | MAGNA INTERNATIONAL INC | MGA | 1 | 0 | 8 | $42.0B | n/a | yes |
-| Linde plc / Air Liquide / Air Products | AI, APD, LIN | 1 | 0 | 0 | $34.0B | n/a | no |
+| Linde plc | LIN | 1 | 0 | 0 | $34.0B | n/a | no |
 | Smurfit Westrock plc | SW | 1 | 0 | 5 | $31.2B | n/a | yes |
 | PBF Energy Inc. | PBF | 1 | 0 | 3 | $29.3B | n/a | yes |
-| PBF Holding Co LLC | - | 1 | 0 | 3 | $29.3B | n/a | yes |
+| PBF Holding Co LLC | reporting: current (10-Q 2026-11-03, 0001566011-26-000012); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001140361-22-043682 (2022-11-30; item 2.01), 8-K 0001534504-20-000023 (2020-02-06; item 2.01), 8-K 0001534504-19-000024 (2019-06-04; item 2.01) | 1 | 0 | 3 | $29.3B | n/a | yes |
 | Freeport-McMoRan | FCX | 1 | 0 | 0 | $25.9B | n/a | no |
-| INTERNATIONAL PAPER CO /NEW/ | INPAP, IP | 1 | 0 | 4 | $23.6B | n/a | yes |
+| INTERNATIONAL PAPER CO /NEW/ | IP, INPAP (type unknown) | 1 | 0 | 4 | $23.6B | n/a | yes |
 | LEAR CORP | LEA | 1 | 0 | 15 | $23.3B | n/a | yes |
 | Aptiv PLC | APTV | 1 | 0 | 21 | $20.4B | n/a | yes |
 | Ternium S.A. | TX | 1 | 0 | 6 | $15.6B | n/a | yes |
 | Sanmina Corporation | SANM | 1 | 0 | 0 | $14.5B | n/a | no |
-| PUBLIC SERVICE ENTERPRISE GROUP INC | PEG | 1 | 0 | 1 | $12.2B | n/a | yes |
-| TENARIS SA | TNRSF, TS | 1 | 0 | 6 | $12.0B | n/a | yes |
-| STMicroelectronics N.V. | STM, STMEF | 1 | 1 | 6 | $11.8B | n/a | yes |
+| PUBLIC SERVICE ENTERPRISE GROUP INC | [note kept private] | 1 | 0 | 1 | $12.2B | n/a | yes |
+| TENARIS SA | TS, TNRSF (type unknown) | 1 | 0 | 6 | $12.0B | n/a | yes |
+| STMicroelectronics N.V. | STM, STMEF (type unknown) | 1 | 1 | 6 | $11.8B | n/a | yes |
 | ICAHN ENTERPRISES L.P. | IEP | 1 | 0 | 2 | $9.7B | n/a | yes |
 | Celanese Corp | CE | 1 | 0 | 4 | $9.5B | n/a | yes |
 | CONSTELLIUM SE | CSTM | 1 | 0 | 6 | $8.4B | n/a | yes |
@@ -2732,16 +2745,16 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | Regal Rexnord (Thomson Power Systems) | RRX | 1 | 0 | 0 | $5.9B | n/a | no |
 | SQM (Sociedad Quimica y Minera) | SQM | 1 | 0 | 0 | $4.5B | n/a | no |
 | IES Holdings (custom engineered solutions) | IESC | 1 | 0 | 0 | $4.5B | n/a | no |
-| Calumet Specialty Products Partners, L.P. | - | 1 | 1 | 2 | $4.2B | n/a | yes |
+| Calumet Specialty Products Partners, L.P. | reporting: terminated 2024-08-01 (15-12G 0001193125-24-191642); equity: delisted 2024-07-10 (8-K 0001193125-24-177303); former ticker CLMT; now CIK 2013745, CLMT (verified: successor issuer: 8-K12B 0001193125-24-177313 (2024-07-10); equity: CLMT typed common on the cover page of 10-Q 0002013745-26-000036) | 1 | 1 | 2 | $4.2B | n/a | yes |
 | Mueller Industries | MLI | 1 | 0 | 0 | $4.2B | n/a | no |
-| LEGGETT & PLATT INC | LEG | 1 | 0 | 18 | $4.1B | n/a | yes |
+| LEGGETT & PLATT INC | reporting: terminated 2026-09-08 (15-12G 0001193125-26-384400); equity: delisted 2026-08-27 (25-NSE 0000876661-26-000712); former ticker LEG | 1 | 0 | 18 | $4.1B | n/a | yes |
 | MKS Instruments (Spectra-Physics) | MKSI | 1 | 0 | 0 | $3.9B | n/a | no |
 | EnerSys | ENS | 1 | 1 | 10 | $3.8B | n/a | no |
 | Worthington Steel, Inc. | WS | 1 | 1 | 6 | $3.4B | n/a | no |
 | ENTEGRIS INC | ENTG | 1 | 0 | 6 | $3.2B | n/a | no |
 | CARPENTER TECHNOLOGY CORP | CRS | 1 | 1 | 12 | $3.1B | n/a | yes |
 | VISHAY INTERTECHNOLOGY INC | VSH | 1 | 1 | 6 | $3.1B | n/a | no |
-| MRC GLOBAL INC. | MRC | 1 | 0 | 10 | $3.0B | n/a | yes |
+| MRC GLOBAL INC. | reporting: terminated 2025-11-17 (15-12G 0001193125-25-283903); equity: delisted 2025-11-06 (25-NSE 0000876661-25-000846); former ticker MRC | 1 | 0 | 10 | $3.0B | n/a | yes |
 | Nordson (fiber/melt blown and spunbond dies, hypothesis) | NDSN | 1 | 0 | 0 | $2.8B | n/a | no |
 | NEWMARKET CORP | NEU | 1 | 0 | 5 | $2.7B | n/a | yes |
 | CHINA YUCHAI INTERNATIONAL LTD | CYD | 1 | 0 | 1 | $2.7B | n/a | yes |
@@ -2754,14 +2767,14 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | HEXCEL CORP /DE/ | HXL | 1 | 0 | 3 | $1.9B | n/a | yes |
 | Kronos Worldwide | KRO | 1 | 0 | 0 | $1.9B | n/a | no |
 | AZZ Inc | AZZ | 1 | 0 | 0 | $1.7B | n/a | no |
-| Tri-State Generation & Transmission Association, Inc. | - | 1 | 0 | 1 | $1.6B | n/a | yes |
-| PARK OHIO INDUSTRIES INC/OH | - | 1 | 0 | 2 | $1.6B | n/a | yes |
-| U.S. SILICA HOLDINGS, INC. | - | 1 | 0 | 1 | $1.6B | n/a | yes |
+| Tri-State Generation & Transmission Association, Inc. | reporting: current (10-Q 2026-11-06, 0001637880-26-000052); equity: not listed (no ticker in SEC company_tickers_exchange.json) | 1 | 0 | 1 | $1.6B | n/a | yes |
+| PARK OHIO INDUSTRIES INC/OH | reporting: current (10-Q 2026-11-05, 0001068148-26-000014); equity: not listed (no ticker in SEC company_tickers_exchange.json); listing filings on file: 8-K 0001193125-12-134501 (2012-03-27; item 2.01), 8-K 0001299933-10-003624 (2010-10-06; item 2.01), 8-K 0001299933-10-003292 (2010-09-03; item 2.01) | 1 | 0 | 2 | $1.6B | n/a | yes |
+| U.S. SILICA HOLDINGS, INC. | reporting: terminated 2024-08-12 (15-12G 0001193125-24-198944); equity: delisted 2024-08-01 (25-NSE 0000876661-24-000615); former ticker SLCA | 1 | 0 | 1 | $1.6B | n/a | yes |
 | AAON, INC. | AAON | 1 | 0 | 14 | $1.4B | n/a | yes |
-| Snap One Holdings Corp. | - | 1 | 0 | 2 | $1.1B | n/a | yes |
+| Snap One Holdings Corp. | reporting: terminated 2024-06-24 (15-12G 0001104659-24-074070); equity: delisted 2024-06-14 (25-NSE 0001354457-24-000406); former ticker SNPO | 1 | 0 | 2 | $1.1B | n/a | yes |
 | FORTUNA SILVER MINES INC | FSM | 1 | 0 | 1 | $947.1M | n/a | yes |
-| TPI COMPOSITES, INC | TPICQ | 1 | 0 | 2 | $918.5M | n/a | yes |
-| XPENG INC. | XPEV, XPNGF | 1 | 0 | 1 | $895.7M | n/a | yes |
+| TPI COMPOSITES, INC | reporting: terminated 2026-03-26 (15-12G 0001193125-26-126250); equity: delisted 2025-09-18 (25-NSE 0001354457-25-000923); former ticker TPICQ | 1 | 0 | 2 | $918.5M | n/a | yes |
+| XPENG INC. | XPEV, XPNGF (type unknown) | 1 | 0 | 1 | $895.7M | n/a | yes |
 | BKV Corp | BKV | 1 | 0 | 1 | $893.8M | n/a | yes |
 | Standex International (Grid Technologies) | SXI | 1 | 0 | 0 | $891.6M | n/a | no |
 | WOLFSPEED, INC. | WOLF | 1 | 1 | 6 | $757.6M | n/a | no |
@@ -2795,234 +2808,236 @@ Buyers (they say they purchase it): NextDecade Corp (NEXT)
 | LIQUIDMETAL TECHNOLOGIES INC | LQMT | 1 | 0 | 13 | $784,000 | n/a | yes |
 | ATLAS CRITICAL MINERALS Corp | ATCX | 1 | 0 | 1 | $92,491 | n/a | yes |
 | M2i Global, Inc. | MTWO | 1 | 0 | 1 | $3,400 | n/a | yes |
-| A.L.M.T. Corp. | - | 1 | 0 | 0 | n/a | n/a | no |
+| A.L.M.T. Corp. | parent TSE:5802 | 1 | 0 | 0 | n/a | n/a | no |
 | A.T.E. Enterprises | - | 1 | 0 | 0 | n/a | n/a | no |
-| ABB / Mitsubishi Electric (vacuum interrupters) | SIX:ABBN, TSE:6503 | 1 | 0 | 0 | n/a | n/a | no |
 | ACTOM Power Transformers | - | 1 | 0 | 0 | n/a | n/a | no |
 | ALD Vacuum Technologies (AMG Critical Materials) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Accelevation Holdings Corp. | ACCV | 1 | 1 | 1 | n/a | n/a | no |
-| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW | 1 | 0 | 4 | n/a | n/a | yes |
-| Advanced Technology & Materials Co. (AT&M, Antai Technology) | 000969 | 1 | 0 | 0 | n/a | n/a | no |
-| AirJoule Technologies Corp. | AIRJ, AIRJW | 1 | 1 | 1 | n/a | n/a | no |
+| Ads-Tec Energy Public Ltd Co | ADSE, ADSEW (warrant) | 1 | 0 | 4 | n/a | n/a | yes |
+| Advanced Technology & Materials Co. (AT&M, Antai Technology) | Shenzhen:000969; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Air Liquide | Euronext Paris:AI; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Air Products and Chemicals | APD | 1 | 0 | 0 | n/a | n/a | no |
+| AirJoule Technologies Corp. | AIRJ, AIRJW (warrant) | 1 | 1 | 1 | n/a | n/a | no |
 | Algoma Steel Group Inc. | ASTL | 1 | 0 | 6 | n/a | n/a | yes |
 | Almatis | - | 1 | 0 | 0 | n/a | n/a | no |
 | American Isostatic Presses | - | 1 | 0 | 0 | n/a | n/a | no |
-| Apar Industries | APARINDS | 1 | 0 | 0 | n/a | n/a | no |
-| Aperam (Timoteo, Brazil) | APAM | 1 | 0 | 0 | n/a | n/a | no |
+| Apar Industries | APARINDS (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Aperam (Timoteo, Brazil) | Euronext Amsterdam:APAM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Ares Group | - | 1 | 0 | 0 | n/a | n/a | no |
-| Atlanta Electricals Ltd | ATLANTA (UNVERIFIED) | 1 | 0 | 0 | n/a | n/a | no |
-| Atul Ltd | ATUL | 1 | 0 | 0 | n/a | n/a | no |
-| Aurubis | NDA | 1 | 0 | 0 | n/a | n/a | no |
+| Atlanta Electricals Ltd | ATLANTA (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Atul Ltd | NSE:ATUL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Aurubis | Xetra:NDA; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | BHEL | - | 1 | 0 | 0 | n/a | n/a | no |
 | Baikowski (Polaris Capital) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Baoding Huazheng Electric (and other Chinese OLTC tester vendors) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Baoding Tianwei Baobian Electric | 600550 | 1 | 0 | 0 | n/a | n/a | no |
+| Baoding Tianwei Baobian Electric | SSE:600550; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Baotou Steel Weifeng; Acciai Speciali Terni; Wuhan iron and steel (WISCO) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Beijing Creative Distribution Automation (Kelin) | 002350 | 1 | 0 | 0 | n/a | n/a | no |
+| Beijing Creative Distribution Automation (Kelin) | SZSE:002350; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | CEMENTOS PACASMAYO SAA | CPAC | 1 | 0 | 6 | n/a | n/a | yes |
 | CENTRAL PUERTO S.A. | CEPU | 1 | 0 | 2 | n/a | n/a | yes |
 | CERDA (EDF-related lab, France) | - | 1 | 0 | 0 | n/a | n/a | no |
 | CESI (KEMA Labs) | - | 1 | 0 | 0 | n/a | n/a | no |
-| CITIC Heavy Industries Co. | 601608 | 1 | 0 | 0 | n/a | n/a | no |
+| CITIC Heavy Industries Co. | SSE:601608; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | CL Nonwoven | - | 1 | 0 | 0 | n/a | n/a | no |
 | COL Group (to be acquired by Eaton) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Candidates for later verification (not confirmed) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Carborundum Universal Ltd (CUMI) - Murugappa Group | CARBORUNIV | 1 | 0 | 0 | n/a | n/a | no |
+| Carborundum Universal Ltd (CUMI) - Murugappa Group | NSE:CARBORUNIV; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Cargill (FR3 natural ester) | - | 1 | 0 | 0 | n/a | n/a | no |
 | CeramTec GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
+| Chengdu Xuguang | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese mill makers (CERI, Taiyuan Heavy Industry SSE:600169, China First Heavy / Erzhong, others) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese porcelain makers (Pingxiang/Luxi Jiangxi, Dalian Insulator Group) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese pressboard makers (names unresolved) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Chinese vacuum furnace builders (e.g. Shanghai Chenhua Science Technology) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Consarc (Inductotherm Group) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Cosan S.A. | CSANY | 1 | 0 | 6 | n/a | n/a | yes |
+| Cosan S.A. | CSANY (type unknown); reporting: current (20-F 2026-04-10, 0001554855-26-000590); equity: US ADS delisted 2026-09-08 (25 0000950103-26-013642); former ticker CSAN; home-exchange listing not checked | 1 | 0 | 6 | n/a | n/a | yes |
 | Cottrell Paper Company | - | 1 | 0 | 0 | n/a | n/a | no |
-| Critical Metals Corp. | CRML, CRMLW, CRTMF | 1 | 0 | 5 | n/a | n/a | yes |
-| DIC Corporation | 4631 | 1 | 0 | 0 | n/a | n/a | no |
-| Daicel Corporation (Celloxide cycloaliphatic epoxy) | 4202 | 1 | 0 | 0 | n/a | n/a | no |
+| Critical Metals Corp. | CRML, CRMLW (warrant), CRTMF (type unknown) | 1 | 0 | 5 | n/a | n/a | yes |
+| DIC Corporation | TSE:4631; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Daicel Corporation (Celloxide cycloaliphatic epoxy) | TSE:4202; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Dakumar Machinery | - | 1 | 0 | 0 | n/a | n/a | no |
-| Dalian Insulator Group | 002606 | 1 | 0 | 0 | n/a | n/a | no |
-| Danieli | DAN | 1 | 0 | 0 | n/a | n/a | no |
-| Danieli & C. | DAN | 1 | 0 | 0 | n/a | n/a | no |
+| Dalian Insulator Group | SZSE:002606; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Danieli | Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Danieli & C. | Borsa Italiana:DAN; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Delachaux (Cometal) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Delfort Group (Pucaro legacy brand, unverified) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Doble Engineering (ESCO Technologies) | ESE | 1 | 0 | 0 | n/a | n/a | no |
+| Doble Engineering (ESCO Technologies) | parent NYSE:ESE | 1 | 0 | 0 | n/a | n/a | no |
 | Ebner Industrieofenbau (Austria, private) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Elektrisola | - | 1 | 0 | 0 | n/a | n/a | no |
 | Elmet Group Co. | ELMT | 1 | 1 | 2 | n/a | n/a | no |
 | Elprom Heavy Industries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Elsewedy Electric | ELSE | 1 | 0 | 0 | n/a | n/a | no |
+| Elsewedy Electric | EGX:ELSE; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Ergon Refining / Ergon, Inc. | - | 1 | 0 | 0 | n/a | n/a | no |
 | Eti Maden | - | 1 | 0 | 0 | n/a | n/a | no |
-| FLSmidth & Co. | FLS | 1 | 0 | 0 | $0 | n/a | no |
+| FLSmidth & Co. | FLS, Nasdaq Copenhagen:FLS | 1 | 0 | 0 | $0 | n/a | no |
 | Fraunhofer IWS Dresden (Laser Magnetic Domain Refinement, LMDR, test system) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Freudenberg Performance Materials (Freudenberg SE) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Fuji Dempa Kogyo | - | 1 | 0 | 0 | n/a | n/a | no |
-| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | 5801 | 1 | 0 | 0 | n/a | n/a | no |
-| Fuso Chemical Co. | 4368 | 1 | 0 | 0 | n/a | n/a | no |
+| Furukawa Electric (owner of Essex Furukawa Magnet Wire) | TSE:5801; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Fuso Chemical Co. | TSE:4368; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | GAS TRANSPORTER OF THE SOUTH INC | TGS | 1 | 0 | 2 | n/a | n/a | yes |
-| GERDAU S.A. | GGB | 1 | 0 | 4 | n/a | n/a | yes |
+| GERDAU S.A. | GGB (preferred); reporting: current (20-F 2026-03-13, 0001104659-26-027678); equity security unresolved | 1 | 0 | 4 | n/a | n/a | yes |
 | GRUPO SIMEC, S.A.B. de C.V. | SIM | 1 | 0 | 6 | n/a | n/a | yes |
-| Grasim Industries (Aditya Birla Insulators) | GRASIM | 1 | 0 | 0 | n/a | n/a | no |
+| Grasim Industries (Aditya Birla Insulators) | NSE:GRASIM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | HH Nonwovens Machinery | - | 1 | 0 | 0 | n/a | n/a | no |
 | Haefely Test AG | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hammond Power Solutions | HPS.A | 1 | 0 | 0 | n/a | n/a | no |
-| Han's Laser Technology | 002008 | 1 | 0 | 0 | n/a | n/a | no |
-| Han's Laser Technology Industry Group | 002008 | 1 | 0 | 0 | n/a | n/a | no |
+| Hammond Power Solutions | TSX:HPS.A; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Han's Laser Technology | SZSE:002008; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Han's Laser Technology Industry Group | SZSE:002008; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Hebei Mgshen Technology (Hebei Magnesia God) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Heinrich Georg Maschinenbau (GEORG) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hexion Inc. | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hi-Tech Radiators | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hills, Inc. | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hitachi Energy / Siemens Energy / GE Vernova-Prolec / Hyosung Heavy / HD Hyundai Electric / LS Electric | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hitachi Energy India | POWERINDIA | 1 | 0 | 0 | n/a | n/a | no |
-| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | 6277 | 1 | 0 | 0 | n/a | n/a | no |
+| Hitachi Energy India | parent NSE:POWERINDIA | 1 | 0 | 0 | n/a | n/a | no |
+| Hosokawa Micron Corp. (including Hosokawa Alpine AG, Germany) | TSE:6277; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Huazheng Electric (Wuhan) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Hubbell, ABB, Siemens, Mitsubishi Electric (6503.T), Fuji Electric (6504.T), Delta Electronics (2308.TW), LS Electric (010120.KS), Mersen (MRN.PA), Kehua Data (002335.SZ), Shenzhen Kstar (002518.SZ), Toshiba, Socomec/Riello/Piller (private), HD Hyundai Electric | - | 1 | 0 | 0 | n/a | n/a | no |
-| Hunan Gold Corp | 002155 | 1 | 0 | 0 | n/a | n/a | no |
-| Hyosung HICO | - | 1 | 0 | 0 | n/a | n/a | no |
+| Hunan Gold Corp | SZSE:002155; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Hyosung HICO | parent KRX:298040 | 1 | 0 | 0 | n/a | n/a | no |
 | IPG Photonics, Coherent, TRUMPF, Han's Laser (generic industrial laser suppliers) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Ilijin Electric | 103590 | 1 | 0 | 0 | n/a | n/a | no |
-| Iljin Electric | 103590 | 1 | 0 | 0 | n/a | n/a | no |
-| Iljin Electric / Jeryong Electric / Kwangmyung Electric | 017040, 033100, 103590 | 1 | 0 | 0 | n/a | n/a | no |
+| Ilijin Electric | KRX:103590; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Innophos (American Securities) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Ipsen International | - | 1 | 0 | 0 | n/a | n/a | no |
-| JFE Holdings (JFE Steel) | 5411 | 1 | 0 | 0 | n/a | n/a | no |
-| JSW JFE Electrical Steel (India JV) | - | 1 | 0 | 0 | n/a | n/a | no |
-| JSW Steel (JSW Electrical Steel JV with JFE) | JSWSTEEL | 1 | 0 | 0 | n/a | n/a | no |
-| JTEKT Thermo Systems (JTEKT Corp) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Jiangsu Shemar Electric | 603530 | 1 | 0 | 0 | n/a | n/a | no |
-| Jinbei Electric (金杯电工) | 002533 | 1 | 0 | 0 | n/a | n/a | no |
-| Jinduicheng Molybdenum Group | 601958 | 1 | 0 | 0 | n/a | n/a | no |
+| JFE Holdings (JFE Steel) | TSE:5411; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| JSW JFE Electrical Steel (India JV) | parent NSE:JSWSTEEL | 1 | 0 | 0 | n/a | n/a | no |
+| JSW Steel (JSW Electrical Steel JV with JFE) | JSWSTEEL (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| JTEKT Thermo Systems (JTEKT Corp) | parent TSE:6473 | 1 | 0 | 0 | n/a | n/a | no |
+| Jeryong Electric | KRX:033100; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jiangsu Shemar Electric | SSE:603530; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jinbei Electric (金杯电工) | Shenzhen:002533; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Jinduicheng Molybdenum Group | SSE:601958; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | John Cockerill (India Limited) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Jwell Extrusion Machinery (Shanghai) | - | 1 | 0 | 0 | n/a | n/a | no |
-| KGHM Polska Miedz | KGH | 1 | 0 | 0 | n/a | n/a | no |
+| KGHM Polska Miedz | WSE:KGH; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | KOREA ELECTRIC POWER CORP | KEP | 1 | 0 | 3 | n/a | n/a | yes |
-| Kingboard Holdings / Kingboard Chemical | 0148 | 1 | 0 | 0 | n/a | n/a | no |
-| Kobe Steel (Kobelco isostatic presses) | 5406 | 1 | 0 | 0 | n/a | n/a | no |
-| Konoshima Chemical Co., Ltd. | - | 1 | 0 | 0 | n/a | n/a | no |
-| Krosaki Harima Corp. | 5352 | 1 | 0 | 0 | n/a | n/a | no |
-| Kukdo Chemical | 007690 | 1 | 0 | 0 | n/a | n/a | no |
-| Kurimoto, Ltd. | 5602 | 1 | 0 | 0 | n/a | n/a | no |
+| Kingboard Holdings / Kingboard Chemical | HKEX:0148 | 1 | 0 | 0 | n/a | n/a | no |
+| Kobe Steel (Kobelco isostatic presses) | TSE:5406; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Konoshima Chemical Co., Ltd. | listing not verified (research names TSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Krosaki Harima Corp. | TSE:5352; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Kukdo Chemical | KRX:007690; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Kurimoto, Ltd. | TSE:5602; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Kuroda Precision Industries | - | 1 | 0 | 0 | n/a | n/a | no |
+| Kwangmyung Electric | KRX:017040; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | L.A.E. | - | 1 | 0 | 0 | n/a | n/a | no |
-| LB Group (Lomon Billions) | 002601 | 1 | 0 | 0 | n/a | n/a | no |
+| LB Group (Lomon Billions) | SZSE:002601; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Lapp Insulators | - | 1 | 0 | 0 | n/a | n/a | no |
-| Larsen & Toubro (Electrical and Automation) | LT | 1 | 0 | 0 | n/a | n/a | no |
+| Larsen & Toubro (Electrical and Automation) | NSE:LT; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Laserline, Lumentum, JPT, Lumibird, Jenoptik, Novanta (scanners) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Legrand (Starline busway, Raritan PDUs, UPS) | LR | 1 | 0 | 0 | n/a | n/a | no |
-| Luvata (copper components for vacuum interrupters) | - | 1 | 0 | 0 | n/a | n/a | no |
+| Legrand (Starline busway, Raritan PDUs, UPS) | Euronext Paris:LR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Luvata (copper components for vacuum interrupters) | parent TSE:5711 | 1 | 0 | 0 | n/a | n/a | no |
 | MS Bellows | - | 1 | 0 | 0 | n/a | n/a | no |
 | MW Components (Servometer, Ameriflex, BellowsTech) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Mag Magna Corp | MGNC | 1 | 0 | 1 | $0 | n/a | yes |
 | Mangal Electrical Industries | - | 1 | 0 | 0 | n/a | n/a | no |
-| Maruwa Co | 5344 | 1 | 0 | 0 | n/a | n/a | no |
+| Maruwa Co | TSE:5344; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Maruwa Co., Ltd./ADR (CIK 2093667); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Maschinenfabrik Reinhausen GmbH (MR) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Maxphotonics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Metal-Flex Welded Bellows Inc | - | 1 | 0 | 0 | n/a | n/a | no |
-| Metso Corporation | METSO | 1 | 0 | 0 | n/a | n/a | no |
+| Metso Corporation | Nasdaq Helsinki:METSO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Mission Critical Group; Toshiba; Ormazabal (Velatia); Lucy Electric; Alfanar; Terasaki; Tavrida | - | 1 | 0 | 0 | n/a | n/a | no |
-| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | 4188 | 1 | 0 | 0 | n/a | n/a | no |
-| Modison Metals Limited | - | 1 | 0 | 0 | n/a | n/a | no |
+| Mitsubishi Chemical Group (Mitsubishi Chemical, jER epoxy) | TSE:4188; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Modison Metals Limited | listing not verified (research names BSE / NSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Mosizolyator (Moscow insulator maker) | - | 1 | 0 | 0 | n/a | n/a | no |
-| NIOCORP DEVELOPMENTS LTD | NB, NIOBW | 1 | 0 | 3 | n/a | n/a | yes |
-| NLMK (VIZ-Stal, Lipetsk) | NLMK | 1 | 0 | 0 | n/a | n/a | no |
+| NIOCORP DEVELOPMENTS LTD | NB, NIOBW (type unknown) | 1 | 0 | 3 | n/a | n/a | yes |
+| NLMK (VIZ-Stal, Lipetsk) | MOEX:NLMK; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | NLMK / VIZ-Stal; Aperam South America (Timoteo); Acciai Speciali Terni; Tata Steel; Jiugang; Baotou Weifeng; Puyang | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nabertherm | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nabertherm / Carbolite Gero | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nagase & Co (Nagase ChemteX, Denacol) | 8012 | 1 | 0 | 0 | n/a | n/a | no |
+| Nagase & Co (Nagase ChemteX, Denacol) | TSE:8012; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Nagase & Co., Ltd./ADR (CIK 2092248); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Nara Machinery Co. | - | 1 | 0 | 0 | n/a | n/a | no |
-| Neo Performance Materials | NEO | 1 | 0 | 0 | n/a | n/a | no |
+| Neo Performance Materials | TSX:NEO; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Netzsch Group | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nippon Kodoshi Corporation | 3891 (UNVERIFIED) | 1 | 0 | 0 | n/a | n/a | no |
-| Nippon Light Metal Holdings | 5703 | 1 | 0 | 0 | n/a | n/a | no |
-| Nippon Pillar Packing | 6490 | 1 | 0 | 0 | n/a | n/a | no |
+| Nippon Kodoshi Corporation | TSE:3891; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nippon Light Metal Holdings | TSE:5703; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Nippon Pillar Packing | TSE:6490; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Nippon Pneumatic Mfg. (NPK) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Nippon Steel, JFE Steel, POSCO, Baosteel (in-house scribing lines) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nissan Chemical Corporation | 4021 | 1 | 0 | 0 | n/a | n/a | no |
+| Nissan Chemical Corporation | TSE:4021; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Nisshin Engineering | - | 1 | 0 | 0 | n/a | n/a | no |
-| Nissin Electric Co., Ltd. (UHV test products) | 6641 | 1 | 0 | 0 | n/a | n/a | no |
+| Nissin Electric Co., Ltd. (UHV test products) | TSE:6641; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Nordic Paper Holding AB | - | 1 | 0 | 0 | n/a | n/a | no |
-| Noritake Co | 5331 | 1 | 0 | 0 | n/a | n/a | no |
+| Noritake Co | TSE:5331; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Nynas AB | - | 1 | 0 | 0 | n/a | n/a | no |
-| Oerlikon (Oerlikon Barmag / Nonwoven) | OERL | 1 | 0 | 0 | n/a | n/a | no |
+| Oerlikon (Oerlikon Barmag / Nonwoven) | SIX:OERL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Omicron electronics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Other GOES mills (Hualing/Valin 000932, Jiugang 600307, Shougang, thyssenkrupp Electrical Steel, Aperam Imphy, Tata/Cogent, JSW JFE) | - | 1 | 0 | 0 | n/a | n/a | no |
 | PPC Insulators | - | 1 | 0 | 0 | n/a | n/a | no |
 | PTTX | - | 1 | 0 | 0 | n/a | n/a | no |
 | Petro-Canada Lubricants (HF Sinclair) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Pfiffner Group (Moser Glaser) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Pfisterer Holding SE | - | 1 | 0 | 0 | n/a | n/a | no |
-| Pinggao Electric | 600312 | 1 | 0 | 0 | n/a | n/a | no |
+| Pfisterer Holding SE | listing not verified (research names XETRA); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Pinggao Electric | SSE:600312; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Polynt, Lonza, New Japan Chemical, Dixie Chemical (anhydride hardener makers) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Precision Wires India | PRECWIRE | 1 | 0 | 0 | n/a | n/a | no |
+| Precision Wires India | PRECWIRE (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Prolec GE (GE Vernova) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Puyang Refractories Group | 002225 | 1 | 0 | 0 | n/a | n/a | no |
-| Qingdao Yunlu Advanced Materials Technology Co. | 688190 | 1 | 0 | 0 | n/a | n/a | no |
+| Puyang Refractories Group | SZSE:002225; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Qingdao Yunlu Advanced Materials Technology Co. | Shanghai STAR:688190; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Qualitrol (Fortive; possibly now Ralliant) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Quintus Technologies | - | 1 | 0 | 0 | n/a | n/a | no |
-| RHI Magnesita N.V. | RHIM | 1 | 0 | 0 | n/a | n/a | no |
-| Ram Ratna Wires | RAMRAT | 1 | 0 | 0 | n/a | n/a | no |
+| RHI Magnesita N.V. | LSE:RHIM; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Ram Ratna Wires | RAMRAT (listings unpaired: NSE / BSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Reifenhauser Group (Reicofil) | - | 1 | 0 | 0 | n/a | n/a | no |
-| SASOL LTD | SSL | 1 | 0 | 0 | n/a | n/a | no |
+| SASOL LTD | SSL, SASOF (type unknown) | 1 | 0 | 0 | n/a | n/a | no |
 | SGB-SMIT, Efacec, Tamini (Terna), Pennsylvania Transformer, JSHP | - | 1 | 0 | 0 | n/a | n/a | no |
 | SMS group GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
-| Sakai Chemical Industry Co. | 4078 | 1 | 0 | 0 | n/a | n/a | no |
+| Sakai Chemical Industry Co. | TSE:4078; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Schunk Technical Ceramics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Schweitzer Engineering Laboratories (SEL), Camlin, Beckwith, Basler, Siemens, ABB, Eaton, Littelfuse (relays) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sendzimir (Sendzimir Inc., licensor of the 20-high design) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Senior plc (Senior Flexonics) | SNR | 1 | 0 | 0 | n/a | n/a | no |
-| Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang | 600379 | 1 | 0 | 0 | n/a | n/a | no |
-| Shandong/Jiangsu Huaming Power Equipment (华明装备) | 002270 | 1 | 0 | 0 | n/a | n/a | no |
+| Senior plc (Senior Flexonics) | LSE:SNR; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Shaanxi Baoguang | SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Shandong/Jiangsu Huaming Power Equipment (华明装备) | SZSE:002270; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Shanghai Chenhua Science Technology | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shanghai Gehang Vacuum | - | 1 | 0 | 0 | n/a | n/a | no |
-| Shanghai Huaming Power Equipment (Huaming) | 002270 | 1 | 0 | 0 | n/a | n/a | no |
+| Shanghai Huaming Power Equipment (Huaming) | SZSE:002270; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Shell, Idemitsu, ENEOS, Sinopec, PetroChina Kunlun, Apar Industries, Gandhar Oil, Savita Oil | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shenyang Hengjin Vacuum Technology | - | 1 | 0 | 0 | n/a | n/a | no |
 | Shenzhen Great Precision Ceramic | - | 1 | 0 | 0 | n/a | n/a | no |
-| Shin-Etsu Chemical | 4063 | 1 | 0 | 0 | n/a | n/a | no |
-| Shinagawa Refractories | 5351 | 1 | 0 | 0 | n/a | n/a | no |
+| Shin-Etsu Chemical | SHECF (type unknown), TSE:4063; not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line | 1 | 0 | 0 | n/a | n/a | no |
+| Shinagawa Refractories | TSE:5351; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Sigmanetics | - | 1 | 0 | 0 | n/a | n/a | no |
 | Soenen | - | 1 | 0 | 0 | n/a | n/a | no |
 | Sryeo Electronic Paste | - | 1 | 0 | 0 | n/a | n/a | no |
-| Stalprodukt S.A. | STP | 1 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Chemical | 4005 | 1 | 0 | 0 | n/a | n/a | no |
-| Sumitomo Electric Industries | 5802 | 1 | 0 | 0 | n/a | n/a | no |
+| Stalprodukt S.A. | WSE:STP; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Chemical | TSE:4005; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Sumitomo Electric Industries | TSE:5802; SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SUMITOMO ELECTRIC INDUSTRIES LTD/ADR/ (CIK 95227); not verified as this company) | 1 | 0 | 0 | n/a | n/a | no |
 | Sumitomo/other: Tokuyama, Tosoh, Resonac, Hindalco, Nabaltec, Alteo, Sinocera, Chalco (not verified) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Suzhou Silver Technology | - | 1 | 0 | 0 | n/a | n/a | no |
 | TARIL (Transformers and Rectifiers India) | - | 1 | 0 | 0 | n/a | n/a | no |
-| TBEA Co. | 600089 | 1 | 0 | 0 | n/a | n/a | no |
+| TBEA Co. | SSE:600089; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | TRUMPF | - | 1 | 0 | 0 | n/a | n/a | no |
 | Taimei Chemicals | - | 1 | 0 | 0 | n/a | n/a | no |
-| Taiyo Nippon Sanso (Nippon Sanso Holdings) | 4091 | 1 | 0 | 0 | n/a | n/a | no |
-| Tayca Corp | 4027 | 1 | 0 | 0 | n/a | n/a | no |
+| Taiyo Nippon Sanso (Nippon Sanso Holdings) | TSE:4091; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Tayca Corp | TSE:4027; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Telesat Corp | TSAT | 1 | 0 | 1 | n/a | n/a | yes |
 | Tenova LOI Thermprocess (Techint Group, private) | - | 1 | 0 | 0 | n/a | n/a | no |
 | Third-party surface-treatment chemical houses (Henkel Bonderite, Chemetall/BASF-origin, Nihon Parkerizing TSE:4095, Nippon Paint Surf Chemicals) as possible coating-liquid suppliers | - | 1 | 0 | 0 | n/a | n/a | no |
 | Titan America SA | TTAM | 1 | 0 | 4 | n/a | n/a | yes |
-| Titan Kogyo | 4098 | 1 | 0 | 0 | n/a | n/a | no |
-| Titan Kogyo K.K. | 4098 | 1 | 0 | 0 | n/a | n/a | no |
-| Transformers and Rectifiers (India) | TARIL | 1 | 0 | 0 | n/a | n/a | no |
+| Titan Kogyo | TSE:4098; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Titan Kogyo K.K. | TSE:4098; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Transformers and Rectifiers (India) | NSE:TARIL; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Trench Group (incl. HSP US, Hochspannungsgeraete Porz) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Tsukishima Kikai Co. | 6332 | 1 | 0 | 0 | n/a | n/a | no |
+| Tsukishima Kikai Co. | TSE:6332; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | ULTRAPAR HOLDINGS INC | UGP | 1 | 0 | 3 | n/a | n/a | yes |
-| ULVAC, Inc. | 6728 | 1 | 0 | 0 | n/a | n/a | no |
+| ULVAC, Inc. | Tokyo Stock Exchange:6728; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Unnamed vendor of a 'Laser Scribing System' (Google Sites page) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Vaisala | VAIAS | 1 | 0 | 0 | n/a | n/a | no |
-| Valmet Oyj | VALMT | 1 | 0 | 0 | n/a | n/a | no |
-| Vesuvius plc | VSVS | 1 | 0 | 0 | n/a | n/a | no |
+| Vaisala | Nasdaq Helsinki:VAIAS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Valmet Oyj | Nasdaq Helsinki:VALMT; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Vesuvius plc | LSE:VSVS; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Voith GmbH (including Toscotec and BTG) | - | 1 | 0 | 0 | n/a | n/a | no |
-| WEG | WEGE3 | 1 | 0 | 0 | n/a | n/a | no |
+| WEG | B3:WEGE3; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Wieland-Werke | - | 1 | 0 | 0 | n/a | n/a | no |
 | Witzenmann GmbH | - | 1 | 0 | 0 | n/a | n/a | no |
 | Wuhan Feite | - | 1 | 0 | 0 | n/a | n/a | no |
-| Wuhan Raycus Fiber Laser Technologies | 300747 | 1 | 0 | 0 | n/a | n/a | no |
+| Wuhan Raycus Fiber Laser Technologies | SZSE:300747; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Wukai Electric / ZMD (Chinese OLTC makers) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Xiamen Tungsten | 600549 | 1 | 0 | 0 | n/a | n/a | no |
+| Xiamen Tungsten | SSE:600549; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | YIBO Machinery (China) | - | 1 | 0 | 0 | n/a | n/a | no |
-| Zhejiang Baoguang (宝光股份, Baoguang Co.) | 600379 | 1 | 0 | 0 | n/a | n/a | no |
-| Zhejiang Chint Electrics | 601877 | 1 | 0 | 0 | n/a | n/a | no |
-| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | 920018 | 1 | 0 | 0 | n/a | n/a | no |
+| Zhejiang Baoguang (宝光股份, Baoguang Co.) | SSE:600379; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhejiang Chint Electrics | SSE:601877; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
+| Zhejiang Hongyuan (Hongyuan Co., 宏远股份) | Beijing Stock Exchange:920018; not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | 1 | 0 | 0 | n/a | n/a | no |
 | Zhongneng Xingong Power Technology (Wuhan) | - | 1 | 0 | 0 | n/a | n/a | no |
 | thyssenkrupp Polysius (thyssenkrupp Industrial Solutions) | - | 1 | 0 | 0 | n/a | n/a | no |
 | von Roll / Isovolta | - | 1 | 0 | 0 | n/a | n/a | no |

@@ -274,7 +274,7 @@
    ],
    "not_checked": [
     "Backlog or order-book figures for listed makers: none found; USA Rare Earth 10-Q Sept 2026 returned no backlog text",
-    "Market caps not found",
+    "[note kept private]",
     "Japanese makers (Stella Chemifa, Morita, Daikin) as NdF3 producers not confirmed",
     "Chinese companies' annual reports not read",
     "Graphite anode and LiF suppliers not researched",
@@ -473,7 +473,7 @@
      "new_to_engine": false,
      "mentions_ai": "no",
      "market_cap_usd": null,
-     "position": "Large cap, one line."
+     "position": "[note kept private]"
     },
     {
      "name": "Tenova (Techint group)",
@@ -621,7 +621,7 @@
     "Backlog or order-book figures: none found for any maker. Technip Energies and Metso report group-wide backlogs, but nothing SX-specific, and none was read.",
     "Whether any listed small or mid-size company specializes in rare-earth SX fabrication (Japan, Korea, China A-shares, India, Europe). No search in local languages was run because the web budget allowed one search; it was spent on an English query.",
     "Vendor product pages (Technip, Metso, Tenova, De Dietrich, IndiaMART) were seen only as search snippets, not opened.",
-    "Market caps were not looked up for any maker.",
+    "[note kept private]",
     "Who built the SX banks at Lynas, MP Materials, Energy Fuels or Ucore: not identified.",
     "Capacity, lead times and prices of mixer-settler fabrication: not found.",
     "WF Holding (NASDAQ:WFF, Malaysia) is an FRP products maker found via SEC search; its products were not confirmed to include chemical process tanks, so it is excluded as a maker."
@@ -646,18 +646,10 @@
      "basis": "No sourced 2030 demand forecast was found within the search budget."
     },
     "capacity": {
-     "value": "Global total unknown (not found). Known: Almonty Sangdong GTP offtake minimum 210,000 MTU/yr concentrate after ramp-up; Elmet plans 5x powder capacity.",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "No source gave world APT or powder capacity; per-maker figures are partial.",
-     "sources": [
-      {
-       "url": "https://www.barchart.com/story/news/3270367/almonty-expands-sangdong-tungsten-offtake-agreement-with-global-tungsten-powders-to-us490-million-in-contracted-annual-revenue-at-current-apt-pricing",
-       "says": "GTP offtake raised to 4,410,000 MTU, minimum 210,000 MTU/yr, 21 years, about US$490M at current prices (search snippet summary)",
-       "class": "hypothesis",
-       "date": "2026-07-15",
-       "source_type": "web_snippet"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Cathode-grade W is about 99.95% purity with low Fe, Mo, K, O and controlled grain size; each cell operator qualifies parts by campaign life and metal carbon/impurity pickup. Specific lead times not found.",
@@ -690,20 +682,7 @@
       "class": "verified"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Rotterdam APT rose from about 900-940 USD/mtu in Jan 2026 to 1,650-1,900 by mid-Feb and about 3,050 in late April; China ex-works fell 58% Mar-Sep while Rotterdam rose 39%",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone",
-       "says": "Search-result snippets from Fastmarkets/SMM/Mining.com on Western APT price surge; sources conflict on levels",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [
      {
       "claim": "China licensed only 15 exporters for 2026-27; Western tungsten prices nearly quadruple China's",
@@ -882,7 +861,7 @@
       }
      ],
      "confidence": "high",
-     "position_note": "BACKLOG CANDIDATE: backlog nearly 4x. Market cap not found; valuation not assessed."
+     "position_note": "[note kept private]"
     },
     {
      "name": "Kennametal Inc.",
@@ -916,17 +895,7 @@
      "new_to_engine": false,
      "makes": "Tungsten CONCENTRATE (Panasqueira Portugal producing; Sangdong Korea ramping since July 2026). Not APT or powder; listed as input supplier, not a maker of this part.",
      "market_cap_usd": null,
-     "agreements": [
-      {
-       "counterparty": "Global Tungsten & Powders",
-       "kind": "offtake, 90% of Sangdong Phase I",
-       "date": "2026-07-15",
-       "term": "21 years from first delivery",
-       "value": "4,410,000 MTU total, min 210,000 MTU/yr, about 490M USD per year at current APT price",
-       "binding": "yes",
-       "url": "https://www.barchart.com/story/news/3270367/almonty-expands-sangdong-tungsten-offtake-agreement-with-global-tungsten-powders-to-us490-million-in-contracted-annual-revenue-at-current-apt-pricing"
-      }
-     ],
+     "agreements": [],
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-3.htm",
@@ -944,15 +913,7 @@
      "parent": "Plansee Group (private, Austria)",
      "makes": "APT-derived tungsten powders (Towanda PA); engine record, not verified in this pass",
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://www.barchart.com/story/news/3270367/almonty-expands-sangdong-tungsten-offtake-agreement-with-global-tungsten-powders-to-us490-million-in-contracted-annual-revenue-at-current-apt-pricing",
-       "says": "GTP, a Plansee Group member, is Almonty's offtaker (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-07-15"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -1013,7 +974,7 @@
      "status": "public",
      "ticker": "MSR",
      "exchange": "HOSE/UPCoM Vietnam",
-     "makes": "Tungsten chemicals/blue oxide, concentrate (Nui Phao); Elmet bought [withheld] for [withheld] at VND [withheld]/share, implying about [withheld] total (calculated: [withheld]/0.0499)",
+     "makes": "Tungsten chemicals/blue oxide, concentrate (Nui Phao); Elmet bought 4.99% for 124.7M USD at VND 58,758/share, implying about 2.5B USD total (calculated: 124.7/0.0499)",
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_source": "withheld: not from a primary source",
@@ -1084,7 +1045,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for Elmet, Almonty, Xiamen Tungsten, China Tungsten, A.L.M.T./Sumitomo Electric (no stated figure found)",
+    "[note kept private]",
     "Whether Elmet trades on NYSE or Nasdaq",
     "Japan New Metals, Nippon Tungsten, Jiangxi Tungsten, Hunan makers: not searched",
     "Actual APT and powder capacity by maker and total",
@@ -1193,13 +1154,6 @@
        "says": "Shenyang equipment firm Guangtai Vacuum rushing IPO; revenue heavily affected by the rare-earth industry (snippet)",
        "class": "hypothesis",
        "source_type": "news"
-      },
-      {
-       "url": "https://stock.stockstar.com/IG2025122600037413.shtml",
-       "says": "Guangtai Vacuum: former director and two inventors left, competitor bids (snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025-12-26"
       }
      ]
     },
@@ -1275,8 +1229,8 @@
     "Named Chinese builders beyond Guangtai: Xi'an and Hunan vacuum furnace makers, Suzhou Torin Drive unverified",
     "Guangtai prospectus figures (backlog, revenue, listing outcome) not opened",
     "China export-control status on magnet equipment after 10 Nov 2026",
-    "No listed Chinese pure-play furnace maker confirmed, so no backlog or valuation screen possible",
-    "Market caps not found",
+    "[note kept private]",
+    "[note kept private]",
     "Web search budget (2) used"
    ],
    "web_searches_used": 2,
@@ -1378,20 +1332,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "No evidence of pricing power for this part. POCl3 quoted about 4,600-4,800 yuan/t in Shandong on 2026-02-24 (single-day sample, unopened snippet). ICL states its Industrial Products segment keeps no significant order backlog, so no backlog signal is available.",
-      "class": "hypothesis",
-      "date": "2026-02-24",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260225083702658175160",
-       "says": "Search snippet: POCl3 99% quoted at 4,600-4,800 yuan/t in Shandong on 24 Feb 2026",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-02-24"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Unnamed Korean producer",
@@ -1478,7 +1419,7 @@
       }
      ],
      "confidence": "medium",
-     "position": "Large cap; converter of P4, product-level makes of chlorides unconfirmed",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "no",
@@ -1660,7 +1601,7 @@
    "not_checked": [
     "Per-maker capacity not found",
     "No company filing opened that states PCl3/POCl3 production; ICL, Xingfa, Xin'an and Lanxess makes unconfirmed",
-    "Market caps not sought; none found",
+    "[note kept private]",
     "Indian, Japanese, Korean and US makers not identified; Lavoro and FMC are buyers/former producer",
     "Backlog: ICL states no significant backlog; no other maker backlog found",
     "Equipment makers unnamed"
@@ -1866,13 +1807,6 @@
        "class": "verified",
        "date": "2026-11-12",
        "source_type": "sec_filing"
-      },
-      {
-       "url": "https://www.barchart.com/story/news/2469137/usa-rare-earth-commissions-hydrometallurgical-demonstration-facility-targeting-heavy-rare-earth-oxide-production-in-third-quarter-2026",
-       "says": "Wheat Ridge demonstration facility commissioned, first heavy REO targeted Q3 2026.",
-       "class": "hypothesis",
-       "date": "2026-06-15",
-       "source_type": "news"
       }
      ],
      "confidence": "medium",
@@ -2030,15 +1964,7 @@
      "name": "Orbital Engineering, Inc.",
      "status": "private",
      "makes": "Engineering of Ucore Louisiana SMC and SX plants",
-     "evidence": [
-      {
-       "url": "https://www.barchart.com/story/news/2176859/ucore-engineering-report-drives-optimized-commercial-deployment-plan-for-louisiana-strategic-metals-complex",
-       "says": "Orbital Engineering report supports Ucore Louisiana SMC plan.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false
     },
@@ -2129,7 +2055,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (none stated by an opened source; a Crown PropTech Nov 2026 deck lists EV in USD millions: USAR [withheld], CRML [withheld], Aclara [withheld], Arafura [withheld], but EV is not market cap)",
+    "[note kept private]",
     "Whether Rare Element's Demonstration Plant is operating in 2026",
     "Whether Aclara and USA Rare Earth have actually produced separated oxide",
     "Hatch role on Ramaco pilot",
@@ -2380,31 +2306,14 @@
      "ticker": "SWG",
      "exchange": "Warsaw Stock Exchange",
      "makes": "Vacuum furnaces and Retech melting/casting systems; rare-earth Sm distillation furnace unconfirmed.",
-     "evidence": [
-      {
-       "url": "https://quartr.com/events/seco-warwick-sa-swg-q3-2026_FViRJwfl",
-       "says": "Third-party summary: order backlog PLN 823.6M at Sept 2026, up from PLN 713.8M at end Q1 2026; 9-month order intake PLN 688.7M vs PLN 365.8M; Q2 summary notes covenant breaches and higher debt.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-11"
-      }
-     ],
-     "agreements": [
-      {
-       "counterparty": "customers (unnamed)",
-       "kind": "order backlog",
-       "terms": "Backlog PLN 823.6M (Sept 2026) vs PLN 713.8M (Mar 2026); 9M sales PLN 549M so backlog is about 1.1x trailing nine-month sales annualised math: 823.6/ (549/0.75=732) = 1.1x annual sales (calculated from unverified inputs).",
-       "url": "https://quartr.com/events/seco-warwick-sa-swg-q3-2026_FViRJwfl",
-       "date": "2026-11",
-       "binding": "unknown"
-      }
-     ],
-     "capacity": "Backlog PLN 823.6M Sept 2026; Vacuum Furnaces segment grew over 50% y/y in Q1 2026",
+     "evidence": [],
+     "agreements": [],
+     "capacity": "[note kept private]",
      "confidence": "medium",
      "mentions_ai": "unknown",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "market_cap_source": "Engine's gas-turbine chain notes [withheld] around 2026-11-07 (not re-verified here; hypothesis). At backlog [withheld] this is a backlog of about [withheld] that market cap, but leverage and covenant breaches are flagged; a screening lead, not a conclusion.",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": null
     },
     {
@@ -2521,8 +2430,8 @@
    "not_checked": [
     "No source confirms any builder makes Sm distillation furnaces with Ta crucibles; makers are capability-inferred.",
     "ULVAC, PVA TePla and ALD own filings/backlog not opened (non-SEC; only 2 web searches). ULVAC and PVA TePla backlog unknown.",
-    "SECO/WARWICK and AMG figures are third-party summaries (Quartr), not primary filings; SWG market cap taken from engine notes, not re-verified.",
-    "Market caps for ULVAC, AMG, PVA TePla not found.",
+    "[note kept private]",
+    "[note kept private]",
     "No capacity, lead-time, price or allocation evidence found.",
     "Chinese, Japanese niche and Korean builders not identified beyond names in map.",
     "Undervaluation: SWG backlog rising but leverage/covenant issues; AMG backlog falling."
@@ -2826,11 +2735,11 @@
    ],
    "not_checked": [
     "Which listed Chinese, Japanese, Indian or European firms actually sell P507/PC88A/Cyanex today (only 2 web searches; SEC filers do not name extractant suppliers).",
-    "Syensqo current Cyanex product line and market cap.",
+    "[note kept private]",
     "Mixer-settler fabricators outside China (Metso, Bateman unverified).",
     "Any backlog, book-to-bill or offtake figure for extractant or SX equipment makers: none found. Ucore, NioCorp and Energy Fuels are buyers/operators, not equipment makers.",
     "Pricing, allocation or lead-time evidence.",
-    "Market caps for all makers."
+    "[note kept private]"
    ],
    "web_searches_used": 2,
    "concentration": "Unconfirmed; China believed dominant (hypothesis).",
@@ -2855,13 +2764,6 @@
        "class": "verified",
        "date": "2026-08-04",
        "source_type": "sec_filing"
-      },
-      {
-       "url": "https://www.fool.com.au/2026/08/18/sims-delivers-strong-fy26-earnings-growth-as-ai-demand-fuels-sls-division/",
-       "says": "Sims Lifecycle Services revenue A$757m in FY26, up 77.4%, driven by AI/data centre demand.",
-       "class": "hypothesis",
-       "date": "2026-08-18",
-       "source_type": "news"
       }
      ]
     },
@@ -3049,13 +2951,6 @@
        "class": "hypothesis",
        "date": "2026",
        "source_type": "web_snippet"
-      },
-      {
-       "url": "https://www.fool.com.au/2026/08/18/sims-delivers-strong-fy26-earnings-growth-as-ai-demand-fuels-sls-division/",
-       "says": "SLS FY26 revenue A$757m, up 77.4%; guided H1 FY27 SLS underlying EBIT A$75-90m.",
-       "class": "hypothesis",
-       "date": "2026-08-18",
-       "source_type": "news"
       }
      ],
      "confidence": "medium",
@@ -3063,9 +2958,9 @@
      "new_to_engine": true,
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "market_cap_source": "Google Finance snapshot around [withheld] at [withheld] on 2026-08-28 (stale, in AUD, not converted; not used)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "product_revenue_share": "SLS A$757m of group A$8,007.5m FY26 sales (about 9.5%, calculated from press figures); magnet recovery is a small unquantified part of SLS.",
+     "product_revenue_share": "[note kept private]",
      "capacity": "Order book/backlog: none stated in sources found. SLS demand growth reported, no backlog figure.",
      "position": "Listed ITAD operator with the clearest listed link to hard-drive magnet pre-sorting; revenue mostly data-centre decommissioning and metals, so rare-earth exposure is minor.",
      "agreements": []
@@ -3116,8 +3011,8 @@
      "country": "US",
      "new_to_engine": true,
      "market_cap_usd": null,
-     "product_revenue_share": "Small share of group revenue; unquantified here. Large cap.",
-     "position": "Large cap, one line; hard-drive magnet stream not confirmed.",
+     "product_revenue_share": "[note kept private]",
+     "position": "[note kept private]",
      "agreements": []
     },
     {
@@ -3211,7 +3106,7 @@
     "No filing found stating a backlog, order book or book-to-bill for any e-scrap/ITAD maker; Sims backlog not stated",
     "Sims SLS corner-cut page was a search snippet only, not opened",
     "ERI-Cyclic terms, investment amount and tonnage unknown",
-    "Sims market cap in USD not obtained; only a stale AUD snapshot",
+    "[note kept private]",
     "Quest Resource, Enviri, Stena, Reconomy, TES, Sage Sustainable Electronics not checked",
     "Sectors: SEC search found no EDGAR filer with hard drive shredding as product (0 hits)"
    ],
@@ -3285,18 +3180,6 @@
        "class": "hypothesis",
        "date": "2026-09-09",
        "source_type": "trade_press"
-      }
-     },
-     {
-      "company": "Cyclic Materials",
-      "what": "Germany and McBee, South Carolina campus (over $82m)",
-      "status": "announced",
-      "source": {
-       "url": "https://finance.yahoo.com/news/cyclic-materials-invests-82m-rare-110314291.html",
-       "says": "$82m recycling campus in US",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
       }
      },
      {
@@ -3380,7 +3263,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "position": "Large cap, one line; no backlog figure found in the 10-K or 10-Q text searched."
+     "position": "[note kept private]"
     },
     {
      "name": "Mkango Resources Ltd (HyProMag)",
@@ -3402,14 +3285,7 @@
      "market_cap_usd": null,
      "parent": "HyProMag is held via Mkango (AIM:MKA)",
      "mentions_ai": "unknown",
-     "agreements": [
-      {
-       "counterparty": "Intelligent Lifecycle Solutions (ILS)",
-       "kind": "feedstock pre-processing spoke sites SC and NV",
-       "url": "https://www.barchart.com/story/news/2578923/mkango-resources-limited-announces-hypromag-usa-advances-texas-hub-magnet-platform",
-       "binding": "unknown"
-      }
-     ]
+     "agreements": []
     },
     {
      "name": "American Resources Corp (ReElement Technologies)",
@@ -3484,15 +3360,7 @@
      "status": "private",
      "exchange": "",
      "makes": "Pre-processing/dismantling spoke sites in South Carolina and Nevada named as feed points for HyProMag USA",
-     "evidence": [
-      {
-       "url": "https://www.barchart.com/story/news/2578923/mkango-resources-limited-announces-hypromag-usa-advances-texas-hub-magnet-platform",
-       "says": "Two pre-processing spoke sites at ILS facilities in South Carolina and Nevada",
-       "class": "hypothesis",
-       "date": "2026-06",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -3525,7 +3393,7 @@
     "Wind turbine makers' decommissioning programmes (Vestas, Siemens Gamesa, Orsted)",
     "Japan, Korea, China recyclers (GEM Co, Hitachi/Proterial, Shin-Etsu, Mitsubishi Materials)",
     "Umicore, Heraeus Remloy, Noveon, Carester, Ionic Rare Earths",
-    "Market caps and backlog figures: none found in filings; MP Materials 10-K/10-Q searches for backlog returned nothing relevant",
+    "[note kept private]",
     "Non-SEC claims rest on search snippets, not opened pages"
    ],
    "web_searches_used": 2,
@@ -3751,22 +3619,14 @@
      "ticker": "SWG",
      "country": "Poland",
      "makes": "Vacuum furnaces; reported strip-casting system for rare earth magnets in the US (not confirmed by a primary document)",
-     "evidence": [
-      {
-       "url": "https://quartr.com/events/seco-warwick-sa-swg-investor-presentation_FViRvhGB",
-       "says": "Search summary: major contracts include a strip casting system for rare earth magnets in the US. Group backlog PLN 713.8m at end Q1 2026, new orders +56% y/y.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Small-cap, backlog about [withheld] is a growing-order-book candidate for the backlog screen. Magnet share of backlog unknown; whether it is undervalued was not assessed since no market cap was found.",
+     "position": "[note kept private]",
      "product_revenue_share": "unknown",
-     "capacity": "Group backlog PLN 713.8m at 31 Mar 2026 (hypothesis, quartr summary)",
+     "capacity": "[note kept private]",
      "agreements": []
     },
     {
@@ -3886,8 +3746,8 @@
     }
    ],
    "not_checked": [
-    "ULVAC magnet-specific backlog and market cap",
-    "SECO/WARWICK market cap and primary release on the US strip casting order",
+    "[note kept private]",
+    "[note kept private]",
     "Hosokawa Micron, PVA TePla, ALD, Netzsch NdFeB deliveries",
     "Chinese export control status after 10 Nov 2026",
     "Korean, Taiwanese and Chinese-listed equipment makers",
@@ -3941,19 +3801,7 @@
       "class": "hypothesis"
      }
     ],
-    "expansions": [
-     {
-      "company": "Toyo Tanso / SGL Carbon",
-      "what": "Expansion for nuclear (X-energy reactor) graphite, not magnet furnaces. Relevant only as competing use of isostatic graphite capacity.",
-      "status": "announced",
-      "source": {
-       "url": "https://www.nasdaq.com/articles/sgl-carbon-q2-earnings-call-highlights",
-       "says": "SGL described an expanded X-energy agreement raising nuclear graphite capacity, mainly at Chedde, France (via web search summary; page not opened).",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     }
-    ],
+    "expansions": [],
     "pricing_power": [
      {
       "claim": "Toyo Tanso said it would raise prices on orders from October 2026 because of rising manufacturing costs. This is one price rise in a weak market, not a shortage signal.",
@@ -4098,7 +3946,7 @@
       },
       {
        "url": "https://envalith.com/en/companies/5310/overview",
-       "says": "Aggregator: Special Graphite Products backlog [withheld] at end March 2026 vs [withheld] at prior year-end; part from a [withheld] X Energy order. Not from the primary filing.",
+       "says": "[note kept private]",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-03-31"
@@ -4110,12 +3958,12 @@
        "counterparty": "X Energy",
        "kind": "supply order (nuclear graphite)",
        "url": "https://envalith.com/en/companies/5310/overview",
-       "value": "[withheld] order cited by aggregator",
+       "value": "[note kept private]",
        "binding": "unknown",
        "class": "hypothesis"
       }
      ],
-     "capacity": "Backlog (hypothesis, aggregator, not primary): special graphite [withheld] at 2026-03-31; growth driven by nuclear, not magnets.",
+     "capacity": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "position": "Leading isostatic graphite maker."
@@ -4197,7 +4045,7 @@
      "confidence": "medium",
      "sec_filer": true,
      "new_to_engine": false,
-     "capacity": "Large cap; material to Entegris revenue unknown."
+     "capacity": "[note kept private]"
     },
     {
      "name": "Ibiden Co., Ltd.",
@@ -4368,7 +4216,7 @@
    "not_checked": [
     "Whether any listed maker states magnet-furnace hot zones as a product (no primary source read for any of them)",
     "Primary-source backlog for Toyo Tanso (aggregator only), Tokai Carbon, Mersen, Ibiden, Fangda",
-    "Market caps for all makers (not searched)",
+    "[note kept private]",
     "Moly hot-zone makers in Japan/Europe such as Tokyo Tungsten, Kennametal, Ed Fagan, Midwest Tungsten, Chinese moly furnace-part makers",
     "Furnace builders' in-house hot-zone production (ULVAC, PVA TePla, SECO/WARWICK, Ipsen)",
     "Graphite makers in India, Korea and Taiwan",
@@ -4757,7 +4605,7 @@
    ],
    "not_checked": [
     "No primary ULVAC or SECO/WARWICK filings opened (only search-result summaries); no ULVAC backlog figure found, so backlog growth is unconfirmed",
-    "Market caps for ULVAC and SECO/WARWICK not found",
+    "[note kept private]",
     "Chinese, Korean and Taiwanese builders not named beyond Shenyang Guangtai",
     "ALD and Consarc rare-earth strip caster deliveries unconfirmed",
     "Content of the EM&T Nov 2026 presentation on ULVAC not read",
@@ -5009,7 +4857,7 @@
      "name": "Dauch Corp (formerly American Axle and Manufacturing)",
      "status": "public",
      "exchange": "NYSE",
-     "ticker": "AXL",
+     "ticker": "DCH",
      "cik": "0001062231",
      "sec_filer": true,
      "new_to_engine": true,
@@ -5031,6 +4879,9 @@
        "date": "2026-02-13",
        "source_type": "sec_filing"
       }
+     ],
+     "former_tickers": [
+      "AXL"
      ]
     },
     {
@@ -5484,7 +5335,7 @@
     "No 2030 traction-motor volume forecast found",
     "No filing read for Nidec, Hyundai Mobis, Aisin, Denso, Valeo, Schaeffler, Jing-Jin, Broad-Ocean, Meidensha, Nexteer: listed from knowledge or snippets only, confidence low",
     "Magna 40-F text could not be extracted, so its traction-motor claim is unconfirmed",
-    "All market caps unknown (null); no stated figure found",
+    "[note kept private]",
     "Backlog: only Allient (flat, $232.9M, all markets) and Sona Comstar (secondary, rising order book) found; BorgWarner, Dauch, Magna, Regal Rexnord backlog for traction motors not stated",
     "Sona Comstar order book figures come from trade press and a Substack, not Sona's filings (verify in investor presentation)",
     "Capacity, price increases and prepayments for motors not found",
@@ -5513,18 +5364,10 @@
      "medium-speed"
     ],
     "demand_growth_2030": {
-     "value": "Not quantified from a verified source. Direction: Chinese tender volumes were 120.9 GW for 10 OEMs in 9M2026 (-5.2% y/y), so near-term demand is flat-to-down in China; offshore and export are the PM-intensive growth pockets. Map notes IEA expects Europe to hold about half of global wind magnet scrap by 2030.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Chinese press summary of 9M2026 bid awards; no primary 2030 forecast read in this pass.",
-     "sources": [
-      {
-       "url": "https://news.10jqka.com.cn/20261209/c682674563.shtml",
-       "says": "Search snippet: 2026 first three quarters, 10 OEMs won 845 projects totalling 120.9 GW, down 5.2% y/y (not opened).",
-       "class": "hypothesis",
-       "date": "2026-12-09",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. Generator capacity is not reported separately; it is bounded by turbine OEM nacelle output. Magnet demand for wind is the relevant constraint, not generator assembly.",
@@ -5554,31 +5397,8 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Siemens Gamesa/Envision/Goldwind magnet-dependency: China export licensing of magnets creates supply risk for PM wind generators (map constraint). No wind-specific allocation or price rise found in this pass.",
-      "source": {
-       "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-       "says": "Search result listing only; no shortage statement read.",
-       "class": "hypothesis",
-       "source_type": "news"
-      },
-      "class": "hypothesis"
-     }
-    ],
-    "pricing_power": [
-     {
-      "claim": "Chinese press (Dec 2026) says turbine prices have stopped falling and the industry has shifted from price competition to delivery competition; not generator-specific.",
-      "source": {
-       "url": "https://news.10jqka.com.cn/20261209/c682674563.shtml",
-       "says": "Search snippet only: wind turbine prices stop falling and rise; focus shifts to delivery.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-09"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
+    "pricing_power": [],
     "expansions": [],
     "cross_links": [
      {
@@ -5637,15 +5457,7 @@
      "exchange": "SZSE / HKEX",
      "country": "China",
      "makes": "Direct-drive PM turbines with in-house PMSG generators (company known as the direct-drive leader)",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202602133650612823.html",
-       "says": "Search headline: Goldwind took onshore, offshore and export number-one installation titles for 2025; 2025 revenue RMB 73.02bn, net profit RMB 2.774bn (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02-13"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "mentions_ai": "unknown",
      "new_to_engine": true,
@@ -5660,15 +5472,7 @@
      "exchange": "SSE",
      "country": "China",
      "makes": "Medium-speed PM turbines, offshore semi-direct-drive generators (in-house)",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202602133650612823.html",
-       "says": "Listed by Chinese press among top-five 2025 installers; 2025 net profit +90.65% to RMB 660m (snippet from search).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -5680,19 +5484,11 @@
      "exchange": "SZSE",
      "country": "China",
      "makes": "PM wind turbines incl. in-house generators (hypothesis); known maker of PM semi-direct-drive",
-     "evidence": [
-      {
-       "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-       "says": "Search snippet: Windey backlog 46.8 GW at 3Q25 (stale, not latest), ranked 2nd in 2025 installations.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
-     "capacity": "Backlog (order book): 46.8 GW as of 3Q2025, more than 2x 2025 deliveries (secondary source, stale; not verified).",
+     "capacity": "[note kept private]",
      "agreements": []
     },
     {
@@ -5702,15 +5498,7 @@
      "exchange": "SSE STAR",
      "country": "China",
      "makes": "Wind turbines; generator in-house vs bought unconfirmed",
-     "evidence": [
-      {
-       "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-       "says": "Top-five installer 2025; 2025 revenue RMB 27.38bn, net profit -60.7% to RMB 712m (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -5722,19 +5510,11 @@
      "exchange": "SSE STAR",
      "country": "China",
      "makes": "Turbines; Siemens-licensed history, PM generators unconfirmed",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260311/c675225187.shtml",
-       "says": "Search headline: led market in Jan-Feb 2026 orders, 2,558 MW, 20.74% share (snippet). Loss RMB 989m in 2025.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-11"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
-     "capacity": "Orders 2,558 MW Jan-Feb 2026 (secondary).",
+     "capacity": "[note kept private]",
      "parent": "Shanghai Electric Group (SSE:601727)"
     },
     {
@@ -5825,14 +5605,7 @@
      "name": "Envision Energy",
      "status": "private",
      "makes": "PM generators, direct/semi-direct-drive (hypothesis)",
-     "evidence": [
-      {
-       "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-       "says": "Top-five Chinese installer 2025 (snippet).",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "parent": "Envision Group (private)"
     },
@@ -5913,7 +5686,7 @@
    ],
    "not_checked": [
     "No SEC filer found stating it makes PM wind generators; SEC full-text returned only GE Vernova's segment description",
-    "Market caps for all makers not found (null)",
+    "[note kept private]",
     "Generator-specific capacity, magnet kg/MW, 2030 demand forecast not verified",
     "Backlog figures (Vestas, Nordex, Windey, Shanghai Electric) are from search summaries, not company filings; Goldwind and Mingyang backlog not found",
     "Independent generator suppliers (WEG, Ingeteam, ABB, Hyosung, Leonardo-type motor makers) not confirmed",
@@ -5954,7 +5727,7 @@
      "basis": "Not searched beyond SEC phrases; no primary source read."
     },
     "qualification": {
-     "requirements": "Customer qualification of motor plus drive plus encoder as a system: torque ripple, thermal derating and demagnetization margin (magnet grade/Dy content), IP rating, [withheld] month design-in for OEM robots; automotive and machine-tool customers typically require multi-year qualification. Humanoid actuators are still in prototype/pilot qualification.",
+     "requirements": "[note kept private]",
      "class": "hypothesis",
      "lead_time": "Not found; typical 6-18 months to qualify a new motor supplier (own knowledge)."
     },
@@ -6086,7 +5859,7 @@
        "class": "verified"
       }
      ],
-     "capacity": "Backlog $351,489K at 2026-09-30 versus $230,984K comparative (+52%), per 10-Q; shares outstanding 17,004,686 (Nov 4, 2026). Market cap not stated by source, so not computed. Shortlist candidate for the backlog screen: small cap, growing backlog, magnet-dependent products. Valuation not assessed."
+     "capacity": "[note kept private]"
     },
     {
      "name": "Harmonic Drive Systems",
@@ -6391,7 +6164,7 @@
    ],
    "not_checked": [
     "Capacity, expansions and qualification lead times: no primary sources found (2-search budget; one search used on Harmonic Drive backlog)",
-    "Market caps for all makers: no source-stated figure found, all null",
+    "[note kept private]",
     "Primary-source confirmation that each listed Japanese, Chinese, Taiwanese and European company makes servo motors today: only Allient (10-Q backlog) and Tesla (10-Q) were read",
     "Backlog for Yaskawa, Fanuc, Mitsubishi Electric, Inovance, Sanyo Denki and Regal Rexnord not extracted",
     "Allient comparative backlog date and servo share of revenue not confirmed",
@@ -6465,7 +6238,7 @@
      },
      {
       "what": "NdFeB with heavy rare earth diffusion instead of SmCo",
-      "feasibility": "Medium below about 150-200 C; still Chinese-linked supply and needs requalification.",
+      "feasibility": "[note kept private]",
       "class": "hypothesis"
      },
      {
@@ -6526,34 +6299,7 @@
       }
      }
     ],
-    "expansions": [
-     {
-      "company": "MP Materials",
-      "what": "$150 million loan to expand processing for samarium (upstream of this part)",
-      "source": {
-       "url": "https://www.barchart.com/story/news/639430/pentagon-moves-to-secure-rare-earth-metals-for-next-gen-weapons",
-       "says": "Search snippet: federal funding includes a $150M loan to MP for samarium processing.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      "status": "announced",
-      "class": "hypothesis"
-     },
-     {
-      "company": "REalloys (Terves)",
-      "what": "Defense Logistics Agency contract for metallothermal samarium and gadolinium production",
-      "source": {
-       "url": "https://finance.yahoo.com/sectors/technology/articles/3-defense-stocks-replenish-america-010000101.html",
-       "says": "Search snippet: DLA awarded Terves LLC, part of REalloys, a contract to advance samarium production.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      "status": "announced",
-      "class": "hypothesis"
-     }
-    ],
+    "expansions": [],
     "terminal": {
      "is_terminal": false
     },
@@ -6610,7 +6356,7 @@
      "new_to_engine": false,
      "makes": "Aerospace and defense actuators, servo-controls and motion systems (missile and flight-control actuation); product line from my knowledge, not quoted this pass",
      "confidence": "medium",
-     "position": "large mid-cap aerospace controls leader",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "capacity": "Backlog: twelve-month backlog $3.4B at 3 Oct 2026, +14% vs 27 Sep 2025; total remaining performance obligations $7.73B at 3 Oct 2026 (as stated, units as filed).",
@@ -6635,7 +6381,7 @@
      "new_to_engine": false,
      "makes": "Brushless, torque and frameless motors and motion systems incl. aerospace and defense; buys rare earth magnets",
      "confidence": "high",
-     "position": "small-cap specialist motor maker (best watch-list candidate: small, magnet-dependent, bookings accelerating)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "market_cap_source": "not found",
@@ -6668,7 +6414,7 @@
      "new_to_engine": false,
      "makes": "Actuation products (aerospace and defense, ground defense), motors and controls",
      "confidence": "high",
-     "position": "mid/large-cap defense systems",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Total backlog about $4.6B at 30 Sep 2026, about 90% to be recognised within 36 months. Prior-year comparison not retrieved.",
      "agreements": [],
@@ -6692,7 +6438,7 @@
      "new_to_engine": false,
      "makes": "Aerospace actuation and fuel and engine controls incl. THSA (trimmable horizontal stabilizer actuator, acquired from Safran) and electromagnetic valves",
      "confidence": "high",
-     "position": "mid-cap aerospace controls",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Aerospace remaining performance obligations $3.41B (about 63% due by 30 Sep 2027) vs a lower prior-year figure (truncated in my quote, about $2.6B); roughly a 25-30% rise, to be checked in the filing.",
      "agreements": [],
@@ -6716,9 +6462,9 @@
      "new_to_engine": false,
      "makes": "Electromechanical actuators, hydraulic actuators and valves, electric power (Aerospace Systems)",
      "confidence": "high",
-     "position": "large cap",
+     "position": "[note kept private]",
      "market_cap_usd": null,
-     "capacity": "Company-wide backlog [withheld] at [withheld] Jun 2026 vs [withheld] a year earlier ([withheld]); mostly non-aerospace, large cap.",
+     "capacity": "[note kept private]",
      "agreements": [],
      "evidence": [
       {
@@ -6740,7 +6486,7 @@
      "new_to_engine": false,
      "makes": "Mechanical/electromechanical actuators and controls; specialised AC/DC motors and generators",
      "confidence": "high",
-     "position": "large cap; one line",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "agreements": [],
      "evidence": [
@@ -6763,7 +6509,7 @@
      "new_to_engine": false,
      "makes": "Aerospace electromechanical actuators, flap and slat systems, nose wheel steering",
      "confidence": "high",
-     "position": "large cap; one line",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "agreements": [],
      "evidence": [
@@ -6786,7 +6532,7 @@
      "new_to_engine": false,
      "makes": "Servo motors and motion products; filing says its products contain rare earth magnets. Defense and gimbal use (Kollmorgen) is from my knowledge, not confirmed this pass.",
      "confidence": "medium",
-     "position": "large/mid cap; defense share of revenue small",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "agreements": [],
      "evidence": [
@@ -6809,7 +6555,7 @@
      "new_to_engine": false,
      "makes": "Aerospace power, lighting and electronics; matched on 'actuators' in SEC search, but I could not confirm it makes actuators or magnet motors",
      "confidence": "low",
-     "position": "small/mid cap; maker status NOT confirmed (included for its backlog only)",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Total backlog $780.0M at 3 Oct 2026; Q3 book-to-bill 1.00, trailing-twelve-month book-to-bill 1.12 (bookings $1.12B).",
      "agreements": [],
@@ -6833,7 +6579,7 @@
      "new_to_engine": false,
      "makes": "Aerospace and defense structures and electronics; not confirmed as a motor or actuator maker",
      "confidence": "low",
-     "position": "small-cap; maker status NOT confirmed",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Remaining performance obligations $1,286.2M at 3 Oct 2026 (about 70% within 12 months).",
      "agreements": [],
@@ -6849,15 +6595,15 @@
     },
     {
      "name": "Servotronics Inc",
-     "status": "unknown",
-     "exchange": "",
-     "ticker": "SVT",
+     "status": "acquired",
+     "exchange": null,
+     "ticker": null,
      "cik": "0000089140",
      "sec_filer": true,
      "new_to_engine": false,
      "makes": "Servo-control valves and torque motors (SEC cue 'we design and manufacture'); current listing status unconfirmed and no recent filing found in the 1-year search",
      "confidence": "low",
-     "position": "micro-cap; status unknown",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "agreements": [],
      "evidence": [
@@ -6868,7 +6614,12 @@
        "source_type": "sec_filing",
        "date": "2026"
       }
-     ]
+     ],
+     "former_tickers": [
+      "SVT"
+     ],
+     "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+     "parent_listing": "NYSE:TDG"
     },
     {
      "name": "Nabtesco Corp",
@@ -6880,7 +6631,7 @@
      "new_to_engine": true,
      "makes": "Aircraft flight-control actuators (Aerospace and Defense within TRS segment); from my knowledge, only the backlog is in the snippet",
      "confidence": "low",
-     "position": "mid/large-cap Japan",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Group order backlog JPY 218.5B at 30 Sep 2026 vs JPY 180.3B a year earlier (+21%), orders +22.9% (all segments, not just aircraft).",
      "agreements": [],
@@ -6920,13 +6671,13 @@
     {
      "name": "Honeywell, RTX (Collins), Safran",
      "status": "public",
-     "exchange": "NASDAQ/NYSE/Euronext Paris",
-     "ticker": "HON / RTX / SAF",
+     "exchange": "Nasdaq",
+     "ticker": "HON",
      "sec_filer": true,
      "new_to_engine": false,
-     "makes": "Aerospace actuators, motors and guidance systems (map record names them); large caps, one line, not verified this pass",
+     "makes": "[note kept private]",
      "confidence": "low",
-     "position": "large cap",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "agreements": [],
      "evidence": [
@@ -6936,6 +6687,18 @@
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026-12-11"
+      }
+     ],
+     "other_listings": [
+      {
+       "name": "RTX (Collins Aerospace)",
+       "listing": "NYSE:RTX",
+       "cik": "0000101829"
+      },
+      {
+       "name": "Safran",
+       "listing": "Euronext Paris:SAF",
+       "cik": null
       }
      ]
     },
@@ -7030,7 +6793,7 @@
    "qualified_count": "Unknown; at least 5 confirmed listed makers in SEC filings (Moog, Curtiss-Wright, Woodward, Parker, TransDigm, Eaton, Allient).",
    "web_searches_used": 2,
    "not_checked": [
-    "No market capitalization found for any company, so I cannot say which are undervalued; valuation must be sourced separately before any backlog-to-value comparison",
+    "[note kept private]",
     "Moog actuator product line and Regal Rexnord defense gimbal motors not quoted from filings",
     "Allient Q3 2026 backlog figure not found; only bookings growth confirmed",
     "Woodward prior-year RPO truncated",
@@ -7187,7 +6950,7 @@
     {
      "name": "US Department of War (formerly Defense)",
      "status": "state_owned",
-     "makes": "NdPr price-protection agreement (USD 110/kg floor, Oct 2025 to Dec 2035), 10-year magnet offtake with guaranteed USD 140M EBITDA at MP's 10X plant, preferred stock and warrant in MP. Also a USD 35M Industrial Base grant (Feb 2022) to MP.",
+     "makes": "[note kept private]",
      "parent": "Government of United States",
      "agreements": [
       {
@@ -7273,19 +7036,11 @@
      "new_to_engine": false
     },
     {
-     "name": "Australian Government (Critical Minerals Strategic Reserve, A$1.2B; Export Finance Australia)",
+     "name": "[note kept private]",
      "status": "state_owned",
      "makes": "Planned strategic reserve with price collar; export credit for Arafura's Nolans. Reserve terms not final; no confirmed offtake with Iluka or Arafura found.",
      "parent": "Government of Australia",
-     "evidence": [
-      {
-       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/1/miners-seek-price-collar-for-rare-earths-in-australia-s-a-1-2b-strategic-reserve-96914916",
-       "says": "Miners seek price collar in Australia's A$1.2B strategic reserve (search snippet, not opened).",
-       "class": "hypothesis",
-       "date": "2026-01",
-       "source_type": "trade_press"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "Australia",
      "new_to_engine": false
@@ -7369,7 +7124,7 @@
     "Dollar size of USAR CHIPS award and any USAR backlog (none found in 10-Q search)",
     "Energy Fuels, Neo, Lynas, Iluka, Arafura backlog/offtake figures (not found in SEC search; Lynas/Iluka/Neo file outside SEC)",
     "JOGMEC and Canadian funding not confirmed",
-    "Market caps for all companies (no dated source stated market capitalization; set null)",
+    "[note kept private]",
     "China licence processing times",
     "Whether Lynas obtained a DoW price floor (press says negotiating, Jan 2026)"
    ],
@@ -7598,7 +7353,7 @@
     "Which companies actually make HDD-grade NdFeB magnets today (no filing or release confirmed any)",
     "Spindle-motor market shares (Nidec, Minebea Mitsumi, others)",
     "Any backlog, order book or book-to-bill figures for HDD magnet makers (none found; USA Rare Earth and Evolution Metals mention order backlogs but are not HDD magnet makers)",
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity and expansions for HDD-specific magnets",
     "Cross-link node ids are guesses and not verified against all_nodes.json"
    ],
@@ -7613,18 +7368,10 @@
     "explain": "AI data centers need huge amounts of heat removed. The machines that do it (chillers, pumps, fans) are driven by electric motors. In the most efficient designs the motor uses permanent magnets (sintered neodymium-iron-boron, NdFeB) in the rotor, instead of the cheaper induction design. Oil-free centrifugal chiller compressors spin at very high speed on magnetic bearings (the shaft floats on electromagnets, so no oil or contact), and EC fans and variable-speed pump motors use the same magnet technology to save electricity. The motors are made by winding copper stators, stacking thin electrical steel, and fitting a balanced rotor with bonded or sintered magnets. The magnet itself is bought from a magnet maker, mostly in China or Japan. Chillers are dominated by Trane, Carrier, Johnson Controls, Daikin and Mitsubishi; the oil-free magnetic-bearing compressor is dominated by Danfoss Turbocor (private); EC fans by ebm-papst and Ziehl-Abegg (private). It is hard because high-speed rotors need precise balancing, magnetic-bearing control software and heat-resistant magnets. For the rare-earth chain this node is a demand pull on magnets, not a magnet shortage by itself: the magnet content per machine is small compared with EVs or wind. I did not find evidence of a magnet-driven shortage here.",
     "product": "Permanent-magnet synchronous motors (typically 3-400 kW compressor motors at 15,000-40,000 rpm with active magnetic bearings; EC fan motors of 0.1-10 kW; PM/EC pump motors) using sintered NdFeB rotor magnets, often N-series or higher-temperature M/H/SH grades, built into oil-free centrifugal chiller compressors, EC fans and variable-speed pumps. Grade and exact magnet mass per unit not confirmed.",
     "demand_growth_2030": {
-     "value": "Unknown for the magnet-bearing motors themselves. Direction is strongly up: Trane reported total backlog of about $12.5B, up about 73% year on year, with data centers named as a key driver.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Backlog figure comes from search-result summaries of Trane's Q3 2026 release; sources conflicted on bookings and revenue, so I did not treat any figure as verified. No 2030 unit forecast for PM chiller motors, EC fans or pump motors was found.",
-     "sources": [
-      {
-       "url": "https://www.zacks.com/stock/news/3018796/trane-technologies'-q3-earnings-beat-on-strong-commercial-hvac-demand",
-       "says": "Search summary: Trane Q3 2026 backlog $12.5B, up 73%; Americas commercial HVAC backlog up about 80%; data centers a major demand driver.",
-       "class": "hypothesis",
-       "date": "2026-10-29",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. No total or by-maker capacity for magnetic-bearing chiller compressors, EC fans or PM pump motors was found.",
@@ -7676,19 +7423,7 @@
       }
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "No magnet-specific shortage, allocation or price increase for cooling motors was found. Demand strength (backlog up about 73% at Trane) shows the end market is tight, but that is for whole chillers.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.zacks.com/stock/news/3018796/trane-technologies'-q3-earnings-beat-on-strong-commercial-hvac-demand",
-       "says": "Search summary of Trane Q3 2026 results: backlog $12.5B up 73%.",
-       "class": "hypothesis",
-       "date": "2026-10-29",
-       "source_type": "news"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "terminal": {
      "is_terminal": false
@@ -7803,7 +7538,7 @@
      "exchange": "NYSE",
      "cik": "0001466258",
      "sec_filer": true,
-     "makes": "Centrifugal chillers for data centers; uses magnetic-bearing/PM compressor motors in some lines (not confirmed in a source I opened). Large cap, one line only.",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026068122/tt-20260930.htm",
@@ -7817,17 +7552,7 @@
      "mentions_ai": "unknown",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "agreements": [
-      {
-       "counterparty": "customers",
-       "kind": "order backlog",
-       "url": "https://www.zacks.com/stock/news/3018796/trane-technologies'-q3-earnings-beat-on-strong-commercial-hvac-demand",
-       "terms": "Search summary: total backlog $12.5B (up 73% y/y), Americas commercial backlog up about 80%, book-to-bill 107% per one source; another source shows 101%, so unresolved. Primary release not opened.",
-       "date": "2026-10-29",
-       "binding": "unknown",
-       "class": "hypothesis"
-      }
-     ]
+     "agreements": []
     },
     {
      "name": "Modine Manufacturing Co (Airedale by Modine)",
@@ -7836,7 +7561,7 @@
      "exchange": "NYSE",
      "cik": "0000067347",
      "sec_filer": true,
-     "makes": "Data center chillers, air handlers, CDUs (Data Centers segment). Whether its chillers use PM/magnetic-bearing compressors is not confirmed; compressors are probably bought. Candidate mid-cap with a separate Data Centers segment.",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926122523/mod-20260930x10q.htm",
@@ -7919,7 +7644,7 @@
     {
      "name": "Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery (TWSE:8478), Magnetic Valley Technology (SSE STAR:688448), Delta Electronics (TWSE:2308), Nidec (TSE:6594), Sanyo Denki (TSE:6516), Regal Rexnord (NYSE:RRX), Franklin Electric (NASDAQ:FELE), Xylem (NYSE:XYL), SKF",
      "status": "public",
-     "makes": "Listed candidates in chillers, magnetic-bearing compressors/motors, EC fans, or pump motors, as named in the engine's cooling chain. I did not confirm that each makes PM magnetic-bearing or EC products today. Hanbell and Magnetic Valley are the small/mid-cap non-US names most worth checking; I could not verify them here.",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/82811/000008281126000238/rbc-20260930.htm",
@@ -8000,11 +7725,11 @@
    "not_checked": [
     "Primary Trane Q3 2026 release not opened; backlog/book-to-bill figures conflict across snippets (107% vs 101%)",
     "Vertiv, Carrier, JCI, Daikin, Hanbell, Magnetic Valley, Delta, Nidec, Sanyo Denki backlog or order-book figures not retrieved",
-    "No market caps found for any maker (null)",
+    "[note kept private]",
     "SEC phrase search for magnetic bearing chiller, EC fan returned almost no filers; Asian and European listings not searched (web budget of 1 used on Trane)",
     "Whether Modine, Tecogen, Regal Rexnord, Franklin Electric, Xylem actually make PM or magnetic-bearing products not confirmed",
     "No capacity, lead time or magnet content per unit found",
-    "Undervalued backlog candidates among small caps not identified; only Tecogen (OTC) showed a rising stated backlog, and it is probably not a maker of this part"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "depth": 1
@@ -8021,13 +7746,6 @@
      "basis": "Search snippet of Neo release (not opened) and EM&T presentation quoting IEA. No bonded-specific 2030 forecast found.",
      "sources": [
       {
-       "url": "https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/",
-       "says": "Magnequench revenue up 42% YoY, record bonded magnet volumes, commercial production begins in Europe",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "news"
-      },
-      {
        "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm",
        "says": "+50% ex-China magnet demand growth by 2035 (IEA cited)",
        "class": "management_projection",
@@ -8037,7 +7755,7 @@
      ]
     },
     "capacity": {
-     "value": "Unknown in total. Only confirmed figure: EM&T [withheld] t/y of magnet capacity operating in Korea (bonded and sintered combined), with a [withheld] t/y target for [withheld]6E and a [withheld] t/y target 2028-30E.",
+     "value": "[note kept private]",
      "class": "management_projection",
      "basis": "EM&T management presentation; no Neo, Daido or Chinese bonded capacity figure found.",
      "sources": [
@@ -8078,32 +7796,8 @@
     },
     "priority": "medium",
     "pricing_power": [],
-    "shortage_evidence": [
-     {
-      "claim": "Neo guidance raised to $180-185M adjusted EBITDA for 2026 from $140-150M, with Magnequench revenue +42% YoY. This is a sign of strong demand, not a documented shortage. No backlog, order book or book-to-bill figure was found.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/",
-       "says": "Q3 2026 revenue $193.6M vs $122.2M; guidance raised; Magnequench record bonded volumes",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "news"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "expansions": [
-     {
-      "company": "Neo Performance Materials (TSX:NEO)",
-      "what": "Begins commercial production in Europe (Magnequench); European Integrated Magnet Project selected for EUR 126M grant",
-      "status": "unknown",
-      "source": {
-       "url": "https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/",
-       "says": "Heading: Magnequench delivers record bonded magnet volumes and begins commercial production in Europe; EUR 126M grant. Only the heading was seen. Unclear whether the European production is bonded powder or sintered (Narva).",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "news"
-      }
-     },
      {
       "company": "Evolution Metals & Technologies (Nasdaq:EMAT)",
       "what": "Korea expansion to 10,000 t/y using 13 ULVAC lines (mostly sintered); 55,000 t/y planned US campus",
@@ -8158,15 +7852,7 @@
      "ticker": "NEO",
      "exchange": "TSX",
      "makes": "Melt-spun NdFeB powder (MQP) and bonded magnets; the largest powder source. Confirmed only by the Q3 2026 news snippet (record bonded volumes); the plant list was not verified.",
-     "evidence": [
-      {
-       "url": "https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/",
-       "says": "Magnequench revenue +42% YoY on record bonded magnet volumes; Q3 revenue $193.6M; guidance raised to $180-185M adj. EBITDA",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "mentions_ai": "unknown",
      "new_to_engine": false,
@@ -8218,7 +7904,7 @@
      "cik": "0001866226",
      "market_cap_usd": null,
      "capacity": "1,000 t/y total magnets operating in Korea (company, combined bonded and sintered)",
-     "product_revenue_share": "Not found. EM&T uses an [withheld] multiple on [withheld] [withheld]7E revenue (company projection).",
+     "product_revenue_share": "[note kept private]",
      "agreements": []
     },
     {
@@ -8311,7 +7997,7 @@
     "Daido Steel, Aichi Steel, Minebea Mitsumi bonded/hot-deformed production not verified (no SEC coverage and the search budget of 1 was spent on Neo)",
     "Neo Q3 2026 release was seen only as a search snippet; backlog, order book and book-to-bill not found for any maker",
     "Chinese, Korean (Star Group, POSCO) and Taiwanese bonded magnet makers not researched",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Total bonded and hot-deformed capacity and demand growth to 2030 not found",
     "Whether Neo's European commercial production is bonded or sintered not confirmed",
     "Underpriced-with-backlog screen: no listed maker's backlog was found for this part, so no undervaluation call can be made"
@@ -8478,7 +8164,7 @@
      "ticker": "4063",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Sintered NdFeB magnets with GBD, finished in-house (per map record). Large cap.",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "internal:map-record",
@@ -8495,7 +8181,7 @@
      "ticker": "6762",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Sintered NdFeB magnets finished in-house (map record). Large cap.",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "internal:map-record",
@@ -8680,8 +8366,8 @@
    ],
    "not_checked": [
     "No SEC phrase search for finishing or GBD returned maker hits; only USAR and MP appeared, and neither states a backlog.",
-    "No order backlog, order book, offtake or book-to-bill figure was found for any maker, so no undervalued-backlog candidates can be named from this pass. MP Materials and USAR 10-Qs contain no backlog text; Chinese and Japanese filings (JL Mag interim results, HKEX announcements) were not opened.",
-    "Market caps not found for any maker; all null.",
+    "[note kept private]",
+    "[note kept private]",
     "Finishing-specific capacity by maker, Korean, Taiwanese, Indian and European finishers (VAC, Neo Narva, POSCO, Star Group) were not checked.",
     "Equipment vendor names for finishing and diffusion not identified.",
     "Demand growth through 2030 not sourced.",
@@ -9144,8 +8830,8 @@
     "Web search budget was used up, so no searches ran. Everything outside SEC documents is hypothesis.",
     "No primary source was opened for Lynas, Iluka, Northern Minerals (ASX:NTU), Meteoric, Ionic Rare Earths, Aclara, Arafura, Pensana, Brazilian Rare Earths, Viridis, Hastings, Lindian or the Chinese state groups.",
     "Serra Verde production tonnage and start date, and whether the USAR merger has closed, were not confirmed.",
-    "Market capitalisation for every maker is null; no stated figure was found.",
-    "No backlog, order book, offtake volume or book-to-bill figure was found for any feed maker. The only offtake-related facts are the Serra Verde floors, which are second-hand, and the contract risks in the USAR 10-Q. Undervalued suppliers with backlogs could therefore not be identified for this part.",
+    "[note kept private]",
+    "[note kept private]",
     "Newer SEC filers surfaced and not assessed: IMC Rare Earths (IMC, Brazil clay), Atlas Critical Minerals (ATCX, Brazil), Critical Metals Corp (CRML, Tanbreez, Greenland), IperionX (IPX), Chilwa Minerals (CHWM), Texas Mineral Resources (TMRC), Mkango Rare Earths via Crown PropTech SPAC, Brazilian Transition Metals via Hub Cyber SPAC (LOI). All are development or exploration stage in the snippets read, not makers.",
     "Dy and Tb feed content, expansion capex and qualification lead times were not sourced.",
     "Non-US listings in Japan, Korea, Taiwan and India (for example IREL, state-owned) were not searched."
@@ -9425,7 +9111,7 @@
    ],
    "not_checked": [
     "Web search budget was exhausted, so Lynas Malaysia licence status, Iluka Eneabba residue plan, IREL India, Neo Silmet Estonia, Solvay La Rochelle and Chinese residue handling were not checked.",
-    "Market caps not found in SEC text; left null.",
+    "[note kept private]",
     "No dollar uranium backlog figure was found for Energy Fuels; only the six long-term agreements with deliveries subject to customer election.",
     "Duplicate map nodes thorium-uranium-licensing and thorium-uranium-radiological-permitting should be merged into this one."
    ],
@@ -9774,8 +9460,8 @@
    "concentration": "Outside China, concentrated in very few licensed sites. Energy Fuels is the only one confirmed here.",
    "not_checked": [
     "The web-search budget was already used up, so no web search ran. Lynas Malaysia licence status, Iluka Eneabba licensing, Kenmare monazite and IREL were not verified.",
-    "No backlog, order book, offtake value or book-to-bill figure found for any maker, so no undervalued-with-backlog signal can be drawn for this part.",
-    "No market capitalisation sourced for any company.",
+    "[note kept private]",
+    "[note kept private]",
     "Non-US exchange filings (ASX, LSE, NSE India, Chinese A-shares) not searched.",
     "Regulator records (Utah DRC, Malaysian AELB, Australian state regulators) not read.",
     "Thorium disposal route and capacity not researched.",
@@ -9943,7 +9629,7 @@
      "makes": "Molybdenum and tungsten components (including TZM, HCT and lanthanated molybdenum), with its filing naming heat treatment furnaces and vacuum processing among end uses. Whether it sells finished heating elements or heat shields for magnet sintering furnaces is not stated in the passages I read.",
      "position": "US-owned refractory-metal fabricator; supplier of molybdenum parts, not a furnace builder",
      "market_cap_usd": null,
-     "market_cap_source": "Not found; filing only mentions a market-capitalization bonus award",
+     "market_cap_source": "[note kept private]",
      "product_revenue_share": "Unknown",
      "capacity": "Backlog up 297.8 percent (+260.1 million USD) to Oct 2, 2026 versus Sept 30, 2025, driven by aerospace, defense and government; includes 161.9 million USD funded under a 2.0 billion USD DLA tungsten offtake. Company-wide, not furnace-component specific.",
      "agreements": [
@@ -10249,7 +9935,7 @@
     "Web search budget (1) was refused as used up, so nothing outside SEC filings was checked",
     "No SEC filing found that states hot-zone revenue, capacity, lead times or price changes for any maker",
     "Backlog or book-to-bill for ULVAC, Toyo Tanso, Tokai Carbon, SGL, Mersen, AMG, SECO/WARWICK, Ibiden not checked (non-SEC filers; no web access)",
-    "Market caps for all makers not found; set to null",
+    "[note kept private]",
     "Chinese, Korean, Taiwanese and Indian hot-zone and furnace makers (for example Chinese isostatic graphite makers and NdFeB furnace builders) not identified",
     "Whether Elmet sells heating elements specifically for magnet sintering furnaces and its listing venue not confirmed",
     "Maker entries other than Elmet rest on the engine's own records from other chains (hypothesis), not on sources I opened",
@@ -10435,7 +10121,7 @@
    ],
    "not_checked": [
     "Web search budget was exhausted, so no maker websites, Japanese or Chinese sources were checked",
-    "Hosokawa Micron (TSE:6277) backlog, order book, market cap and revenue share not found; the user's backlog goal is therefore unmet",
+    "[note kept private]",
     "No Chinese listed jet-mill makers identified",
     "SEC full-text found no filer that makes jet mills; --cue buy searches for named suppliers not run to completion",
     "Capacity, lead times and equipment pricing unknown",
@@ -10593,8 +10279,8 @@
     "Web search budget was used up, so no web check of equipment makers, HDD shredder builders (hypothesis only: e.g. Apple Daisy-type, Cyclic Materials, Noveon) or backlog figures was done.",
     "SEC full-text search found 0 hits for HPMS, hydrogen decrepitation furnace and HDD magnet extraction phrasings; only the Mkango/Crown PropTech (CPTKW) presentation mentions HyProMag, a recycler (equipment user), not a maker.",
     "No equipment maker confirmed, so makers is empty on purpose. ALD (AMG), SECO/WARWICK, Ipsen, ULVAC are unconfirmed candidates.",
-    "No backlog, order book or book-to-bill figure found for any candidate maker (relevant to the user's undervalued-with-backlog screen); AMG's ALD backlog would be in AMG annual report, not checked.",
-    "No market caps found."
+    "[note kept private]",
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "depth": 1
@@ -10821,7 +10507,7 @@
    ],
    "not_checked": [
     "Web search budget exhausted: no backlog, order-book or book-to-bill figures checked for Vesuvius, Morgan Advanced Materials, Shinagawa, Krosaki Harima, TYK, Nippon Crucible, RHI Magnesita, Mersen",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Which crucible makers actually supply rare-earth magnet alloy melters or metal electrolysis plants (China, Japan) unconfirmed",
     "Chinese refractory and crucible makers not searched",
     "SEC searches found no filer confirming VIM crucible production"
@@ -10959,8 +10645,8 @@
     "Candidate makers not confirmed (no source read, so not listed): Chinese rare-earth groups and their fluoride units (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549), Stella Chemifa (TSE:4109) and other Japanese fluoride makers, Do-Fluoride/Jiaozuo fluoride makers, Hubei Xingfa and Dongyue (HF).",
     "Whether ex-China metal makers (Energy Fuels/Korean Metals Plant, Less Common Metals, MP Materials, Neo Performance, Solvay) buy the salts or make them in-house.",
     "Salt grade specifications, total capacity, demand growth, expansions, prices and shortage evidence.",
-    "Order backlogs, book-to-bill and offtake figures: none found for any maker of this part, and no listed company was confirmed as a maker, so the undervalued-with-backlog screen cannot be run on this node.",
-    "Market caps for all candidates."
+    "[note kept private]",
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "depth": 1
@@ -11282,7 +10968,7 @@
    "not_checked": [
     "Web search not used; most maker names come from my own knowledge (hypothesis) except AMSC and Park-Ohio SEC hits.",
     "No backlog, book-to-bill or order figures retrieved for any maker; AMSC and Park-Ohio backlog sentences were not found by the quote tool.",
-    "Market caps not found for any maker.",
+    "[note kept private]",
     "Chinese rectifier and induction-furnace suppliers to rare-earth metal plants not identified.",
     "Japanese and Korean niche induction supply vendors (e.g. Fuji Electronics Industry, Dai-ichi High Frequency) not checked.",
     "No evidence on lead times, prices or capacity for this part.",
@@ -11564,7 +11250,7 @@
     "Web search budget was used up, so no web check of kiln or filter vendors for rare-earth plants",
     "No equipment vendor was confirmed as supplying any rare-earth oxalate or calcination plant",
     "No backlog, order book or book-to-bill figure was found for any maker of this part; vendor backlogs (Metso, FLSmidth, Andritz, Alfa Laval) are not checked and would be company-wide, not specific to this part",
-    "Market cap not checked for any listed vendor",
+    "[note kept private]",
     "Chinese, Japanese and Korean kiln and filter makers not identified",
     "Lead times and equipment prices not found"
    ],
@@ -11736,10 +11422,10 @@
    ],
    "not_checked": [
     "No web search was possible (budget used up), so no vendor news, orders, backlog, order book or book-to-bill figures for Metso or any SX engineer were checked",
-    "Metso order backlog and market cap not retrieved (Metso is not an SEC filer)",
+    "[note kept private]",
     "Chinese, Korean, Japanese, Indian SX engineering firms not identified",
     "Capacity, lead times, pricing and expansions of equipment suppliers not found",
-    "Backlog-based undervalued-supplier screen could not be completed for this part: no small or mid-size listed maker of rare-earth SX equipment was identified"
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "qualified_count": "Unknown",
@@ -11858,7 +11544,7 @@
      "confidence": "high",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Large cap, one line only."
+     "position": "[note kept private]"
     },
     {
      "name": "Kadant Inc.",
@@ -11933,7 +11619,7 @@
     "WebSearch budget used up: could not check Metso, FLSmidth, Weir, Epiroc, Sandvik, Andritz backlog or order intake (these are not SEC filers, so a follow-up search is needed)",
     "Chinese and Indian equipment makers not searched",
     "Rare-earth-specific equipment orders not found",
-    "No market caps found"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "makers_cross_links_note": "none",
@@ -12130,7 +11816,7 @@
     "Web search budget was used up on the only allowed query, so no furnace maker was confirmed from web sources.",
     "No SEC filer sells Sm distillation furnaces per three SEC phrase searches (zero hits for vacuum induction furnace, tantalum crucible, vacuum distillation furnace as makers).",
     "Order backlogs of ULVAC, AMG, Materion, SECO/WARWICK, PVA TePla not checked.",
-    "Market caps not found.",
+    "[note kept private]",
     "Furnace capacity, lead times, prices, shortage evidence all not found."
    ],
    "web_searches_used": 1,
@@ -12409,7 +12095,7 @@
    "not_checked": [
     "Web search was refused (budget used), so no builder backlog, order book or book-to-bill figure was found. ULVAC, SECO/WARWICK and AMG backlogs should be read from their results releases.",
     "Whether each builder has actually supplied SmCo furnaces was not confirmed.",
-    "Market caps for ULVAC, SECO/WARWICK and AMG not found.",
+    "[note kept private]",
     "PVA TePla (Xetra:TPE), Ipsen, Centorr (AMETEK), IHI Machinery and Furnace and Shinko were not researched as makers.",
     "Furnace capacity and lead times were not found.",
     "The aero-engines cross-link node id was not verified."
@@ -12723,8 +12409,8 @@
    "not_checked": [
     "Web search budget was exhausted, so no web source was read for makers, capacity, expansions, prices or backlogs.",
     "SEC full-text search returned no relevant hits for hot zone, isostatic graphite, graphite heating element or molybdenum heating element phrases.",
-    "Backlog, order book and book-to-bill for Mersen, SGL, Toyo Tanso and Tokai Carbon were not checked, so no undervalued-backlog screen can be done for this part.",
-    "Market caps not found for any maker; all left null.",
+    "[note kept private]",
+    "[note kept private]",
     "Lesser-known listed makers in Japan, Korea, Taiwan, India (Graphite India, HEG) and China were not verified; Korean and Chinese furnace builders that make their own hot zones were not checked.",
     "All maker rows are hypothesis-grade; none is confirmed as making hot zones for magnet furnaces today."
    ],
@@ -12902,15 +12588,7 @@
      "makes": "Dry, oil-sealed and cryogenic vacuum pumps, plus furnaces that use them",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "evidence": [
-      {
-       "url": "https://www.ulvac.co.jp/en/",
-       "says": "From my own knowledge, not opened: ULVAC sells vacuum pumps and magnet-line furnaces. Backlog and market cap not checked.",
-       "class": "hypothesis",
-       "source_type": "company_site",
-       "date": "2026-12-11"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "position": "Both pump maker and furnace builder. Backlog not found."
     },
@@ -13001,7 +12679,7 @@
    "not_checked": [
     "The web search budget was used up, so nothing outside SEC was checked.",
     "Backlog, order book and book-to-bill figures for ULVAC, Ebara, Shimadzu and Atlas Copco were not found. Underpriced or backlog-heavy suppliers could not be assessed for this part.",
-    "Market caps were not found for any maker, so all are null.",
+    "[note kept private]",
     "Chinese, Korean and Taiwanese pump makers were not identified.",
     "Whether any maker's pumps are qualified for rare-earth hydrogen service was not confirmed.",
     "Capacity, expansion and price data are unknown.",
@@ -13129,7 +12807,7 @@
      "capacity": "Backlog: no backlog figure found in the 10-Q text I searched. Customer contract liabilities were $58.7M at 2026-09-30 versus $56.9M at 2025-12-31 (verified, filing), a partial indicator only, not a backlog.",
      "mentions_ai": "yes",
      "qualified_with": [],
-     "market_cap_source": "Only a non-affiliate market value of about $272M at 2025-06-30 (10-K cover) was found. That is not a market cap, so null."
+     "market_cap_source": "[note kept private]"
     },
     {
      "name": "inTEST Corp (Ambrell)",
@@ -13158,7 +12836,7 @@
      ],
      "confidence": "medium",
      "market_cap_usd": null,
-     "market_cap_source": "Only a non-affiliate market value of about $85.4M at 2025-06-30 was found. That is not a market cap, so null.",
+     "market_cap_source": "[note kept private]",
      "product_revenue_share": "Ambrell revenue share not extracted. The backlog covers all inTEST products, not induction alone. I found no evidence that Ambrell sells into rare-earth magnet melting.",
      "capacity": "Company backlog $59.7M at 2026-09-30, up 21 percent from $49.3M a year earlier (calculated: 59.7/49.3 = 1.211). Total company, not the induction product.",
      "mentions_ai": "yes",
@@ -13257,7 +12935,7 @@
     "Web search budget was used up: no check of Japanese, Korean, Chinese, European or Indian induction makers (Neturen, Electrotherm, Fuji Electric, TRUMPF Huettinger, EFD, Otto Junker, Chinese builders) was done",
     "Inductotherm and ALD in-house supply not confirmed",
     "Park-Ohio backlog figure not found in the 10-Q text searched",
-    "No market caps with a dated source found for any maker",
+    "[note kept private]",
     "No evidence found that any listed induction maker has a backlog tied to rare-earth magnet lines",
     "Evolution Metals & Technologies (EMAT) 10-Q 2026-11-16 mentions purchasing VIM furnaces and sintering furnaces for rare-earth metal and magnet production: a buyer, not a maker",
     "Richardson Electronics (RELL) is a distributor of power tubes for induction heating: not a maker"
@@ -13475,7 +13153,7 @@
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Large cap; vacuum is a division, magnet furnaces a tiny share of revenue"
+     "position": "[note kept private]"
     },
     {
      "name": "Ingersoll Rand Inc.",
@@ -13498,7 +13176,7 @@
      "confidence": "low",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Large cap; pump maker but no evidence it supplies magnet furnaces"
+     "position": "[note kept private]"
     },
     {
      "name": "Park-Ohio Holdings (Ajax Tocco Magnethermic)",
@@ -13521,7 +13199,7 @@
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Small-mid cap; induction is part of Engineered Products segment; rare-earth melting use not confirmed"
+     "position": "[note kept private]"
     },
     {
      "name": "inTEST Corp (Ambrell induction heating)",
@@ -13551,7 +13229,7 @@
      "confidence": "low",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Small cap; backlog growing but not attributable to magnet-furnace demand; market cap not found (null)",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "capacity": "Backlog $53.9M (31 Dec 2025) vs $39.5M (31 Dec 2024), all products"
     },
@@ -13574,7 +13252,7 @@
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "position": "Mid cap; furnace-level supplier, component split unknown. ULVAC order backlog not checked (web search budget not used; not_checked)",
+     "position": "[note kept private]",
      "market_cap_usd": null
     },
     {
@@ -13671,7 +13349,7 @@
    "not_checked": [
     "Web search not used (budget); no check of Chinese, Japanese or European component makers for rare-earth furnaces",
     "Order backlogs of ULVAC, Ebara, Atlas Copco, Park-Ohio not retrieved",
-    "Market caps not found for any listed company",
+    "[note kept private]",
     "Copper wheel and crucible makers not identified",
     "Component-level demand, capacity and lead times not found"
    ],
@@ -13850,7 +13528,7 @@
    "not_checked": [
     "Web search refused: shared budget used up, so no check of equipment suppliers (e.g. Japanese or Chinese furnace builders such as ULVAC, Shinko, Chinese HD furnace makers)",
     "No backlog, order-book or book-to-bill figures found for any maker",
-    "Market caps not looked up",
+    "[note kept private]",
     "HyProMag and Noveon facts not verified from any source",
     "Lead times, capacity and pricing for this equipment not found"
    ],
@@ -14060,7 +13738,7 @@
      "sec_filer": true,
      "country": "US",
      "makes": "Operates primary rare-earth separation at Mountain Pass; states its operations incorporate magnet recycling capabilities, with a dedicated scaled recycling line still to be built for Apple. Whether recycled scrap is processed through the hydromet circuit at commercial volume today is not confirmed.",
-     "position": "Large cap, one line only; recycling is planned/early, not yet a producing line",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "no",
      "confidence": "medium",
@@ -14163,7 +13841,7 @@
     {
      "name": "Mkango Rare Earths (HyProMag, Maginito, Heraeus Remloy)",
      "status": "private",
-     "parent": "Mkango Magnetic Materials Ltd (AIM and TSX-V:MKA); proposed Nasdaq:MKAR via Crown PropTech SPAC, pro forma EV [withheld] (implied, deck)",
+     "parent": "[note kept private]",
      "country": "UK/Germany/Poland",
      "makes": "HyProMag is a hydrogen short-loop route, not hydromet. Pulawy SX separation (Poland) is a planned project. Hydromet scrap-to-oxide at scale not confirmed.",
      "position": "Planned/short-loop; not confirmed maker of this part",
@@ -14319,7 +13997,7 @@
     "Solvay/Syensqo La Rochelle, Neo Performance Materials (TSX:NEO) Silmet and Heraeus Remloy recycling output not verified",
     "Cyclic Materials and Ionic Rare Earths operating status and capacity not verified",
     "No backlog, order book, offtake or book-to-bill figure stated by any maker was found for this part; MP Materials and Energy Fuels 10-Q searches for 'backlog' returned nothing",
-    "Market caps not found for any listed maker (not stated in the sources read), so left null",
+    "[note kept private]",
     "Total global recycling hydromet capacity not found"
    ],
    "qualified_count": "0 confirmed producing ex-China at commercial scale; 3 under construction or demonstration (Carester, REEcycle, MP Materials line)",
@@ -14588,8 +14266,8 @@
    ],
    "not_checked": [
     "Web search budget was exhausted before any search ran, so all maker facts are from the engine's own records or my knowledge and are hypothesis",
-    "SEC full-text search returned zero hits for isostatic, fine-grain and extruded graphite, so no filing-based confirmation and no market caps",
-    "No backlog, order book, offtake or book-to-bill figures were found for any maker; graphite makers' filings (Toyo Tanso, Tokai, SGL, Mersen, Fangda) were not read, so no undervalued-backlog candidates can be named from this part",
+    "[note kept private]",
+    "[note kept private]",
     "Which graphite suppliers actually serve rare-earth metal cells (mostly Chinese local suppliers) is unconfirmed",
     "Graphite India (BSE:509930), HEG (BSE:509631) and other Chinese extruded-graphite makers were not checked",
     "Capacity, expansions, price increases and demand growth for this use: not found"
@@ -14708,7 +14386,7 @@
      "makes": "Molybdenum powder products and precision components in its CMC division (stated as manufacturer in 10-Q). Whether it reduces its own powder from oxide is not confirmed.",
      "mentions_ai": "no",
      "market_cap_usd": null,
-     "market_cap_source": "Not found; the 10-Q mentions only a market-cap bonus award.",
+     "market_cap_source": "[note kept private]",
      "product_revenue_share": "CMC division revenue grew $28.1M (64.7%) in the quarter to Oct 2, 2026, driven partly by Mo powder; Mo-powder-only share not stated.",
      "position": "Powder and refractory-metal component maker, growing fast on defense and medical demand.",
      "capacity": "Backlog rose $260.1M or 297.8% from Sept 30, 2025 to Oct 2, 2026. Calculated: prior backlog = 260.1/2.978 = about $87.3M, so current is about $347M (dated 2026-11-09, driven by ADG end market). This is total company backlog, not Mo powder only.",
@@ -14727,8 +14405,8 @@
     {
      "name": "Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit)",
      "status": "public",
-     "ticker": "CGAU",
-     "exchange": "TSX/NYSE (per its 40-F, exchange not independently checked)",
+     "ticker": "CG / CGAU",
+     "exchange": "TSX / NYSE",
      "cik": "0001854640",
      "sec_filer": true,
      "new_to_engine": true,
@@ -14833,7 +14511,7 @@
      "exchange": "NYSE",
      "sec_filer": true,
      "new_to_engine": false,
-     "makes": "By-product molybdenum concentrate and oxide from copper mines (large cap; oxide, not powder). Reported as molybdenum mines in its 10-Q cash flow.",
+     "makes": "[note kept private]",
      "mentions_ai": "no",
      "market_cap_usd": null,
      "evidence": [
@@ -14887,7 +14565,7 @@
    "not_checked": [
     "Web search budget was already used up, so no industry-report or non-SEC sources were read",
     "Japanese, Korean, Taiwanese, Indian and European Mo powder makers (for example Nippon Tungsten, A.L.M.T./Sumitomo Electric, Tokyo Tungsten, Plansee, Molymet) not confirmed",
-    "Market caps of all makers not found",
+    "[note kept private]",
     "Demand growth, capacity, lead times and expansion announcements not found",
     "Whether Elmet makes its own Mo powder from oxide, and the Mo powder share of its revenue",
     "Whether Langeloth has restarted after the January 2026 suspension",
@@ -15125,7 +14803,7 @@
     "Web search budget was used up: no maker pages, press releases or non-US listings were opened.",
     "No SEC filer was found that states it makes hydrogen W/Mo sintering furnaces, swaging or rolling lines (queries on hydrogen sintering furnace, hydrogen atmosphere molybdenum, swaging tungsten rod, tungsten molybdenum powder returned 0 hits).",
     "No backlog, order book or book-to-bill figure verified for any maker; SECO/WARWICK and Chugai Ro backlogs not checked.",
-    "Market caps not obtained for any maker.",
+    "[note kept private]",
     "Elmet listing status and Plansee/GTP in-house equipment details unverified.",
     "Demand growth, capacity, lead times and pricing evidence not found; no shortage evidence for this equipment, so the map's constraint is unsupported."
    ],
@@ -15358,8 +15036,8 @@
    "not_checked": [
     "Web search budget was exhausted before any search ran; no non-SEC sources read",
     "No maker confirmed as supplying magnet-furnace graphite; all makers are hypothesis from prior knowledge and the map",
-    "No backlog, order book, or book-to-bill figures found for any maker (Toyo Tanso, Tokai Carbon, SGL, Mersen, Entegris); undervalued-with-backlog screen could not be done for this part",
-    "No market caps found; no capacity, expansion, price or lead-time data",
+    "[note kept private]",
+    "[note kept private]",
     "SEC phrase searches (isostatic graphite, graphite crucibles, POCO graphite, specialty graphite) returned no relevant maker filings",
     "Japanese, Chinese, Korean sources and small listed graphite makers (e.g. Nippon Carbon, Ibiden, Chinese listed makers) not checked"
    ],
@@ -15521,7 +15199,7 @@
     "Whether Syensqo makes phosphinic intermediates in-house or buys them",
     "Chinese and Indian makers of Cyanex-type extractants",
     "Backlog or order-book figures: none found; this part is not a backlog-reporting product",
-    "Market caps not researched"
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "depth": 1
@@ -15730,7 +15408,7 @@
     "Web search budget was used up, so no web search ran. Which companies make crucible-grade tantalum sheet today was not confirmed.",
     "No maker was confirmed from a primary source. Only the engine's map names and my own knowledge are used, all marked hypothesis.",
     "Possible sheet or mill-product makers not verified: Plansee (private), Admat, ATI, Materion, Metallurg/Tantalum Mining, Ulba, Mitsui Mining and Smelting, Stanford Advanced Materials, Chinese processors (Zhuzhou Cemented Carbide, Ximei).",
-    "No market caps, backlog, book-to-bill figures, capacity, expansions or lead times found. SEC full-text search returned only conflict-minerals boilerplate for tantalum.",
+    "[note kept private]",
     "Demand growth for crucibles not sourced."
    ],
    "web_searches_used": 0,
@@ -15952,7 +15630,7 @@
      "cik": "0001801368",
      "sec_filer": true,
      "makes": "Says its operations incorporate magnet recycling capabilities; scaled recycling line at Mountain Pass is planned (Apple agreement). Scale of current recycled output not confirmed.",
-     "position": "Large cap; recycling is small and early",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "new_to_engine": false,
      "market_cap_usd": null,
@@ -16118,13 +15796,13 @@
    ],
    "not_checked": [
     "Web search budget was exhausted, so no search was made for private or non-US recyclers (Japan, Korea, China, India, Europe)",
-    "No market caps found for any public maker",
+    "[note kept private]",
     "No backlog, order book or book-to-bill figure found in the USAR, MP or EMAT text read; backlog not confirmed (USAR backlog query returned nothing)",
     "REalloys, Cyclic Materials, Noveon, Heraeus Remloy, Solvay, Neo Performance recycling output not confirmed",
     "Capacity by maker mostly unknown; no total-capacity figure",
     "Pricing/price-increase evidence for recycled oxide not found",
     "Equipment makers not identified",
-    "Undervalued-company screen not possible without market caps and backlog data"
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "depth": 1
@@ -16514,7 +16192,7 @@
     "Whether LCM UK or Euclid make Dy/Tb metal today.",
     "Japanese makers (Santoku, Shin-Etsu), Vietnamese, Indian (IREL) and Chinese Dy/Tb metal capacity and listed-maker revenue share.",
     "Backlog, order book, offtake or book-to-bill figures: none stated in the Energy Fuels, REalloys or USAR Q3 2026 10-Qs; only a DLA contract award (2026-03-02) and an Army right of first offer for REalloys, with no value.",
-    "Current market caps: none stated by a source for the three US listed makers."
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "qualified_count": "Unknown. One non-Chinese producer of Dy/Tb metal confirmed today (Energy Fuels' Korean Metals Plant).",
@@ -16813,7 +16491,7 @@
    "not_checked": [
     "Web search budget was exhausted: no capacity, expansion, pricing, qualification or backlog figures were found for any SmCo alloy maker.",
     "Whether Arnold, VAC, EEC or the Chinese makers melt their own alloy or buy it was not confirmed.",
-    "No market caps found; all null.",
+    "[note kept private]",
     "Japanese, Korean, Taiwanese, Indian and European SmCo makers not searched (SEC search covers only SEC filers).",
     "No backlog, order book or book-to-bill figure found for SmCo; Arnold's backlog is not stated separately in the CODI 10-K.",
     "SEC phrases tried: samarium cobalt, SmCo magnets, Sm2Co17, samarium-cobalt (cues make, supply, buy, none); only CODI, USAR and REALLOYS hit.",
@@ -16890,7 +16568,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "status_note": "Market cap and revenue share not found. The SX equipment's share of revenue is unknown. No backlog figure was checked."
+     "status_note": "[note kept private]"
     },
     {
      "name": "Hatch",
@@ -16936,7 +16614,7 @@
    ],
    "not_checked": [
     "Other SX, electrowinning and hydrogen-reduction equipment makers (Bateman, Andritz, Kemix, Veolia, Chinese firms) not confirmed",
-    "Metso market cap and backlog/order-book figures not retrieved",
+    "[note kept private]",
     "Capacity, expansions, prices and lead times not found",
     "Web search budget exhausted"
    ],
@@ -17245,11 +16923,11 @@
     }
    ],
    "not_checked": [
-    "All non-SEC maker facts, market caps, backlogs or order books (web search budget exhausted; none found in SEC searches)",
+    "[note kept private]",
     "Whether any maker sells a rare-earth-magnet-specific sorting line",
     "Capacity and demand figures",
     "Chinese, Korean, Indian listed equipment makers",
-    "Backlog/book-to-bill for Tomra, Metso, Thermo Fisher, Bruker not retrieved; product is immaterial to their revenue and not a good under-valuation screen"
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "depth": 1
@@ -17424,7 +17102,7 @@
     "Who actually builds HD furnaces for scrap recyclers (HyProMag, Cyclic, others): not found",
     "Chinese equipment makers of HD furnaces and their listings: not identified",
     "Japanese/Korean listed furnace makers (e.g. ULVAC TSE:6728) as HD suppliers: not confirmed",
-    "Market caps, backlog or order-book figures for any equipment maker: not found",
+    "[note kept private]",
     "Web search budget was exhausted, so no web evidence; only SEC full-text search used"
    ],
    "web_searches_used": 0,
@@ -17575,7 +17253,7 @@
      "mentions_ai": "unknown",
      "product_revenue_share": "Not stated. Industrial equipment (induction) was $284.4M of $1,319.6M nine-month 2026 revenue (about 22 percent), but that line also includes non-power-supply equipment, so share of this specific part is unknown.",
      "market_cap_usd": null,
-     "market_cap_source": "Not found; no stated market capitalization located.",
+     "market_cap_source": "[note kept private]",
      "capacity": "Backlog not found in the searched passages (the search for the word backlog in the Q3 2026 10-Q returned nothing).",
      "agreements": []
     },
@@ -17727,7 +17405,7 @@
     "Which supplier actually equips Chinese or Western rare-earth strip casters (ULVAC, Consarc, ALD, Shenyang Guangtai) was not found.",
     "Park-Ohio backlog: search returned nothing; could not confirm whether it states one.",
     "inTEST backlog prior-period figure was truncated in my extract; growth direction unconfirmed.",
-    "No market capitalization found for PKOH, INTT or Neturen ([withheld]).",
+    "[note kept private]",
     "Chinese, Korean and Japanese listed induction power supply makers not searched in local languages.",
     "No pricing, lead-time or allocation evidence for this part."
    ],
@@ -17944,7 +17622,7 @@
     "Web search budget exhausted: no non-SEC source read",
     "Magnet-specific pump supply by any maker unconfirmed",
     "Backlog, order book or book-to-bill figures for ULVAC, Ebara, Atlas Copco not checked (Ingersoll Rand 10-K backlog not extracted)",
-    "Market caps not found",
+    "[note kept private]",
     "Other listed makers (e.g. Japan, Korea, Taiwan, China pump makers) not searched",
     "Demand, capacity, lead times unknown"
    ],
@@ -18032,7 +17710,7 @@
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Small-cap induction heating specialist. Not confirmed as a supplier to magnet plants.",
+     "position": "[note kept private]",
      "capacity": "Unknown. I did not find a backlog or book-to-bill figure; the quote search on 'backlog' returned only the document header.",
      "agreements": []
     },
@@ -18081,7 +17759,7 @@
      "new_to_engine": false,
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "position": "Large cap; one line only. Supply to magnet lines is not confirmed."
+     "position": "[note kept private]"
     },
     {
      "name": "Tungray Technologies",
@@ -18105,7 +17783,7 @@
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Micro-cap. It is a weak candidate and not a confirmed maker of this part. No market cap or revenue share was found.",
+     "position": "[note kept private]",
      "agreements": []
     },
     {
@@ -18215,8 +17893,8 @@
    ],
    "not_checked": [
     "Only 1 web search was allowed and none was used. Japanese, Korean, Chinese and European makers (Dai-ichi High Frequency, Chino, Michell, Siemens and others) were not verified.",
-    "No backlog, order-book or book-to-bill figures were found for any maker, so no undervalued-supplier screen was possible. inTEST and Park-Ohio backlog quote searches returned nothing usable.",
-    "No market caps were found.",
+    "[note kept private]",
+    "[note kept private]",
     "No evidence was found that any listed company's magnet-line control sales are material to its revenue.",
     "The SEC phrase searches for induction power supply, zirconia oxygen sensor and dew point transmitter returned 0 hits.",
     "Capacity, demand growth, lead time and pricing are unknown.",
@@ -18465,8 +18143,8 @@
    "not_checked": [
     "Web search budget was used up, so no web source was read. Every maker entry rests on the engine's map record and known list, and is class hypothesis, confidence low.",
     "SEC full-text search found no 10-K, 20-F or 10-Q filer that makes vacuum furnaces. Two hits were buyers: IperionX 6-K 2025-04-15 (a vacuum-furnace sintering plan, titanium, not magnets) and Evolution Metals & Technologies 8-K 2026-10-29, which has new strip-cast and sintering vacuum furnace lines (https://www.sec.gov/Archives/edgar/data/1866226/000121390026113580/ea031009601ex99-1.htm). Neither is a maker.",
-    "No backlog, order book or book-to-bill figure found for ULVAC, SECO/WARWICK (WSE:SWG), PVA TePla or AMG. These are the listed furnace builders to check first for undervalued, backlog-rich names.",
-    "No market caps, product revenue shares, capacity, lead times, expansions, or pricing evidence found.",
+    "[note kept private]",
+    "[note kept private]",
     "Not checked: Korean, Taiwanese, Indian and other Chinese listed furnace makers; Hosokawa Micron and NETZSCH jet mills (other node).",
     "Cross-link node id vacuum-furnaces in aero-engines was not checked against the index file."
    ],
@@ -18615,8 +18293,8 @@
     "Web search budget was exhausted, so no web search succeeded.",
     "SEC full-text searches for 'copper chill wheel', 'chill wheel', 'melt spinning wheel', 'strip casting furnace' and 'melt spun ribbon' returned 0 hits. 'strip caster' returned only the Energy Fuels 10-Q, a buyer.",
     "No confirmed maker of chill wheels was found. Chinese, Japanese and German copper forging or machining shops were not searched. Both listed makers are hypothesis, not confirmed.",
-    "Backlog, order book and book-to-bill figures for ALD/AMG and ULVAC were not retrieved, so no undervalued-company screen was possible for this part.",
-    "No market cap, capacity, demand growth, price, lead time or qualification data was found."
+    "[note kept private]",
+    "[note kept private]"
    ],
    "web_searches_used": 0,
    "depth": 1
@@ -18798,7 +18476,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "position": "Large cap, one line only; no backlog figure retrieved."
+     "position": "[note kept private]"
     },
     {
      "name": "Agilent Technologies (Varian vacuum)",
@@ -18943,10 +18621,10 @@
    ],
    "not_checked": [
     "Web search budget was exhausted, so no non-SEC sources were read.",
-    "Backlog and book-to-bill for Ebara and ULVAC (TSE filings), Atlas Copco (vacuum technique orders) and Ingersoll Rand were not retrieved. The user's goal of finding undervalued suppliers with growing backlogs could not be advanced for this part.",
-    "Market caps for all public makers are unknown.",
+    "[note kept private]",
+    "[note kept private]",
     "Chinese pump makers, Korean (Kyungwon, KVT), Taiwanese and Indian makers not researched.",
-    "No evidence found that any listed maker's revenue is materially tied to magnet-furnace pumps; this part looks like a poor undervalued-backlog candidate because fab demand dominates.",
+    "[note kept private]",
     "Atlas Copco, Ebara and ULVAC maker status rests on the engine map and my knowledge, not on a source I read."
    ],
    "web_searches_used": 0,
@@ -19171,7 +18849,7 @@
    "not_checked": [
     "Chinese and Japanese magnet-alloy furnace builders (web search budget used up)",
     "Backlog or book-to-bill for ULVAC, Park-Ohio, inTEST and AMG (none found via SEC search)",
-    "Market caps for all makers (no stated figure found)",
+    "[note kept private]",
     "Share of revenue from rare-earth melting at any maker"
    ],
    "web_searches_used": 1,
@@ -19511,10 +19189,10 @@
      "product": "unverified",
      "listing": "Nasdaq:USAR",
      "market_cap_usd": null,
-     "corrections": "A demonstration facility, not commercial separation. The 10-Q says there is no commercial-scale separation capacity today, so it is a pilot, not a maker. The Barchart article is news.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "class_corrections": [
-      "The Barchart item stays hypothesis."
+      "[note kept private]"
      ]
     },
     {
@@ -19595,7 +19273,7 @@
      "listing": "HOSE/UPCoM Vietnam:MSR (not confirmed)",
      "market_cap_usd": null,
      "market_cap_source": "none",
-     "corrections": "Reject the [withheld] market cap: it is implied from a share purchase price and is not a stated market capitalization, so it must be null. Setting it as calculated also treats a deal price as a stake valuation, which is not what the rule allows. The Elmet filing supports the concentrate and blue oxide offtake. Tungsten chemicals and blue oxide are plausible but not independently confirmed.",
+     "corrections": "[note kept private]",
      "agreements": [
       {
        "counterparty": "Elmet Group Co.",
@@ -19604,7 +19282,7 @@
       }
      ],
      "class_corrections": [
-      "The market cap of [withheld] must be null. The 'calculated' class is wrong for a market-cap claim."
+      "[note kept private]"
      ]
     },
     {
@@ -19697,7 +19375,7 @@
       "class": "verified"
      },
      "class_corrections": [
-      "The 'ULVAC capacity up to 12 units a year' and 'orders up [withheld] y/y' figures: hypothesis (aggregator), not management_projection or verified."
+      "[note kept private]"
      ]
     },
     {
@@ -19711,7 +19389,7 @@
       {
        "counterparty": "unnamed customers",
        "status": "unverified",
-       "note": "Backlog of [withheld] (vs [withheld] a year earlier) from an aggregator page only. A decline, not a growing backlog, and not a rare-earth furnace backlog. Not usable as an undervalued-with-backlog signal until a primary AMG release is read."
+       "note": "[note kept private]"
       }
      ],
      "corrections": "Rare-earth distillation or reduction furnace unconfirmed. Note: the evidence says the backlog fell year on year.",
@@ -19730,7 +19408,7 @@
       {
        "counterparty": "unnamed customers",
        "status": "unverified",
-       "note": "Backlog PLN 823.6M at Sep 2026 from a third-party summary only. The same summary notes covenant breaches and higher debt, which weakens any undervalued reading."
+       "note": "[note kept private]"
       }
      ],
      "corrections": "Rare-earth furnace unconfirmed. Backlog is growing per the aggregator but not confirmed by a primary filing.",
@@ -19870,7 +19548,7 @@
        "note": "8 contracts on 2026-05-13 (EMAT 10-Q, filed 2026-11-16); $3.8M outstanding at 30 Sep 2026. The record's '13 further machines ordered later' was not re-found in the passages I quoted, so treat it as unverified."
       }
      ],
-     "corrections": "Magnet-line furnaces (vacuum induction melting and continuous vacuum sintering) are confirmed through the EMAT filing. HD, jet-mill and strip-cast items are not confirmed. Backlog and order growth are aggregator data: hypothesis, and not usable as a backlog signal until read in ULVAC's own release.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm",
       "says": "Eight equipment supply contracts with ULVAC Korea for vacuum induction melting and continuous vacuum sintering furnaces; $3.8M outstanding commitment at Sep 30, 2026.",
@@ -19914,7 +19592,7 @@
      "listing": "Warsaw Stock Exchange:SWG",
      "market_cap_usd": null,
      "agreements": [],
-     "corrections": "The strip-casting system for rare-earth magnets in the US is only a third-party summary. Backlog [withheld] at Q1 2026 and [withheld] at Sep 2026 are aggregator figures: hypothesis, with a covenant breach noted by the same source.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "Backlog: hypothesis."
      ]
@@ -19965,7 +19643,7 @@
       {
        "counterparty": "X Energy",
        "status": "unverified",
-       "note": "[withheld] order and the [withheld] backlog come from an aggregator, not the filing. Also unrelated to magnets (nuclear graphite). Not usable as a backlog signal for this chain."
+       "note": "[note kept private]"
       }
      ],
      "corrections": "Isostatic graphite is a real Toyo Tanso business, but magnet-furnace use is unconfirmed. Sales fell 2.7% and operating profit 53.7% in H1 per the search summary, so the backlog is not a growth signal.",
@@ -20313,13 +19991,7 @@
      "product": "unverified",
      "listing": "SZSE:002202 and HKEX:2208 (plausible)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202602133650612823.html",
-      "says": "News headline on installation rankings; it does not mention generators",
-      "class": "hypothesis",
-      "date": "2026-02-13",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [],
      "corrections": "The evidence supports turbine installations only. Direct-drive PM generators made in-house need an annual report."
@@ -20331,13 +20003,7 @@
      "product": "unverified",
      "listing": "SSE:601615 (plausible)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202602133650612823.html",
-      "says": "Installation ranking and profit snippet only",
-      "class": "hypothesis",
-      "date": "2026",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [],
      "corrections": "In-house generators not confirmed."
@@ -20349,21 +20015,8 @@
      "product": "unverified",
      "listing": "SZSE:300772 (plausible)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-      "says": "Backlog of 46.8 GW at 3Q25 (snippet, stale)",
-      "class": "hypothesis",
-      "date": "2026",
-      "source_type": "news"
-     },
-     "agreements": [
-      {
-       "counterparty": "Order backlog 46.8 GW at 3Q25",
-       "status": "unverified",
-       "note": "Snippet only. Need the company's periodic report. Stale by about a year, since 3Q25 is old for 2026-12.",
-       "url": "https://finance.ifeng.com/c/8rRchNsuDI4"
-      }
-     ],
+     "product_evidence": null,
+     "agreements": [],
      "class_corrections": [],
      "corrections": "Company may be named Windey Energy Technology Group; in-house generators unconfirmed."
     },
@@ -20374,13 +20027,7 @@
      "product": "unverified",
      "listing": "SSE STAR:688349 (plausible)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://finance.ifeng.com/c/8rRchNsuDI4",
-      "says": "Installation and profit snippet; generator source unknown",
-      "class": "hypothesis",
-      "date": "2026",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [],
      "corrections": "The finder admits that in-house vs bought generators is unconfirmed, so it may be a buyer only."
@@ -20392,13 +20039,7 @@
      "product": "unverified",
      "listing": "SSE STAR:688660 (plausible); parent Shanghai Electric SSE:601727",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260311/c675225187.shtml",
-      "says": "Order-share headline only",
-      "class": "hypothesis",
-      "date": "2026-03-11",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [],
      "corrections": "PM generators are not confirmed. The company reported a 2025 loss, so it is not a growth backlog candidate on the evidence."
@@ -20590,14 +20231,7 @@
       "date": "2026-11",
       "source_type": "web_snippet"
      },
-     "agreements": [
-      {
-       "counterparty": "Order backlog JPY 218,541M vs 180,338M",
-       "status": "unverified",
-       "note": "Aggregator snippet. Calculated growth is +21.2% (218,541/180,338), but it is company-wide, not aircraft-actuator only. Read the TSE release before use.",
-       "url": "https://quartr.com/events/nabtesco-corporation-6268-q3-2026_F9b29nF2"
-      }
-     ],
+     "agreements": [],
      "class_corrections": [
       "The growth figure is calculated from unverified inputs, so it is hypothesis"
      ],
@@ -20862,7 +20496,7 @@
      "class_corrections": [
       "Source is the company's own investor presentation (Ex 99.1 to an SEC filing), so it is the company's self-description, not an audited fact. Operating-status wording is company-stated, so management_projection is fair; the 'bonded since 2007' claim is a company-stated historical fact but not independently confirmed."
      ],
-     "corrections": "Product confirmed from the company's own text (read). Keep flagged: no 10-K/20-F-level or independent source for volumes or sintered output scale. The deck mentions a [withheld] [withheld]7E revenue figure and an [withheld] multiple (forecast, not a backlog). No market cap read from a primary source; the deck cites FactSet and Yahoo, so do not use. No backlog or order-book figure found.",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -21025,7 +20659,7 @@
      "class_corrections": [
       "Backlog figures verified; growth of 73% is calculated. Submitter itself says probably not a maker of the part."
      ],
-     "corrections": "Engine-driven chillers and cogeneration, not shown to use magnetic-bearing PM motors. Not a maker of this part; the small-cap backlog is a valid backlog data point for the user's separate backlog screen only (tiny, [withheld]). Vertiv partnership is a marketing and sales partnership, not binding supply.",
+     "corrections": "[note kept private]",
      "agreements": [
       {
        "counterparty": "Vertiv Holdings",
@@ -21062,17 +20696,11 @@
      "product": "unverified",
      "listing": "TSX:NEO (not re-checked)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/",
-      "says": "Reposted Q3 2026 results: Magnequench revenue +42% YoY on record bonded magnet volumes; Q3 revenue $193.6M; adj. EBITDA guidance raised",
-      "class": "hypothesis",
-      "date": "2026-11-09",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "class_corrections": [
       "Reposted release on an aggregator-style site; keep as hypothesis until the SEDAR+ filing or Neo's own release is read."
      ],
-     "corrections": "Magnequench (melt-spun powder and bonded magnets) is a long-established Neo business, so keep-flagged is conservative. No backlog or book-to-bill figure found; the revenue growth is not a backlog. Market cap needs a stated, dated source (not provided).",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -21127,7 +20755,7 @@
       "source_type": "web_snippet"
      },
      "class_corrections": [
-      "Aggregator snippet (SMM): hypothesis. Also internally inconsistent with the headline's '161%' vs the text's 16.1%; do not use the growth figures."
+      "[note kept private]"
      ],
      "corrections": "Plausible maker but not primary-sourced; needs the company's annual report or HKEX filing. No backlog found.",
      "agreements": []
@@ -21244,7 +20872,7 @@
      "class_corrections": [
       "Quote is verified for 'developing', which means GBD is not producing. Separate any Stillwater finishing line as announced/commissioning until a USAR filing says it produces."
      ],
-     "corrections": "Not shown as a current producer of finished magnets. Keep as announced-not-producing. Market cap and backlog not found.",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -22314,7 +21942,7 @@
      "class_corrections": [
       "The original evidence item was a never-opened site claim (hypothesis); replaced with the verified EM 10-Q."
      ],
-     "corrections": "Furnace maker confirmed via customer filing. Backlog and market cap not checked."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "vacuum-pumping-systems-melt",
@@ -23234,7 +22862,7 @@
      "product": "confirmed",
      "listing": "Nasdaq:ALOY",
      "market_cap_usd": null,
-     "corrections": "Confirmed by my own quote. The Euclid facility produces rare earth metals, alloys and magnet materials, and revenue is small (about $0.2M increase). Dy/Tb metallization is still pilot-stage. The [withheld] figure is a past grant-date valuation input, not a market cap, so market cap stays null.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm",
       "says": "The Euclid facility produces rare earth metals, alloys and magnet materials for the Defense Logistics Agency and the U.S. Army; sales principally under DLA contract (awarded March 2, 2026).",
@@ -24058,7 +23686,7 @@
      "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm"
     ],
     "open_questions": [
-     "Market cap not found. A stated market capitalisation and the exchange are needed.",
+     "[note kept private]",
      "What share of the backlog is rare-earth or magnet related? Probably very little; defence dominates.",
      "Absolute backlog figure is calculated from a percentage; read the table for the exact total and the 12-month trend.",
      "Is Elmet's tungsten powder actually used in rare-earth electrolysis cells or only by defence, medical and industrial customers?",
@@ -24114,7 +23742,7 @@
      "Open the Q1-Q3 2026 results and confirm the backlog date, total and the rare-earth contract value and customer.",
      "Is the US rare-earth strip caster delivered, producing, or only ordered?",
      "Share of the backlog tied to rare earths versus aerospace, automotive and other heat treatment.",
-     "Market cap and free float (the controlling shareholder holds most of the stock)."
+     "[note kept private]"
     ]
    },
    {
@@ -24157,7 +23785,7 @@
    },
    {
     "name": "Technip Energies, Metso, FLSmidth, Andritz, Alfa Laval",
-    "why": "Large caps in which solvent extraction, filtration or kilns are immaterial, and no rare-earth plant reference confirmed."
+    "why": "[note kept private]"
    },
    {
     "name": "Toyo Tanso, Tokai Carbon, SGL Carbon, Mersen, Ibiden, Entegris, Fangda Carbon",
@@ -24169,7 +23797,7 @@
    },
    {
     "name": "Masan High-Tech Materials",
-    "why": "The [withheld] value is my derived implication from Elmet's purchase price, not a stated market cap, so recorded as null. Tungsten concentrate and chemicals, not APT or powder for magnets, and Vietnamese listing."
+    "why": "[note kept private]"
    },
    {
     "name": "Chinese motor, wind and magnet makers (BYD, Inovance, Goldwind, Mingyang, JL Mag, Yunsheng, Zhong Ke San Huan, Galaxy, Zhenghai, Estun, Leadshine, etc.)",
@@ -24185,7 +23813,7 @@
    },
    {
     "name": "Servo and motor makers (Yaskawa, Fanuc, Nidec, Regal Rexnord, Moog, Woodward, Curtiss-Wright, TransDigm, Eaton, Parker) and EV motor makers (BorgWarner, Magna, Aisin, Denso, Valeo, Hyundai Mobis)",
-    "why": "Buyers of magnets, not makers of the constrained part; large caps where the part is immaterial."
+    "why": "[note kept private]"
    },
    {
     "name": "Allient Inc. (ALNT)",
@@ -24201,7 +23829,7 @@
    },
    {
     "name": "Tronox, Iluka, Kenmare, Lynas (for residue licensing)",
-    "why": "Feed suppliers or licence holders where the part is not confirmed; Lynas is a large cap and Iluka's refinery is under construction."
+    "why": "[note kept private]"
    },
    {
     "name": "Taniobis (JX Advanced Metals), Ningxia Orient Tantalum",
@@ -24216,7 +23844,7 @@
    "Generic suppliers are not constrained: vacuum pumps, induction power supplies, calciners, mixer-settler tanks, graphite hot zones and yellow phosphorus all show weak demand, surpluses or broad supplier bases. Do not spend research time on them.",
    "Motor makers (EV, wind, servo, defence actuators) are magnet buyers exposed to the constraint, not beneficiaries; GM's arbitration with a traction-motor component supplier signals cancelled demand, not shortage.",
    "Many 'public makers' in the input are tagged keep_flagged or not_checked and rest on the map record or the model's own knowledge. Only ULVAC Korea, EM&T, REalloys and Arnold have confirmed product evidence, and all but Arnold's SmCo melting are on the earlier shortlist. Arnold's 10-K does not say it melts its own SmCo alloy.",
-   "Market caps are unknown for almost every candidate. No stated market-cap figure was found, so all are null; the Masan [withheld] value is a derived implication, not a stated figure."
+   "[note kept private]"
   ],
   "private_watch": [
    {

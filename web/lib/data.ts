@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { expandPartsIdentity, securityListings, securityTypes, separateRelated } from "./companies";
 
 /* Typed, forgiving data access. Every reader returns an empty value when a file or field is missing. */
 
@@ -23,28 +24,42 @@ function dateOf(v: Json): string {
   const d = v.generated ?? v.updated ?? (isObj(v.now) ? v.now.date : undefined);
   return typeof d === "string" ? d : "";
 }
-const KEYS = ["chain", "id", "key", "ticker", "node_id"];
-function keyOf(r: Json): string | null {
-  if (!isObj(r)) return null;
-  for (const k of KEYS) if (typeof r[k] === "string") return `${k}:${r[k]}`;
-  return null;
+/** The fields that can identify a record in a list, tried in this order; a list is merged on the first one every record of
+ *  both copies carries and no two records of either copy share. Candidates share their "chain" (25 candidates in four chains)
+ *  and are told apart by "id"; triage verdicts share their "node_id" and are told apart by (node_id, cik). */
+const KEYS: string[][] = [["id"], ["key"], ["chain"], ["ticker"], ["node_id", "cik"], ["node_id", "ticker"], ["node_id"], ["cik"]];
+function keyBy(fields: string[], r: Json): string | null {
+  if (!isObj(r) || !fields.every((k) => typeof r[k] === "string" && r[k])) return null;
+  return fields.map((k) => `${k}:${r[k]}`).join("|");
+}
+/** The key fields a list pair is merged on, or null when no field set identifies every record of both copies uniquely. */
+export function mergeKey(a: Json[], b: Json[]): string[] | null {
+  const unique = (xs: Json[], f: string[]) => {
+    const seen = new Set<string>();
+    for (const r of xs) { const k = keyBy(f, r); if (k === null || seen.has(k)) return false; seen.add(k); }
+    return true;
+  };
+  return KEYS.find((f) => unique(a, f) && unique(b, f)) ?? null;
 }
 /** Mirrors engine/ingestion/market_data/licensing.read_full: the private (full) copy is used unless the tracked file is dated
- *  later; lists of records are merged per record, so a partial private file keeps the tracked records it does not hold. */
-function mergeFull(pub: Json, priv: Json): Json {
+ *  later; lists of records are merged per record, so a partial private file keeps the tracked records it does not hold. A
+ *  list whose records no field set identifies uniquely is not merged: the private (full) list is used whole, never collapsed. */
+export function mergeFull(pub: Json, priv: Json): Json {
   if (!isObj(pub) || !isObj(priv)) return priv;
   if (dateOf(pub) > dateOf(priv)) return pub;       // a later run without --private: the private copy is stale
   const out: Record<string, Json> = { ...pub, ...priv };
   for (const k of Object.keys(pub)) {
     const a = pub[k], b = priv[k];
-    if (!Array.isArray(a) || !Array.isArray(b) || !a.length || !a.every((r) => keyOf(r)) || !b.every((r) => keyOf(r))) continue;
-    const have = new Map<string, Json>(b.map((r: Json) => [keyOf(r)!, r]));
+    if (!Array.isArray(a) || !Array.isArray(b) || !a.length) continue;
+    const f = mergeKey(a, b);
+    if (!f) continue;
+    const have = new Map<string, Json>(b.map((r: Json) => [keyBy(f, r)!, r]));
     const merged = a.map((r: Json) => {
-      const x = have.get(keyOf(r)!);
+      const x = have.get(keyBy(f, r)!);
       return x !== undefined && dateOf(x) >= dateOf(r) ? x : r;
     });
-    const seen = new Set(a.map((r: Json) => keyOf(r)!));
-    out[k] = [...merged, ...b.filter((r: Json) => !seen.has(keyOf(r)!))];
+    const seen = new Set(a.map((r: Json) => keyBy(f, r)!));
+    out[k] = [...merged, ...b.filter((r: Json) => !seen.has(keyBy(f, r)!))];
   }
   return out;
 }
@@ -90,7 +105,27 @@ export type ChainNode = {
   makers: number; makers_confirmed: number; researched: boolean; attrs: Attr[]; children: ChildRef[]; unexplored?: unknown; links: NodeLink[];
 };
 export type Maker = {
-  node_id: string; name: string; country?: string | null; listing?: string | null; status?: string | null; market_cap_usd?: number | null;
+  node_id: string; name: string; country?: string | null;
+  /** Human-readable listing text ("NYSE:XYZ", "not an investable equity (equity delisted ...); parent ...", "named companies ..."). Never read
+   *  for a ticker: use the SEC fields below (engine/discovery/recursive.py maker_identity). */
+  listing?: string | null;
+  /** The research row a split maker came from ("Linde plc / Air Liquide / Air Products"): one row named several companies and
+   *  was split into one maker per company (engine/discovery/recursive.py apply_splits); null for any other maker. */
+  label?: string | null;
+  /** SEC CIK (digits), the US tickers SEC's ticker file gives it (primary first), every known listing as EXCHANGE:SYMBOL, a
+   *  subsidiary's parent listing, and the SEC listing status. */
+  cik?: string | null; tickers?: string[]; listings?: string[]; parent_listing?: string | null; listing_status?: ListingStatus | null;
+  /** SEC periodic reporting, kept apart from the equity listing, and why the maker is not an investable equity (A2). */
+  reporting_status?: ListingStatus | null; equity_reason?: string | null;
+  /** A maker with no CIK that names a live listing outside the US: the SEC ticker file's coverage reason ("not in SEC's ticker
+   *  file (...)"; engine connections.row_coverage, read from site/coverage.json by name), shown beside its home listing. */
+  sec_coverage?: string | null;
+  /** The verified equity line (the only ticker shown bare) and SEC's type for each ticker ({GOOGM: "preferred"}). */
+  equity_ticker?: string | null; security_types?: Record<string, string>;
+  /** A related company's listing a private or state-owned maker's row carried with its CIK (companies.ts separateRelated:
+   *  Vacuumschmelze's buyer, Energy Fuels); the maker then has no CIK, ticker or listing of its own. */
+  related_listing?: string | null;
+  status?: string | null; market_cap_usd?: number | null;
   market_cap_date?: string | null; verified?: number | null; verdict?: string | null; makes?: string | null; url?: string | null; agreements?: string | null;
   confidence: Confidence; confidence_basis?: string | null; confidence_url?: string | null; confidence_quote?: string | null; conflict?: string | null; spot_check?: string | null;
 };
@@ -136,7 +171,10 @@ export type ChainCandidate = Record<string, unknown> & { id: string; name: strin
 export type Connections = {
   links: { a: { chain: string; node_id: string; name: string }; b: { chain: string; node_id: string; name: string }; relation: string; explanation?: string; class?: string; source?: string }[];
   pairs: { a: string; b: string; count: number }[];
-  companies: { name: string; listing?: string; chains: { chain: string; node_ids: string[]; nodes?: string[] }[] }[];
+  /** members: a subsidiary or acquired company in the group that is its own SEC registrant, with its own name, CIK and
+   *  listing text (Universal Stainless & Alloy Products, CIK 931584, in Aperam's group). */
+  companies: { name: string; listing?: string; chains: { chain: string; node_ids: string[]; nodes?: string[] }[];
+    members?: { name: string; cik: string; listing?: string; chains: { chain: string; node_ids: string[]; nodes?: string[] }[] }[] }[];
 };
 export type ChainsData = { generated: string; chains: Chain[]; candidates: ChainCandidate[]; connections: Connections };
 
@@ -180,6 +218,15 @@ function cleanQuality(q: Json): ChainQuality {
   };
 }
 
+/** The coverage reasons of listed makers with no SEC company, by maker name (sectors/<sector>/site/coverage.json, written by
+ *  engine/discovery/identity_conflicts.py: {absent_note, absent: [names], unmatched: {name: note}}). */
+function coverageByName(sector: string): (name: string) => string | null {
+  const raw = readJson<Record<string, any>>(`sectors/${sector}/site/coverage.json`, {});
+  const note = str(raw?.absent_note), absent = new Set(arr<string>(raw?.absent).filter((x) => typeof x === "string"));
+  const un = raw && isObj(raw.unmatched) ? (raw.unmatched as Record<string, unknown>) : {};
+  return (name: string) => (typeof un[name] === "string" ? (un[name] as string) : note && absent.has(name) ? note : null);
+}
+
 export function getChains(): ChainsData {
   let generated = "";
   const chains: Chain[] = [];
@@ -188,14 +235,19 @@ export function getChains(): ChainsData {
   for (const sector of listSectors()) {
     const raw = readJson<Record<string, any>>(`sectors/${sector}/site/chains.json`, {});
     if (!raw || !Array.isArray(raw.chains)) continue;
+    const covOf = coverageByName(sector);
     if (str(raw.generated) > generated) generated = str(raw.generated);
     for (const c of raw.chains) {
       chains.push({
         chain: str(c.chain), short: shortName(str(c.short), str(c.chain)), title: str(c.title), sector: str(c.sector) || sector, updated: str(c.updated),
         end_demand: endDemand(c.end_demand),
         walkthrough: paras(c.walkthrough), bottlenecks: textList(c.bottlenecks), surprises: textList(c.surprises),
-        makers: arr<any>(c.makers).map((m) => ({ ...m, confidence: asConfidence(m.confidence), conflict: str(m.conflict) || null, spot_check: str(m.spot_check) || null,
-          confidence_basis: str(m.confidence_basis) || null, confidence_url: str(m.confidence_url) || null, confidence_quote: str(m.confidence_quote) || null }) as Maker),
+        makers: arr<any>(c.makers).map((m) => separateRelated<Maker>({ ...m, confidence: asConfidence(m.confidence), conflict: str(m.conflict) || null, spot_check: str(m.spot_check) || null,
+          confidence_basis: str(m.confidence_basis) || null, confidence_url: str(m.confidence_url) || null, confidence_quote: str(m.confidence_quote) || null,
+          cik: str(m.cik) || null, tickers: strs(m.tickers).map((t) => t.toUpperCase()), listings: strs(m.listings).filter((x) => x.includes(":")),
+          parent_listing: str(m.parent_listing) || null, listing_status: listingStatus(m.listing_status), reporting_status: listingStatus(m.reporting_status),
+          equity_reason: str(m.equity_reason) || null, equity_ticker: str(m.equity_ticker).toUpperCase() || null, security_types: securityTypes(m.securities),
+          label: str(m.label) || null, sec_coverage: str(m.cik) ? null : covOf(str(m.name)) }) as Maker),
         quality: cleanQuality(c.quality),
         nodes: arr<any>(c.nodes).map((n) => ({
           id: str(n.id), name: str(n.name), level: Number(n.level) || 0, priority: n.priority ?? null, parents: arr<string>(n.parents), kind: n.kind ?? null,
@@ -236,7 +288,7 @@ export function getChain(id: string) { return getChains().chains.find((c) => c.c
 /* ---------- scores ---------- */
 export type ScoreGroup = { earned?: number; assessed?: number; low?: number; high?: number; pct?: number | null; unknown?: string[] };
 export type ScoreCompany = {
-  ticker: string; name: string; scores: Record<string, ScoreGroup>; situation?: string; market_cap?: number | null; market_cap_date?: string;
+  ticker: string; name: string; cik?: string; scores: Record<string, ScoreGroup>; situation?: string; market_cap?: number | null; market_cap_date?: string;
   theme?: string; chains: string[]; user_rank?: number | null; public_float?: number | null;
 };
 export function getScores(): { generated: string; companies: ScoreCompany[] } {
@@ -250,16 +302,23 @@ export function getScores(): { generated: string; companies: ScoreCompany[] } {
 }
 
 /* ---------- parts datasets ---------- */
-export type Supplier = {
+/** Identity fields of a parts row (engine/discovery/parts.py, D1): with a CIK, tickers are only the US tickers SEC gives it; other
+ *  listings are EXCHANGE:SYMBOL; a research row without a CIK holds research symbols in tickers, shown only through listings.
+ *  Render with partsTickerText (lib/companies.ts), never tickers.join. */
+export type PartsIdentity = { listings?: string[] | null; parent_listing?: string | null; former_tickers?: string[] | null; listing_status?: ListingStatus | null;
+  reporting_status?: ListingStatus | null; equity_ticker?: string | null; equity_reason?: string | null;
+  /** A research row with no CIK and a live home listing: the SEC ticker file's coverage reason (engine parts.add_row_identity). */
+  sec_coverage?: string | null };
+export type Supplier = PartsIdentity & {
   cik: string | null; name: string; tickers: string[]; exchange?: string | null; source: "edgar" | "research" | string; cue?: string | null; hits: number;
   doc_url?: string | null; form?: string | null; filed?: string | null; quote?: string | null; also_research_maker?: boolean;
   quote_ok?: boolean | null; phrase?: string | null;
   /** Research triage verdict (see engine/discovery/parts.py); null or missing means not checked yet. */
   triage?: string | null; triage_what?: string | null; triage_evidence?: { url: string; says?: string; class?: string } | null; triage_note?: string | null;
 };
-export type Buyer = { cik?: string | null; name: string; tickers: string[]; hits: number; doc_url?: string | null; quote?: string | null };
+export type Buyer = PartsIdentity & { cik?: string | null; name: string; tickers: string[]; hits: number; doc_url?: string | null; quote?: string | null };
 export type Part = { node_id: string; name: string; level: number; kind?: string | null; explain?: string | null; phrases: string[]; suppliers: Supplier[]; rejected: Supplier[]; buyers: Buyer[] };
-export type PartsCompany = {
+export type PartsCompany = PartsIdentity & {
   key: string; cik: string | null; name: string; tickers: string[]; exchange?: string | null; source?: string; parts: string[]; hits: number; sic?: string | null; sic_desc?: string | null;
   revenue_usd: number | null; net_income_usd: number | null; public_float_usd: number | null; market_cap_usd: number | null; ev_usd: number | null; ev_revenue: number | null; pe: number | null;
   fiscal_end?: string | null; in_universe: boolean; new_to_engine: boolean; confirmed_parts: string[]; triage_counts: Record<string, number>;
@@ -287,18 +346,22 @@ export function getPartsDatasets(): PartsDataset[] {
       try { fs.readdirSync(dir).filter((f) => f.endsWith(".json") && !f.endsWith(".triage.json")).forEach((f) => files.add(f)); } catch {}
     }
     for (const f of files) {
-      const raw = readJson<Record<string, any>>(`sectors/${sector}/parts/${f}`, {});
-      if (!raw || !Array.isArray(raw.parts)) continue;
+      const file = readJson<Record<string, any>>(`sectors/${sector}/parts/${f}`, {});
+      if (!file || !Array.isArray(file.parts)) continue;
+      const raw = expandPartsIdentity(file);
+      const pc = isObj(raw.sec_coverage) ? raw.sec_coverage : {}, pAbsent = new Set(arr<string>(pc.absent)), pUn = isObj(pc.unmatched) ? pc.unmatched : {};
+      const pcov = (s: any) => (s && s.source === "research" && !str(s.cik) ? (typeof pUn[str(s.name)] === "string" ? pUn[str(s.name)] : pAbsent.has(str(s.name)) ? str(pc.absent_note) || null : null) : null);
       out.push({
         chain: str(raw.chain) || f.replace(/\.json$/, ""), sector: str(raw.sector) || sector, title: str(raw.title), generated: str(raw.generated), window: arr<string>(raw.window),
         parts: arr<any>(raw.parts).map((p) => ({
           node_id: str(p.node_id), name: str(p.name), level: Number(p.level) || 0, kind: p.kind ?? null, explain: p.explain ?? null, phrases: arr<string>(p.phrases),
-          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy" && s.triage !== "unrelated").map(cleanSupplier),
+          suppliers: arr<any>(p.suppliers).filter((s) => s.cue !== "buy" && s.triage !== "unrelated").map((s) => ({ ...cleanSupplier(s), sec_coverage: pcov(s) })),
           rejected: [...arr<any>(p.rejected), ...arr<any>(p.suppliers).filter((s) => s.triage === "unrelated")].map(cleanSupplier),
           buyers: arr<any>(p.buyers).map((b) => ({ ...b, tickers: arr<string>(b.tickers), hits: Number(b.hits) || 0 })),
         })),
         companies: arr<any>(raw.companies).map((c) => ({
           ...c, key: str(c.key) || str(c.name), name: str(c.name), tickers: arr<string>(c.tickers), parts: arr<string>(c.parts), hits: Number(c.hits) || 0,
+          sec_coverage: pcov(c),
           revenue_usd: num(c.revenue_usd), net_income_usd: num(c.net_income_usd), public_float_usd: num(c.public_float_usd), market_cap_usd: num(c.market_cap_usd),
           ev_usd: num(c.ev_usd), ev_revenue: num(c.ev_revenue), pe: num(c.pe), in_universe: !!c.in_universe, new_to_engine: !!c.new_to_engine,
           confirmed_parts: arr<string>(c.confirmed_parts), triage_counts: c.triage_counts && typeof c.triage_counts === "object" ? c.triage_counts : {},
@@ -321,14 +384,42 @@ export function getCandidates(): { updated: string; candidates: Candidate[] } {
 export type BacklogQuote = { kind: string; quote: string; url: string | null; date: string };
 export type BacklogMeasure = { measure: string; scope: string; value: number | null; currency: string; as_of: string; url: string | null; quote: string; class: string };
 export type BacklogPart = { chain: string; node_id: string; part: string; level: string };
+/** An SEC identity status with the filing that shows it (engine/ingestion/sec/identity.py, verified). listing_status is the
+ *  issuer's equity class only (scope "equity class"): exchange_listed / otc / delisted / pending / none / unresolved, with the
+ *  equity ticker, former ticker and security type when known; reporting_status is SEC periodic reporting: reporting /
+ *  reports_not_current / terminated / not_registered. A Form 15 sets only reporting_status, a Form 25 only listing_status. A
+ *  row written before A2 has one D1 listing_status (listed / delisted / deregistered / withdrawn / not_listed); lib/companies.ts
+ *  identityOf reads it as the fact it records. Other fields of the object (former_ticker, ticker, security_type, note,
+ *  successor, latest_periodic, ...) are kept for lib/companies.ts. */
+export type ListingStatus = { status: string; date: string; form: string; accession: string; url: string | null; [k: string]: unknown };
+/** A research symbol SEC does not give the company's CIK (left out of tickers). */
+export type TickerConflict = { symbol: string; exchange: string; sec_owner_cik: string; sec_owner_name: string; note: string };
 export type BacklogCompany = {
-  cik: string; name: string; tickers: string[]; parts: BacklogPart[];
+  cik: string; name: string;
+  /** US tickers SEC gives this CIK (primary first); listings are all known listings as "EXCHANGE:SYMBOL", non-US ones included. */
+  tickers: string[]; listings: string[]; parent_listing: string; listing_status: ListingStatus | null; ticker_conflicts: TickerConflict[];
+  /** Other exchanges the research names for the company with no symbol recorded there ("TSX" for Energy Fuels, whose TSX
+   *  symbol differs from UUUU): engine/valuation/backlog.py merge_identity. */
+  other_venues: string[];
+  /** SEC periodic reporting (separate from the equity listing), the one symbol that may be priced (null when no verified
+   *  equity line), why it is not an investable equity, and the eligibility codes (NOT_REPORTING, REPORTS_NOT_CURRENT,
+   *  EQUITY_DELISTED, EQUITY_PENDING, EQUITY_UNRESOLVED, EQUITY_NOT_LISTED). */
+  reporting_status: ListingStatus | null; equity_ticker: string | null; equity_reason: string | null; eligibility: string[];
+  /** SEC's type for each ticker ({GOOGM: "preferred", METCI: "debt"}): only the equity line is shown bare. */
+  security_types: Record<string, string>;
+  /** Each ticker's own class listing ({GGB: "exchange_listed"}): per-class labels ("KYOCF (delisted)"). */
+  security_listings: Record<string, string>;
+  parts: BacklogPart[];
   screen: "pass" | "watch" | "fail"; screen_reasons: string[];
   /** Headline backlog: value in the company's currency, as of a date, with the filing sentence it came from. */
   backlog: { measure: string; scope: string; value: number | null; currency: string; as_of: string; url: string | null; quote: string } | null;
   trend: string; yoy_growth: number | null; yoy_basis: string;
   backlog_to_revenue: number | null; next12m_coverage: number | null; book_to_bill: { value: number; period: string; url: string | null } | null;
   revenue_ttm: number | null; revenue_ttm_end: string; revenue_growth_ttm: number | null; gross_margin_ttm: number | null; fcf_ttm: number | null; shares_yoy: number | null;
+  /** Share change basis: cover-page shares outstanding at two dates 330 to 400 days apart, with the filing accessions. */
+  shares_basis: string; shares_from: number | null; shares_from_date: string; shares_from_accn: string; shares_to: number | null; shares_to_date: string; shares_to_accn: string;
+  shares_yoy_weighted_diluted: number | null; shares_weighted_diluted_basis: string;
+  latest_filing: { form: string; filed: string; accession: string } | null;
   public_float: number | null; public_float_date: string; backlog_to_float: number | null;
   /** Licensed price-based fields: absent in the public file, present when the private/ twin is merged in. */
   market_cap: number | null; market_cap_date: string; market_cap_source: string; backlog_to_market_cap: number | null; licensed: string[];
@@ -338,6 +429,15 @@ export type BacklogCompany = {
 export type BacklogData = { generated: string; note: string; criteria: Record<string, number | string>; counts: { pass: number; watch: number; fail: number }; companies: BacklogCompany[] };
 const quotes = (v: unknown): BacklogQuote[] => arr<Record<string, unknown>>(v).filter(isObj).map((q) => ({ kind: str(q.kind), quote: str(q.quote), url: safeUrl(q.url), date: str(q.date) })).filter((q) => q.quote);
 const strs = (v: unknown): string[] => arr<unknown>(v).filter((x): x is string => typeof x === "string" && !!x);
+/** A listing or reporting status with its SEC evidence; null when absent or without a status. */
+export function listingStatus(v: unknown): ListingStatus | null {
+  if (!isObj(v) || !str(v.status)) return null;
+  return { ...v, status: str(v.status), date: str(v.date), form: str(v.form), accession: str(v.accession), url: safeUrl(v.url) };
+}
+/** Eligibility codes a row carries ([{code, ...}] in backlog.json, ["CODE"] in deep-dives.json). */
+const codes = (v: unknown): string[] => arr<unknown>(v).map((e) => (typeof e === "string" ? e : isObj(e) ? str(e.code) : "")).filter(Boolean);
+/** The CIK without leading zeros, so "0000892553" and "892553" match. */
+export const cikKey = (v: string) => v.replace(/^0+/, "");
 /** The backlog screen (engine writes sectors/datacenter/site/backlog.json); null when it has not been built. Bad fields become null. */
 export function getBacklog(): BacklogData | null {
   const raw = readJson<unknown>("sectors/datacenter/site/backlog.json", null);
@@ -347,7 +447,11 @@ export function getBacklog(): BacklogData | null {
     if (!isObj(c) || !str(c.name)) continue;
     const b = isObj(c.backlog) ? c.backlog : null, bt = isObj(c.book_to_bill) && num(c.book_to_bill.value) != null ? c.book_to_bill : null;
     companies.push({
-      cik: str(c.cik), name: str(c.name), tickers: strs(c.tickers),
+      cik: str(c.cik), name: str(c.name), tickers: strs(c.tickers), listings: strs(c.listings), parent_listing: str(c.parent_listing), other_venues: strs(c.other_venues),
+      listing_status: listingStatus(c.listing_status), reporting_status: listingStatus(c.reporting_status),
+      equity_ticker: str(c.equity_ticker) || null, equity_reason: str(c.equity_reason) || null, eligibility: codes(c.eligibility),
+      security_types: securityTypes(c.securities), security_listings: securityListings(c.securities),
+      ticker_conflicts: arr<Record<string, unknown>>(c.ticker_conflicts).filter((x) => isObj(x) && str(x.symbol)).map((x) => ({ symbol: str(x.symbol), exchange: str(x.exchange), sec_owner_cik: str(x.sec_owner_cik), sec_owner_name: str(x.sec_owner_name), note: str(x.note) })),
       parts: arr<Record<string, unknown>>(c.parts).filter((p) => isObj(p) && str(p.chain) && str(p.node_id)).map((p) => ({ chain: str(p.chain), node_id: str(p.node_id), part: str(p.part) || str(p.node_id), level: str(p.level) })),
       screen: c.screen === "pass" || c.screen === "watch" ? c.screen : "fail", screen_reasons: strs(c.screen_reasons),
       backlog: b ? { measure: str(b.measure), scope: str(b.scope), value: num(b.value), currency: str(b.currency), as_of: str(b.as_of), url: safeUrl(b.url), quote: str(b.quote) } : null,
@@ -355,6 +459,10 @@ export function getBacklog(): BacklogData | null {
       backlog_to_revenue: num(c.backlog_to_revenue), next12m_coverage: num(c.next12m_coverage),
       book_to_bill: bt ? { value: bt.value as number, period: str(bt.period), url: safeUrl(bt.url) } : null,
       revenue_ttm: num(c.revenue_ttm), revenue_ttm_end: str(c.revenue_ttm_end), revenue_growth_ttm: num(c.revenue_growth_ttm), gross_margin_ttm: num(c.gross_margin_ttm), fcf_ttm: num(c.fcf_ttm), shares_yoy: num(c.shares_yoy),
+      shares_basis: str(c.shares_basis), shares_from: num(c.shares_from), shares_from_date: str(c.shares_from_date), shares_from_accn: str(c.shares_from_accn),
+      shares_to: num(c.shares_to), shares_to_date: str(c.shares_to_date), shares_to_accn: str(c.shares_to_accn),
+      shares_yoy_weighted_diluted: num(c.shares_yoy_weighted_diluted), shares_weighted_diluted_basis: str(c.shares_weighted_diluted_basis),
+      latest_filing: isObj(c.latest_filing) && str(c.latest_filing.form) ? { form: str(c.latest_filing.form), filed: str(c.latest_filing.filed), accession: str(c.latest_filing.accession) } : null,
       public_float: num(c.public_float), public_float_date: str(c.public_float_date), backlog_to_float: num(c.backlog_to_float),
       market_cap: num(c.market_cap), market_cap_date: str(c.market_cap_date), market_cap_source: str(c.market_cap_source), backlog_to_market_cap: num(c.backlog_to_market_cap), licensed: strs(c.licensed),
       capacity_signals: quotes(c.capacity_signals), risks: quotes(c.risks), flags: strs(c.flags),
@@ -377,7 +485,13 @@ export type DDValuation = {
 };
 export type DDCorrection = { field: string; was: string; should_be: string; url: string | null; quote: string };
 export type DeepDive = {
-  ticker: string; name: string; cik: string; date: string; parts: BacklogPart[]; screen: string; screen_flags: string[];
+  ticker: string; name: string; cik: string; date: string; parts: BacklogPart[]; screen: string; screen_flags: string[]; screen_reasons: string[];
+  /** SEC identity (deepdive.py listing): the equity listing, SEC periodic reporting, the equity reason and eligibility codes; a
+   *  company that is not an investable equity fails the screen. */
+  listing_status: ListingStatus | null; reporting_status: ListingStatus | null; equity_reason: string | null; eligibility: string[];
+  /** The share change from backlog.json (deepdive.py refresh: the one definition the dilution flag uses; calculated from SEC
+   *  cover pages, with both counts' dates and accessions in shares_note). */
+  shares_yoy: number | null; shares_note: string;
   backlog: { measure: string; scope: string; value: number | null; as_of: string; prior_value: number | null; prior_as_of: string; growth: number | null; growth_basis: string; url: string | null; quote: string; prior_url: string | null; prior_quote: string; matches_record: boolean | null; corrections: string; next12m_share: number | null; acquisition_effect: string };
   relevance: { relevance: string; summary: string; segment: string; segment_revenue_share: number | null; segment_backlog: number | null; evidence: DDQuote[] };
   capacity: { bottleneck_view: string; signals: DDQuote[] };
@@ -401,6 +515,8 @@ export function getDeepDives(): { generated: string; note: string; companies: De
     const f = isObj(c.fundamentals) ? c.fundamentals : {}, rv = isObj(c.review) ? c.review : {}, v = isObj(c.valuation) ? c.valuation : null, vr = v && isObj(v.review) ? v.review : {};
     out.push({
       ticker: str(c.ticker), name: str(c.name) || str(c.ticker), cik: str(c.cik), date: str(c.date), screen: str(c.screen), screen_flags: strs(c.screen_flags),
+      screen_reasons: strs(c.screen_reasons), listing_status: listingStatus(c.listing_status), reporting_status: listingStatus(c.reporting_status),
+      equity_reason: str(c.equity_reason) || null, eligibility: codes(c.eligibility), shares_yoy: num(c.shares_yoy), shares_note: str(c.shares_note),
       parts: arr<Record<string, unknown>>(c.parts).filter((p) => isObj(p) && str(p.chain) && str(p.node_id)).map((p) => ({ chain: str(p.chain), node_id: str(p.node_id), part: str(p.part) || str(p.node_id), level: str(p.level) })),
       backlog: { measure: str(b.measure), scope: str(b.scope), value: num(b.value), as_of: str(b.as_of), prior_value: num(b.prior_value), prior_as_of: str(b.prior_as_of), growth: num(b.growth), growth_basis: str(b.growth_basis),
         url: safeUrl(b.url), quote: str(b.quote), prior_url: safeUrl(b.prior_url), prior_quote: str(b.prior_quote), matches_record: bool(b.matches_record), corrections: str(b.corrections), next12m_share: num(b.next12m_share), acquisition_effect: str(b.acquisition_effect) },
@@ -510,7 +626,16 @@ export function chainColor(chains: { chain: string }[], id: string) { return `va
 /* ---------- market caps already known elsewhere on the site ---------- */
 export type CapInfo = { cap: number; date?: string; note: string };
 export const normName = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/\b(inc|corp|corporation|plc|ltd|limited|co|company|holdings?|group|ag|sa|nv|the)\b/g, "").replace(/[^\p{L}\p{N}]/gu, "");
-export const tickerOf = (listing?: string | null) => (listing || "").match(/:\s*([A-Za-z0-9.\-]+)\s*$/)?.[1]?.toUpperCase();
+/** A maker's US equity ticker: the verified equity line SEC gives its CIK (maker.equity_ticker), else, for a row written
+ *  before the A2 fields, SEC's primary ticker; undefined when the row's equity is unresolved, delisted, pending or not listed
+ *  (never a preferred, debt or unknown-type line). Never parsed out of the listing text, which can name a parent ("...;
+ *  parent Euronext Amsterdam:APAM") or a foreign listing whose symbol another US company owns. */
+export const tickerOf = (m: { tickers?: string[] | null; equity_ticker?: string | null; equity_reason?: string | null; security_types?: Record<string, string> }) =>
+  m.equity_ticker ? m.equity_ticker.toUpperCase() : m.equity_reason || Object.keys(m.security_types || {}).length ? undefined : m.tickers?.[0]?.toUpperCase() || undefined;
+/** A key for the listed company a maker is: its CIK when SEC gives that CIK a ticker, else its first EXCHANGE:SYMBOL listing;
+ *  "" when it has neither. Counts listed companies without merging two companies that share a bare symbol. */
+export const listedKey = (m: { cik?: string | null; tickers?: string[] | null; listings?: string[] | null }) =>
+  m.tickers?.length ? `cik:${cikKey(m.cik || m.tickers[0])}` : (m.listings?.[0] || "").toUpperCase();
 /** Market caps the engine holds outside the parts file, by ticker and by company name: scores first, then chain makers, then candidates. */
 export function getCapLookup(): { byTicker: Map<string, CapInfo>; byName: Map<string, CapInfo> } {
   const byTicker = new Map<string, CapInfo>(), byName = new Map<string, CapInfo>();
@@ -520,7 +645,7 @@ export function getCapLookup(): { byTicker: Map<string, CapInfo>; byName: Map<st
   };
   for (const c of getScores().companies) if (typeof c.market_cap === "number") put([c.name], [c.ticker.toUpperCase()], { cap: c.market_cap, date: c.market_cap_date, note: "from the engine's company scores" });
   for (const ch of getChains().chains) for (const m of ch.makers) if (typeof m.market_cap_usd === "number")
-    put([m.name], [tickerOf(m.listing) || ""], { cap: m.market_cap_usd, date: m.market_cap_date || undefined, note: "from the chain research (not re-checked)" });
+    put([m.name], m.tickers || [], { cap: m.market_cap_usd, date: m.market_cap_date || undefined, note: "from the chain research (not re-checked)" });
   for (const c of getCandidates().candidates) {
     const mc = c.market?.market_cap_usd;
     if (mc && typeof mc.value === "number") put([c.name], [String(c.ticker || "").toUpperCase()], { cap: mc.value, date: mc.date, note: `from candidate research, ${mc.class || "unclassified"}` });

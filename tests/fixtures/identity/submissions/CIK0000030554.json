@@ -1,0 +1,59 @@
+{
+ "cik": "0000030554",
+ "name": "EIDP, Inc.",
+ "tickers": [
+  "CTA-PB",
+  "CTA-PA"
+ ],
+ "exchanges": [
+  "NYSE",
+  "NYSE"
+ ],
+ "note": "Slice of https://data.sec.gov/submissions/CIK0000030554.json read 2026-12-12: listing-related filings and the latest periodic reports.",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0001755672-26-000035",
+    "0001193125-26-414490",
+    "0001755672-26-000025"
+   ],
+   "filingDate": [
+    "2026-11-12",
+    "2026-10-05",
+    "2026-07-31"
+   ],
+   "acceptanceDateTime": [
+    "2026-11-12T22:12:38.000Z",
+    "2026-10-05T21:27:29.000Z",
+    "2026-07-31T21:20:04.000Z"
+   ],
+   "form": [
+    "10-Q",
+    "8-K",
+    "10-Q"
+   ],
+   "items": [
+    "",
+    "1.01,2.01,9.01",
+    ""
+   ],
+   "primaryDocument": [
+    "ctva-20260930.htm",
+    "ck0001755672-20260929.htm",
+    "ctva-20260630.htm"
+   ],
+   "reportDate": [
+    "2026-09-30",
+    "2026-09-29",
+    "2026-06-30"
+   ]
+  }
+ },
+ "formerNames": [
+  {
+   "name": "DUPONT E I DE NEMOURS & CO",
+   "from": "1994-01-06T05:00:00.000Z",
+   "to": "2022-11-04T04:00:00.000Z"
+  }
+ ]
+}

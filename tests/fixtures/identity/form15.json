@@ -1,0 +1,45 @@
+{
+ "note": "Read 2026-12-12 from SEC for tests: the registrant and the class each Form 15 covers (no other field).",
+ "form15": {
+  "0001140361-25-003281": {
+   "registrant": "BARNES GROUP INC.*",
+   "title": "Common Stock, $0.01 par value per share",
+   "url": "https://www.sec.gov/Archives/edgar/data/9984/000114036125003281/ef20042790_1512g.htm"
+  },
+  "0001437749-26-005837": {
+   "registrant": "CRAWFORD UNITED CORPORATION",
+   "title": "Class A Common Shares, without par value",
+   "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm"
+  },
+  "0001193125-26-015973": {
+   "registrant": "Telef\u00f3nica, S.A.",
+   "title": "Ordinary Shares, nominal value 1.00 euro per share American Depositary Shares, each representing one Ordinary Share Fixed Rate Senior Notes Due 2027 (TEF/27) Fixed Rate Senior Notes Due 2036 (TEF/36) Fixed Rate Senior Notes Due 2038 (TEF/38) Fixed Rate Senior Notes Due 2047 (TEF/47) Fixed Rate Senior Notes Due 2048 (TEF/48) Fixed Rate Senior Notes Due 2049 (TEF/49) Fixed Rate Guaranteed Senior Notes Due 2030",
+   "url": "https://www.sec.gov/Archives/edgar/data/814052/000119312526015973/d62076d15f12b.htm"
+  },
+  "0001193125-26-322203": {
+   "registrant": "Chart Industries, Inc.",
+   "title": "Common Stock, par value $0.01 per share",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000119312526322203/d135037d1512g.htm"
+  },
+  "0001193125-25-018936": {
+   "registrant": "Universal Stainless & Alloy Products, Inc.",
+   "title": "Common Stock, $0.001 par value per share",
+   "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm"
+  },
+  "0001493152-26-053263": {
+   "registrant": "OMEGA FLEX, INC. 401(k) PROFIT SHARING PLAN",
+   "title": "Plan Interests in the Omega Flex, Inc. 401(k) Profit Sharing Plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/1317945/000149315226053263/form15-15d.htm"
+  },
+  "0001140361-26-045895": {
+   "registrant": "Pacira BioSciences, Inc.",
+   "title": "Common Stock, par value $0.001 per share",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396814/000114036126045895/ef20085676_1512g.htm"
+  },
+  "0001603923-26-000148": {
+   "registrant": "Weatherford International plc*",
+   "title": "Ordinary shares, $0.001 par value per share, of Weatherford International plc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603923/000160392326000148/form15.htm"
+  }
+ }
+}

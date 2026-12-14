@@ -22,22 +22,6 @@
     "note": "Confirms product scope and a capacity agreement; revenue/backlog numbers not pulled."
    },
    {
-    "metric": "Vertiv backlog at end of FY2025; Q4 2025 book-to-bill 2.9x; Q3 2026 organic orders >100% YoY and net sales +61% YoY; Vertiv no longer discloses orders",
-    "value": "~$15B backlog (FY2025); orders >2x YoY (Q3 2026)",
-    "source": "https://www.nasdaq.com/articles/vertivs-15-billion-backlog-loudest-ai-signal-2026 ; https://247wallst.com/cards/vertiv-q3-2026-earnings-vrt-01m60zybj74azc2wscfpvp2ym4 (search snippets, secondary)",
-    "class": "hypothesis",
-    "period": "FY2025 and Q3 2026",
-    "note": "Secondary press only; should be confirmed against Vertiv 10-K/10-Q. Vertiv is the demand-side bellwether and a key buyer of chiller compressors, coils, CDU parts."
-   },
-   {
-    "metric": "LU-VE order book at March 2026 (+43% vs Mar 2025); Q1 2026 product sales EUR151M (+13.1%)",
-    "value": "EUR300.9M order book",
-    "source": "https://lu-ve.com/news/q1-2026-results-approved/ (search snippet only, page not opened)",
-    "class": "hypothesis",
-    "period": "Q1 2026",
-    "note": "Company release but only seen as a search summary, so not counted as read."
-   },
-   {
     "metric": "LU-VE multi-year framework agreement with an unnamed global hyperscaler, potential value over EUR100M over first two years, subject to orders; LU-VE Nordics SEK81.6M (~EUR7.45M) data center contract for adiabatic dry coolers (Dec 2025); Texas plant expansion adding ~200 workers over 18-24 months",
     "value": ">EUR100M potential (2 years)",
     "source": "https://lu-ve.com/news/lu-ve-nordics-accelerates-in-data-center-cooling-new-strategic-contract-in-sweden-worth-e7-5-million/ ; https://theenergymag.com/news/2026-05-19/lu-ve-texas-ai-cooling/ (snippets)",
@@ -52,14 +36,6 @@
     "class": "hypothesis",
     "period": "late 2026",
     "note": "Another site (energy-solutions.co) claims 35-60 weeks average but labels the metric disputed. Industry panel claims of 12-18 months (Bisnow) are undated."
-   },
-   {
-    "metric": "Liquid cooling/CDU tightness: a CDU assembly line in Qingdao reportedly booked through end of December; competitor CDU lead times reportedly one year; Chinese national standard GB/T 48023-2026 for cold-plate liquid cooling effective Feb 2027",
-    "value": "booked to Dec 2026; ~1 year (reported)",
-    "source": "https://finance.ifeng.com/c/8xsnIxp7PfM ; https://www.fierce-network.com/cloud/ai-boom-heats-demand-data-center-cooling-tech (snippets)",
-    "class": "hypothesis",
-    "period": "2026",
-    "note": "Press reports, unverified."
    },
    {
     "metric": "New data center capacity under construction in US (cited in Tecogen 10-K as of end 2024)",
@@ -229,8 +205,7 @@
     ],
     "sources": [
      "https://www.sec.gov/Archives/edgar/data/824142/000082414226000005/aaon-20251231.htm",
-     "https://www.sec.gov/Archives/edgar/data/1897087/000121390026113814/ea0308507-20f_superx.htm",
-     "https://finance.ifeng.com/c/8xsnIxp7PfM"
+     "https://www.sec.gov/Archives/edgar/data/1897087/000121390026113814/ea0308507-20f_superx.htm"
     ],
     "substitution_note": ""
    },
@@ -554,7 +529,7 @@
     "constraint": "Few qualified suppliers, tight sealing tolerances, qualification with GPU vendors, EPDM and seal compounds; demand surge from GB200/GB300 racks.",
     "substitution": "Welded or fixed connections in limited use; limited.",
     "known_makers": [
-     "St\u00e4ubli",
+     "Stäubli",
      "CPC (Dover)",
      "Parker Hannifin",
      "Eaton",
@@ -570,9 +545,7 @@
      "dripless",
      "universal quick disconnect"
     ],
-    "sources": [
-     "https://finance.ifeng.com/c/8xsnIxp7PfM"
-    ],
+    "sources": [],
     "substitution_note": "SEC full-text hit only a headset maker; relevant makers sit in diversified filers. Envicool Intelligent Connection reported H1 2026 revenue RMB191M (press, hypothesis)."
    },
    {
@@ -883,7 +856,7 @@
     "substitution_note": ""
    }
   ],
-  "notes": "Web searches used: 5 of 6 (Vertiv backlog, LU-VE, chiller lead times, Envicool/China liquid cooling, Danfoss Turbocor). SEC searches ran on chillers, CDU, dry coolers, microchannel, BPHE, cold plates, quick disconnect, compressors (buy cue), brazing sheet, MPE tube, copper tube, scroll compressors, VFD, and 8-K liquid cooling. Zero-hit SEC phrases: magnetic bearing compressor (buy), brazed plate heat exchanger, aluminum brazing sheet, multiport tube, copper tube with chiller: these parts are sold inside coils and compressors and filers do not name them, so discovery must go through foreign exchange filings or maker sites. Tecogen: 10-Q/10-K confirm cogeneration plus small chillers and refrigeration compressors; data center is a stated growth strategy, but no data center chiller sales evidenced, so treat as weak start point. LU-VE: only search snippets seen (order book EUR300.9M, hyperscaler framework), no primary page opened, no market cap found; no market caps retrieved for any company (null). Known-to-engine check: grep of known.txt returned only TGEN among Tecogen, Vertiv, Modine, nVent, Lennox, Trane, Carrier, JCI, AAON, Daikin, Danfoss, Copeland, Emerson; so AAON, Modine, Lennox, Vertiv appear new_to_engine (check was a single grep, verify). Maker lists beyond what is cited are from general knowledge and are hypothesis. Candidate undiscovered names for next depth: coil makers and tube/brazing sheet suppliers (Modine, Mueller Industries, Novelis, Constellium, UACJ, Kobe Steel, Hanon, Sanhua, Yinlun), Hanbell and Highly for compressors, Envicool and Asia Vital Components for liquid cooling. Primary figures still missing: Vertiv 10-Q backlog, Modine Data Centers sales, AAON data center share, 2030 GW or cooling dollar demand.\""
+  "notes": "[note kept private]"
  },
  "targets": [
   {
@@ -925,30 +898,8 @@
     "demand_growth_2030": {
      "value": "unknown; no quantified compressor-unit forecast found",
      "class": "unknown",
-     "basis": "Indirect signals only: Trane Q3 2026 backlog $12.5B (+73%), JCI backlog $23B (+43%), Carrier >$600M Texas chiller expansion. Counter-signal: some AI designs rely less on chillers.",
-     "sources": [
-      {
-       "url": "https://terrapincg.com/news/data-center-chiller-cost-lead-times-2026",
-       "says": "Trane record backlog $12.5B, up 73%; data center demand not softening",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-11"
-      },
-      {
-       "url": "https://www.achrnews.com/articles/166977-johnson-controls-hvac-orders-jump-44-as-data-centers-boom",
-       "says": "JCI HVAC orders +44%, backlog +43% to $23B",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-11"
-      },
-      {
-       "url": "https://uanalyze.com.tw/articles/2435257619",
-       "says": "Carrier to invest over $600M in Texas chiller capacity, plant operating 2027",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-10"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "capacity": {
      "value": "unknown globally and by maker; Danfoss Turbocor Tallahassee expansion reported as doubling or tripling capacity (sources conflict)",
@@ -990,18 +941,6 @@
     },
     "shortage_evidence": [
      {
-      "claim": "Trane CEO said supplier capacity, not Trane plants, is the tighter constraint; supply-chain pressure expected 6-9 more months",
-      "source": {
-       "url": "https://uanalyze.com.tw/articles/6969159344",
-       "says": "Trane cooling demand strong, supply chain bottleneck to last another 6-9 months",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11-13"
-      },
-      "class": "hypothesis",
-      "date": "2026-11-13"
-     },
-     {
       "claim": "Chiller lead times now set the construction calendar; compressor-specific shortage not confirmed",
       "source": {
        "url": "https://resident.com/business-and-finance-resources/2026/11/26/chiller-lead-times-now-set-the-construction-calendar",
@@ -1025,19 +964,6 @@
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "unknown"
-      }
-     },
-     {
-      "company": "Carrier (NYSE:CARR)",
-      "what": "Over $600M Texas chiller capacity (finished chillers, not compressors)",
-      "status": "announced",
-      "timing": "3 years, operating 2027",
-      "source": {
-       "url": "https://uanalyze.com.tw/articles/2435257619",
-       "says": "Carrier >$600M Texas expansion",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-10"
       }
      }
     ],
@@ -1115,14 +1041,7 @@
      "makes": "In-house centrifugal and screw compressors for own chillers; HSWE magnetic-bearing chiller launched in Asia Pacific",
      "new_to_engine": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/6969159344",
-       "says": "CEO says supplier capacity is the tighter constraint",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Johnson Controls (YORK)",
@@ -1149,14 +1068,7 @@
      "makes": "In-house compressors for chillers; expanding Texas chiller capacity",
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/2435257619",
-       "says": "Carrier >$600M Texas expansion",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Daikin, Mitsubishi Heavy, Hitachi, LG, Midea, Bitzer, Frascold, Fusheng, Highly",
@@ -1236,7 +1148,7 @@
    ],
    "not_checked": [
     "SEC full-text found no filer disclosing magnetic-bearing or chiller compressor purchases; most phrase searches returned zero hits",
-    "Hanbell, Fusheng, Highly, Daikin, Bitzer, Frascold market caps and compressor revenue share not found",
+    "[note kept private]",
     "No Japanese/Korean/German-language searches; Shanghai Hanbell listing not verified",
     "Compressor-specific shortage, lead times, allocation, prices, prepayments, customer investments not found",
     "Qualification time and equipment lead times not found",
@@ -1339,22 +1251,6 @@
     "pricing_power": [],
     "expansions": [
      {
-      "company": "Modine (MOD)",
-      "what": "New automated e-coat line at Jacksonville, Texas roughly doubling microchannel coating capacity (search summary, not opened)",
-      "status": "announced",
-      "timing": "October 2026",
-      "capex": "unknown",
-      "capacity_added": "about 2x coating capacity at plant",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://nasdaq.com/articles/riding-ai-data-center-cooling-wave-modines-5-year-runway",
-       "says": "Summary of Modine disclosures on coils/chiller expansion",
-       "class": "hypothesis",
-       "date": "2026-10",
-       "source_type": "news"
-      }
-     },
-     {
       "company": "Kaltra (private)",
       "what": "Second microchannel coil factory, nominal 800k units/yr, plus main site 3M units/yr",
       "status": "completed",
@@ -1440,7 +1336,7 @@
     ]
    },
    "qualified_count": "unknown",
-   "concentration": "Fragmented at coil level (Modine, Sanhua, Kaltra, LU-VE, Kelvion, ThermoKey, Danfoss, Dunan, API, many Chinese); upstream MPE tube and brazing sheet more concentrated (Hydro, Chalco/Chinese mills, Gr\u00e4nges, Constellium, Novelis, Elval Halcor) - concentration not quantified.",
+   "concentration": "Fragmented at coil level (Modine, Sanhua, Kaltra, LU-VE, Kelvion, ThermoKey, Danfoss, Dunan, API, many Chinese); upstream MPE tube and brazing sheet more concentrated (Hydro, Chalco/Chinese mills, Gränges, Constellium, Novelis, Elval Halcor) - concentration not quantified.",
    "makers": [
     {
      "name": "Modine Manufacturing",
@@ -1496,7 +1392,7 @@
        "source_type": "sec_filing"
       }
      ],
-     "product_revenue_share": "large-cap parent; not material, price undisclosed"
+     "product_revenue_share": "[note kept private]"
     },
     {
      "name": "Sanhua Intelligent Controls",
@@ -1532,15 +1428,7 @@
      "mentions_ai": "yes",
      "confidence": "low",
      "product_revenue_share": "unknown",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202607253821149034.html",
-       "says": "Yinlun says 2026 is the key year for server liquid cooling industrialisation (snippet).",
-       "class": "hypothesis",
-       "date": "2026-07-25",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "LU-VE S.p.A.",
@@ -1741,7 +1629,7 @@
      "constrained": "unknown",
      "constraint_basis": "CRU headline that data center cooling puts fin stock in focus (title only); no price/allocation data.",
      "known_makers": [
-      "Gr\u00e4nges",
+      "Gränges",
       "Constellium",
       "Novelis",
       "Elval Halcor",
@@ -1765,7 +1653,7 @@
     }
    ],
    "not_checked": [
-    "Stated market caps for all public makers (none found)",
+    "[note kept private]",
     "Coil revenue share for Modine, Sanhua, LU-VE",
     "Chinese MPE tube and brazing sheet producers beyond Chalco (e.g. Yinbang, Jiangsu/Zhejiang extruders)",
     "Japan/Korea/Taiwan/India makers (UACJ, Hanon, Kobe, Hindalco)",
@@ -1977,7 +1865,7 @@
     "SEC full-text search returned zero hits for all phrases (brazing furnace, Nocolok, potassium fluoroaluminate); no US filer disclosures",
     "Chinese, Japanese, Korean, Indian CAB furnace makers not identified",
     "Flux maker capacities and alternative producers not found",
-    "SECO/WARWICK market cap, CAB revenue share, backlog and lead times not found (segment data conflicting)",
+    "[note kept private]",
     "Solvay vs Syensqo ownership of Nocolok not verified",
     "No primary-source documents opened; all evidence is search snippets or trade press (hypothesis class)",
     "Customer investments: none found"
@@ -2018,15 +1906,7 @@
      "value": "Unknown globally. Only plant-level datapoint: Shandong Wanchuang Metal Technology (private, China) 30,000 t/yr of microchannel aluminium flat tube on an Italian Danieli 1-out-of-6 horizontal press (industry directory).",
      "class": "hypothesis",
      "basis": "Directory entry seen via search snippet; no filing or company page read.",
-     "sources": [
-      {
-       "url": "https://www.chyxx.com/industry/1221926.html",
-       "says": "Directory lists Shandong Wanchuang with 30kt/yr microchannel flat tube capacity and a Danieli press; also lists listed names Hailiang (002203), Baowu Magnesium (002182), Yatai (002540), Kangsheng (002418)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "unknown"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Tube dimensional tolerance (wall, port geometry), zinc coating weight/uniformity and brazeability (CAB, Nocolok) must be proven in the coil maker's brazing line and corrosion tests (SWAAT/ASTM G85). Data-centre coil makers also need leak/burst rating for refrigerant and glycol duty. Exact customer qualification times not found.",
@@ -2067,22 +1947,6 @@
        "source_type": "company_release",
        "date": "2025-04-23"
       }
-     },
-     {
-      "company": "Jiangsu Asia-Pacific Light Alloy Technology (Yatai) SZSE 002540",
-      "what": "'14,000 t/yr high-efficiency, corrosion-resistant household air-conditioner aluminium tube' project under construction; Qinghai subsidiary 100,000 t green-power aluminium materials project main plant completed 2025, lines commissioning; group plans about 600 kt aluminium capacity by 2027 (older 2024 plan, 270 kt then)",
-      "capacity_added": "14 kt (AC tube, not confirmed as MPE flat tube); 100 kt Qinghai (general aluminium materials)",
-      "status": "under_construction",
-      "timing": "2025-2026",
-      "capex": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wap.stockstar.com/detail/RB2026012200029468",
-       "says": "2025 H1 report: 14,000 t household AC aluminium tube project in progress (per search summary)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-01-22"
-      }
      }
     ],
     "shortage_evidence": [
@@ -2118,7 +1982,7 @@
      "market_cap_usd": null,
      "mentions_ai": "yes",
      "new_to_engine": true,
-     "position": "large cap, one line only",
+     "position": "[note kept private]",
      "product_revenue_share": "unknown",
      "confidence": "low",
      "evidence": [
@@ -2137,29 +2001,14 @@
      "ticker": "002540",
      "exchange": "SZSE",
      "country": "China",
-     "makes": "Aluminium extrusions, over 90% auto-industry revenue, thermal-management aluminium tubes and profiles; 14 kt AC aluminium tube project underway; explicitly names home/commercial AC and computing-facility thermal management as growth areas (Guosen research, May 2026). MPE flat tube capacity not disclosed in what I saw.",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "yes",
      "new_to_engine": true,
-     "position": "mid-cap Chinese extruder; candidate worth checking in the annual report for flat-tube tonnage",
-     "product_revenue_share": "Thermal-management aluminium (auto) about 39.9% of Q4 2025 revenue (about CNY 3.334 bn) per Lixinger; MPE share not separable; unknown",
+     "position": "[note kept private]",
+     "product_revenue_share": "[note kept private]",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.lixinger.com/equity/company/detail/sz/002540/2540/operation-revenue-constitution",
-       "says": "Thermal-management system aluminium about CNY 3.334 bn, about 39.93% of revenue, GM 12.73% (Q4 2025)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025-Q4"
-      },
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202605061821990970_1.pdf",
-       "says": "Guosen May 2026 note: leader in auto thermal-management extrusions; responding to AC and computing-facility thermal needs",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-05"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Kaltra GmbH",
@@ -2250,7 +2099,7 @@
      "ticker": "601600 / 2600",
      "exchange": "SSE / HKEX",
      "country": "China",
-     "makes": "Listed on the map as MPE maker; not verified by anything I read. Large cap, one line.",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
@@ -2321,7 +2170,7 @@
     "No SEC filer was found making or buying MPE tube (5 full-text queries returned zero relevant hits); a data-centre coil maker like Modine, Alfa Laval, Danfoss, Lennox, Carrier filings were not searched.",
     "Kaltra and Hydro pages could not be opened; all web claims are search-summary hypothesis class.",
     "Japanese (UACJ, Resonac, Sumitomo), Korean, Taiwanese, Indian MPE makers not searched.",
-    "Market caps for Yatai, Hailiang, Chalco, Hydro not found.",
+    "[note kept private]",
     "Qualification time, tube capacity per maker, pricing and shortage data not found.",
     "Hydro-Kaltra link, Mexico/US MPE capacity not confirmed."
    ],
@@ -2356,9 +2205,9 @@
      ]
     },
     "capacity": {
-     "value": "Unknown for brazing sheet and fin stock specifically. Gr\u00e4nges states total rolling capacity of 800 kt across Americas, Asia and Europe after a finished multi-year program.",
+     "value": "Unknown for brazing sheet and fin stock specifically. Gränges states total rolling capacity of 800 kt across Americas, Asia and Europe after a finished multi-year program.",
      "class": "hypothesis",
-     "basis": "Gr\u00e4nges figure is from a search snippet of its site and 2025 annual report, not opened. No product-level capacity found.",
+     "basis": "Gränges figure is from a search snippet of its site and 2025 annual report, not opened. No product-level capacity found.",
      "sources": [
       {
        "url": "https://www.granges.com/globalassets/05.-investerare/04.-rapporter-och-presentationer/2026/02.-annual-report-2025/granges-annual-and-sustainability-report-2025.pdf",
@@ -2391,7 +2240,7 @@
     "priority": "medium",
     "expansions": [
      {
-      "company": "Gr\u00e4nges",
+      "company": "Gränges",
       "what": "Multi-year investment program finalized to 800 kt capacity; no fin stock data-center specific expansion found",
       "source": {
        "url": "https://www.granges.com/globalassets/05.-investerare/04.-rapporter-och-presentationer/2026/02.-annual-report-2025/granges-annual-and-sustainability-report-2025.pdf",
@@ -2446,7 +2295,7 @@
      "country": "Greece",
      "makes": "Rolled aluminium incl. brazing and fin products for heat exchangers (Elval); Halcor TALOS FIN copper-based range named for data centre cooling",
      "market_cap_usd": null,
-     "market_cap_source": "Conflicting snippets: [withheld] (undated), [withheld] (Apr 2026), [withheld] (Aug 2026); not converted or verified",
+     "market_cap_source": "[note kept private]",
      "product_revenue_share": "unknown",
      "mentions_ai": "yes",
      "new_to_engine": true,
@@ -2462,7 +2311,7 @@
      ]
     },
     {
-     "name": "Gr\u00e4nges AB",
+     "name": "Gränges AB",
      "status": "public",
      "exchange": "Nasdaq Stockholm",
      "country": "Sweden",
@@ -2641,7 +2490,7 @@
     "Product-level capacity for any maker",
     "Customer qualification times and lead times",
     "Prices, allocations or long-term agreements for fin stock",
-    "Market caps for Granges, UACJ, Kobe Steel, Cenergy (conflicting), Constellium",
+    "[note kept private]",
     "Chinese makers (Mingtai, Dingsheng, Huafeng) not confirmed",
     "Korean and Indian makers not searched",
     "Whether Novelis or Hindalco sell brazing sheet for HVAC",
@@ -2673,18 +2522,10 @@
      ]
     },
     "capacity": {
-     "value": "Unknown. Only maker-level figure: Magnetic Valley plans phase 1 of a magnetic-levitation compressor plant at 3,000 units/yr (RMB 305m), in use Dec 2028. No global, SKF, Calnetix or Waukesha figure found.",
+     "value": "[note kept private]",
      "class": "management_projection",
      "basis": "Company plan reported in a press snippet. SKF says MBx raises high-speed motor output but trade press gives no numbers.",
-     "sources": [
-      {
-       "url": "https://wap.stockstar.com/detail/IG2026111800000077",
-       "says": "Magnetic Valley (688448) plans RMB 305m for phase 1 of a magnetic-levitation compressor base, 3,000 units/yr, in use Dec 2028",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026-11-18"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Rotor-dynamic and control co-design of motor, bearings and VFD with the compressor; touchdown-bearing and ride-through validation; chiller OEM qualification of the whole compressor. Specific durations not found.",
@@ -2708,7 +2549,7 @@
      },
      {
       "what": "Self-levitating shaft without electromagnetic bearings (Emerson Copeland oil-free centrifugal)",
-      "feasibility": "Commercial product from a large cap; reduces dependence on active-magnetic-bearing suppliers.",
+      "feasibility": "[note kept private]",
       "class": "hypothesis"
      },
      {
@@ -2731,16 +2572,6 @@
        "source_type": "trade_press",
        "date": "2026-10"
       }
-     },
-     {
-      "claim": "Chinese broker report says domestic share of high-power magnetic bearings is at most 30% and of high-speed PM synchronous motors at most 20%, so China depends on imports for this product.",
-      "source": {
-       "url": "https://data.eastmoney.com/report/info/AP202607311827529777.html",
-       "says": "Search snippet only: high-power magnetic-bearing localisation at most 30%; high-speed PM motors at most 20%",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-07-31"
-      }
      }
     ],
     "pricing_power": [],
@@ -2756,20 +2587,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-10"
-      }
-     },
-     {
-      "company": "Magnetic Valley (688448.SS)",
-      "what": "RMB 305m phase-1 plant, 3,000 magnetic-levitation compressors/yr; JV with Bitzer China (Bitzer Magnetic Valley centrifugal compressor, Nanjing) and one with Epic Data for chillers",
-      "capex": "RMB 305m",
-      "timing": "in use Dec 2028",
-      "status": "announced",
-      "source": {
-       "url": "https://wap.stockstar.com/detail/IG2026111800000077",
-       "says": "Phase 1 plant and JV with Bitzer China as above",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026-11-18"
       }
      },
      {
@@ -2803,7 +2620,7 @@
      "position": "Substitute-technology entrant; makes the whole rotor system itself",
      "product_revenue_share": "Unknown; the E-Cooling compressor is pre-production. Q3 2026 net sales were $930m, mainly turbochargers",
      "market_cap_usd": null,
-     "market_cap_source": "No stated market capitalization found",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "yes",
      "qualified_with": [
@@ -2818,13 +2635,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-10-29"
-      },
-      {
-       "url": "https://finviz.com/news/411139/garrett-motions-oil-free-centrifugal-compressor-technology-advances-data-center-cooling-applications",
-       "says": "Search result title: oil-free centrifugal compressor technology advances data center cooling; Multistack selection, production H2 2027",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
       }
      ]
     },
@@ -2835,7 +2645,7 @@
      "ticker": "SKF-B",
      "country": "Sweden",
      "makes": "Active magnetic bearings plus high-speed PM motors (MBx series) for oil-free centrifugal chillers; SKF's S2M magnetic bearing business is believed to be part of SKF (not confirmed)",
-     "position": "Largest identified specialist supplier of magnetic-bearing motor systems; large cap, one line",
+     "position": "[note kept private]",
      "product_revenue_share": "Unknown; likely small versus group revenue",
      "market_cap_usd": null,
      "new_to_engine": false,
@@ -2852,14 +2662,14 @@
      ]
     },
     {
-     "name": "Magnetic Valley Technology (\u78c1\u8c37\u79d1\u6280)",
+     "name": "Magnetic Valley Technology (磁谷科技)",
      "status": "public",
      "exchange": "Shanghai STAR Market",
      "ticker": "688448",
      "country": "China",
      "makes": "Magnetic-levitation air and refrigerant compressors with in-house magnetic bearings, high-speed motors and drives; chiller JVs",
-     "position": "Vertically integrated Chinese specialist and the most direct small-cap exposure found",
-     "product_revenue_share": "Magnetic-levitation compressors are the core business; exact share not found. Nine-month 2026 revenue RMB 251m (+5.1%), net loss RMB 1.49m",
+     "position": "[note kept private]",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "market_cap_source": "Not stated in sources read",
      "new_to_engine": true,
@@ -2869,32 +2679,8 @@
       "Epic Data (JV)"
      ],
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://wap.stockstar.com/detail/IG2026111800000077",
-       "says": "Phase-1 RMB 305m plant for 3,000 units/yr by Dec 2028; JVs with Bitzer China and Epic Data; nine-month revenue RMB 251m",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026-11-18"
-      },
-      {
-       "url": "https://data.eastmoney.com/report/info/AP202607311827529777.html",
-       "says": "Broker initiation, Buy: data center demand for magnetic-levitation chillers; forecast net profit RMB 22m/184m/398m for 2026-28",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-07-31"
-      }
-     ],
-     "agreements": [
-      {
-       "counterparty": "Bitzer China",
-       "kind": "other",
-       "date": "2026-05",
-       "terms": "Joint venture for magnetic-levitation centrifugal refrigerant compressors (Nanjing)",
-       "url": "https://wap.stockstar.com/detail/IG2026111800000077",
-       "binding": "unknown"
-      }
-     ]
+     "evidence": [],
+     "agreements": []
     },
     {
      "name": "Dover Corp (Waukesha Bearings)",
@@ -2905,7 +2691,7 @@
      "sec_filer": true,
      "country": "US",
      "makes": "Waukesha Bearings Corporation is a Dover subsidiary (bearings and magnetic bearings per company name); chiller-grade production not confirmed",
-     "position": "Large cap, one line; not confirmed as a chiller supplier",
+     "position": "[note kept private]",
      "product_revenue_share": "Unknown, small",
      "market_cap_usd": null,
      "new_to_engine": false,
@@ -2969,7 +2755,7 @@
      "ticker": "EMR",
      "country": "US",
      "makes": "Oil-free centrifugal compressor with a self-levitating shaft (not active magnetic bearings); the group's HVAC compressor business is described as Copeland",
-     "position": "Alternative technology, large cap, one line",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
@@ -2984,22 +2770,14 @@
      ]
     },
     {
-     "name": "Celeroton, Sapphire Technologies, Bitzer, Xinlei (\u946b\u78ca\u80a1\u4efd)",
+     "name": "Celeroton, Sapphire Technologies, Bitzer, Xinlei (鑫磊股份)",
      "status": "unknown",
-     "makes": "Celeroton (Swiss, believed private), Sapphire Technologies (California, now taking orders for oil-free centrifugal chiller compressors), Bitzer (private German, JV with Magnetic Valley) and Xinlei (Chinese listed, named as a comparable in a broker report). Only the Sapphire and Xinlei items rest on a source read.",
+     "makes": "[note kept private]",
      "position": "Not researched further",
      "market_cap_usd": null,
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://data.eastmoney.com/report/info/AP202607311827529777.html",
-       "says": "Broker report names Xinlei, Ice Wheel Environment and Hanbell Precise as magnetic-levitation chiller comparables (snippet)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-07-31"
-      }
-     ]
+     "evidence": []
     }
    ],
    "children": [
@@ -3076,7 +2854,7 @@
    "qualified_count": "Unknown",
    "web_searches_used": 5,
    "not_checked": [
-    "Market caps of all makers (none found stated)",
+    "[note kept private]",
     "S2M ownership by SKF",
     "Synchrony, Celeroton, Nidec, NSK, Mitsubishi Electric and Japanese/Korean makers",
     "Chinese comparables Xinlei, Ice Wheel Environment, Hanbell: capacity and revenue share",
@@ -3189,7 +2967,7 @@
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "product_revenue_share": "unknown; immaterial for a large cap",
+     "product_revenue_share": "[note kept private]",
      "mentions_ai": "yes"
     },
     {
@@ -3282,7 +3060,7 @@
     "Flux price history and any shortage or allocation",
     "Japanese, Korean, Indian and Chinese listed producers (cninfo/TSE filings)",
     "Market-report demand forecasts",
-    "Market caps for any maker",
+    "[note kept private]",
     "Whether Stella Chemifa or Do-Fluoride actually sell brazing flux"
    ],
    "web_searches_used": 2,
@@ -3535,8 +3313,8 @@
    "not_checked": [
     "Press-builder lead times, order backlogs and prices",
     "Die-shop capacity, pricing and lead times",
-    "Danieli market cap and MPE share of revenue",
-    "UBE Machinery and Taiyuan Heavy ownership, market cap and MPE exposure",
+    "[note kept private]",
+    "[note kept private]",
     "Chinese press makers (e.g. CHALCO-related, Xinfa, Zhongji) and Chinese MPE tube makers' press purchases",
     "Korean and Indian press/die makers",
     "MPE demand growth tied to data center cooling",
@@ -3575,7 +3353,7 @@
      ]
     },
     "capacity": {
-     "value": "China dominates. Chinese 2025 sales (June 2026 article, snippet only): JL Mag 25,300 t (capacity 40,000 t/yr, 60,000 t/yr by 2027), Zhenghai ~24,000 t, Ningbo Yunsheng ~14,000 t, Zhong Ke San Huan ~13,000 t. Ex-China: MP Materials target ~10,000 t/yr (10X commissioning from 2028), Neo Narva 2,000 t/yr (phase 1B 5,000 t/yr planned), USA Rare Earth Stillwater 600 t/yr. Japanese makers and VAC have no capacity figure retrieved. No global total found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Chinese figures are a search summary of an unopened article; ex-China figures from a company release (verified for USAR 600 tpa) and snippets.",
      "sources": [
@@ -3585,13 +3363,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-09"
-      },
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-       "says": "JL Mag 2025 sales 25,300 t, capacity 40,000 t/yr to 60,000 t/yr by 2027; Yunsheng ~14,000 t; Zhong Ke San Huan ~13,000 t (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-17"
       }
      ]
     },
@@ -3634,11 +3405,11 @@
     "expansions": [
      {
       "company": "MP Materials",
-      "what": "Independence Facility (Fort Worth) began NdFeB magnet manufacturing December 2025; 10X campus in Northlake, TX, construction began spring 2026; group target ~10,000 t/yr",
+      "what": "[note kept private]",
       "capex": "more than $1.25 billion for 10X (company, via search snippet)",
       "timing": "10X commissioning from 2028",
       "status": "under_construction",
-      "capacity_added": "10X contributes to ~10,000 t/yr total",
+      "capacity_added": "[note kept private]",
       "class": "management_projection",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
@@ -3662,38 +3433,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-09"
-      }
-     },
-     {
-      "company": "Neo Performance Materials",
-      "what": "Narva, Estonia: 2,000 t/yr phase 1A in commercial production; phase 1B to 5,000 t/yr planned with EUR 126m EU Innovation Fund grant",
-      "capex": "about EUR 400 million estimated for expansion (press)",
-      "timing": "phase 1B 2-3 years",
-      "status": "completed",
-      "capacity_added": "2,000 t/yr, +3,000 planned",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://rareearthexchanges.com/news/neo-performance-narva-magnet-production/",
-       "says": "Neo started commercial production at Narva, 2,000 t/yr; phase 1B to 5,000 t/yr (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-10"
-      }
-     },
-     {
-      "company": "JL Mag (Jiangxi Jinli)",
-      "what": "Baotou project to lift capacity from 40,000 to 60,000 t/yr by 2027",
-      "capex": "RMB 1.05 billion (snippet)",
-      "timing": "2027",
-      "status": "announced",
-      "capacity_added": "20,000 t/yr",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-       "says": "Baotou project takes total to 60,000 t/yr in 2027 (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-17"
       }
      },
      {
@@ -3939,62 +3678,38 @@
      "status": "public",
      "exchange": "SZSE/HKEX",
      "country": "China",
-     "makes": "Sintered NdFeB; 2025 sales 25,300 t, capacity 40,000 t/yr",
+     "makes": "[note kept private]",
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-       "says": "2025 sales 25,300 t; 60,000 t/yr after Baotou project 2027.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-17"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Ningbo Yunsheng",
      "status": "public",
      "exchange": "SSE",
      "country": "China",
-     "makes": "Sintered NdFeB, ~14,000 t 2025 sales",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-       "says": "Ningbo Yunsheng ~14,000 t 2025 sales (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-17"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Zhong Ke San Huan",
      "status": "public",
      "exchange": "SZSE",
      "country": "China",
-     "makes": "Sintered NdFeB, ~13,000 t 2025 sales",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-       "says": "~13,000 t 2025 sales (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-17"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Shin-Etsu Chemical / Proterial / TDK",
      "status": "public",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Established sintered NdFeB makers outside China; large caps, magnets a small part of revenue",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "confidence": "medium",
      "evidence": [
@@ -4120,7 +3835,7 @@
    "not_checked": [
     "Chiller OEM and motor-maker magnet sourcing",
     "Capacity of Shin-Etsu, Proterial, TDK, VAC",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Outcome of China's 10 Nov 2026 export-control decision",
     "Energy Fuels-VAC acquisition details",
     "SmCo makers",
@@ -4220,7 +3935,7 @@
      },
      {
       "company": "Proterial (Hitachi Metals successor)",
-      "what": "Metglas (India) Pvt Ltd, Sri City, Andhra Pradesh, 30,000 t/yr amorphous ribbon; Proterial [withheld], Shirdi Sai Electricals [withheld]; formed 2025-06-30; construction Jan 2026, operations target Oct 2026",
+      "what": "[note kept private]",
       "status": "under_construction",
       "timing": "start target Oct 2026",
       "capacity_added": "30,000 t/yr",
@@ -4360,15 +4075,8 @@
      "exchange": "Shanghai STAR",
      "ticker": "688190",
      "country": "China",
-     "makes": "Amorphous alloy ribbon and nanocrystalline ribbon/products (cores); 2025 revenue per annual-report summary: amorphous ~RMB 1.378bn (72.9% of revenue), nanocrystalline ~RMB 350m (about 18.5%).",
+     "makes": "[note kept private]",
      "evidence": [
-      {
-       "url": "https://basic.10jqka.com.cn/688190/operate.html",
-       "says": "2025 annual data: amorphous ribbon and products RMB 1,377.8m = 72.92% of revenue; nanocrystalline RMB 350.1m",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
       {
        "url": "https://static.cninfo.com.cn/finalpage/2025-01-28/1222448110.PDF",
        "says": "Jan 2025 project closure: ultra-thin nanocrystalline project ended, proceeds redirected",
@@ -4393,16 +4101,8 @@
      "exchange": "Shenzhen",
      "ticker": "000969",
      "country": "China",
-     "makes": "Amorphous and nanocrystalline strip; unverified forum estimate of ~9,159 t nanocrystalline sold in 2025 at ~RMB 70/kg",
-     "evidence": [
-      {
-       "url": "https://www.xueqiu.com/2063701821/383873465/402833164",
-       "says": "Forum post estimating 2025 nanocrystalline volume ~9,159 t, +31% y/y",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "makes": "[note kept private]",
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null,
      "market_cap_source": "not found",
@@ -4457,7 +4157,7 @@
      "new_to_engine": false,
      "sec_filer": true,
      "cik": "0000764065",
-     "product_revenue_share": "unknown; large cap, one line"
+     "product_revenue_share": "[note kept private]"
     },
     {
      "name": "ArcelorMittal",
@@ -4651,7 +4351,7 @@
    "not_checked": [
     "Nippon Steel and JFE thin-gauge product pages and capacity (only a trade-press snippet on JFE Kurashiki)",
     "Vacuumschmelze (private, Germany) nanocrystalline/amorphous capacity",
-    "Market caps for all listed makers (none found in a stated-market-cap source)",
+    "[note kept private]",
     "Product revenue share for Nippon Kinzoku, AT&M, Baosteel",
     "Whether any chiller/compressor OEM (Danfoss Turbocor, Daikin/Trane/Carrier oil-free) actually uses amorphous/nanocrystalline or which thin NO grade; no source found",
     "Thin-gauge qualification time and lead times",
@@ -4888,7 +4588,7 @@
    "qualified_count": "unknown",
    "not_checked": [
     "Die shop identities, prices, lead times and capacity (not found)",
-    "Market caps for all listed names",
+    "[note kept private]",
     "Whether Hydro, Modine, Danfoss, Kaltra or Chinese tube makers make dies in-house",
     "Proterial and Daido Steel die steel grades",
     "Customer investments or prepayments (none found)"
@@ -5145,13 +4845,6 @@
        "class": "hypothesis",
        "date": "2025",
        "source_type": "trade_press"
-      },
-      {
-       "url": "https://www.morningstar.com/stocks/xasx/lyc/quote",
-       "says": "Market cap snippets vary [withheld]; used GuruFocus USD figure",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
       }
      ],
      "confidence": "medium"
@@ -5483,7 +5176,7 @@
     "China Rare Earth Group, Xiamen Tungsten, Shenghe, Guangsheng capacities",
     "Neo Performance Materials (Estonia) and Solvay La Rochelle heavy REE",
     "Japanese/Indian/Korean Dy/Tb makers (e.g. IREL)",
-    "Market caps for all except Lynas",
+    "[note kept private]",
     "World Dy/Tb demand tonnage forecasts to 2030",
     "Whether any chiller-compressor makers disclose Dy/Tb content or sourcing",
     "Pricing pages were search snippets only, not opened",
@@ -5503,7 +5196,7 @@
      "name": "Hanbell Precise Machinery",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "listing": "Listing unverified: the search returned mainland-A-share material for the same-named company (\u6c49\u949f\u7cbe\u673a) and none for 8478. Possible mix-up with the SZSE-listed Shanghai Hanbell; do not assert TWSE:8478 without an exchange check.",
+     "listing": "Listing unverified: the search returned mainland-A-share material for the same-named company (汉钟精机) and none for 8478. Possible mix-up with the SZSE-listed Shanghai Hanbell; do not assert TWSE:8478 without an exchange check.",
      "market_cap_usd": null,
      "product_evidence": {
       "url": "https://ejarn.com/detail.php?id=81395",
@@ -5519,19 +5212,13 @@
     },
     {
      "node_id": "mag-bearing-motors",
-     "name": "Magnetic Valley Technology (\u78c1\u8c37\u79d1\u6280)",
+     "name": "Magnetic Valley Technology (磁谷科技)",
      "verdict": "keep_flagged",
      "product": "unverified",
      "listing": "STAR 688448 plausible. Cnstock exchange-disclosure pages (2026-05) give 72,276,000 shares after restricted-stock vesting, which implies a bonus issue is pending. No price found.",
      "market_cap_usd": null,
-     "market_cap_source": "No stated market cap found. Share count only ([withheld], cnstock 2026-05). Not calculated, because no price was obtained.",
-     "product_evidence": {
-      "url": "https://wap.stockstar.com/detail/IG2026111800000077",
-      "says": "News item on the plant and JVs. I could not open it and found no company filing confirming the product.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-11-18"
-     },
+     "market_cap_source": "[note kept private]",
+     "product_evidence": null,
      "agreements": [
       {
        "counterparty": "Bitzer China",
@@ -5541,7 +5228,7 @@
      ],
      "class_corrections": [
       "Stockstar claims (plant, JVs, 9-month revenue) were marked management_projection but are a news report: hypothesis",
-      "The 2026-28 broker forecast stays hypothesis"
+      "[note kept private]"
      ]
     },
     {
@@ -5574,7 +5261,7 @@
      "name": "Arnold Magnetic Technologies (Compass Diversified)",
      "verdict": "keep",
      "product": "confirmed",
-     "listing": "Parent NYSE:CODI is correct. Arnold is a subsidiary, so CODI market cap does not apply to it.",
+     "listing": "[note kept private]",
      "market_cap_usd": null,
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/codi-20260930.htm",
@@ -5634,13 +5321,7 @@
      "product": "unverified",
      "listing": "Dual SZSE/HKEX listing is plausible but unchecked. Tickers not given.",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-      "says": "Forum/aggregator snippet with 2025 sales and capacity. Not opened.",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-06-17"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5685,13 +5366,7 @@
      "product": "unverified",
      "listing": "STAR 688190 plausible, unchecked",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://basic.10jqka.com.cn/688190/operate.html",
-      "says": "Aggregator page. Amorphous and nanocrystalline ribbon is not thin-gauge electrical steel (a different product grade), so it fits the node poorly.",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [
       "The Jan 2025 cninfo closure notice was marked hypothesis, but an exchange filing is primary. The class applies only if the document is read, and it was not."
@@ -5704,13 +5379,7 @@
      "product": "unverified",
      "listing": "SZSE:000969 plausible. Product is amorphous/nanocrystalline strip, not electrical steel. Evidence is only a forum post.",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.xueqiu.com/2063701821/383873465/402833164",
-      "says": "Forum post estimating volume; not a source",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5873,7 +5542,7 @@
      "product": "unverified",
      "listing": "ASX:LYC plausible, unchecked",
      "market_cap_usd": null,
-     "market_cap_source": "The finder's [withheld] came from a GuruFocus figure that the finder itself noted conflicts with Morningstar ([withheld]). It has no date or source I could read, so set to null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://fastmarkets.com/insights/lynas-to-produce-dysprosium-terbium-oxide-in-malaysia",
       "says": "Search-result title only (2025). No company source read.",
@@ -5896,13 +5565,7 @@
      "product": "unverified",
      "listing": "NYSE:TT correct (Irish-domiciled)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://uanalyze.com.tw/articles/6969159344",
-      "says": "News item quoting the CEO. No primary source read that confirms in-house compressors, though Trane is widely known to make its own centrifugal and screw compressors.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5931,13 +5594,7 @@
      "product": "unverified",
      "listing": "NYSE:CARR correct",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://uanalyze.com.tw/articles/2435257619",
-      "says": "News item on a Texas chiller expansion, quoted as over USD 600M. Not a compressor source.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -6036,13 +5693,7 @@
      "product": "unverified",
      "listing": "Exchange and ticker missing ('SSE' only). Probably SSE:600366, but I did not verify that.",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-      "says": "Aggregator/forum snippet with 2025 volume",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-06-17"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -6052,13 +5703,7 @@
      "product": "unverified",
      "listing": "Exchange and ticker missing ('SZSE' only). Probably SZSE:000970, but I did not verify that.",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://caifuhao.eastmoney.com/news/20260617084051461237630",
-      "says": "Aggregator/forum snippet with 2025 volume",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-06-17"
-     },
+     "product_evidence": null,
      "agreements": []
     }
    ]
@@ -6073,7 +5718,7 @@
      "product": "unverified",
      "listing": "NYSE:MOD (listing consistent with SEC filings; not re-checked for delisting, none seen)",
      "market_cap_usd": null,
-     "market_cap_source": "10-K cover states $7.39bn aggregate market value of non-affiliate shares at $142.16 on 2025-09-30. That is float-based and stale, so not used as market cap.",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": null,
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm",
@@ -6092,7 +5737,7 @@
      ],
      "class_corrections": [
       "The 10-Q evidence was marked verified for 'coils to data center customers'. That holds only for generic coils. The microchannel-specific claim must be hypothesis.",
-      "The agreement value of more than $4bn is hypothesis, as the input already says. It is guaranteed capacity, not a sales total."
+      "[note kept private]"
      ],
      "corrections": "The 10-K describes coils as primarily round tube plate fin. Microchannel is not confirmed as a Modine-made product, only coating capacity for microchannel coils (hypothesis). The data-center exposure is mainly chillers and coils. Do not tag as a microchannel brazed-aluminium maker without more evidence."
     },
@@ -6130,18 +5775,12 @@
      "product": "unverified",
      "listing": "SZSE:002050; also HKEX:02050 (H-share, per search results). Listing is plausible, not verified from a primary source.",
      "market_cap_usd": null,
-     "market_cap_source": "Guosen Securities broker note (pdf.dfcfw.com) gives total market cap about [withheld] at close [withheld] (earlier [withheld] in early April 2026). It is a broker figure that I did not open, so it is hypothesis. No FX rate was found, so USD is left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20261030/c681299469.shtml",
-      "says": "Search summary of an Oct 2026 results briefing (reported by an AI-flagged site): primary-side microchannel heat exchangers supplied in volume to global HVAC and cooling equipment makers. Secondary-side brazed plate heat exchangers are in the supply chain of top CDU makers. A snippet only, not opened. The Aug 2025 trade-press claim is also unopened.",
-      "class": "hypothesis",
-      "date": "2026-10-30",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [
-      "Market cap and the volume-supply claims must be hypothesis (broker report and AI-flagged summary)."
+      "[note kept private]"
      ],
      "corrections": "Sanhua is plausible and well known as a refrigeration components maker. It is probably already covered by Chinese analysts, so discovery value is limited. Next step: obtain the annual report (cninfo) for microchannel heat exchanger revenue."
     },
@@ -6154,13 +5793,7 @@
      "market_cap_usd": null,
      "market_cap_source": "none found",
      "market_cap_date": "",
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202607253821149034.html",
-      "says": "Search snippet only: Yinlun calls 2026 the key year for server liquid cooling industrialisation. It does not say microchannel coils.",
-      "class": "hypothesis",
-      "date": "2026-07-25",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [],
      "corrections": "Aluminium heat exchanger maker is plausible, but there is no primary source for microchannel coils for dry coolers or CDUs. Keep as unverified."
@@ -6172,7 +5805,7 @@
      "product": "unverified",
      "listing": "Borsa Italiana (Euronext Milan): LUVE. Confirmed by several aggregator listings; not a primary source.",
      "market_cap_usd": null,
-     "market_cap_source": "Investing.com aggregator shows [withheld] at [withheld] on 2026-11-13. Other aggregators range from [withheld] (Feb) to [withheld] (Apr). No FX rate found. Aggregator figures are hypothesis, so USD is null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "product_evidence": {
       "url": "https://lu-ve.com/news/luve-global-data-center-cooling-technology-made-in-usa/",
@@ -6183,7 +5816,7 @@
      },
      "agreements": [],
      "class_corrections": [],
-     "corrections": "Shares were around [withheld] by mid-Nov 2026 versus about [withheld] earlier in 2026, so the re-rating has partly happened. Not an SEC filer."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "microchannel-coils",
@@ -6296,16 +5929,10 @@
      "market_cap_usd": null,
      "market_cap_source": "none",
      "market_cap_date": "",
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605061821990970_1.pdf",
-      "says": "Broker note (not opened): auto thermal-management extrusions. MPE flat tube capacity not shown.",
-      "class": "hypothesis",
-      "date": "2026-05",
-      "source_type": "industry_report"
-     },
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [
-      "The Lixinger revenue figure is a web snippet and is hypothesis, as marked."
+      "[note kept private]"
      ],
      "corrections": "Over 90% of revenue is automotive. Data-center link is weak."
     },
@@ -6366,7 +5993,7 @@
     },
     {
      "node_id": "brazing-sheet-fin",
-     "name": "Gr\u00e4nges AB",
+     "name": "Gränges AB",
      "verdict": "keep_flagged",
      "product": "unverified",
      "listing": "Nasdaq Stockholm (not re-verified)",
@@ -6709,8 +6336,8 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "Constraint: chiller and coil capacity for data centers is committed years ahead. Position: Modine confirms in its 10-Q (filed 2026-11-04) a March 2026 long-term capacity agreement with one unnamed strategic data center customer. The agreement is reported to carry an upfront cash payment, but the amounts are not confirmed. Earnings lever: the reported figures (more than $4B of cooling products over 2027-2029 and a $165M upfront payment, from Barchart/DCD/Nasdaq summaries I did not open) are hypothesis. If real they would be a large share of Modine's revenue. Verifier correction: the 10-K describes coils as mainly round-tube plate-fin. Microchannel brazed aluminium is NOT confirmed as a Modine product. The exposure is chillers (Airedale) and coils, so do not tag it as a microchannel maker.",
-    "constraint_evidence": "Verified (SEC 10-Q): existence of a March 2026 long-term capacity agreement with an unnamed data center customer. Hypothesis: value over $4B for 2027-2029 and $165M upfront. Trane CEO remark that supplier capacity is the tighter constraint is hypothesis.",
+    "why": "[note kept private]",
+    "constraint_evidence": "[note kept private]",
     "evidence_strength": "moderate",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/67347/000110465926122523/mod-20260930x10q.htm (10-Q for quarter to 2026-09-30, filed 2026-11-04)"
@@ -6718,7 +6345,7 @@
     "open_questions": [
      "Contract value, take-or-pay terms and the margin on it (read the 8-K and the 10-Q note text).",
      "Is any microchannel coil made by Modine, or only coated?",
-     "Market cap not found (the verifier's cap_date 2025-09-30 had no value).",
+     "[note kept private]",
      "Customer identity and concentration."
     ]
    },
@@ -6735,7 +6362,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "Constraint: every brazed-aluminium coil and cold-plate line needs a controlled-atmosphere brazing furnace, a niche with few qualified makers (Abbott, Ipsen and SECO/WARWICK appear in the research; the maker count is unknown). Position: a Feb 2026 company release reports a new 1000 mm continuous CAB line for a Chinese thermal-solutions maker, with output including data center cold plates and 3D vapor chambers. Earnings lever: group 2025 revenue was PLN 745.9m, so a few CAB lines per year are material. Segment data conflict: a company release says Aluminium Process rose 38.5% in 2025, while a Quartr summary says AP and CAB fell 49%. Already known to the engine (grep hit), so it is a re-evaluation rather than a discovery.",
+    "why": "[note kept private]",
     "constraint_evidence": "No shortage, price rise or lead-time figure found. Only a company statement of growing CAB demand and one named line order. Hypothesis.",
     "evidence_strength": "weak",
     "primary_sources": [
@@ -6745,12 +6372,12 @@
     "open_questions": [
      "Resolve the AP/CAB segment conflict from the annual report.",
      "CAB order backlog and lead time.",
-     "Market cap.",
+     "[note kept private]",
      "Whether SECO/WARWICK's CAB share is real or Abbott/Ipsen dominate."
     ]
    },
    {
-    "name": "Magnetic Valley Technology (\u78c1\u8c37\u79d1\u6280)",
+    "name": "Magnetic Valley Technology (磁谷科技)",
     "ticker": "688448",
     "exchange": "Shanghai STAR Market",
     "country": "China",
@@ -6762,7 +6389,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found; no price found",
     "market_cap_date": "",
-    "why": "Constraint: oil-free chiller compressors need a matched high-speed PM motor, magnetic bearings and drive. A Chinese broker report (hypothesis) says domestic share is at most 30% for high-power magnetic bearings and at most 20% for high-speed PM motors, so the product is import-dependent. Position: magnetic-levitation compressors are its core business. It plans a 3,000 unit/yr phase 1 plant (RMB 305m, in use Dec 2028; management projection). Nine-month 2026 revenue was RMB 251m (+5.1%) with a net loss of RMB 1.49m, so it is small and not yet profitable. Earnings lever: Chinese data center chiller localisation and the plant ramp. Reported Bitzer China tie-up is unverified: a Chinese-language search found no announcement.",
+    "why": "[note kept private]",
     "constraint_evidence": "Import-dependence statement is a broker snippet (hypothesis). SKF positions MBx as shortening lead times (hypothesis). No verified shortage.",
     "evidence_strength": "weak",
     "primary_sources": [
@@ -6772,7 +6399,7 @@
     "open_questions": [
      "Data center share of sales.",
      "Bitzer China relationship, binding status and date.",
-     "Market cap and the pending bonus issue.",
+     "[note kept private]",
      "Product verification: verifier marked product unverified."
     ]
    },
@@ -6787,9 +6414,9 @@
     ],
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "aggregator pages reported about [withheld] in mid-Nov 2026 versus [withheld] earlier in 2026; not a stated market cap from a primary source, so left null",
+    "market_cap_source": "withheld: not from a filing (full value in private/)",
     "market_cap_date": null,
-    "why": "Constraint: dry coolers and condensers for data center heat rejection. Position: a heat exchanger and dry cooler maker, but microchannel share was not found. Earnings lever: data center dry cooler demand. Verifier note: the stock has already re-rated by roughly [withheld], so discovery value is partly gone. Not an SEC filer, so no primary evidence was read.",
+    "why": "[note kept private]",
     "constraint_evidence": "None found. Qualitative demand signals only (Kaltra +250% y/y data center coil sales, Modine coil growth).",
     "evidence_strength": "weak",
     "primary_sources": [
@@ -6798,7 +6425,7 @@
     "open_questions": [
      "Data center share of revenue and order backlog (company annual report/results release).",
      "Microchannel versus round-tube mix.",
-     "Primary-source market cap."
+     "[note kept private]"
     ]
    },
    {
@@ -6815,7 +6442,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "Constraint: Dy and Tb are the heavy rare earths that lift coercivity in high-temperature NdFeB (used in chiller compressor rotors; chiller-grade use is plausible but unconfirmed). China held about 99% of Dy/Tb oxide output in 2025 and has controlled exports since April 2025. Ex-China Dy oxide trades at about [withheld] the China price (trade-press snippets, hypothesis). Position: the 10-Q filed 2026-11-04 states Dy and Tb are added to most high-end permanent magnets; Phase 1 expansion (approved Q3 2026, under construction) adds up to about 21 tpa Tb oxide and 122 tpa Dy oxide. Earnings lever: small tonnage at multi-thousand-dollar per kg ex-China prices could swing a company whose uranium/vanadium mix is modest. It also has a pending VAC acquisition (10-Q headline, unconfirmed). Distance from cooling is the weak point: chiller demand is a tiny share of Dy/Tb demand.",
+    "why": "[note kept private]",
     "constraint_evidence": "IMC Rare Earths 6-K (verified): Dy and Tb under Chinese export controls since April 2025 and hardest for non-China magnet makers to secure. Prices are hypothesis. Verifier: ticker is NYSE American UUUU, not TSX:UUUU. OSC award unverified.",
     "evidence_strength": "moderate",
     "primary_sources": [
@@ -6826,7 +6453,7 @@
      "Dy/Tb not yet commercial; delivery date.",
      "Offtake contracts.",
      "VAC acquisition status.",
-     "Market cap.",
+     "[note kept private]",
      "Whether chiller motor magnets use Dy/Tb grades at all."
     ]
    },
@@ -6841,7 +6468,7 @@
     ],
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "the node data gives [withheld] with no currency, date or source; not accepted as a stated market cap",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "why": "Constraint: the only scaled ex-China Dy/Tb separator (Malaysia, since 2025), with a heavy circuit expansion starting the December 2026 quarter. Heavy product is marketed at a premium to Chinese benchmarks. Earnings lever: Dy/Tb is a small but growing share of revenue, and ex-China prices are far above China prices. The reported JARE deal (50% of heavy output; NdPr floor USD 110/kg) is unverified. Cooling link is indirect.",
     "constraint_evidence": "Ex-China Dy oxide about 3,300-4,200/kg versus 215-220/kg in China (SMM 2026-11-05, snippet, hypothesis).",
@@ -6853,7 +6480,7 @@
      "Read Lynas ASX quarterly for heavy tonnage and pricing.",
      "JARE terms and date.",
      "Currency and date of the cap figure.",
-     "Large cap: does Dy/Tb move earnings enough?"
+     "[note kept private]"
     ]
    },
    {
@@ -6878,7 +6505,7 @@
     ],
     "open_questions": [
      "Confirm DoW terms from the 8-K.",
-     "Market cap.",
+     "[note kept private]",
      "Chiller-grade magnet qualification.",
      "Whether the product is material to chiller supply at all."
     ]
@@ -6905,7 +6532,7 @@
     "open_questions": [
      "Primary source for grant.",
      "Customer contracts and chiller/HVAC share.",
-     "Market cap."
+     "[note kept private]"
     ]
    },
    {
@@ -6930,7 +6557,7 @@
     ],
     "open_questions": [
      "Customer list and chiller/HVAC share.",
-     "Market cap.",
+     "[note kept private]",
      "Ramp versus 600 t/yr."
     ]
    },
@@ -6947,7 +6574,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "Thin-gauge grain-oriented strip (GT series) for high-frequency motors. Small cap, plausibly few makers. However no shortage or demand evidence exists for chiller motors, so this is a speculative watch item rather than a strong candidate.",
+    "why": "[note kept private]",
     "constraint_evidence": "None. The research found no shortage for thin-gauge motor steel.",
     "evidence_strength": "weak",
     "primary_sources": [
@@ -6956,7 +6583,7 @@
     "open_questions": [
      "Any chiller or data center customer.",
      "Capacity and margin.",
-     "Market cap."
+     "[note kept private]"
     ]
    }
   ],
@@ -6979,7 +6606,7 @@
    },
    {
     "name": "Dover (Waukesha Bearings)",
-    "why": "Verifier dropped. Large cap, small unquantified exposure."
+    "why": "[note kept private]"
    },
    {
     "name": "Advanced Technology & Materials (AT&M)",
@@ -7014,12 +6641,12 @@
     "why": "Coils mostly captive to its own equipment; weak for the coil node."
    },
    {
-    "name": "Norsk Hydro, Elval Halcor/Cenergy, Gr\u00e4nges, Constellium, UACJ, Kobe Steel, voestalpine",
+    "name": "Norsk Hydro, Elval Halcor/Cenergy, Gränges, Constellium, UACJ, Kobe Steel, voestalpine",
     "why": "Large diversified aluminium or steel groups; data center cooling exposure remote or unquantified, no primary evidence. Elval Halcor entries are duplicated with the parent mislabelled (Viohalco versus Cenergy)."
    },
    {
     "name": "SKF, Trane, Johnson Controls, Carrier",
-    "why": "Large caps; compressors are not a material earnings swing outside the group (chillers are for Trane/JCI/Carrier, but they are well known and not new)."
+    "why": "[note kept private]"
    },
    {
     "name": "Arnold Magnetic (Compass Diversified)",
@@ -7037,7 +6664,7 @@
    "Microchannel coil inputs show no shortage evidence: MPE tube, brazing sheet, fin stock, CAB furnaces, flux and dies all lack price, allocation or lead-time data. Only qualitative demand (Kaltra +250% y/y, Kibar's 26M lb additional fin stock forecast, both hypothesis) and a CRU headline on fin stock were found.",
    "Thin-gauge electrical steel and amorphous core material: no shortage found. Tightness in GOES is a transformer issue, a different node.",
    "Verifier corrections matter: ThermoKey is inside Vertiv, SECO/WARWICK is a furnace maker not a coil maker, Hanbell's listing is unconfirmed, Energy Fuels is NYSE American UUUU (not TSX:UUUU), and Modine is not confirmed as a microchannel maker.",
-   "Verification limits: this pass used no web searches and only a few SEC probes (known-company grep; a 'magnetic bearing' buyer search returned only irrelevant filers). All market caps are null or rejected because no source-stated market capitalization was found. Most non-US names (Magnetic Valley, LU-VE, Lynas, Neo, Nippon Kinzoku) rest on trade press or aggregators and need exchange-filing checks before evaluation."
+   "[note kept private]"
   ],
   "private_watch": [
    {

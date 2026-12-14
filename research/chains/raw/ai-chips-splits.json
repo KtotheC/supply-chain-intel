@@ -1,0 +1,111 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "wet-process-grinding-equipment": {
+   "makers": [
+    {
+     "name": "Gallant Precision Machining (均豪精密)",
+     "label": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
+     "split_from": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Taiwan",
+     "ticker": "5443",
+     "exchange": "TPEx",
+     "listing_check": "TPEx:5443 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Gallant Micro Machining (均華精密)",
+     "label": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
+     "split_from": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Taiwan",
+     "ticker": "6640",
+     "exchange": "TPEx",
+     "listing_check": "TPEx:6640 as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "wafer-thinning-grinding-dicing": {
+   "makers": [
+    {
+     "name": "Amkor Technology",
+     "label": "Amkor / Akoustis GDSI",
+     "split_from": "Amkor / Akoustis GDSI",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1047127",
+     "ticker": "AMKR",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1047127 (AMKOR TECHNOLOGY, INC.) Nasdaq:AMKR [verified]"
+    }
+   ]
+  },
+  "air-bearing-stages-motion": {
+   "makers": [
+    {
+     "name": "Canon Inc (Canon Semiconductor Equipment / industrial air bearings)",
+     "cik": "0000016988",
+     "cik_basis": "same issuer as another row: its research listing TSE:7751 is a home listing of CIK 16988 named on another row of the issuer"
+    }
+   ]
+  },
+  "dicing-grinding-consumables": {
+   "makers": [
+    {
+     "name": "Mitsui Chemicals (ICT Materia / Tohcello)",
+     "cik": "0001446420",
+     "cik_basis": "same issuer as another row: its research listing TSE:4183 is a home listing of CIK 1446420 named on another row of the issuer"
+    }
+   ]
+  },
+  "electronic-specialty-gases": {
+   "makers": [
+    {
+     "name": "Mitsui Chemicals (NF3 via Shimonoseki Mitsui Chemicals)",
+     "cik": "0001446420",
+     "cik_basis": "same issuer as another row: its research listing TSE:4183 is a home listing of CIK 1446420 named on another row of the issuer"
+    }
+   ]
+  },
+  "euv-photoresist-chemicals": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu MicroSi)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "fused-silica-ule-substrates": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu Quartz)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "silicon-wafers-300mm": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu Handotai)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "wfe-deposition-etch-cmp": {
+   "makers": [
+    {
+     "name": "KLA (SPTS Technologies)",
+     "cik": "0000319201",
+     "cik_basis": "same issuer as another row: its name is that of the row 'KLA (SPTS Technologies)' (optical/inp-etch-tools), which carries CIK 319201"
+    }
+   ]
+  }
+ }
+}

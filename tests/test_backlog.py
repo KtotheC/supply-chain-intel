@@ -3,6 +3,7 @@ Run: python -m unittest discover -s tests -t ."""
 import datetime, json, os, tempfile, unittest
 from unittest import mock
 from engine import config
+from engine.ingestion.sec import identity as ID
 from engine.valuation import backlog as B
 
 TODAY = datetime.date(2026, 12, 11)
@@ -26,6 +27,9 @@ def rec(cik="100", measures=None, trend="growing", yoy=0.4, risks=(), check="ok"
                      check=dict(status=check, reason="r", corrections=[], missed=None)), **kw)
 
 SUP = dict(name="Acme", tickers=["ACM"], parts=[dict(chain="c", node_id="n", part="Part", level="filing")])
+# SEC's ticker file and a cover page as the build tests see them (D1, A2: a quote is used only for the CIK's equity_ticker,
+# the ticker a cover page types common, ordinary, ADS or LP units): synthetic
+IDENT = ID.Identity(rows=[[100, "Acme Corp", "ACM", "NYSE"]], submissions={}, covers={"100": [("Common Stock", "ACM", "NYSE")]})
 FU = dict(revenue_ttm=1.0e9, revenue_ttm_end="2026-09-30", revenue_growth_ttm=0.2, gross_margin_ttm=0.4, fcf_ttm=5e7,
           shares_yoy=0.02, shares=1e8, shares_date="2026-10-30", public_float=4e9, public_float_date="2026-06-30")
 
@@ -167,7 +171,8 @@ class TestBuildAndLicensing(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp()
         os.makedirs(os.path.join(self.d, "sectors", "datacenter", "site"))
-        self.patches = [mock.patch.object(config, "ROOT", self.d), mock.patch.object(config, "PRIVATE_DIR", os.path.join(self.d, "private"))]
+        self.patches = [mock.patch.object(config, "ROOT", self.d), mock.patch.object(config, "PRIVATE_DIR", os.path.join(self.d, "private")),
+                        mock.patch.object(ID, "default", return_value=IDENT)]
         for p in self.patches: p.start()
         self.addCleanup(lambda: [p.stop() for p in self.patches])
     def facts(self):
@@ -220,7 +225,7 @@ class TestConfirmed(unittest.TestCase):
             dict(name="B", ticker="BBB", node_id="n", verdict="not_checked", evidence=[]),
             dict(name="C", ticker="CCC", node_id="n", verdict="drop")])
         res = lambda m: dict(m, cik={"A": "0000000100", "B": "0000000200", "C": "0000000300"}[m["name"]])
-        out = B.confirmed_suppliers([chain], filing_index=lambda c: {}, resolve=res)
+        out = B.confirmed_suppliers([chain], filing_index=lambda c: {}, resolve=res, ident=ID.Identity(rows=[[100, "A Corp", "AAA", "NYSE"]], submissions={}))
         self.assertEqual(list(out), ["100"]); self.assertEqual(out["100"]["parts"][0]["part"], "Part (x)"); self.assertEqual(out["100"]["tickers"], ["AAA"])
 
 class TestHeadlineEdgeCases(unittest.TestCase):
@@ -235,6 +240,80 @@ class TestHeadlineEdgeCases(unittest.TestCase):
         rec = dict(cik="18230", measures=[hm], trend="growing", yoy_growth=1.2, yoy_basis="RPO", disclosed="yes", check=dict(status="ok"))
         c = B.analyse(rec, dict(name="X", tickers=["X"], parts=[]), dict(revenue_ttm=70e9), None, datetime.date(2026, 12, 11))
         self.assertIn("growth_other_measure", c["flags"])
+
+
+class TestListingGate(unittest.TestCase):
+    """D1: a company with no current US listing, or no current filings, fails first; the report never prints a bare
+    foreign symbol; a quote whose ticker SEC gives another CIK is dropped."""
+    def setUp(self):
+        from tests.test_listing_identity import fixture_identity, suppliers, maker
+        self.I = fixture_identity()
+        self.sup, self.maker = suppliers, maker
+
+    def build(self, recs, sups):
+        prov = mock.Mock(licensed=True); prov.quotes.return_value = {}
+        d, missing, skipped = B.build(records=dict(date="2026-12-11", companies=recs), suppliers=sups, provider=prov,
+                                      fetch=lambda u: b"{}", today=TODAY, ident=self.I)
+        return d, missing, skipped
+
+    def test_delisted_cik_fails_with_filing_reason(self):
+        sups = self.sup(self.maker("Chart Industries", "GTLS", "NYSE", "0000892553"), self.maker("Acme", "ICHR", "Nasdaq", "0001652535"))
+        self.assertEqual(sups["892553"]["tickers"], [])
+        self.assertEqual([x["symbol"] for x in sups["892553"]["ticker_conflicts"]], ["GTLS"])
+        recs = [rec("892553", measures=[paired()]), rec("1652535", measures=[paired()])]
+        d, _, _ = self.build(recs, sups)
+        by = {c["cik"]: c for c in d["companies"]}
+        self.assertEqual(by["892553"]["screen"], "fail")
+        self.assertEqual(by["892553"]["screen_reasons"][:2], ["Not reporting: reporting terminated 2026-07-29 (15-12G 0001193125-26-322203).",
+                                                              "Equity delisted 2026-07-16 (25-NSE 0000876661-26-000623); former ticker GTLS; not an investable listing."])
+        self.assertEqual([e["code"] for e in by["892553"]["eligibility"]], ["NOT_REPORTING", "EQUITY_DELISTED"])
+        self.assertEqual(by["892553"]["listing_status"]["accession"], "0000876661-26-000623")
+        self.assertEqual(d["counts"]["fail"], 1)
+        self.assertEqual(d["counts"]["pass"] + d["counts"]["watch"], 1)          # the listed company only
+
+    def test_render_never_prints_foreign_bare_symbol(self):
+        sups = self.sup(self.maker("Universal Stainless & Alloy Products", "APAM", "Euronext Amsterdam", "0000931584", status="subsidiary"),
+                        self.maker("Centerra Gold", "CG / CGAU", "TSX / NYSE", "0001854640"))
+        recs = [rec("931584", name="UNIVERSAL STAINLESS & ALLOY PRODUCTS INC", trend="shrinking", measures=[paired()]),
+                rec("1854640", name="Centerra Gold Inc.", measures=[paired()])]
+        d, missing, skipped = self.build(recs, sups)
+        md = B.render(d, missing, skipped)
+        self.assertIn("- UNIVERSAL STAINLESS & ALLOY PRODUCTS INC (no US ticker; parent listing Euronext Amsterdam:APAM): "
+                      "Not reporting: reporting terminated 2025-02-03 (15-12G 0001193125-25-018936). "
+                      "Equity delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP; not an investable listing.", md)
+        self.assertNotIn("(APAM", md); self.assertNotIn("CG,", md)
+        self.assertIn("(CGAU; listings TSX:CG / NYSE:CGAU; CIK 1854640)", md)
+
+    def test_quote_owner_mismatch_ignored(self):
+        q = dict(ticker="APAM", price=None, market_cap=123.0, date="2026-12-02", source="csv:research/market_data/quotes.csv (typed)", licensed=False)
+        sup = dict(name="Universal Stainless", tickers=["APAM"], parts=[])            # a ticker that is not this CIK's
+        c = B.analyse(rec("931584", measures=[paired()]), sup, FU, q, TODAY, ident=self.I)
+        self.assertIsNone(c["market_cap"]); self.assertIsNone(c["backlog_to_market_cap"])
+        # the same synthetic quote under the CIK SEC gives APAM is used
+        c = B.analyse(rec("1517302", measures=[paired()]), dict(sup, equity_ticker="APAM", equity_reason=None), FU, q, TODAY, ident=self.I)
+        self.assertEqual(c["market_cap"], 123.0)
+        # ... and only when it is that CIK's equity_ticker
+        c = B.analyse(rec("1517302", measures=[paired()]), dict(sup, equity_ticker=None, equity_reason="EQUITY_UNRESOLVED"), FU, q, TODAY, ident=self.I)
+        self.assertIsNone(c["market_cap"])
+        # build drops a ticker the CIK does not own before asking for quotes
+        prov = mock.Mock(licensed=True); prov.quotes.return_value = {"APAM": q}
+        d, _, _ = B.build(records=dict(date="d", companies=[rec("931584", measures=[paired()])]), suppliers={"931584": sup}, provider=prov,
+                          fetch=lambda u: b"{}", today=TODAY, ident=self.I)
+        prov.quotes.assert_not_called()
+        self.assertIsNone(d["companies"][0]["market_cap"]); self.assertEqual(d["companies"][0]["tickers"], [])
+
+    def test_no_current_filings_fails(self):
+        sup = dict(SUP, listing_status=dict(status="listed"))
+        old = dict(FU, latest_periodic=dict(form="10-Q", filed="2025-08-01", accn="0000000100-25-000001"))
+        c = run(rec(measures=[paired()]), fu=old)
+        self.assertIn("no_current_filings", c["flags"]); self.assertEqual(c["screen"], "fail")
+        self.assertTrue(c["screen_reasons"][0].startswith("SEC reports not current: the latest 10-K or 10-Q"))
+        self.assertEqual([e["code"] for e in B.eligibility(c)], ["REPORTS_NOT_CURRENT"])
+        self.assertIn("0000000100-25-000001", c["screen_reasons"][0])
+        recent = dict(FU, latest_periodic=dict(form="10-Q", filed="2026-11-01", accn="0000000100-26-000001"))
+        c = B.analyse(rec(measures=[paired()]), sup, recent, None, TODAY)
+        c["screen"], _ = B.screen(c)
+        self.assertEqual((c["screen"], c["latest_filing"]["accession"]), ("pass", "0000000100-26-000001"))
 
 
 if __name__ == "__main__":

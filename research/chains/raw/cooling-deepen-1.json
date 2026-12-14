@@ -357,7 +357,7 @@
    "not_checked": [
     "Hosokawa/SECO NdFeB-specific supply",
     "Chinese equipment maker names and listings (SZSE/SSE)",
-    "Market caps for all makers",
+    "[note kept private]",
     "Total and per-maker capacity",
     "Gasbarre, Nisshin Engineering, Shimadzu, Chugai Ro roles",
     "Export control text"
@@ -701,15 +701,7 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://portal.smallcaps.com.au/terminal/research/macro-outlook/ndpr-magnet-rare-earth-demand",
-       "says": "Search snippet: Neo focused on consistent purity before routine production capacity.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Chinese metal and alloy makers (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, China Rare Earth Resources SZSE:000831, Xiamen Tungsten SSE:600549, Ganzhou/Baotou smelters; magnet makers JL Mag, Zhong Ke San Huan, Ningbo Yunsheng with in-house alloy)",
@@ -853,11 +845,11 @@
     }
    ],
    "not_checked": [
-    "No stated market caps found for any maker; all are null.",
+    "[note kept private]",
     "Neo Performance metal/alloy output unconfirmed.",
     "MP Materials metal capacity and revenue share not quantified.",
     "Lynas, Iluka, Solvay downstream metal plans not found via search (only 1 web search used effectively).",
-    "Chinese listed makers' NdPr metal volumes and market caps not checked; Japanese/Korean alloy makers (Shin-Etsu, Proterial, TDK, Sumitomo, POSCO International) not verified.",
+    "[note kept private]",
     "Qualification lead times, substitutes feasibility and equipment makers are hypotheses.",
     "ReAlloys exchange listing not verified."
    ],
@@ -1338,7 +1330,7 @@
    ],
    "not_checked": [
     "Capacity by maker (KMP, LCM, MP, PMTCM)",
-    "Market caps (none found with a stated source)",
+    "[note kept private]",
     "Chinese, Japanese and Indian metallizers' names, listings and share of revenue",
     "Whether MP Independence makes Dy/Tb metal",
     "LS Eco Energy details and parent",
@@ -2093,7 +2085,7 @@
    "concentration": "Chinese separators hold about 98% of heavy REE separation capacity (hypothesis); ex-China only Lynas commercial.",
    "qualified_count": "Roughly 1 commercial ex-China heavy separator (Lynas); 5 to 8 at pilot or build stage.",
    "not_checked": [
-    "Market caps for all makers (no source found)",
+    "[note kept private]",
     "Lynas, Iluka, Neo, Aclara, Ucore filings (non-SEC, not opened)",
     "Ex-China heavy circuit equipment vendors",
     "Chinese separators capacities and revenue share",
@@ -2428,7 +2420,7 @@
    ],
    "not_checked": [
     "Capacity by mill and total market tonnage",
-    "Market caps of any maker (none sourced)",
+    "[note kept private]",
     "Revenue share of H13 premium steel for any public maker",
     "Chinese, Indian and Korean ESR tool-steel makers, including listed ones (Fushun/Dongbei Special Steel, Baowu, Daye Special Steel, Sanyo, Aichi, Kobe, Nippon Koshuya, Erasteel)",
     "Price and lead-time data (no primary source)",
@@ -2721,7 +2713,7 @@
     }
    ],
    "not_checked": [
-    "Asian listed makers (Envicool, Delta, AVC, Auras, Invt, Yinlun) not verified; market caps not found",
+    "[note kept private]",
     "Capacity by maker and expansions not verified",
     "Web search budget used 1 of 2"
    ],
@@ -2903,7 +2895,7 @@
      "confidence": "high",
      "sec_filer": true,
      "new_to_engine": false,
-     "position": "Top-tier global leader (large cap, one line)"
+     "position": "[note kept private]"
     },
     {
      "name": "Carrier Global",
@@ -3511,7 +3503,7 @@
    ],
    "not_checked": [
     "Per-maker capacity and unit output (none disclosed)",
-    "Stated market caps for new public makers (no source found, left null)",
+    "[note kept private]",
     "Price increases and customer prepayments for chillers",
     "Chinese, Korean and Indian makers' data center chiller revenue share",
     "Whether Lennox, Vertiv, Mitsubishi Heavy, Samsung/FlaktGroup, LG sell data center chillers (not opened)",
@@ -3819,8 +3811,8 @@
     {
      "name": "Capstone Energy Plus (Tecogen group)",
      "status": "public",
-     "exchange": "OTCQX",
-     "ticker": "CGEH",
+     "exchange": "Nasdaq",
+     "ticker": "CEPL",
      "country": "US",
      "cik": "0001009759",
      "sec_filer": true,
@@ -3837,6 +3829,9 @@
        "source_type": "company_release",
        "date": "2026-05-18"
       }
+     ],
+     "former_tickers": [
+      "CGEH"
      ]
     },
     {
@@ -3974,7 +3969,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity in MW or units by maker",
     "Japanese, Korean, Taiwanese, Indian, Chinese listed makers (Sanhua, Yinlun, Shenling, Kaori, Blue Star, Thermax) not searched",
     "Lead times and price increases",
@@ -4411,7 +4406,7 @@
    ],
    "not_checked": [
     "Web search budget (2 searches) partly used on one query only; no search on Chinese, Taiwanese, Japanese or Korean makers",
-    "Market caps for all public makers not found",
+    "[note kept private]",
     "SEC full text search found only NN Inc and Gates as filers naming liquid cooling connectors or couplings; Parker, Dover CPC, Eaton, Nitto Kohki, Envicool, Fositek not verified in primary sources",
     "Capacity, lead times, pricing and shortage evidence not found",
     "Boyd to Eaton March 2026 acquisition is from a search snippet only",
@@ -4889,7 +4884,7 @@
     {
      "name": "Boyd Corporation",
      "status": "private",
-     "parent": "Eaton? Actually acquired by Eaton announced 2025 (unverified); previously Goldman Sachs Asset Management",
+     "parent": "[note kept private]",
      "country": "US",
      "makes": "Liquid cold plates for data centers (map record)",
      "market_cap_usd": null,
@@ -4966,7 +4961,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers (no sourced figures found)",
+    "[note kept private]",
     "Whether Cooler Master, Jentech, Envicool, Delta and Boyd make cold plates (map record only)",
     "Boyd ownership (unverified, left uncertain)",
     "Other Taiwan/China/Korea/Japan makers (Forcecon, Sunon, Kaori, Taiwan Microloops, Nidec, Sanhua, Yinlun, Lite-On) not verified",
@@ -5513,11 +5508,11 @@
     }
    ],
    "not_checked": [
-    "Munters, Stulz, Schneider, Vertiv SEC/exchange filings and market caps",
+    "[note kept private]",
     "Chinese, Korean, Indian and Japanese listed makers beyond Envicool/Daikin",
     "Capacity figures, lead times and pricing actions",
     "AAON and Modine data-center revenue share and AAON expansion capex",
-    "Market caps for all makers (left null)",
+    "[note kept private]",
     "Only 1 web search used"
    ],
    "web_searches_used": 1,
@@ -5809,7 +5804,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Hisaka, Kaori, Sanhua, Yinlun and Indian/Korean makers not searched",
     "Capacity totals",
     "Lead times and prices",
@@ -5842,15 +5837,7 @@
      "value": "Not found as a sourced figure for EC fans alone. Demand tracks data center heat-rejection and air-handling build-out, which industry reports put at double-digit annual growth; no number verified.",
      "class": "hypothesis",
      "basis": "Inference from AI data center capex growth; ebm-papst data center business described as developing 'exceptionally well' (press snippet).",
-     "sources": [
-      {
-       "url": "https://www.bnnbloomberg.ca/business/2026/08/17/madison-air-solutions-to-buy-germanys-ebm-papst-in-us54-billion-deal/",
-       "says": "Reuters-sourced: equipment used in hyperscaler data centres is about a third of ebm-papst sales; deal value US$5.4bn.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-17"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. ebm-papst states more than 250 million fans installed worldwide (cumulative); no annual unit capacity by maker found.",
@@ -5884,19 +5871,7 @@
       "class": "hypothesis"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Strategic scarcity value: Madison Air agreed to acquire ebm-papst for about [withheld] ([withheld] valuation; net price [withheld] per Dealroom), signalling high valuation of EC-fan capacity tied to data centers. No price-increase or allocation evidence found.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.bnnbloomberg.ca/business/2026/08/17/madison-air-solutions-to-buy-germanys-ebm-papst-in-us54-billion-deal/",
-       "says": "Madison Air Solutions to buy Germany's ebm-papst in US$5.4 billion deal.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-17"
-      }
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [],
     "expansions": [
      {
@@ -6108,9 +6083,9 @@
     },
     {
      "name": "Chart Industries",
-     "status": "public",
-     "exchange": "NYSE",
-     "ticker": "GTLS",
+     "status": "acquired",
+     "exchange": null,
+     "ticker": null,
      "cik": "0000892553",
      "sec_filer": true,
      "makes": "Axial cooling fans, used in its air-cooled heat exchangers for data center applications",
@@ -6126,7 +6101,12 @@
      ],
      "confidence": "medium",
      "market_cap_usd": null,
-     "new_to_engine": true
+     "new_to_engine": true,
+     "former_tickers": [
+      "GTLS"
+     ],
+     "parent": "Baker Hughes Company",
+     "parent_listing": "Nasdaq:BKR"
     },
     {
      "name": "Loar Holdings (LMB Fans and Motors)",
@@ -6236,7 +6216,7 @@
    ],
    "not_checked": [
     "Annual unit capacity by maker",
-    "Market caps of public makers (none found stated)",
+    "[note kept private]",
     "Chinese, Indian and Korean EC fan makers (e.g. listed Chinese fan makers) not identified; web budget limited to one search",
     "Whether Madison Air-ebm-papst deal has closed",
     "Lead times and price increases",
@@ -6578,7 +6558,7 @@
     }
    ],
    "not_checked": [
-    "Market caps (no source found)",
+    "[note kept private]",
     "Per-maker capacity",
     "Lead times and prices",
     "Japan/Korea/Taiwan/India coil makers",
@@ -6886,7 +6866,7 @@
      "ticker": "GRC",
      "exchange": "NYSE",
      "country": "US",
-     "makes": "Self-priming and engineered centrifugal pumps; data-center exposure unknown (small-cap)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/42682/000119312526439904/grc-20261028.htm",
@@ -6942,7 +6922,7 @@
      "ticker": "6309",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Submersible and drainage pumps, small cap, circulation pumps not confirmed",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.tsurumi.co.jp",
@@ -7108,7 +7088,7 @@
    "cross_links": "[\n{\"chain\":\"ai-chips\",\"node_id\":\"pump-motors-and-drives\",\"relation\":\"shared_input\",\"explanation\":\"Same family of electric motors and drives used in dry vacuum pumps; shared makers such as Nidec.\",\"class\":\"hypothesis\",\"makers_in_common\":[\"Nidec\"]},\n{\"chain\":\"ai-chips\",\"node_id\":\"vacuum-pump-castings-rotors\",\"relation\":\"shared_input\",\"explanation\":\"Precision cast and machined pump housings and rotors, similar foundry and machining capacity.\",\"class\":\"hypothesis\"},\n{\"chain\":\"ai-chips\",\"node_id\":\"vacuum-pumps-abatement\",\"relation\":\"shared_maker\",\"explanation\":\"Ebara makes both fab vacuum pumps and building-services circulation pumps.\",\"class\":\"hypothesis\",\"makers_in_common\":[\"Ebara\"]}\n]",
    "makers_note_placeholder": "",
    "not_checked": [
-    "Market caps for all public makers (no stated-market-cap source found; left null)",
+    "[note kept private]",
     "Revenue share of data-center pumps for each maker",
     "Pump-specific capacity, lead times, price increases and expansions (only the single web search budget used; no results on Grundfos, Xylem, Wilo, Ebara plans)",
     "Chinese and Korean circulator makers beyond Shimge, Nanfang and Feilong",
@@ -7439,7 +7419,7 @@
    ],
    "not_checked": [
     "Global capacity and per-maker capacity for R1234ze, R513A, R515B",
-    "Market caps for all makers",
+    "[note kept private]",
     "Arkema, Orbia, SRF, Gujarat Fluorochemicals, Daikin, Juhua production of data center grades",
     "Dielectric fluid makers (3M exit, Shell, Castrol, Engineered Fluids)",
     "Pricing and shortage evidence",
@@ -7860,7 +7840,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Listing and ownership of KME, Luvata, Golden Dragon, Hailiang",
     "Other makers such as Aurubis, Sarkuysan, Jintian, Chinalco Luoyang",
     "Lead times and qualification",
@@ -7892,13 +7872,6 @@
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2026"
-      },
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon price-hike coverage; AI data center deployment cited for power switch shortages",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
       }
      ]
     },
@@ -7913,13 +7886,6 @@
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2026"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202602273656950791.html",
-       "says": "8-inch capacity tight; AI demand drives power semiconductor price hikes",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02-27"
       }
      ]
     },
@@ -7957,30 +7923,6 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "Power semiconductor price increases and tight 8-inch capacity in 2026 attributed to AI data center demand and cost pressure",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202602273656950791.html",
-       "says": "Cost pressure plus AI demand drive power semiconductor price hikes",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02-27"
-      },
-      "class": "hypothesis",
-      "date": "2026-02"
-     },
-     {
-      "claim": "Infineon price-hike coverage and AI-driven power switch shortage",
-      "source": {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon price hike May 2026; AI data center deployment cited as cause",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      },
-      "class": "hypothesis",
-      "date": "2026-05"
-     },
-     {
       "claim": "BorgWarner invested $500m in Wolfspeed convertible debt in 2022 in exchange for a SiC capacity corridor (minimum purchases of about $184m a year through 2029 originally). This is a customer investment and a long-term agreement in SiC, but for automotive, not chillers.",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825525000007/bwa-20241231.htm",
@@ -7993,36 +7935,8 @@
       "date": "2022-11-16"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Large IDMs raised power semiconductor prices in 2026 (Infineon); evidence is press only",
-      "source": {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon price hikes in May 2026",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      },
-      "class": "hypothesis",
-      "date": "2026-05"
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
-     {
-      "company": "Infineon (XETRA:IFX)",
-      "what": "Dresden Smart Power Fab (200/300 mm), start-up planned summer 2026; extra EUR500m for AI power capacity",
-      "capex": "EUR5bn plus EUR500m",
-      "timing": "2026",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://futurumgroup.com/insights/infineons-5-billion-dresden-fab-reshapes-the-global-power-semiconductor-supply-chain/",
-       "says": "Infineon EUR5bn Dresden fab reshapes power semiconductor supply chain",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      }
-     },
      {
       "company": "Mitsubishi Electric (TSE:6503)",
       "what": "New Fukuoka power semiconductor plant, full operation planned Oct 2026; 8-inch SiC fab being built in Kikuchi, Kumamoto",
@@ -8036,21 +7950,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-04-16"
-      }
-     },
-     {
-      "company": "StarPower (SSE:603290)",
-      "what": "Convertible bond up to RMB1.5bn approved, mainly for SiC MOSFET and GaN module capacity",
-      "capex": "up to RMB1.5bn",
-      "timing": "unknown",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "StarPower RMB1.5bn convertible bond approved for SiC/GaN module capacity",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
       }
      },
      {
@@ -8328,15 +8227,7 @@
      "country": "China",
      "makes": "IGBT and SiC modules for industrial drives, EV and renewables",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "RMB1.5bn convertible bond approved, mainly for SiC MOSFET and GaN module capacity",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
-      }
-     ],
+     "evidence": [],
      "confidence": "high",
      "market_cap_usd": null
     },
@@ -8650,7 +8541,7 @@
    "concentration": "Top 10 IGBT module makers about 85% and top 10 SiC module makers about 87% of the 2025 market (report snippet, hypothesis). Infineon leads with over 12% of EV power modules.",
    "qualified_count": "Unknown; at least 15 module makers identified, 6 or more in each of Japan, China, Europe and the US.",
    "not_checked": [
-    "Market capitalisation for every maker (no stated, sourced figure found; all null)",
+    "[note kept private]",
     "Revenue share of power modules for each maker; only Vishay noted qualitatively",
     "Per-maker module capacity",
     "Which module and controller suppliers Danfoss Turbocor, Daikin, Trane and other oil-free chiller makers actually use",
@@ -8941,7 +8832,7 @@
    ],
    "children": [],
    "not_checked": [
-    "Market caps of all makers",
+    "[note kept private]",
     "Capacity, lead times and expansion data",
     "Chiller-compressor makers' own named suppliers of impeller machines",
     "Chinese and Taiwanese listed machine tool and balancer makers",
@@ -9309,7 +9200,7 @@
    ],
    "not_checked": [
     "Primary-source evidence for any maker (only 1 web search, returned market-report pages)",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Capacity, lead times, expansions and pricing",
     "Whether Shimadzu, Ono Sokki, Meidensha, Hioki still sell the named products",
     "Ownership of Tecnomatic, Odawara, Hofmann, Balance Systems",
@@ -9571,7 +9462,7 @@
    ],
    "not_checked": [
     "Who actually makes sleeves, sensors and touchdown bearings for each compressor maker (likely captive or undisclosed)",
-    "Market caps and revenue share for any listed maker",
+    "[note kept private]",
     "Capacity, expansions, lead times, pricing",
     "Chinese, Korean and Japanese chiller-compressor makers (Midea, LG, Hitachi, Daikin, Mitsubishi Heavy) and their in-house or supplier magnetic-bearing parts",
     "SEC full-text search returned no relevant maker hits for these phrases",
@@ -9907,7 +9798,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Clad-line expansion announcements 2024-2026",
     "Chinese brazing-sheet mills beyond Mingtai/Dingsheng (Nanshan, Chalco units)",
     "Mill order backlogs of SMS, Primetals, Danieli, Achenbach"
@@ -10153,7 +10044,7 @@
    "not_checked": [
     "Sendzimir (T. Sendzimir Inc.) ownership",
     "Japanese and Korean mill builders",
-    "market caps",
+    "[note kept private]",
     "lead times and prices"
    ],
    "web_searches_used": 1,
@@ -10190,7 +10081,7 @@
      "sources": [
       {
        "url": "https://en.wikipedia.org/wiki/Mitsui_High-tec",
-       "says": "Cites a 2022 Yomiuri report putting Mitsui High-tec at about [withheld] of global motor core market (a second aggregator claims [withheld]+ of automotive traction cores, unverified).",
+       "says": "[note kept private]",
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2022"
@@ -10408,15 +10299,7 @@
      "makes": "Electrical steel laminations and stacked cores",
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://jpstock-reports.pages.dev/themes/ev/6966.T",
-       "says": "Named as expanding rival to Mitsui High-tec",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Feintool (fine blanking and lamination stamping)",
@@ -10425,15 +10308,7 @@
      "makes": "Fine-blanked and stamped motor laminations",
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://jpstock-reports.pages.dev/themes/ev/6966.T",
-       "says": "Named as rival; listing status not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Chinese lamination makers (e.g. Weite, Jinfan; listing not verified)",
@@ -10442,15 +10317,7 @@
      "makes": "Motor core laminations in lower-precision segments",
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://jpstock-reports.pages.dev/themes/ev/6966.T",
-       "says": "Names Weite and Jinfan as Chinese players",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Schuler (Andritz)",
@@ -10560,7 +10427,7 @@
    "not_checked": [
     "Capacity by maker",
     "Qualification lead times",
-    "Market caps (none found; Mitsui High-tec 6966 TSE not stated by any usable source)",
+    "[note kept private]",
     "Korean, Taiwanese, Indian lamination makers",
     "Listing status of Feintool and Chinese makers",
     "Equipment makers' listings and share",
@@ -10802,13 +10669,7 @@
      "exchange": "SSE",
      "makes": "Aluminium billet and extrusions in China (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Search hit, unopened; own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": true
     },
     {
@@ -10818,13 +10679,7 @@
      "exchange": "SZSE",
      "makes": "Billet from hydro-powered smelters (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": true
     },
     {
@@ -10834,13 +10689,7 @@
      "exchange": "HKEX",
      "makes": "Aluminium billet and alloy (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": true
     },
     {
@@ -10850,13 +10699,7 @@
      "exchange": "Bursa Malaysia",
      "makes": "Billet from Sarawak smelters and extrusion (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": true
     },
     {
@@ -10866,13 +10709,7 @@
      "exchange": "LSE / Athens",
      "makes": "Billet from Aluminium of Greece (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": true
     },
     {
@@ -10882,13 +10719,7 @@
      "exchange": "TSE",
      "makes": "Casthouse billet for in-house extrusion (heat-exchanger tube die know-how)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": false
     },
     {
@@ -10898,13 +10729,7 @@
      "exchange": "SZSE",
      "makes": "Casts own billet for MPE tube (hypothesis)",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-       "says": "Own knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "new_to_engine": false
     }
    ],
@@ -10947,7 +10772,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all makers (no stated figures obtained)",
+    "[note kept private]",
     "Capacity by maker and expansion announcements",
     "Customer sentences naming billet suppliers (--cue buy)",
     "Japanese, Korean, Taiwanese and Indian non-US filings",
@@ -11217,7 +11042,7 @@
    ],
    "not_checked": [
     "Total world ribbon capacity and per-maker tonnage (only Metglas India found)",
-    "Market caps of Yunlu and AT&M (none stated in sources)",
+    "[note kept private]",
     "Ticker and exchange for AT&M from memory, unverified",
     "Ownership of Proterial and Vacuumschmelze from memory",
     "Chinese-language sources, Chinese ribbon revenue shares",
@@ -11432,9 +11257,9 @@
    ],
    "not_checked": [
     "Merchant sleeve makers not identified",
-    "No market caps found",
+    "[note kept private]",
     "Capacity, price and lead-time data not found",
-    "Chinese, Korean, Japanese and European small caps not searched (search budget 1 used, SEC returned zero hits)",
+    "[note kept private]",
     "Whether Daikin, Trane, JCI or Carrier source sleeves externally"
    ],
    "web_searches_used": 1,
@@ -11905,7 +11730,7 @@
    "not_checked": [
     "Web search budget (1) used; no SmCo-specific capacity or price series found",
     "Chinese and Japanese maker tickers and SmCo shares are from memory, unverified",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "VAC and Electron Energy ownership not verified",
     "Lynas/Neo samarium production not confirmed",
     "China export-control status after 10 Nov 2026 not verified"
@@ -12138,7 +11963,7 @@
    "not_checked": [
     "Web search budget (1) used; no zinc-wire or equipment suppliers confirmed as specific to MPE tube",
     "SEC full-text searches (zinc arc spray, zinc flux, MPE tube, microchannel+zinc buy cue) returned zero hits",
-    "No market caps or revenue shares gathered",
+    "[note kept private]",
     "Kaltra 2026 release not read",
     "Asian tube makers (Yinlun, Hanon, Mahle) zinc process not verified"
    ],
@@ -12318,7 +12143,7 @@
     "Web search budget (1) used on a general CAB furnace query, with no results on muffle or belt makers",
     "Mesh-belt and muffle makers by name (no SEC hits for the phrases)",
     "Japanese, Chinese and Korean furnace builders",
-    "Market caps",
+    "[note kept private]",
     "Lead times and pricing"
    ],
    "web_searches_used": 1,
@@ -12473,7 +12298,7 @@
     {
      "name": "Universal Stainless & Alloy Products",
      "status": "subsidiary",
-     "parent": "Euronext Amsterdam:APAM",
+     "parent": "Aperam S.A.",
      "makes": "Tool steels among specialty steels (H13 not confirmed)",
      "new_to_engine": false,
      "confidence": "low",
@@ -12485,6 +12310,13 @@
        "source_type": "sec_filing",
        "date": "2024-03-29"
       }
+     ],
+     "cik": "0000931584",
+     "ticker": null,
+     "exchange": null,
+     "parent_listing": "Euronext Amsterdam:APAM",
+     "former_tickers": [
+      "USAP"
      ]
     },
     {
@@ -12563,7 +12395,7 @@
    "not_checked": [
     "Capacity, expansions, pricing and lead times for premium H13: no sources found",
     "Chinese, Indian and Korean makers (Dongbei Special Steel, Fushun, Mukand, others) not verified",
-    "Market caps not found",
+    "[note kept private]",
     "Daido, Proterial maker status unverified from primary source",
     "Only 1 web search used"
    ],
@@ -12936,7 +12768,7 @@
    "not_checked": [
     "Press-specific demand and order backlog",
     "Builder lead times",
-    "Market caps for all listed makers",
+    "[note kept private]",
     "Ticker and ownership of Taiyuan Heavy, UBE Machinery and Shibaura Machine extrusion businesses",
     "Other builders (Colombo, Italpresse, Chinese regional builders, Indian builders)",
     "Japanese, Korean and Chinese-language searches",
@@ -13237,7 +13069,7 @@
    "not_checked": [
     "SEC search found no 10-K/20-F filer making wire EDM; non-US makers unconfirmed beyond one search snippet",
     "Chinese listed makers (e.g. Suzhou Baoma, Beijing Agie) not checked",
-    "Market caps not found",
+    "[note kept private]",
     "Capacity, expansion, lead times and pricing not found"
    ],
    "web_searches_used": 1,
@@ -13390,7 +13222,7 @@
     "Real flux-plant equipment suppliers",
     "Japanese, Korean, Chinese and European listed fabricators",
     "Dryer and mill makers (GEA, Hosokawa Micron TSE:6277 already known)",
-    "Market caps",
+    "[note kept private]",
     "Lead times",
     "Expansion announcements by flux makers"
    ],
@@ -13850,7 +13682,7 @@
    ],
    "cross_links": "[]",
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Asian listed makers (Idemitsu, ENEOS, Sinopec, Chinese fluorochemical firms such as Juhua, Zhejiang Noah, Yongtai) not searched",
     "3M PFAS exit status unverified",
     "Capacity figures",
@@ -14035,7 +13867,7 @@
      "country": "US",
      "new_to_engine": false,
      "mentions_ai": "yes",
-     "position": "Large-cap leader",
+     "position": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.vertiv.com/en-us/about/news-and-events/corporate-news/vertiv-announces-global-launch-of-chilled-water-rear-door-heat-exchanger-for-ai-and-hpc-applications/",
@@ -14160,7 +13992,7 @@
    "not_checked": [
     "Web search budget (1 query) used; Motivair, nVent, Stulz, Envicool, Eaton, Opticool, Coolcentric offerings not verified",
     "Asian and European listed makers (e.g. Envicool SZSE:002837, Delta TWSE:2308, Rittal, Legrand, Airedale/Modine, Kehua) not checked",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Modine's exact RDHx sentence not extracted from 10-Q",
     "No RDHx market forecast, capacity, price or lead-time data found"
    ],
@@ -14560,7 +14392,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers (none found from a permitted source)",
+    "[note kept private]",
     "Capacity and lead times by maker",
     "Asian listings: Saginomiya ticker, Fujikoki, Zhejiang Dunan, Yantai/Chinese EEV makers",
     "Honeywell, Johnson Controls, Siemens data-center valve revenue shares",
@@ -15155,7 +14987,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for new public makers not found (no sourced figure)",
+    "[note kept private]",
     "Capacity, expansions, lead times and pricing for drives not found",
     "Most maker entries from own knowledge, not opened",
     "Only 1 web search used"
@@ -15367,7 +15199,7 @@
    "not_checked": [
     "Skiving machine makers (not identified)",
     "Japanese/Korean/Chinese leak-test equipment makers (e.g. listed firms in Japan/China)",
-    "Market caps",
+    "[note kept private]",
     "Private makers like Uson, Cincinnati Test Systems, Ateq (Ateq is owned by Pfeiffer-adjacent? unverified)",
     "Demand forecast and capacity",
     "Exact cross-link node ids"
@@ -15618,12 +15450,7 @@
      "product": "unverified",
      "listing": "TSX:NEO (not verified)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://portal.smallcaps.com.au/terminal/research/macro-outlook/ndpr-magnet-rare-earth-demand",
-      "says": "Snippet only; no primary evidence of metal/alloy.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "class_corrections": [],
      "corrections": "Canadian filer; no SEC filings to check."
     },
@@ -15889,7 +15716,7 @@
       "date": "2026"
      },
      "class_corrections": [],
-     "corrections": "Aggregator page only."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ree-solvent-extraction-separation",
@@ -16571,7 +16398,7 @@
      "product": "confirmed",
      "listing": "NYSE:AP",
      "market_cap_usd": null,
-     "corrections": "Confirmed again by reading the filing: Aerofin makes custom finned tube coils for OEMs, commercial, nuclear and industrial markets. Data center exposure was not shown. This is a small-cap.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/6176/000119312526454378/ap-20260930.htm",
@@ -17010,7 +16837,7 @@
       "source_type": "sec_filing",
       "date": "2026-07-30"
      },
-     "corrections": "Sitem is a JV, not separately listed; list under parent NYSE:WS. Market cap not found.",
+     "corrections": "[note kept private]",
      "class_corrections": []
     },
     {
@@ -17097,13 +16924,7 @@
      "product": "unverified",
      "listing": "XETRA:AAG (unverified; ownership changes not checked)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://markwideresearch.com/stator-winding-machine-market",
-      "says": "Aggregator snippet only; no primary source.",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-12"
-     },
+     "product_evidence": null,
      "corrections": "Aggregator only; needs annual report or company page."
     },
     {
@@ -17676,12 +17497,7 @@
      "product": "unverified",
      "listing": "SSE:600219 plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Unopened search hit",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "mpe-billet-3003",
@@ -17690,12 +17506,7 @@
      "product": "unverified",
      "listing": "SZSE:000807 plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "mpe-billet-3003",
@@ -17704,12 +17515,7 @@
      "product": "unverified",
      "listing": "HKEX:1378 plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "mpe-billet-3003",
@@ -17718,12 +17524,7 @@
      "product": "unverified",
      "listing": "Bursa Malaysia:PMETAL plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "mpe-billet-3003",
@@ -17732,12 +17533,7 @@
      "product": "unverified",
      "listing": "Athens/LSE:MTLN plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "rapid-solidification-ribbon-casting",
@@ -17752,7 +17548,7 @@
       "class": "hypothesis",
       "source_type": "industry_report"
      },
-     "corrections": "Aggregator page only; parent attribution to CISRI is unverified."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "samarium-cobalt",
@@ -17821,12 +17617,7 @@
      "product": "unverified",
      "listing": "TSE:5741 plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "mpe-billet-3003",
@@ -17835,12 +17626,7 @@
      "product": "unverified",
      "listing": "SZSE:002540 plausible; unverified",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412041641182718_1.pdf",
-      "says": "Own knowledge",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "rapid-solidification-ribbon-casting",
@@ -18430,7 +18216,7 @@
      "product": "unverified",
      "listing": "TSE:6503 correct",
      "market_cap_usd": null,
-     "corrections": "Wire EDM is a known product line, but the only source is an aggregator snippet.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.marketresearch.com/QYResearch-Group-v3531/CNC-EDM-Machine-Global-Share-41094915",
       "says": "Among top-5 EDM players (snippet)",
@@ -18446,7 +18232,7 @@
      "product": "unverified",
      "listing": "TSE:6143 correct",
      "market_cap_usd": null,
-     "corrections": "Aggregator snippet only.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.marketresearch.com/QYResearch-Group-v3531/CNC-EDM-Machine-Global-Share-41094915",
       "says": "Named top-5 EDM maker (snippet)",
@@ -18462,7 +18248,7 @@
      "product": "unverified",
      "listing": "TSE:6135 correct",
      "market_cap_usd": null,
-     "corrections": "Aggregator snippet only. Wire EDM current status not confirmed.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.marketresearch.com/QYResearch-Group-v3531/CNC-EDM-Machine-Global-Share-41094915",
       "says": "Named top-5 EDM maker (snippet)",
@@ -18494,7 +18280,7 @@
      "product": "unverified",
      "listing": "SIX:GF is the parent. I recall Georg Fischer agreeing in 2025 to sell GF Machining Solutions to the UNITED GRINDING Group, so the parent listing may no longer apply. Unverified.",
      "market_cap_usd": null,
-     "corrections": "Check divestment status. The evidence is an aggregator snippet.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.marketresearch.com/QYResearch-Group-v3531/CNC-EDM-Machine-Global-Share-41094915",
       "says": "Named top-5 (snippet)",
@@ -18868,9 +18654,9 @@
      "product": "unverified",
      "listing": "SIX Swiss Exchange:ABBN (correct)",
      "market_cap_usd": null,
-     "corrections": "The evidence is a market-research aggregator page, which is not accepted. ABB is not an SEC filer, so use ABB's own Sept 2025 press release or annual report.",
+     "corrections": "[note kept private]",
      "class_corrections": [
-      "Aggregator page: hypothesis"
+      "[note kept private]"
      ],
      "agreements": []
     },
@@ -19046,8 +18832,8 @@
     ],
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "none acceptable. Web snippets (Yahoo, TipRanks, Public.com, Syfe) give [withheld]-[withheld] for Jun-Nov 2026, from data vendors with inconsistent share counts. Not used.",
-    "market_cap_date": "",
+    "market_cap_source": "withheld: not from a filing (full value in private/)",
+    "market_cap_date": null,
     "why": "Rare earth magnets need the oxide turned into metal and alloy first, and almost nobody outside China does that. REalloys is a small US company building ex-China metal capacity: it makes metals, alloys and magnet materials at Euclid, Ohio, and funded NdPr metallization units (about one third of the upgrade budget) at a processing facility it says will give North American NdPr metal from Q1 2027. It plans heavy-rare-earth (Dy/Tb) metallization and has a term sheet with the US Army for a heavy rare earth plant at Tooele. It is small, narrowly focused on the scarce step, and the story depends on a few projects. It is not on the engine's earlier shortlist. Cooling link: the motors in oil-free chiller compressors and CDU pumps use NdFeB/Dy magnets.",
     "constraint_evidence": "Verified: the 8-K press release of 2026-11-13 says initial funding went to completing NdPr metallization units, about one third of the total upgrade budget, giving access to North American NdPr metal production from Q1 2027, and that heavy-rare-earth metallization is advancing. Management projection: all of the 2027/2030 targets. Hypothesis (from the task brief, not re-read): the ~80% NdPr metal off-take priority; China ~84% of NdPr separation; Dy/Tb ex-China oxide ~16x China prices.",
     "evidence_strength": "moderate",
@@ -19060,7 +18846,7 @@
      "How much metal does it make today versus plan; is current Euclid output anything beyond DLA pilot volumes",
      "Terms and counterparty of the ~80% off-take and who owns the processing facility",
      "Dy/Tb metallization is a plan (1H 2028 per the map); technology and funding certainty",
-     "Market cap and dilution; share count; going-concern status after the merger with Blackboxstocks",
+     "[note kept private]",
      "Direct link to chiller or CDU motor demand is indirect"
     ]
    },
@@ -19086,7 +18872,7 @@
      "Share of ULVAC revenue from rare earth magnet equipment (likely small)",
      "Who else builds strip casters outside China (Japan: Shinko, Chuo; Germany: ALD/AMG; China: many)",
      "Order book and lead times for strip casters",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -19111,7 +18897,7 @@
      "Is NN the connector maker or a precision-component supplier to a connector maker",
      "Revenue and customers for the liquid cooling line",
      "Whether any qualified supplier is truly short",
-     "Market cap and debt load"
+     "[note kept private]"
     ]
    },
    {
@@ -19137,7 +18923,7 @@
     "open_questions": [
      "BitSink backlog and customers",
      "Capacity of its dry cooler manufacturing",
-     "Cash runway and market cap",
+     "[note kept private]",
      "Whether it makes or assembles coolers"
     ]
    },
@@ -19163,7 +18949,7 @@
      "Share verified by MOPS filings or company releases",
      "Capacity expansion and customer concentration",
      "Competitors Auras (3324), Delta, Cooler Master, Jentech; who is qualified by Nvidia",
-     "Market cap"
+     "[note kept private]"
     ]
    }
   ],
@@ -19174,11 +18960,11 @@
    },
    {
     "name": "Trane, Carrier, JCI, Daikin, Mitsubishi Electric, Midea, Gree, Haier, Samsung, LG (chillers)",
-    "why": "Large caps where chillers are either a modest share of revenue or immaterial to the stock. Chillers are concentrated in the top five, but no small investable maker."
+    "why": "[note kept private]"
    },
    {
     "name": "Vertiv, Schneider, Eaton, Amphenol, Parker, Dover (CPC, SWEP), Flex, Super Micro, Sanmina, Delta Electronics",
-    "why": "Large caps; liquid cooling is a growing part but not decisive for the stock. Eaton's Boyd purchase reported by a snippet only."
+    "why": "[note kept private]"
    },
    {
     "name": "Capstone Energy Plus / Tecogen",
@@ -19198,11 +18984,11 @@
    },
    {
     "name": "Pump, VFD, valve, power semiconductor, motor-tooling, rolling-mill, billet and EDM names (Xylem, KSB, Ebara, Flowserve, Gorman-Rupp, ABB, Siemens, Infineon, onsemi, Danieli, Andritz, Sodick, etc.)",
-    "why": "These are fragmented, mature or large-cap markets with no shortage evidence; the node records themselves say not a chokepoint."
+    "why": "[note kept private]"
    },
    {
     "name": "Refrigerant and glycol producers (Chemours, Solstice, Arkema, Dow, LyondellBasell, Daikin)",
-    "why": "Large caps; refrigerants are a small part of revenue and no shortage found."
+    "why": "[note kept private]"
    },
    {
     "name": "Evolution Metals & Technologies (EMAT)",
@@ -19217,10 +19003,10 @@
    "The sharpest constraint found is upstream in magnet materials, not in the cooling hardware: ex-China NdPr metal/alloy and Dy/Tb metal are scarce, with MP selling NdPr metal under a long-term GM agreement and REalloys targeting North American NdPr metal only from Q1 2027 (SEC 8-K 2026-11-13). Oil-free chiller compressors and CDU pumps use rare earth magnets, so this is an indirect risk to the cooling build-out.",
    "Metallization is the least-served rare earth step: MP says its exports go mainly to Asia because of Asia's metallization and magnet capability, and the Dy/Tb ex-China oxide price is reported at ~16x China levels (hypothesis from Benchmark via the map).",
    "Equipment is a hidden gate: Energy Fuels needed a second strip caster to go from 1,300 to 3,600 tpa alloy. ULVAC is the one confirmed vendor found; the others (ALD/AMG, SECO/WARWICK Retech) were not confirmed for NdFeB.",
-   "The strongest direct cooling shortage evidence is for CDUs (demand 4-5x supply, up to one-year lead times, brief claim) and chillers (24-56+ week lead times, map record). Both are dominated by large caps and by Modine, already shortlisted. No shortage evidence for dry coolers (LU-VE order book up 43% is demand evidence only), quick disconnects, pumps, VFDs, EC fans or refrigerants.",
-   "Surprise: AirJoule (BitSink) and NN Inc are tiny filers that now describe dry coolers, CDUs and liquid cooling connectors in 10-Qs; liquid cooling is attracting small-cap pivots, which signals demand but also low barriers in dry coolers and CDUs.",
+   "[note kept private]",
+   "[note kept private]",
    "Quick disconnects and cold plates look supplier-concentrated by qualification (Nvidia-spec parts) but the evidence is only the map and snippets; the Taiwanese thermal-module makers (AVC, Auras) are not covered by SEC tools and need exchange-filing work.",
-   "Market caps could not be established from allowed sources for any candidate; web snippets for ALOY ([withheld]-[withheld]) were vendor figures with inconsistent share counts and were not used.",
+   "[note kept private]",
    "Search budget: 1 of 2 web searches used; SEC searches for NN Inc, REalloys, AirJoule, dry coolers and NdPr metal were done. Items not checked: ULVAC's exchange filings, AVC/Auras filings, Envicool, Nitto Kohki, Fositek, and the 10-Q/A text of REalloys (quote extraction failed)."
   ]
  },

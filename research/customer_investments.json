@@ -9,6 +9,43 @@
    "tickers": [
     "SANM"
    ],
+   "securities": [
+    {
+     "ticker": "SANM",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "10-K",
+      "accession": "0000897723-26-000048",
+      "date": "2026-11-17"
+     }
+    }
+   ],
+   "equity_ticker": "SANM",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-17",
+    "form": "10-K",
+    "accession": "0000897723-26-000048",
+    "knowable_at": "2026-11-17T19:18:24.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-17",
+    "form": "10-K",
+    "accession": "0000897723-26-000048",
+    "knowable_at": "2026-11-17T19:18:24.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "SANM",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3672",
    "buyer": "AMD",
    "documents": [
@@ -41,6 +78,43 @@
    "tickers": [
     "AAOI"
    ],
+   "securities": [
+    {
+     "ticker": "AAOI",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001437749-26-035282",
+      "date": "2026-11-05"
+     }
+    }
+   ],
+   "equity_ticker": "AAOI",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-05",
+    "form": "10-Q",
+    "accession": "0001437749-26-035282",
+    "knowable_at": "2026-11-05T21:16:58.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-05",
+    "form": "10-Q",
+    "accession": "0001437749-26-035282",
+    "knowable_at": "2026-11-05T21:16:58.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "AAOI",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Amazon",
    "documents": [
@@ -68,8 +142,64 @@
   {
    "cik": "0000894081",
    "name": "Air Transport Services Group, Inc.",
-   "tickers": [
-    "ATSG"
+   "tickers": [],
+   "securities": [
+    {
+     "ticker": "ATSG",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-25-000328",
+      "date": "2025-04-11"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED",
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2025-04-21",
+    "form": "15-12G",
+    "accession": "0000950103-25-005110",
+    "knowable_at": "2025-04-21T20:50:30.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/894081/000095010325005110/dp227947_1512g.htm",
+    "latest_periodic": {
+     "form": "10-K",
+     "date": "2025-03-03",
+     "accession": "0001437749-25-005937"
+    },
+    "note": "15-12G filed after the latest periodic report (10-K 2025-03-03)"
+   },
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2025-04-11",
+    "form": "25-NSE",
+    "accession": "0001354457-25-000328",
+    "knowable_at": "2025-04-11T20:21:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/894081/000135445725000328/xslF25X02/primary_doc.xml",
+    "former_ticker": "ATSG",
+    "security_type": "common"
+   },
+   "eligibility": [
+    {
+     "code": "NOT_REPORTING",
+     "reason": "Not reporting: reporting terminated 2025-04-21 (15-12G 0000950103-25-005110)."
+    },
+    {
+     "code": "EQUITY_DELISTED",
+     "reason": "Equity delisted 2025-04-11 (25-NSE 0001354457-25-000328); former ticker ATSG; not an investable listing."
+    }
+   ],
+   "former_tickers": [
+    {
+     "ticker": "ATSG",
+     "security_type": "common",
+     "listing": "delisted"
+    }
    ],
    "sic": "4513",
    "buyer": "Amazon",
@@ -101,6 +231,43 @@
    "tickers": [
     "ALAB"
    ],
+   "securities": [
+    {
+     "ticker": "ALAB",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001736297-26-000045",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "ALAB",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001736297-26-000045",
+    "knowable_at": "2026-11-03T22:35:42.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001736297-26-000045",
+    "knowable_at": "2026-11-03T22:35:42.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "ALAB",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Amazon",
    "documents": [
@@ -148,6 +315,43 @@
    "tickers": [
     "MRVL"
    ],
+   "securities": [
+    {
+     "ticker": "MRVL",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001835632-26-000034",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "equity_ticker": "MRVL",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MRVL",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Amazon",
    "documents": [
@@ -170,7 +374,7 @@
    "amounts_seen": [],
    "status": "confirmed",
    "relevance": "datacenter",
-   "review": "Amazon warrant for 1,045,171 shares (2025-12). Large cap."
+   "review": "[note kept private]"
   },
   {
    "cik": "0000804328",
@@ -178,6 +382,43 @@
    "tickers": [
     "QCOM"
    ],
+   "securities": [
+    {
+     "ticker": "QCOM",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-K",
+      "accession": "0000804328-26-000128",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "QCOM",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-K",
+    "accession": "0000804328-26-000128",
+    "knowable_at": "2026-11-04T21:04:51.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-K",
+    "accession": "0000804328-26-000128",
+    "knowable_at": "2026-11-04T21:04:51.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "QCOM",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3663",
    "buyer": "Amazon",
    "documents": [
@@ -208,6 +449,43 @@
    "tickers": [
     "RIVN"
    ],
+   "securities": [
+    {
+     "ticker": "RIVN",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001874178-26-000066",
+      "date": "2026-10-29"
+     }
+    }
+   ],
+   "equity_ticker": "RIVN",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0001874178-26-000066",
+    "knowable_at": "2026-10-29T21:05:46.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0001874178-26-000066",
+    "knowable_at": "2026-10-29T21:05:46.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "RIVN",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3711",
    "buyer": "Amazon",
    "documents": [
@@ -238,6 +516,43 @@
    "tickers": [
     "SNX"
    ],
+   "securities": [
+    {
+     "ticker": "SNX",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-064256",
+      "date": "2026-10-01"
+     }
+    }
+   ],
+   "equity_ticker": "SNX",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-01",
+    "form": "10-Q",
+    "accession": "0001628280-26-064256",
+    "knowable_at": "2026-10-01T20:17:05.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026064256/snx-20260831.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-01",
+    "form": "10-Q",
+    "accession": "0001628280-26-064256",
+    "knowable_at": "2026-10-01T20:17:05.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "SNX",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "5045",
    "buyer": "Amazon",
    "documents": [
@@ -268,6 +583,43 @@
    "tickers": [
     "MP"
    ],
+   "securities": [
+    {
+     "ticker": "MP",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001801368-26-000057",
+      "date": "2026-11-06"
+     }
+    }
+   ],
+   "equity_ticker": "MP",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-06",
+    "form": "10-Q",
+    "accession": "0001801368-26-000057",
+    "knowable_at": "2026-11-05T23:13:56.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-06",
+    "form": "10-Q",
+    "accession": "0001801368-26-000057",
+    "knowable_at": "2026-11-05T23:13:56.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MP",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "1000",
    "buyer": "Apple",
    "documents": [
@@ -300,6 +652,55 @@
    "tickers": [
     "ACHR"
    ],
+   "securities": [
+    {
+     "ticker": "ACHR",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001824502-26-000089",
+      "date": "2026-11-09"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "warrant",
+     "title": "[note kept private]",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-26-000755",
+      "date": "2026-09-16"
+     }
+    }
+   ],
+   "equity_ticker": "ACHR",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001824502-26-000089",
+    "knowable_at": "2026-11-09T22:02:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000089/achr-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001824502-26-000089",
+    "knowable_at": "2026-11-09T22:02:12.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "ACHR",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3721",
    "buyer": "Boeing",
    "documents": [
@@ -330,6 +731,43 @@
    "tickers": [
     "AXTI"
    ],
+   "securities": [
+    {
+     "ticker": "AXTI",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001437749-26-036542",
+      "date": "2026-11-12"
+     }
+    }
+   ],
+   "equity_ticker": "AXTI",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-12",
+    "form": "10-Q",
+    "accession": "0001437749-26-036542",
+    "knowable_at": "2026-11-12T21:00:49.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-12",
+    "form": "10-Q",
+    "accession": "0001437749-26-036542",
+    "knowable_at": "2026-11-12T21:00:49.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "AXTI",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Coherent",
    "documents": [
@@ -362,6 +800,43 @@
    "tickers": [
     "APLD"
    ],
+   "securities": [
+    {
+     "ticker": "APLD",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001144879-26-000059",
+      "date": "2026-10-07"
+     }
+    }
+   ],
+   "equity_ticker": "APLD",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-07",
+    "form": "10-Q",
+    "accession": "0001144879-26-000059",
+    "knowable_at": "2026-10-07T21:19:29.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-07",
+    "form": "10-Q",
+    "accession": "0001144879-26-000059",
+    "knowable_at": "2026-10-07T21:19:29.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "APLD",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "7374",
    "buyer": "CoreWeave",
    "documents": [
@@ -421,6 +896,43 @@
    "tickers": [
     "BLZE"
    ],
+   "securities": [
+    {
+     "ticker": "BLZE",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-068869",
+      "date": "2026-11-02"
+     }
+    }
+   ],
+   "equity_ticker": "BLZE",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-02",
+    "form": "10-Q",
+    "accession": "0001628280-26-068869",
+    "knowable_at": "2026-11-02T21:06:25.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1462056/000162828026068869/blze-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-02",
+    "form": "10-Q",
+    "accession": "0001628280-26-068869",
+    "knowable_at": "2026-11-02T21:06:25.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "BLZE",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "7372",
    "buyer": "CoreWeave",
    "documents": [
@@ -464,6 +976,55 @@
     "GEG",
     "GEGGL"
    ],
+   "securities": [
+    {
+     "ticker": "GEG",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001193125-26-447533",
+      "date": "2026-11-04"
+     }
+    },
+    {
+     "ticker": "GEGGL",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "debt",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001193125-26-447533",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "GEG",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001193125-26-447533",
+    "knowable_at": "2026-11-04T21:56:52.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831096/000119312526447533/geg-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001193125-26-447533",
+    "knowable_at": "2026-11-04T21:56:52.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "GEG",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "7372",
    "buyer": "CoreWeave",
    "documents": [
@@ -519,6 +1080,43 @@
    "tickers": [
     "FJET"
    ],
+   "securities": [
+    {
+     "ticker": "FJET",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001062993-26-006081",
+      "date": "2026-11-16"
+     }
+    }
+   ],
+   "equity_ticker": "FJET",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-16",
+    "form": "10-Q",
+    "accession": "0001062993-26-006081",
+    "knowable_at": "2026-11-16T21:16:37.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326006081/form10q.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-16",
+    "form": "10-Q",
+    "accession": "0001062993-26-006081",
+    "knowable_at": "2026-11-16T21:16:37.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "FJET",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "4512",
    "buyer": "GE Aerospace",
    "documents": [
@@ -552,6 +1150,67 @@
     "AIRJ",
     "AIRJW"
    ],
+   "securities": [
+    {
+     "ticker": "AIRJ",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001855474-26-000006",
+      "date": "2026-11-16"
+     }
+    },
+    {
+     "ticker": "AIRJW",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "warrant",
+     "title": "Warrants to purchase Class A common stock",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001855474-26-000006",
+      "date": "2026-11-16"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "unknown",
+     "title": "Unit",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-24-000147",
+      "date": "2024-03-14"
+     }
+    }
+   ],
+   "equity_ticker": "AIRJ",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-16",
+    "form": "10-Q",
+    "accession": "0001855474-26-000006",
+    "knowable_at": "2026-11-16T14:15:45.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855474/000185547426000006/airj-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-16",
+    "form": "10-Q",
+    "accession": "0001855474-26-000006",
+    "knowable_at": "2026-11-16T14:15:45.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "AIRJ",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3585",
    "buyer": "GE Vernova",
    "documents": [
@@ -582,8 +1241,63 @@
    "cik": "0001780312",
    "name": "AST SpaceMobile, Inc.",
    "tickers": [
-    "ASTS",
-    "ASTSW"
+    "ASTS"
+   ],
+   "securities": [
+    {
+     "ticker": "ASTS",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001193125-26-453759",
+      "date": "2026-11-09"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "warrant",
+     "title": "Warrant",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-24-000729",
+      "date": "2024-09-27"
+     }
+    }
+   ],
+   "equity_ticker": "ASTS",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453759",
+    "knowable_at": "2026-11-09T21:50:49.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453759",
+    "knowable_at": "2026-11-09T21:50:49.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "ASTS",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
+   "former_tickers": [
+    {
+     "ticker": "ASTSW",
+     "security_type": "unknown",
+     "listing": "not in SEC company_tickers_exchange.json"
+    }
    ],
    "sic": "4899",
    "buyer": "Google",
@@ -627,6 +1341,43 @@
    "tickers": [
     "MRVL"
    ],
+   "securities": [
+    {
+     "ticker": "MRVL",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001835632-26-000034",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "equity_ticker": "MRVL",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MRVL",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Google",
    "documents": [
@@ -649,14 +1400,74 @@
    "amounts_seen": [],
    "status": "confirmed",
    "relevance": "datacenter",
-   "review": "Google warrant for up to 58,970,907 shares at $206.58 (2026-08-18). Large cap."
+   "review": "[note kept private]"
   },
   {
    "cik": "0001819438",
    "name": "ESS Tech, Inc.",
    "tickers": [
-    "GWH",
-    "GWH-WT"
+    "GWHTQ"
+   ],
+   "securities": [
+    {
+     "ticker": "GWHTQ",
+     "exchange": "OTC",
+     "listing": "otc",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001819438-26-000074",
+      "date": "2026-08-11"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "warrant",
+     "title": "[note kept private]",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-26-000595",
+      "date": "2026-07-02"
+     }
+    }
+   ],
+   "equity_ticker": "GWHTQ",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-08-11",
+    "form": "10-Q",
+    "accession": "0001819438-26-000074",
+    "knowable_at": "2026-08-11T20:21:54.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819438/000181943826000074/ghw-20260630.htm"
+   },
+   "listing_status": {
+    "status": "otc",
+    "scope": "equity class",
+    "date": "2026-08-11",
+    "form": "10-Q",
+    "accession": "0001819438-26-000074",
+    "knowable_at": "2026-08-11T20:21:54.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "GWHTQ",
+    "exchange": "OTC",
+    "security_type": "common"
+   },
+   "eligibility": [],
+   "former_tickers": [
+    {
+     "ticker": "GWH",
+     "security_type": "unknown",
+     "listing": "not in SEC company_tickers_exchange.json"
+    },
+    {
+     "ticker": "GWH-WT",
+     "security_type": "unknown",
+     "listing": "not in SEC company_tickers_exchange.json"
+    }
    ],
    "sic": "3690",
    "buyer": "Honeywell",
@@ -687,9 +1498,81 @@
   {
    "cik": "0001835512",
    "name": "Terran Orbital Corp",
-   "tickers": [
-    "LLAP",
-    "LLAPW"
+   "tickers": [],
+   "securities": [
+    {
+     "ticker": "LLAP",
+     "exchange": "NYSE",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-24-001023",
+      "date": "2024-10-30"
+     }
+    },
+    {
+     "ticker": "LLAP-WS",
+     "exchange": "NYSE",
+     "listing": "delisted",
+     "security_type": "warrant",
+     "title": "[note kept private]",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-24-000841",
+      "date": "2024-09-10"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED",
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2024-11-12",
+    "form": "15-12G",
+    "accession": "0001123292-24-000342",
+    "knowable_at": "2024-11-12T21:54:02.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835512/000112329224000342/terran15.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2024-08-12",
+     "accession": "0000950170-24-095049"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2024-08-12)"
+   },
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2024-10-30",
+    "form": "25-NSE",
+    "accession": "0000876661-24-001023",
+    "knowable_at": "2024-10-30T12:24:17.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835512/000087666124001023/xslF25X02/primary_doc.xml",
+    "former_ticker": "LLAP",
+    "security_type": "common"
+   },
+   "eligibility": [
+    {
+     "code": "NOT_REPORTING",
+     "reason": "Not reporting: reporting terminated 2024-11-12 (15-12G 0001123292-24-000342)."
+    },
+    {
+     "code": "EQUITY_DELISTED",
+     "reason": "Equity delisted 2024-10-30 (25-NSE 0000876661-24-001023); former ticker LLAP; not an investable listing."
+    }
+   ],
+   "former_tickers": [
+    {
+     "ticker": "LLAP",
+     "security_type": "common",
+     "listing": "delisted"
+    },
+    {
+     "ticker": "LLAPW",
+     "security_type": "unknown",
+     "listing": "not in SEC company_tickers_exchange.json"
+    }
    ],
    "sic": "3760",
    "buyer": "Lockheed Martin",
@@ -764,6 +1647,43 @@
    "tickers": [
     "MRVL"
    ],
+   "securities": [
+    {
+     "ticker": "MRVL",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001835632-26-000034",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "equity_ticker": "MRVL",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MRVL",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Lumentum",
    "documents": [
@@ -794,6 +1714,43 @@
    "tickers": [
     "AMD"
    ],
+   "securities": [
+    {
+     "ticker": "AMD",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000002488-26-000191",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "AMD",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000002488-26-000191",
+    "knowable_at": "2026-11-03T23:00:17.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000002488-26-000191",
+    "knowable_at": "2026-11-03T23:00:17.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "AMD",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Meta",
    "documents": [
@@ -828,7 +1785,7 @@
    "amounts_seen": [],
    "status": "confirmed",
    "relevance": "datacenter",
-   "review": "Meta warrant for 160M AMD shares (2026-02-23). Large cap."
+   "review": "[note kept private]"
   },
   {
    "cik": "0001282631",
@@ -836,6 +1793,43 @@
    "tickers": [
     "NLST"
    ],
+   "securities": [
+    {
+     "ticker": "NLST",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-K",
+      "accession": "0001104659-26-032152",
+      "date": "2026-03-19"
+     }
+    }
+   ],
+   "equity_ticker": "NLST",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-10",
+    "form": "10-Q",
+    "accession": "0001104659-26-125311",
+    "knowable_at": "2026-11-10T21:58:36.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926125311/nlst-20260926x10q.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-03-19",
+    "form": "10-K",
+    "accession": "0001104659-26-032152",
+    "knowable_at": "2026-03-19T21:00:29.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "NLST",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "Micron",
    "documents": [
@@ -873,6 +1867,43 @@
    "tickers": [
     "SVCO"
    ],
+   "securities": [
+    {
+     "ticker": "SVCO",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-070257",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "SVCO",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001628280-26-070257",
+    "knowable_at": "2026-11-04T22:01:09.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026070257/svco-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001628280-26-070257",
+    "knowable_at": "2026-11-04T22:01:09.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "SVCO",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "7372",
    "buyer": "Micron",
    "documents": [
@@ -910,6 +1941,43 @@
    "tickers": [
     "ATEN"
    ],
+   "securities": [
+    {
+     "ticker": "ATEN",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-071687",
+      "date": "2026-11-06"
+     }
+    }
+   ],
+   "equity_ticker": "ATEN",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-06",
+    "form": "10-Q",
+    "accession": "0001628280-26-071687",
+    "knowable_at": "2026-11-06T21:14:19.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1580808/000162828026071687/aten-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-06",
+    "form": "10-Q",
+    "accession": "0001628280-26-071687",
+    "knowable_at": "2026-11-06T21:14:19.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "ATEN",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3576",
    "buyer": "Microsoft",
    "documents": [
@@ -950,8 +2018,63 @@
    "cik": "0001823878",
    "name": "PLAYSTUDIOS, Inc.",
    "tickers": [
-    "MYPS",
-    "MYPSW"
+    "MYPS"
+   ],
+   "securities": [
+    {
+     "ticker": "MYPS",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Class A common stock",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001823878-26-000070",
+      "date": "2026-11-05"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "warrant",
+     "title": "warrants",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-26-000587",
+      "date": "2026-06-17"
+     }
+    }
+   ],
+   "equity_ticker": "MYPS",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-05",
+    "form": "10-Q",
+    "accession": "0001823878-26-000070",
+    "knowable_at": "2026-11-05T22:02:55.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000070/myps-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-05",
+    "form": "10-Q",
+    "accession": "0001823878-26-000070",
+    "knowable_at": "2026-11-05T22:02:55.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MYPS",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
+   "former_tickers": [
+    {
+     "ticker": "MYPSW",
+     "security_type": "unknown",
+     "listing": "not in SEC company_tickers_exchange.json"
+    }
    ],
    "sic": "7372",
    "buyer": "Microsoft",
@@ -985,6 +2108,43 @@
    "tickers": [
     "BIRD"
    ],
+   "securities": [
+    {
+     "ticker": "BIRD",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001437749-26-036625",
+      "date": "2026-11-13"
+     }
+    }
+   ],
+   "equity_ticker": "BIRD",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-13",
+    "form": "10-Q",
+    "accession": "0001437749-26-036625",
+    "knowable_at": "2026-11-12T22:46:51.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653909/000143774926036625/bird20260930_10q.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-13",
+    "form": "10-Q",
+    "accession": "0001437749-26-036625",
+    "knowable_at": "2026-11-12T22:46:51.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "BIRD",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "2300",
    "buyer": "NVIDIA",
    "documents": [
@@ -1027,6 +2187,43 @@
    "tickers": [
     "APLD"
    ],
+   "securities": [
+    {
+     "ticker": "APLD",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001144879-26-000059",
+      "date": "2026-10-07"
+     }
+    }
+   ],
+   "equity_ticker": "APLD",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-07",
+    "form": "10-Q",
+    "accession": "0001144879-26-000059",
+    "knowable_at": "2026-10-07T21:19:29.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-07",
+    "form": "10-Q",
+    "accession": "0001144879-26-000059",
+    "knowable_at": "2026-10-07T21:19:29.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "APLD",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "7374",
    "buyer": "NVIDIA",
    "documents": [
@@ -1057,6 +2254,43 @@
    "tickers": [
     "COHR"
    ],
+   "securities": [
+    {
+     "ticker": "COHR",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Stock, no par value",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000820318-26-000023",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "COHR",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000820318-26-000023",
+    "knowable_at": "2026-11-04T21:06:23.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000820318-26-000023",
+    "knowable_at": "2026-11-04T21:06:23.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "COHR",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3827",
    "buyer": "NVIDIA",
    "documents": [
@@ -1089,6 +2323,55 @@
    "tickers": [
     "GLW"
    ],
+   "securities": [
+    {
+     "ticker": "GLW",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000024741-26-000279",
+      "date": "2026-10-29"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "title": "[note kept private]",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-26-000439",
+      "date": "2026-05-15"
+     }
+    }
+   ],
+   "equity_ticker": "GLW",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0000024741-26-000279",
+    "knowable_at": "2026-10-29T14:55:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0000024741-26-000279",
+    "knowable_at": "2026-10-29T14:55:04.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "GLW",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3357",
    "buyer": "NVIDIA",
    "documents": [
@@ -1121,6 +2404,43 @@
    "tickers": [
     "INTC"
    ],
+   "securities": [
+    {
+     "ticker": "INTC",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000050863-26-000191",
+      "date": "2026-10-30"
+     }
+    }
+   ],
+   "equity_ticker": "INTC",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-30",
+    "form": "10-Q",
+    "accession": "0000050863-26-000191",
+    "knowable_at": "2026-10-29T22:50:31.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-30",
+    "form": "10-Q",
+    "accession": "0000050863-26-000191",
+    "knowable_at": "2026-10-29T22:50:31.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "INTC",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "NVIDIA",
    "documents": [
@@ -1165,6 +2485,43 @@
    "tickers": [
     "LITE"
    ],
+   "securities": [
+    {
+     "ticker": "LITE",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-069615",
+      "date": "2026-11-03"
+     }
+    }
+   ],
+   "equity_ticker": "LITE",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001628280-26-069615",
+    "knowable_at": "2026-11-03T21:53:05.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001628280-26-069615",
+    "knowable_at": "2026-11-03T21:53:05.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "LITE",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3669",
    "buyer": "NVIDIA",
    "documents": [
@@ -1195,6 +2552,43 @@
    "tickers": [
     "MRVL"
    ],
+   "securities": [
+    {
+     "ticker": "MRVL",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001835632-26-000034",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "equity_ticker": "MRVL",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-12-01",
+    "form": "10-Q",
+    "accession": "0001835632-26-000034",
+    "knowable_at": "2026-12-01T21:15:04.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "MRVL",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "NVIDIA",
    "documents": [
@@ -1225,6 +2619,43 @@
    "tickers": [
     "AMD"
    ],
+   "securities": [
+    {
+     "ticker": "AMD",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000002488-26-000191",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "AMD",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000002488-26-000191",
+    "knowable_at": "2026-11-03T23:00:17.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0000002488-26-000191",
+    "knowable_at": "2026-11-03T23:00:17.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "AMD",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3674",
    "buyer": "OpenAI",
    "documents": [
@@ -1247,7 +2678,7 @@
    "amounts_seen": [],
    "status": "confirmed",
    "relevance": "datacenter",
-   "review": "OpenAI warrant for 160M AMD shares (2025-10). Large cap."
+   "review": "[note kept private]"
   },
   {
    "cik": "0001664703",
@@ -1255,6 +2686,43 @@
    "tickers": [
     "BE"
    ],
+   "securities": [
+    {
+     "ticker": "BE",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-066931",
+      "date": "2026-10-22"
+     }
+    }
+   ],
+   "equity_ticker": "BE",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-22",
+    "form": "10-Q",
+    "accession": "0001628280-26-066931",
+    "knowable_at": "2026-10-22T21:25:55.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-22",
+    "form": "10-Q",
+    "accession": "0001628280-26-066931",
+    "knowable_at": "2026-10-22T21:25:55.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "BE",
+    "exchange": "NYSE",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3620",
    "buyer": "Oracle",
    "documents": [
@@ -1297,6 +2765,43 @@
    "tickers": [
     "RUN"
    ],
+   "securities": [
+    {
+     "ticker": "RUN",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-070158",
+      "date": "2026-11-04"
+     }
+    }
+   ],
+   "equity_ticker": "RUN",
+   "equity_reason": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001628280-26-070158",
+    "knowable_at": "2026-11-04T21:14:19.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-04",
+    "form": "10-Q",
+    "accession": "0001628280-26-070158",
+    "knowable_at": "2026-11-04T21:14:19.000Z",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "ticker": "RUN",
+    "exchange": "Nasdaq",
+    "security_type": "common"
+   },
+   "eligibility": [],
    "sic": "3690",
    "buyer": "Tesla",
    "documents": [
@@ -1324,5 +2829,6 @@
    "review": "The convertible notes are Sunrun's own; Tesla is a marketing partner."
   }
  ],
- "reviewed": "2026-12-04 from the quoted sentence and, where recorded, the primary 8-K"
+ "reviewed": "2026-12-04 from the quoted sentence and, where recorded, the primary 8-K",
+ "identity_note": "[note kept private]"
 }

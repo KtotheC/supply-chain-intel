@@ -1,13 +1,21 @@
 """Tests for the EDGAR parts builder. Offline: search, quotes, fetch and profile are mocked from fixtures.
 Run: python -m unittest discover -s tests -t ."""
-import json, os, tempfile, unittest
+import copy, io, json, os, tempfile, unittest
 from unittest import mock
 from engine import config
 from engine.discovery import parts as P, product_search as ps, sec_search
 from engine.ingestion.market_data import licensing as LIC
+from engine.ingestion.sec import identity as ID
 
 FIX = os.path.join(config.ROOT, "tests", "fixtures", "parts")
 def fx(n): return json.load(open(os.path.join(FIX, n)))
+
+from tests.test_listing_identity import sec_doc, subs
+# synthetic SEC filings for the toy filers (A2: the security type of a ticker comes from a cover page): a 10-Q whose cover
+# page types ALPH (CIK 1) and BETA (CIK 2) common stock; BETA-B is on no cover page, so it is never the equity line
+PARTS_SUBS = {"1": subs(("10-Q", "2026-05-01", "0000000001-26-000001", "")), "2": subs(("10-Q", "2026-05-01", "0000000002-26-000001", ""))}
+PARTS_COVERS = {"0000000001-26-000001": [("Common Stock", "ALPH", "NYSE")], "0000000002-26-000001": [("Common Stock", "BETA", "NASDAQ")]}
+def doc(url): return sec_doc(url, PARTS_SUBS, PARTS_COVERS)
 
 class T(unittest.TestCase):
     def setUp(self):
@@ -21,7 +29,7 @@ class T(unittest.TestCase):
             return dict(filers=self.search_data.get(phrase, {}).get(cue, []))
         def quotes(url, phrase, n=3, width=320):
             self.quote_calls.append(url); return [f"we make {phrase} ({url})"]
-        def fetch(url, **k): return json.dumps(fx("tickers_exchange.json")).encode()
+        def fetch(url, **k): return doc(url) or json.dumps(fx("tickers_exchange.json")).encode()
         prof = fx("profile.json")
         def quote_fn(tickers):
             return {"ALPH": dict(price=100.0, date="2026-01-01", source="csv", licensed=self.licensed)}
@@ -34,6 +42,18 @@ class T(unittest.TestCase):
         return P.build("s", "toy", phrases=1, top=10, **k)
 
     def part(self, d): return d["parts"][0]
+
+    def test_report_writes_research_symbols_with_their_exchange(self):
+        # D1: a research row without a CIK shows EXCHANGE:SYMBOL; an SEC filer shows SEC's tickers. A research symbol with no
+        # usable exchange (a placeholder such as "unknown") is not printed at all: it cannot be checked, and a bare symbol reads
+        # as a US ticker (D1 round 3; it used to print bare)
+        self.assertEqual(P.tk(dict(tickers=["MTX"], exchange="XETRA", source="research")), "XETRA:MTX")
+        self.assertEqual(P.tk(dict(tickers=["MTX"], exchange="NYSE", cik="0000891014", source="edgar")), "MTX")
+        self.assertEqual(P.tk(dict(tickers=["ACCV"], exchange="unknown", source="research")), "no ticker")
+        self.assertEqual(P.tk(dict(tickers=[], source="research")), "no ticker")
+        # rows written by research_identity: SEC tickers bare, research listings as EXCHANGE:SYMBOL, a parent listing named as one
+        self.assertEqual(P.tk(dict(cik="0001854640", tickers=["CGAU"], listings=["TSX:CG", "NYSE:CGAU"], source="research")), "CGAU, TSX:CG")
+        self.assertEqual(P.tk(dict(tickers=["CAT"], exchange="NYSE", listings=[], parent_listing="NYSE:CAT", source="research")), "parent NYSE:CAT")
 
     def test_terminal_skipped_unless_named(self):
         self.assertEqual([p["node_id"] for p in self.build()["parts"]], ["castings"])
@@ -257,7 +277,7 @@ class T(unittest.TestCase):
     def test_merge_keeps_untouched_parts_and_recomputes_companies(self):
         self.add_node()
         P.write(self.build(nodes=["castings"]), apply=False)
-        old = LIC.read_json(P.parts_path("s", "toy"))
+        old = P.expand_identity(LIC.read_json(P.parts_path("s", "toy")))     # written with each CIK's status once (compact_identity)
         self.assertEqual([p["node_id"] for p in old["parts"]], ["castings"])
         calls = []
         real = ps.search
@@ -265,6 +285,7 @@ class T(unittest.TestCase):
             d = P.build("s", "toy", phrases=1, top=10, nodes=["extra"], merge=True)
         self.assertEqual(set(calls), {"extra"})
         self.assertEqual([p["node_id"] for p in d["parts"]], ["castings", "extra"])
+        d = P.slim_identity(d)                       # as it is written (R5 F25: the fields no page reads are left out)
         self.assertEqual(d["parts"][0]["suppliers"], old["parts"][0]["suppliers"])
         names = [c["name"] for c in d["companies"]]
         self.assertIn("Delta Extra Inc", names); self.assertIn("Alpha Castings Inc", names)
@@ -330,6 +351,30 @@ class T(unittest.TestCase):
     def test_list(self):
         P.write(self.build()); self.assertIn("s/toy", P.list_parts()[0])
 
+class TestSplitResearchRows(unittest.TestCase):
+    """D1 finding 1: a composite research row the chain split into one maker per company ("Chlor-alkali majors: Olin, OxyChem,
+    Westlake, Dow") becomes one parts row per company with its own CIK; an EDGAR filer already on the part is not added twice,
+    and the composite's company row goes."""
+    COMP = "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)"
+
+    def test_split(self):
+        split = lambda name, **k: dict(name=name, node_id="acids", verdict="keep_flagged", split_from=self.COMP, label=self.COMP, makes="HCl and caustic", **k)
+        chain = dict(makers=[split("Olin", cik="0000074303", ticker="OLN", exchange="NYSE"), split("OxyChem", status="subsidiary"),
+                             split("Westlake", cik="0001262823", ticker="WLK", exchange="NYSE"), split("Dow", cik="0001751788", ticker="DOW", exchange="NYSE")],
+                     splits=[dict(node_id="acids", name=self.COMP, into=["Olin", "OxyChem", "Westlake", "Dow"])])
+        comp = dict(cik=None, name=self.COMP, tickers=[], exchange=None, source="research", hits=0, also_research_maker=True, triage=None)
+        dow = dict(cik="0001751788", name="Dow Inc.", tickers=["DOW"], exchange="NYSE", source="edgar", hits=3, also_research_maker=False, triage="maker")
+        d = dict(parts=[dict(node_id="acids", name="Acids", suppliers=[dow, comp])], stats={},
+                 companies=[dict(key="name:" + P.norm(self.COMP), name=self.COMP, parts=["acids"]), dict(key="0001751788", name="Dow Inc.", parts=["acids"])])
+        self.assertEqual(P.split_research_rows(d, chain), 1)
+        rows = {r["name"]: r for r in d["parts"][0]["suppliers"]}
+        self.assertEqual(sorted(rows), ["Dow Inc.", "Olin", "OxyChem", "Westlake"])
+        self.assertTrue(rows["Dow Inc."]["also_research_maker"])
+        self.assertEqual((rows["Olin"]["cik"], rows["OxyChem"]["cik"], rows["Westlake"]["cik"]), ("0000074303", None, "0001262823"))
+        self.assertEqual(sorted(c["key"] for c in d["companies"]), ["0000074303", "0001262823", "0001751788", "name:oxychem"])
+        self.assertEqual(P.split_research_rows(d, chain), 0)          # nothing left to split
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -363,3 +408,231 @@ class TrimQuotes(unittest.TestCase):
         trim_quotes(d)
         self.assertLessEqual(len(d["parts"][0]["suppliers"][0]["quote"]), QUOTE_MAX + 6)
         self.assertLessEqual(len(d["parts"][0]["rejected"][0]["quote"]), QUOTE_MAX + 6)
+
+
+class CompactIdentity(unittest.TestCase):
+    """The SEC listing and reporting status of a CIK is written once per dataset, not on every supplier, rejected and buyer row
+    (the site JSON had doubled in size): compact_identity on write, expand_identity on load, exactly inverse."""
+    LS = dict(status="exchange_listed", exchange="NYSE", source="x")
+    RS = dict(status="reporting", date="2026-11-01")
+    def data(self):
+        return dict(chain="c", sector="s", parts=[
+            dict(node_id="n1", suppliers=[dict(cik="0000000001", name="A", listing_status=self.LS, reporting_status=self.RS),
+                                          dict(cik=None, name="Research row", listing_status=None),
+                                          dict(cik="0000000003", name="B (no status key)")],
+                 rejected=[dict(cik="0000000001", name="A", listing_status=dict(self.LS, status="otc"), reporting_status=self.RS)],
+                 buyers=[dict(cik="0000000002", name="Buyer", listing_status=self.LS, reporting_status=None)]),
+            dict(node_id="n2", suppliers=[dict(cik="1", name="A", listing_status=self.LS, reporting_status=self.RS),
+                                          dict(cik="0000000003", name="B", listing_status=self.LS, reporting_status=self.RS)])],
+            companies=[dict(cik="0000000001", name="A", listing_status=self.LS, reporting_status=self.RS)])
+
+    def test_round_trip_and_what_is_written(self):
+        d = self.data()
+        c = P.compact_identity(copy.deepcopy(d))
+        want = copy.deepcopy(d); want["parts"][0]["suppliers"][2].update(listing_status=None, reporting_status=None)
+        self.assertEqual(P.expand_identity(json.loads(json.dumps(c))), want)     # a row of a CIK that had no status reads null
+        a1, r0, b = c["parts"][0]["suppliers"][0], c["parts"][0]["rejected"][0], c["parts"][0]["buyers"][0]
+        self.assertNotIn("listing_status", a1); self.assertNotIn("reporting_status", a1)       # the company of the CIK gives them
+        self.assertEqual(r0["listing_status"]["status"], "otc")                                 # a row that differs keeps its own
+        self.assertIsNone(c["parts"][0]["suppliers"][2]["listing_status"])                     # a row that had none says null
+        self.assertEqual(c["identities"], {"2": dict(listing_status=self.LS), "3": dict(listing_status=self.LS, reporting_status=self.RS)})
+        self.assertIsNone(b["reporting_status"])                                                # null stays null
+        self.assertEqual(c["parts"][0]["suppliers"][1], dict(cik=None, name="Research row", listing_status=None))
+
+    def test_a_file_without_the_map_is_read_as_it_is(self):
+        d = self.data()
+        self.assertIs(P.expand_identity(d), d)
+        self.assertEqual(P.compact_identity(dict(parts=[dict(node_id="n", suppliers=[dict(cik=None, name="x")])])),
+                         dict(parts=[dict(node_id="n", suppliers=[dict(cik=None, name="x")])]))
+
+    def test_real_datasets(self):
+        import glob
+        n = 0
+        for f in sorted(glob.glob(os.path.join(config.ROOT, "sectors", "*", "parts", "*.json"))):
+            if f.endswith(".triage.json"): continue
+            d = P.expand_identity(json.load(open(f)))
+            c = P.compact_identity(d)
+            # what is written is the slimmed dataset (R5 F25: fields no page reads are left out), read back exactly
+            self.assertEqual(P.expand_identity(json.loads(json.dumps(c))), P.slim_identity(d), f)
+            self.assertLess(len(json.dumps(c)), len(json.dumps(d)) * 0.9, f)
+            n += 1
+        if not n: self.skipTest("no parts datasets here")
+
+
+ID_FIX = os.path.join(config.ROOT, "tests", "fixtures", "identity", "submissions")
+
+class TestFilerIdentity(T):
+    """D1 step 8: an EDGAR filer's tickers come only from SEC's ticker file for its CIK. The symbol full-text search shows in
+    a filer's display name is historical ("BARNES GROUP INC (B)": B is Barrick Mining's now), so it becomes a former ticker,
+    and the row carries the listing status SEC's submissions give (delisted, with the 25-NSE that shows it)."""
+    BARNES = "0000009984"
+
+    def setUp(self):
+        super().setUp()
+        self.search_data = copy.deepcopy(self.search_data)
+        self.search_data["investment castings"]["make"].append(dict(cik=self.BARNES, name="BARNES GROUP INC", tickers=["B"], sic="3490", hits=2,
+                                                                    latest=dict(form="10-K", date="2024-02-20", url="https://sec.example/barnes.htm")))
+        tickers = json.dumps(fx("tickers_exchange.json")).encode()
+        def fetch(url, **k):
+            if doc(url): return doc(url)
+            return b"" if "/submissions/" in url else tickers
+        p = mock.patch.object(P, "fetch", fetch); p.start(); self.addCleanup(p.stop)
+
+    def barnes(self, d): return next(s for s in self.part(d)["suppliers"] if s["cik"] == self.BARNES)
+
+    def check_barnes(self, row):
+        self.assertEqual(row["tickers"], []); self.assertEqual(row["former_tickers"], ["B"])
+        ls = row["listing_status"]
+        self.assertEqual((ls["status"], ls["date"], ls["form"], ls["accession"]), ("delisted", "2025-01-27", "25-NSE", "0000876661-25-000052"))
+        self.assertTrue(ls["url"].startswith("https://www.sec.gov/Archives/edgar/data/9984/"))
+
+    def test_no_historical_ticker_fallback(self):
+        d = self.build()
+        self.check_barnes(self.barnes(d))
+        self.check_barnes(next(c for c in d["companies"] if c["cik"] == self.BARNES))
+        s = {x["cik"]: x for x in self.part(d)["suppliers"] if x["cik"]}
+        self.assertEqual((s["0000000002"]["tickers"], s["0000000002"]["former_tickers"]), (["BETA", "BETA-B"], []))
+        self.assertEqual((s["0000000001"]["listing_status"]["status"], s["0000000001"]["equity_ticker"]), ("exchange_listed", "ALPH"))
+        self.assertEqual((s["0000000002"]["equity_ticker"], s["0000000002"]["equity_reason"]), ("BETA", None))
+        self.assertEqual(self.part(d)["buyers"][0]["former_tickers"], [])
+        self.assertIn("BARNES GROUP INC (reporting: terminated 2025-02-06 (15-12G 0001140361-25-003281); equity: delisted 2025-01-27 "
+                      "(25-NSE 0000876661-25-000052); former ticker B) 2 hits", P.report(d))
+
+    def test_no_quote_key_from_a_research_or_historical_symbol(self):
+        seen = []
+        with mock.patch.object(P, "unlicensed_quotes", lambda tk: seen.append(set(tk)) or {}):
+            self.build()
+        self.assertTrue(seen); self.assertNotIn("B", set().union(*seen)); self.assertNotIn("BETA-B", set().union(*seen))
+
+    def test_refresh_identity_brings_an_old_dataset_up_to_the_rules(self):
+        d = self.build()
+        old = copy.deepcopy(d)
+        for r in [self.barnes(old)] + [c for c in old["companies"] if c["cik"] == self.BARNES]:
+            r.update(tickers=["B"], former_tickers=[], listing_status=None)
+        bc = next(c for c in old["companies"] if c["cik"] == self.BARNES); bc["market_cap_usd"] = 1.0
+        old["stats"]["with_tickers"] += 1
+        new = P.refresh_identity(old, on=d["generated"])
+        self.check_barnes(self.barnes(new)); self.check_barnes(next(c for c in new["companies"] if c["cik"] == self.BARNES))
+        self.assertIsNone(next(c for c in new["companies"] if c["cik"] == self.BARNES)["market_cap_usd"])
+        self.assertEqual(new["stats"]["with_tickers"], d["stats"]["with_tickers"])
+        self.assertEqual(self.barnes(old)["tickers"], ["B"])                # the input is not changed
+        self.assertEqual(new["generated"], old["generated"])
+
+    def test_refresh_identity_follows_a_corrected_chain_maker(self):
+        """D1 step 12: a research row whose chain maker was corrected for identity takes the maker's current CIK and symbols;
+        its company row is re-keyed with the old SIC and sizes cleared, or dropped when that CIK already has a company row."""
+        d = self.build()
+        chain = fx("chain.json"); m = next(x for x in chain["makers"] if x["name"] == "Intl Foundry")
+        m.pop("listing"); m.update(cik="0000000007", former_tickers=["INTLF"])
+        new = P.refresh_identity(d, on=d["generated"], chain=chain)
+        r = next(x for x in self.part(new)["suppliers"] if x["name"] == "Intl Foundry")
+        self.assertEqual((r["cik"], r["tickers"], r["exchange"]), ("0000000007", [], None))
+        keys = [c["key"] for c in new["companies"]]
+        self.assertIn("0000000007", keys); self.assertNotIn("name:intlfoundry", keys)
+        c = next(c for c in new["companies"] if c["key"] == "0000000007")
+        self.assertEqual((c["cik"], c["tickers"], c["sic"], c["market_cap_usd"]), ("0000000007", [], None, None))
+        m["cik"] = "0000000002"                                              # now names a CIK that has an EDGAR company row
+        keys = [c["key"] for c in P.refresh_identity(d, on=d["generated"], chain=chain)["companies"]]
+        self.assertNotIn("name:intlfoundry", keys); self.assertEqual(keys.count("0000000002"), 1)
+        # an uncorrected chain changes nothing beyond the plain identity refresh
+        self.assertEqual(P.refresh_identity(d, on=d["generated"], chain=fx("chain.json")), P.refresh_identity(d, on=d["generated"]))
+
+    def test_identity_command_rewrites_the_stored_dataset(self):
+        d = self.build(); self.barnes(d).update(tickers=["B"], former_tickers=[])
+        P.write(d, apply=False)
+        with mock.patch("sys.stdout", new=io.StringIO()): P.main(["identity", "s", "toy"])
+        self.check_barnes(self.barnes(P.load_dataset("s", "toy")))
+
+    def test_unreadable_ticker_file_writes_nothing(self):
+        with mock.patch.object(P, "fetch", lambda url, **k: (_ for _ in ()).throw(OSError("offline"))):
+            with self.assertRaises(SystemExit) as e: self.build()
+        self.assertIn("company_tickers_exchange.json", str(e.exception))
+
+    def test_falls_back_to_company_tickers_json(self):
+        """D1 finding 15: when company_tickers_exchange.json cannot be read but company_tickers.json can, the build goes on
+        with SEC's CIK-to-ticker rows (exchanges unknown, file order kept) and the listing statuses from the submissions."""
+        tick = fx("tickers_exchange.json")
+        plain = json.dumps({str(i): dict(cik_str=r[0], ticker=r[2], title=r[1]) for i, r in enumerate(tick["data"])}).encode()
+        def fetch(url, **k):
+            if url == ID.TICKERS_URL: raise OSError("offline")
+            if url == ID.COMPANY_TICKERS_URL: return plain
+            p = os.path.join(ID_FIX, url.rsplit("/", 1)[-1])
+            return open(p, "rb").read() if os.path.exists(p) else b""
+        with mock.patch.object(P, "fetch", fetch):
+            d = self.build()
+            by_cik, _ = P.ticker_tables()
+        self.check_barnes(self.barnes(d))
+        s = {x["cik"]: x for x in self.part(d)["suppliers"] if x["cik"]}
+        self.assertEqual(s["0000000002"]["tickers"], ["BETA", "BETA-B"])
+        self.assertEqual(s["0000000001"]["listing_status"]["url"], ID.COMPANY_TICKERS_URL)
+        self.assertIsNone(by_cik["0000000002"]["exchange"])
+
+    def test_identity_refresh_does_not_depend_on_the_run_date(self):
+        """D1 findings 4 and 13: no listing status carries the run date, so a refresh on another day writes the same file."""
+        d = self.build()
+        self.assertEqual(json.dumps(P.refresh_identity(d, on="2027-03-01"), sort_keys=True),
+                         json.dumps(P.refresh_identity(d, on=d["generated"]), sort_keys=True))
+        self.assertNotIn("2027-03-01", json.dumps(P.refresh_identity(d, on="2027-03-01")))
+
+
+class TestResearchRowIdentity(T):
+    """D1 (round 3): a research maker's row with a CIK carries only the tickers SEC's ticker file gives that CIK; its research
+    symbols become EXCHANGE:SYMBOL listings paired by position, or a subsidiary's parent listing. Centerra Gold (CIK 1854640)
+    is "CG / CGAU" on "TSX / NYSE" in the research, and SEC gives CG to Carlyle (1527166): the row shows CGAU and TSX:CG.
+    A foreign research symbol never matches a US filer with the same ticker (Euronext Paris AI is Air Liquide, US AI is C3.ai)."""
+    CENTERRA, CARLYLE, C3 = "0001854640", "0001527166", "0001577526"
+
+    def setUp(self):
+        super().setUp()
+        tick = fx("tickers_exchange.json")
+        tick["data"] = tick["data"] + [[1527166, "Carlyle Group Inc.", "CG", "Nasdaq"], [1854640, "Centerra Gold Inc.", "CGAU", "NYSE"],
+                                       [1577526, "C3.ai, Inc.", "AI", "NYSE"]]
+        body = json.dumps(tick).encode()
+        p = mock.patch.object(P, "fetch", lambda url, **k: doc(url) or (b"" if "/submissions/" in url else body)); p.start(); self.addCleanup(p.stop)
+        self.chain = fx("chain.json")
+        self.chain["makers"] += [
+            dict(name="Centerra Gold (Langeloth Metallurgical Facility)", node_id="castings", verdict="keep", ticker="CG / CGAU", exchange="TSX / NYSE", cik="0001854640"),
+            dict(name="Air Liquide", node_id="castings", verdict="keep", ticker="AI", exchange="Euronext Paris"),
+            dict(name="Solar Turbines Incorporated", node_id="castings", verdict="keep", ticker="CAT", exchange="NYSE", status="subsidiary", parent="Caterpillar Inc, NYSE:CAT")]
+        json.dump(self.chain, open(os.path.join(self.tmp.name, "sectors", "s", "chains", "toy.json"), "w"))
+        self.search_data = copy.deepcopy(self.search_data)
+        self.search_data["investment castings"]["make"].append(dict(cik=self.C3, name="C3.ai, Inc.", tickers=["AI"], sic="7372", hits=1,
+                                                                    latest=dict(form="10-K", date="2026-06-20", url="https://sec.example/c3.htm")))
+
+    def row(self, d, name): return next(s for s in self.part(d)["suppliers"] if s["name"] == name)
+
+    def check_centerra(self, r):
+        self.assertEqual((r["cik"], r["tickers"], r["listings"]), (self.CENTERRA, ["CGAU"], ["TSX:CG", "NYSE:CGAU"]))
+        self.assertNotIn("CG", r["tickers"]); self.assertEqual((r["listing_status"]["status"], r["equity_ticker"]), ("exchange_listed", "CGAU"))
+        self.assertEqual(P.tk(r), "CGAU, TSX:CG")
+
+    def test_research_row_with_a_cik_gets_only_sec_tickers(self):
+        d = self.build()
+        self.check_centerra(self.row(d, "Centerra Gold (Langeloth Metallurgical Facility)"))
+        self.check_centerra(next(c for c in d["companies"] if c["key"] == self.CENTERRA))
+        rep = P.report(d)
+        self.assertIn("Centerra Gold (Langeloth Metallurgical Facility) (CGAU, TSX:CG)", rep); self.assertNotIn("(CG, CGAU)", rep)
+
+    def test_foreign_research_symbol_does_not_match_a_us_filer(self):
+        d = self.build()
+        al, c3 = self.row(d, "Air Liquide"), next(s for s in self.part(d)["suppliers"] if s["cik"] == self.C3)
+        self.assertEqual((al["source"], al["cik"], al["listings"]), ("research", None, ["Euronext Paris:AI"]))
+        self.assertFalse(c3["also_research_maker"])
+        self.assertEqual(P.tk(al), "Euronext Paris:AI")
+        self.assertTrue(next(c for c in d["companies"] if c["key"] == self.C3)["new_to_engine"])   # Air Liquide's AI is not its ticker
+
+    def test_subsidiary_shows_its_parent_listing_not_a_ticker(self):
+        r = self.row(self.build(), "Solar Turbines Incorporated")
+        self.assertEqual((r["cik"], r["listings"], r["parent_listing"]), (None, [], "NYSE:CAT"))
+        self.assertEqual(P.tk(r), "parent NYSE:CAT")
+
+    def test_refresh_identity_converts_rows_written_before_the_rule(self):
+        d = self.build()
+        old = copy.deepcopy(d)
+        for x in [self.row(old, "Centerra Gold (Langeloth Metallurgical Facility)")] + [c for c in old["companies"] if c["key"] == self.CENTERRA]:
+            x.update(tickers=["CG", "CGAU"], exchange="TSX / NYSE"); x.pop("listings"); x.pop("parent_listing")
+        for chain in (self.chain, None):              # from the chain's maker record, or from the row's own symbols
+            new = P.refresh_identity(old, on=d["generated"], chain=chain)
+            self.check_centerra(self.row(new, "Centerra Gold (Langeloth Metallurgical Facility)"))
+            self.check_centerra(next(c for c in new["companies"] if c["key"] == self.CENTERRA))
+            self.assertEqual(P.refresh_identity(new, on=d["generated"], chain=chain), new)        # idempotent

@@ -1,0 +1,65 @@
+{
+ "note": "Read 2026-12-12 from SEC for tests: the class each Form 25 or 25-NSE removes (descriptionClassSecurity, or the issuer's HTML form).",
+ "form25": {
+  "0000876661-25-000052": {
+   "title": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/9984/000087666125000052/primary_doc.xml"
+  },
+  "0000876661-15-000653": {
+   "title": "Preferred Stock Purchase Rights",
+   "url": "https://www.sec.gov/Archives/edgar/data/76267/000087666115000653/primary_doc.xml"
+  },
+  "0001193125-26-007168": {
+   "title": "Fixed Rate Senior Notes Due 2027 (TEF/27) Fixed Rate Senior Notes Due 2036 (TEF/36) Fixed Rate Senior Notes Due 2038 (TEF/38) Fixed Rate Senior Notes Due 2047 (TEF/47) Fixed Rate Senior Notes Due 2048 (TEF/48) Fixed Rate Senior Notes Due 2049 (TEF/49) and Telef\u00f3nica, S.A.\u2019s Guarantees in respect thereof",
+   "url": "https://www.sec.gov/Archives/edgar/data/814052/000119312526007168/d22004d25.htm"
+  },
+  "0001193125-26-006936": {
+   "title": "American Depositary Shares, each representing one Ordinary Share; and Ordinary Shares, nominal value 1.00 euro per share (not for trading, but only in connection with the registration of American Depositary Shares representing such Ordinary Shares)",
+   "url": "https://www.sec.gov/Archives/edgar/data/814052/000119312526006936/d75760d25.htm"
+  },
+  "0000876661-26-000623": {
+   "title": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000087666126000623/primary_doc.xml"
+  },
+  "0000876661-25-000969": {
+   "title": "Depositary Shares, each Representing a 1/20th Interest in a Share of 6.75% Series B Mandatory Convertible Preferred Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000087666125000969/primary_doc.xml"
+  },
+  "0001193125-21-022712": {
+   "title": "Common stock, par value $0.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/892553/000119312521022712/d88975d25.htm"
+  },
+  "0001354457-25-000037": {
+   "title": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/primary_doc.xml"
+  },
+  "0000944075-26-000084": {
+   "title": "Common Stock, par value $0.01 per share",
+   "url": "https://www.sec.gov/Archives/edgar/data/944075/000094407526000084/form_25.htm"
+  },
+  "0001354457-26-001084": {
+   "title": "common stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396814/000135445726001084/primary_doc.xml"
+  },
+  "0000876661-26-000949": {
+   "title": "Limited Partnership Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1406234/000087666126000949/primary_doc.xml"
+  },
+  "0001354457-26-000064": {
+   "title": "Class A Common Stock, Warrants",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744494/000135445726000064/primary_doc.xml"
+  },
+  "0001354457-26-000062": {
+   "title": "Class A Common Stock, Warrants",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744494/000135445726000062/primary_doc.xml"
+  },
+  "0001354457-21-000177": {
+   "title": "Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744494/000135445721000177/primary_doc.xml"
+  },
+  "0001354457-26-000963": {
+   "title": "Ordinary Shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1990950/000135445726000963/primary_doc.xml"
+  }
+ }
+}

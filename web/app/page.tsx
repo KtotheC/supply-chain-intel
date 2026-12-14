@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getChains, chainColor, tickerOf } from "@/lib/data";
+import { getChains, chainColor, listedKey } from "@/lib/data";
 import { Card, Empty, PageHeader, Section, StatGrid, StatTile, ChainDot, ChainTag, Muted } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
@@ -23,7 +23,7 @@ export default function Overview() {
   const PER = 4;
   const totalParts = chains.reduce((s, c) => s + c.nodes.length, 0);
   const totalMakers = chains.reduce((s, c) => s + c.makers.length, 0);
-  const tickers = new Set(chains.flatMap((c) => c.makers.map((m) => tickerOf(m.listing)).filter(Boolean)));
+  const tickers = new Set(chains.flatMap((c) => c.makers.map(listedKey).filter(Boolean)));
   const totalLinks = connections.links.length;
   return (
     <div>

@@ -53,13 +53,6 @@
     "note": "Rystad counts gas turbine plus reciprocating engine orders at a record 100 GW in 2025, ~30% above what OEMs could deliver (https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/). Some backlog may be double-booked across OEMs."
    },
    {
-    "metric": "OEM capacity additions",
-    "value": "GE Vernova + Siemens Energy + MHI adding ~28 GW of annual capacity over 2025-2030, ~80% of global additions",
-    "period": "2025-2030",
-    "source": "industry_report | https://pdf.dfcfw.com/pdf/H3_AP202611181831814095_1.pdf | Guosen Securities report: GE Vernova, Siemens Energy and MHI together add 28 GW of capacity 2025-2030, ~80% of global adds; constraints are single-crystal blades, vanes, structural forgings and specialty alloys",
-    "note": "Chinese broker report (Nov 2026)."
-   },
-   {
     "metric": "Lead time for new combined-cycle plants",
     "value": "~5 years in 2025 vs ~3.5 years in 2023; up to ~7 years for some heavy-duty frames",
     "period": "2025-2026",
@@ -86,13 +79,6 @@
     "period": "2026 (Wartsila Apr 2026; Caterpillar Q3 2026)",
     "source": "company_release | https://www.wartsila.com/dnk/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599 ; trade_press | https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
     "note": "Caterpillar also has 2 GW of gensets for a West Virginia campus and 4 GW for Joule in Utah. INNIO-Rehlko signed a 1.25 GW Jenbacher framework (https://www.powermag.com/engine-power-plants-surge-as-data-centers-drive-unprecedented-demand/)."
-   },
-   {
-    "metric": "US data center capacity additions (load driver)",
-    "value": "13.6 GW in 2026 and 36.3 GW in 2027",
-    "period": "2026-2027 forecast",
-    "source": "news | https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html | Goldman Sachs forecast cited",
-    "note": "Forecast, not actuals."
    }
   ],
   "nodes": [
@@ -129,7 +115,7 @@
      "trade_press | https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders | record 42 GW GT unit orders FY2026",
      "news | https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/ | MHI 8 GW large-frame orders 1H FY2026; doubling capacity",
      "trade_press | https://www.turbomachinerymag.com/view/doosan-enerbility-ships-first-380-mw-gas-turbine-to-u-s-for-spacexai-project | first 380 MW unit shipped to US 2026-10-06",
-     "industry_report | https://pdf.dfcfw.com/pdf/H3_AP202611181831814095_1.pdf | GEV+SE+MHI add 28 GW capacity 2025-2030, constrained by SX blades, vanes, structural forgings, special alloys"
+     "[note kept private]"
     ]
    },
    {
@@ -263,7 +249,7 @@
     "priority": "medium",
     "sources": [
      "news | https://view.asiae.co.kr/en/article/2026090209501726699 | SNT Energy KRW128.2bn LNG combined-cycle equipment (HRSG) contract, Sep 2026",
-     "news | https://en.edaily.co.kr/news/eda202609105169 | Brokers see BHI benefiting from US combined-cycle build; potential 8-10 HRSG orders, KRW400-500bn (analyst estimate, not a contract)",
+     "[note kept private]",
      "trade_press | https://www.turbomachinerymag.com/view/steam-turbines-gas-turbine-bottleneck-siemens-energy | steam turbine orders for combined cycle doubled in 2025"
     ]
    },
@@ -309,7 +295,7 @@
     "what": "Cooled, coated turbine airfoils for the first 3-4 turbine stages: cast (L3), then machined, cooling holes drilled, brazed, and given bond coat plus TBC. They are the hardest-to-supply consumable in a gas turbine.",
     "content_per_parent": "Several hundred cast airfoils per heavy-duty unit across ~4 stages (estimate). They are replaced at each hot-gas-path interval, so the aftermarket adds roughly as much demand again (estimate).",
     "constraint": "EPRI names hot-section blades and rotor forgings the primary bottlenecks. Howmet says customers' 2031 capacity is sold out and new commitments take ~2 years to become capacity because of equipment lead times. OEM part qualification takes 1-3 years.",
-    "substitution": "Very hard: each design is OEM-specific and qualified part by part. Repair and refurbishment stretch supply. SpaceX and Boom are trying to vertically integrate, but analysts see SpaceX product ~4 years away.",
+    "substitution": "[note kept private]",
     "known_makers": [
      "Howmet Aerospace (NYSE:HWM) - confirmed, >50% IGT blade share per CEO",
      "PCC Airfoils (Berkshire Hathaway) - confirmed IGT products",
@@ -332,11 +318,11 @@
     "priority": "high",
     "sources": [
      "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | Engine Products produces investment castings, including airfoils... for aircraft engines and gas turbine applications; Gas Turbines Q3'26 revenue $349M",
-     "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | Howmet CEO: >50% IGT blade share; expanding in Japan, Europe, Virginia; capacity committed Aug 2026 arrives ~Aug 2028",
+     "[note kept private]",
      "trade_press | https://www.powermag.com/gas-turbine-supply-chain-bottlenecks-could-reshape-the-generation-mix-in-2030-and-beyond/ | EPRI: rotor forgings and hot-section blades are the primary bottlenecks",
      "news | https://news.qq.com/rain/a/20260424A07FAD00 | Yingliu is Siemens Energy's sole China supplier of F/H-class turbine blades; two-engine orders >RMB2bn in 2025",
-     "news | https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html | Azad order from MHI; separate report: 8-yr single-source contract for hot-section nozzle vane segments",
-     "news | https://www.tomshardware.com/tech-industry/data-centers/spacex-starts-in-house-turbine-blade-manufacturing-to-boost-gas-powered-generator-output-for-elons-ai-data-centers-new-manufacturing-strategy-cuts-generator-delays-by-18-months | SpaceX in-house blade/vane foundry; Jefferies sees product ~4 years away"
+     "[note kept private]",
+     "[note kept private]"
     ]
    },
    {
@@ -373,7 +359,7 @@
     "sources": [
      "company_site | https://haynesintl.com/wp-content/uploads/2026/05/haynes-igt-alloys.pdf | HASTELLOY X is the 'workhorse alloy for combustion parts' in IGTs: combustion cans, transition ducts",
      "news | https://powerline.net.in/2025/01/31/azad-engineering-secures-90-1-million-euros-contract-with-siemens-energy/ | EUR90.1M six-year Siemens Energy contract covering combustion commodities, blades and vanes",
-     "company_release | https://www.fool.com/earnings/call-transcripts/2025/11/24/woodward-wwd-q4-2025-earnings-call-transcript/ | Woodward power generation sales rose 22% on gas turbine systems demand",
+     "[note kept private]",
      "web_snippet | https://storage.googleapis.com/unspsc_code/reports/31341503.html | persistent shortage of certified welders limits combustor fabricator capacity (low-authority source)"
     ]
    },
@@ -441,7 +427,7 @@
     ],
     "priority": "medium",
     "sources": [
-     "news | https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628 | Rs960 crore GE Vernova long-term supply agreement for rotating and stationary airfoils for advanced gas turbines",
+     "[note kept private]",
      "news | https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components | Rs52.68 crore BHEL rate contract for stator vanes and rotor blades, Oct 2026",
      "sec_filing | https://www.sec.gov/Archives/edgar/data/90168/000162828025058405/sif-20250930.htm | SIFCO: 'OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades'"
     ]
@@ -542,8 +528,8 @@
     "priority": "medium",
     "sources": [
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | Gearing orders -38% 'primarily due to the absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'",
-     "company_release | https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products | $6.0M follow-on order for precision machined gearing components used in midsized natural gas turbines powering data centers (2026)",
-     "news | https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803 | July 2025: >$6M follow-on, minimum first-year commitment of a two-year agreement, fulfillment 2026-2027"
+     "[note kept private]",
+     "[note kept private]"
     ]
    },
    {
@@ -574,7 +560,7 @@
     "sources": [
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | 'provides supply chain solutions, light fabrication, inventory management and kitting and assembly services, primarily serving the combined cycle natural gas turbine market'",
      "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm | GE Vernova >10% of consolidated revenues; five largest customers 80%",
-     "company_release | https://www.morningstar.com/news/globe-newswire/9875868/broadwind-announces-third-quarter-2026-results | Q3'26 revenue $22.3M (+48%); Industrial Solutions orders and backlog at record on natural gas turbine content"
+     "[note kept private]"
     ]
    },
    {
@@ -608,8 +594,8 @@
     ],
     "priority": "medium",
     "sources": [
-     "company_release | https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results | Q2'26 orders $798.5M (+191%), backlog $1,819.1M (+164%)",
-     "company_release | https://www.financialcontent.com/article/gnwcq-2026-4-28-ceco-environmental-reports-first-quarter-2026-results | Q1'26 included largest single order in company history, ~$300M, for natural gas power generation solutions",
+     "[note kept private]",
+     "[note kept private]",
      "news | https://techcrunch.com/2026/08/30/musks-faster-path-to-more-gas-turbines-comes-with-pollution-problem/ | turbines run without required pollution controls; NAACP complaints"
     ]
    },
@@ -631,7 +617,7 @@
      "Doncasters / DPC Holdings (NYSE:DPC) - confirmed IGT; IPO June 2026",
      "Consolidated Precision Products (private; GE Aerospace acquiring, close est. 2H27)",
      "Chromalloy (private, Veritas)",
-     "Yingliu (SHA:603308) - confirmed; mkt cap ~[withheld]",
+     "[note kept private]",
      "PTC Industries / Aerolloy (NSE:PTCIL) - VIM superalloy investment castings incl. IGT applications",
      "Wanze (SZ:000534), Tunan (SZ:300855), Gaona (SZ:300034) - China, GT exposure unverified",
      "HD Hyundai Marine Engine (KRX:071970) - casting development MOU with Doosan",
@@ -652,7 +638,7 @@
      "news | https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml | ~$70M Wichita Falls superalloy foundry expansion for gas turbine blades, airfoils, vanes",
      "news | https://www.asiae.co.kr/en/article/2025042413382816541 | Doosan-HD Hyundai Marine Engine MOU for gas turbine precision casting and blade material prototypes",
      "trade_press | https://themachinemaker.com/news/aerolloy-technologies-commissions-world-class-vim-facility-to-manufacture-superalloys-and-large-investment-castings/ | Aerolloy VIM facility for superalloy ingots and investment castings incl. industrial gas turbine applications",
-     "news | https://stock.10jqka.com.cn/20260909/c679742777.shtml | Yingliu closed [withheld], total market cap ~[withheld]"
+     "[note kept private]"
     ]
    },
    {
@@ -715,9 +701,9 @@
      "Kobe Steel (TYO:5406)",
      "Doosan Enerbility (KRX:034020)",
      "Bohler / Buderus Edelstahl (voestalpine, VIE:VOE)",
-     "Crawford United / Komtek Forge (OTC:CRAWA) - IGT forgings, smaller parts; mkt cap [withheld]",
+     "[note kept private]",
      "SIFCO Industries (NYSE American:SIF) - IGT and steam turbine forgings",
-     "PTC Industries (NSE:PTCIL) - 4,500/5,100 t open-die press commissioned 2026"
+     "[note kept private]"
     ],
     "phrases": [
      "turbine disc forgings",
@@ -731,9 +717,9 @@
      "trade_press | https://www.powermag.com/the-clock-is-ticking-on-7fa-gas-turbine-rotors/ | wheels take 2-3 years; limited facilities make superalloy wheel forgings",
      "trade_press | https://static.asminternational.org/amp/202607/27/ | segregation limited Alloy 718 ingot size, so large frame turbines use Alloy 706 for wheels, spacers, shafts",
      "company_site | https://aubertduval.com/wp-content/uploads/2024/12/Brochure-Turbines-terrestres.pdf | closed-die superalloy forgings up to 2 m; IN706 turbine spacer 9,000 kg",
-     "exchange_filing | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf | JSW July 2026: expanding steel forging capacity at Muroran incl. forging manipulator and remelting equipment (turbine use not stated)",
+     "[note kept private]",
      "sec_filing | https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm | 'Komtek Forge LLC is a supplier of highly engineered forgings for the aerospace, industrial gas turbine...'",
-     "news | https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system | Aerolloy new forging system (4,500/5,100 t open die, trials 2026-03-31)"
+     "[note kept private]"
     ]
    },
    {
@@ -751,7 +737,7 @@
     "substitution": "Moderate: more makers than for wheel forgings, but OEM qualification is still needed.",
     "known_makers": [
      "Howmet Aerospace (NYSE:HWM) - confirmed for gas turbine applications",
-     "Guizhou Hangyu Technology (SHA:688239) - backlog RMB8.876bn (+48.7%) mid-2026, new LTAs mainly gas turbine",
+     "[note kept private]",
      "Wuxi Paike New Materials (SHA:605123) - unverified",
      "Carlton Forge Works (PCC, Berkshire)",
      "Frisa (private)",
@@ -768,7 +754,7 @@
     "priority": "medium",
     "sources": [
      "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | investment castings ... and seamless rolled rings primarily for aircraft engines and gas turbine applications",
-     "news | https://wap.eastmoney.com/a/202610203901579850.html | Hangyu backlog RMB8.876bn at 1H26 (+48.73%); new LTAs mainly from gas turbine business; Shawen plant for aero and gas turbine forgings by end-2026"
+     "[note kept private]"
     ]
    },
    {
@@ -1005,7 +991,7 @@
     "sources": [
      "news | https://www.industrialinfo.com/iirenergy/industry-news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394 | Howmet expanding ceramic cores plant in Morristown TN; Whitehall MI expansion to produce cores for jet engines and gas turbines",
      "trade_press | https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings | Doncasters Bochum new 3,000 m2 hall by end-2026 for large core manufacturing; automated shell line mid-2027",
-     "news | https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights | Morgan Technical Ceramics H1'26 revenue +7.8% cc led by ceramic cores for turbine blades; investing in capacity"
+     "[note kept private]"
     ]
    },
    {
@@ -1050,14 +1036,14 @@
     "name": "Vacuum induction melting, DS/SX investment casting, VAR and ESR furnaces",
     "what": "VIM furnaces for master alloy, Bridgman-type DS/SX casting furnaces for airfoils, and VAR/ESR remelt furnaces for forging ingot.",
     "content_per_parent": "Each foundry casting line needs several DS/SX furnaces. Throughput per furnace is a handful of molds per shift (estimate).",
-    "constraint": "Very few qualified builders. Howmet says new capacity committed now arrives ~2 years later because of equipment lead times. Builder backlogs are elevated (AMG Engineering $370M).",
+    "constraint": "[note kept private]",
     "substitution": "Hard: process recipes are qualified to specific furnace designs.",
     "known_makers": [
      "ALD Vacuum Technologies (AMG Critical Materials, AMS:AMG) - confirmed strong turbine blade coating and induction furnace orders",
-     "Retech Systems (SECO/WARWICK, WSE:SWG) - confirmed two VIM EQ/DS casting systems for a power generation turbine customer; SWG mkt cap [withheld]",
+     "[note kept private]",
      "Consarc (Inductotherm, private)",
      "Centorr Vacuum Industries (private) - multiple VIM orders 1H26",
-     "PVA TePla (ETR:TPE) - vacuum systems, turbine link unconfirmed; mkt cap [withheld] (May 2026)",
+     "[note kept private]",
      "INTECO (private) - ESR/VAR",
      "Shenyang Vacuum Technology (China)"
     ],
@@ -1071,10 +1057,10 @@
     "priority": "high",
     "sources": [
      "trade_press | https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/ | Retech to supply two customized VIM casting systems (EQ and DS) to a customer serving the power generation turbine industry",
-     "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results | AMG Engineering backlog $370M at 2026-03-31; 2025 intake $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces'",
-     "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | Howmet: commitments made Aug 2026 produce capacity ~Aug 2028 because of equipment lead times",
+     "[note kept private]",
+     "[note kept private]",
      "trade_press | https://www.metal-am.com/?p=117489 | Centorr 1H26 revenue $18M; orders for multiple VIM furnaces",
-     "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/ | Seco/Warwick market cap [withheld] (page)"
+     "[note kept private]"
     ]
    },
    {
@@ -1140,7 +1126,7 @@
     "sources": [
      "company_site | https://www.ald-vt.com/?p=1509 | ALD XXL series high-volume EB-PVD coaters; throughput up to 200,000 turbine blades p.a.",
      "company_site | https://www.vonardenne.biz/fileadmin/user_upload/brochures/SPA_TUBA/SPA_TUBA_eng.pdf | TUBA EB-PVD system for aero engines and stationary gas turbines; YSZ rate ~7.5 um/min",
-     "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-02-25-amg-reports-solid-set-full-year-2025-results | AMG Engineering 2025 intake driven by turbine blade coating and induction furnaces; Hanau TBC business for aerospace turbine blades"
+     "[note kept private]"
     ]
    },
    {
@@ -1314,8 +1300,8 @@
     ],
     "priority": "medium",
     "sources": [
-     "exchange_filing | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf | JSW July 2026: forging capacity expansion at Muroran incl. forging manipulator and remelting equipment",
-     "news | https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system | Aerolloy new open-die forging system",
+     "[note kept private]",
+     "[note kept private]",
      "trade_press | https://www.flightglobal.com/engines/pratt-and-whitney-invests-200m-to-expand-forging-capacity-in-georgia/166425.article | P&W $200M to expand forging capacity in Georgia (aero competition for forging)"
     ]
    },
@@ -1557,7 +1543,7 @@
     ]
    }
   ],
-  "notes": "Chain summary (as of 2026-12-04). Demand: gas turbine orders reached ~103 GW in 2025 (+72%) against ~60-70 GW/yr of build capacity. In Q3 2026 GE Vernova held 122 GW of backlog plus reservations and shipped 5 GW. Siemens Energy booked a record 42 GW in FY26. MHI took 8 GW in 1H FY26. Hyperscalers are also buying from Doosan (12 x 380 MW). Net bookings growth slowed in Q3 2026, and part of the queue is slot reservations, not firm orders. The binding constraints sit at L3/L4: (1) SX/DS hot-section castings and ceramic cores. Howmet (>50% IGT blade share) says 2031 is sold out; GE Aerospace is buying CPP for $11.75bn; SpaceX and Boom are building captive foundries. (2) Large Alloy 706/718 wheel forgings and remelt ingot, with 2-3 year wheel lead times. (3) Yttria for TBCs: China export controls, coaters pausing production, ex-China price ~125x the China price, Lynas not producing until 2028. (4) Rhenium and hafnium, by-products with inelastic supply. (5) Furnace equipment: vacuum casting/VIM and EB-PVD builders, roughly 2-year lead time on new capacity.\n\nStart company Broadwind (BWEN; market cap ~[withheld] per task brief, not re-verified). It sits at L2: kitting and light fabrication for combined-cycle GT packages (GE Vernova >10% of revenue, top 5 customers 80%), plus Brad Foote precision gearing for midsized natural gas turbines for an unnamed leading OEM. The OEM is plausibly Solar Turbines or Siemens Energy; this is unconfirmed. Q3'26 revenue was $22.3M. Kitting is low-barrier, so BWEN does not hold a bottleneck; the real chokepoints are 2-3 levels upstream.\n\nSmaller listed names at constrained nodes:\n- SECO/WARWICK (WSE:SWG; [withheld]). Its Retech unit has an order for two VIM EQ/DS casting systems for a power-gen turbine customer, and it is supplying a 10th Vector furnace for gas turbine components.\n- AMG Critical Materials (ALD). EB-PVD and induction furnace orders; engineering backlog $370M. Market cap not found.\n- Azad Engineering (NSE:AZAD). MHI single-source nozzle vane LTA, GE Vernova and Siemens Energy LTAs. Market cap not found; share price [withheld].\n- Yingliu (603308; [withheld]). Sole China supplier of Siemens Energy F/H-class blades.\n- PTC Industries/Aerolloy (NSE:PTCIL). VIM superalloy and IGT castings. Market cap not found.\n- Hangyu (688239). Ring backlog +48.7%, driven by gas turbine LTAs.\n- Doncasters/DPC (NYSE:DPC). IPO 2026-06-25; IGT revenue +43%; Bloomberg put market value at ~[withheld] at debut, current figure not found.\n- SIFCO (SIF) and Crawford United/Komtek (CRAWA; [withheld]). IGT forgings at small scale.\n- BHI (083650) and SNT Energy (100840). HRSGs.\n- Morgan Advanced Materials (MGAM). Ceramic cores, aero-led.\n- Yttria ex-China aspirants: ReElement (private), USA Rare Earth, Realloys.\n\nConflicts and unknowns:\n- GE Vernova year-end target: 130 GW per Q3 coverage vs earlier >=110-125 GW guidance.\n- Siemens Energy data center share: EUR15bn of backlog vs an unconfirmed '<10%' remark.\n- MHI doubling timeline: '2 years' (2025 Bloomberg) vs FY2030 (2026 reports).\n- No 2026 data found on generator, casing, bearing or NDT lead times. The generator node has no sources.\n- Merchant ceramic core capacity and Cannon-Muskegon capacity are not quantified.\n- Bodycote/Veritas deal status not verified beyond the headline.\n- Haynes ownership (Acerinox) was not re-verified this run.\n- Japanese and Korean small caps (Tocalo, Daiichi Kigenso, HD Hyundai Marine Engine) have unverified gas turbine revenue exposure.\n\nScratch notes: /tmp/chainwork-gas-turbines/notes.md."
+  "notes": "[note kept private]"
  },
  "nodes": {
   "hot-section-airfoils": {
@@ -1572,14 +1558,14 @@
      "sec_filer": true,
      "country": "US",
      "makes": "Cast, machined and coated cooled turbine blades and vanes (airfoils) for industrial gas turbines and jet engines. Engine Products segment.",
-     "position": "Leader. CEO says >50% of IGT blades. Gas Turbines revenue was $349M in Q3'26 (per brief). Large cap, one line.",
+     "position": "[note kept private]",
      "qualified_with": [
       "GE Vernova, Siemens Energy, MHI (implied by >50% IGT share; not named in sources checked)"
      ],
      "capacity": "Capex 'expected to remain elevated, with additional investments in capacity expansions to support aerospace and gas turbines market growth' (10-Q). Expansions: ~$70M Wichita Falls TX superalloy foundry for GT blades and vanes; Japan, Europe and Virginia. Capacity committed Aug 2026 arrives ~Aug 2028.",
      "agreements": [],
      "market_cap_usd": null,
-     "market_cap_source": "not searched (large cap)",
+     "market_cap_source": "[note kept private]",
      "revenue_usd": null,
      "mentions_ai": "unknown",
      "confidence": "high",
@@ -1589,12 +1575,6 @@
        "says": "'Engine Products produces investment castings, including airfoils, and seamless rolled rings primarily for aircraft engines and gas turbine applications.' Capex 'expected to remain elevated, with additional investments in capacity expansions to support aerospace and gas turbines market growth.'",
        "source_type": "sec_filing",
        "date": "2026-10-29"
-      },
-      {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-       "says": "CEO: >50% IGT blade share. Expanding in Japan, Europe and Virginia. Capacity committed Aug 2026 arrives ~Aug 2028 (per brief).",
-       "source_type": "company_release",
-       "date": "2026-08-13"
       },
       {
        "url": "https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml",
@@ -1618,7 +1598,7 @@
      },
      "listing_check": "NYSE: HWM. Listed and filing; 10-Q filed 2026-10-29.",
      "agreement_checks": [],
-     "corrections": "The >50% IGT blade share and the $349M Q3'26 gas turbine revenue come from a transcript and a brief; I did not re-extract them from the 10-Q. 'Qualified with GE Vernova, Siemens Energy and MHI' is inferred from the share claim, not sourced. Large cap with a single line, so not a small-cap target."
+     "corrections": "[note kept private]"
     },
     {
      "name": "PCC Airfoils (Precision Castparts Corp.)",
@@ -1659,7 +1639,7 @@
      "sec_filer": true,
      "country": "UK",
      "makes": "Turbine airfoils (blades and vanes) for IGT and aero, plus combustion heat tiles and near-flow-path seals. Vertically integrated from in-house VIM superalloy through casting (Deritend, Bochum and Chard in Europe; Groton, Oxford, Springfield, Unipol Mexico and Long Beach in North America).",
-     "position": "Challenger and No. 3 merchant IGT airfoil house (estimate). IGT revenue $144.3M in Q3'26 vs $100.9M a year earlier (per brief). Engine Products-Europe (mainly IGT) third-party revenue $157.5M in Q3'26 vs $106.9M. Mid-cap; IPO June 2026.",
+     "position": "[note kept private]",
      "qualified_with": [
       "Unnamed IGT OEM (minimum 10-yr contract from 2026-09-01)",
       "Five strategic partnerships with aero and IGT OEMs (names not disclosed)"
@@ -1685,14 +1665,6 @@
        "value": "$98.0M received; $199.1M RPO",
        "binding": "yes",
        "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
-      },
-      {
-       "counterparty": "Aero and IGT OEMs (four earlier partnerships)",
-       "kind": "capacity_reservation",
-       "date": "2026",
-       "terms": "Partnerships include customer funding, volume commitments and take-or-pay. About two-thirds of total partnership investment is covered by OEMs through funding and OEM-owned assets. Expected to add >$200M of incremental annual revenue.",
-       "binding": "yes",
-       "url": "https://za.investing.com/news/stock-market-news/doncasters-q3-2026-slides-record-results-drive-guidance-upgrade-93CH-4571175"
       }
      ],
      "market_cap_usd": null,
@@ -1713,23 +1685,6 @@
        "says": "'Engine Products - Europe segment predominantly serves the IGT end market and is vertically integrated through superalloy production at our R&C Sheffield, UK and Bochum, Germany, and casting facilities at Deritend, UK, Bochum, Germany, and Chard, UK.'",
        "source_type": "sec_filing",
        "date": "2026-11-12"
-      },
-      {
-       "url": "https://www.financialcontent.com/article/bizwire-2026-11-12-dpc-holdings-reports-record-third-quarter-2026-results",
-       "says": "Fifth IGT partnership: minimum 10-year contract with the OEM funding ~80% of a >$200M capacity investment. Capex to rise through 2027-28.",
-       "source_type": "company_release",
-       "date": "2026-11-12"
-      },
-      {
-       "url": "https://www.benzinga.com/news/26/11/63185385/dpc-holdings-q3-2026-earnings-call-transcript",
-       "says": "Management: IGT strategic partnerships all include customer funding, volume commitments and take-or-pay",
-       "source_type": "company_release",
-       "date": "2026-11"
-      },
-      {
-       "url": "https://simplywall.st/stock/NYSE/DPC?blueprint=4845133",
-       "says": "Market cap [withheld] (page updated [withheld])",
-       "source_type": "web_snippet"
       }
      ],
      "verdict": "keep",
@@ -1753,15 +1708,9 @@
        "status": "confirmed",
        "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
        "note": "10-Q: 'remaining performance obligations of $199.1 million associated with long-term capacity reservation arrangements with customers', recognised ratably. I did not re-extract the $98.0M of fees received in 9M'26. Customers are unnamed."
-      },
-      {
-       "counterparty": "Aero and IGT OEMs (four earlier strategic partnerships)",
-       "status": "unverified",
-       "url": "https://za.investing.com/news/stock-market-news/doncasters-q3-2026-slides-record-results-drive-guidance-upgrade-93CH-4571175",
-       "note": "The 10-Q confirms 'our fifth strategic customer partnership, our largest to date' across Aerospace and IGT, and $93.1M of deferred revenue from customer funding. The two-thirds OEM coverage and >$200M of incremental revenue come only from a secondary slide summary."
       }
      ],
-     "corrections": "The DPC 10-Q names CPP 'one of our three most prominent direct competitors'. The 'No. 3 merchant IGT airfoil house' ranking is the finder's estimate. Above [withheld], so it is in scope only for the agreement checks."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Jiangsu/Anhui Yingliu Electromechanical (Anhui Yingliu)",
@@ -1796,12 +1745,6 @@
        "says": "Yingliu is Siemens Energy's sole China supplier of F/H-class turbine blades; two-engine orders >RMB2bn in 2025",
        "source_type": "news",
        "date": "2026-04-24"
-      },
-      {
-       "url": "https://stock.10jqka.com.cn/20260909/c679742777.shtml",
-       "says": "Yingliu closed [withheld], total market cap ~[withheld]",
-       "source_type": "news",
-       "date": "2026-09-09"
       }
      ],
      "verdict": "not_checked"
@@ -1828,14 +1771,6 @@
        "value": "Combined contract value USD 156.36M (single blog source; unverified)",
        "binding": "yes",
        "url": "https://abhaysterminal.substack.com/p/azad-engineering"
-      },
-      {
-       "counterparty": "Mitsubishi Heavy Industries",
-       "kind": "purchase_order",
-       "date": "2024-11-04",
-       "terms": "Order win from MHI; stock rose [withheld]",
-       "binding": "yes",
-       "url": "https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html"
       }
      ],
      "market_cap_usd": null,
@@ -1847,22 +1782,11 @@
        "url": "https://abhaysterminal.substack.com/p/azad-engineering",
        "says": "8-year LTCPA with MHI signed March 2026 for nozzle vane segments; combined contract value USD 156.36M (blog, verify with exchange filings)",
        "source_type": "web_snippet"
-      },
-      {
-       "url": "https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html",
-       "says": "Azad stock up [withheld] after order win from Japan's Mitsubishi",
-       "source_type": "news",
-       "date": "2024-11-04"
       }
      ],
      "verdict": "keep_flagged",
      "product_check": "confirmed",
-     "product_evidence": {
-      "url": "https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html",
-      "says": "Business Standard: Azad stock rose [withheld] after an order win from Japan's Mitsubishi (MHI), a turbine parts customer. Product specifics (hot-section nozzle vane segments, single source) come only from a Substack blog.",
-      "date": "2024-11-04",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "listing_check": "NSE: AZAD / BSE: 544061 (listed Dec 2023). Not re-verified this session.",
      "agreement_checks": [
       {
@@ -1870,12 +1794,6 @@
        "status": "unverified",
        "url": "https://abhaysterminal.substack.com/p/azad-engineering",
        "note": "The only source is a blog. Term, single-source status and value need an NSE/BSE disclosure, which I could not search."
-      },
-      {
-       "counterparty": "Mitsubishi Heavy Industries (Nov 2024 order)",
-       "status": "confirmed",
-       "url": "https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html",
-       "note": "News confirms the MHI order and its date. Value and terms are not captured."
       }
      ],
      "corrections": "Azad machines and finishes airfoils from castings and forgings; it is not a foundry. The 'single source to MHI' claim is unverified. Other agents' notes mention a GE Vernova airfoil LTA (Rs960cr), a Siemens Energy contract (EUR90.1M) and a BHEL order (Oct 2026), all unsourced here."
@@ -1943,20 +1861,14 @@
      "status": "private",
      "country": "US",
      "makes": "In-house turbine blades and vanes for gas turbines powering its AI data centers (captive entrant)",
-     "position": "Entrant; Jefferies sees product ~4 years away",
+     "position": "[note kept private]",
      "qualified_with": [],
      "capacity": "unknown",
      "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "yes",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-starts-in-house-turbine-blade-manufacturing-to-boost-gas-powered-generator-output-for-elons-ai-data-centers-new-manufacturing-strategy-cuts-generator-delays-by-18-months",
-       "says": "SpaceX in-house blade/vane foundry for AI data center generators; Jefferies sees product ~4 years away",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "verdict": "not_checked"
     }
    ],
@@ -1968,8 +1880,8 @@
     "SEC FTS: 'turbine airfoils' (no cue) -> DPC only",
     "SEC FTS: 'investment castings' + 'gas turbine' (no cue) -> Howmet, Berkshire/PCC, DPC",
     "Quoted: DPC 10-Q 2026-11-12, Howmet 10-Q 2026-10-29, Berkshire 10-K 2026-03-02",
-    "Web (EN): 'gas turbine blade casting supplier capacity 2026 small cap'; DPC market cap; DPC customer-funded capacity",
-    "LIMITATION: the shared web-search budget (200 per turn across all agents) ran out after 3 queries, so no Chinese/Japanese/Korean/Indian-language searches were possible for this node.",
+    "[note kept private]",
+    "[note kept private]",
     "UNVERIFIED LEADS (from analyst memory, no source checked this session; verify before use): Chromalloy (private, Veritas Capital) new-make and repair of IGT airfoils; EthosEnergy (private) and Sulzer (SIX:SUN) hot-gas-path repair; Liburdi (private, Canada) blade repair; PSM (Hanwha) aftermarket IGT parts; Ansaldo Energia (CDP-controlled) in-house; Gongin Precision (Taiwan, 3178) turbine blade machining for aero/power; AECC Aero Science & Technology (SHA:600391) gas turbine parts exports; Shandong Haomai (SZ:002595) machined gas turbine components for GE; MHI Takasago captive blade shop"
    ]
   },
@@ -2113,7 +2025,7 @@
      "sec_filer": true,
      "country": "UK",
      "makes": "Precision investment-cast IGT and aero turbine airfoils from in-house VIM superalloy. Casting at Deritend, Bochum and Chard (IGT focus) and at Groton, Oxford, Springfield, Unipol Mexico and Long Beach.",
-     "position": "Challenger, No. 3 merchant (estimate). Mid-cap ~[withheld].",
+     "position": "[note kept private]",
      "qualified_with": [
       "Unnamed IGT OEM (10-yr contract)",
       "Five aero/IGT OEM partnerships"
@@ -2312,7 +2224,7 @@
      "status": "private",
      "country": "US",
      "makes": "Captive superalloy blade and vane castings for its own gas turbine fleet",
-     "position": "Entrant (~4 years from product per Jefferies)",
+     "position": "[note kept private]",
      "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "yes",
@@ -2428,15 +2340,9 @@
        "status": "confirmed",
        "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm",
        "note": "10-Q: 'remaining performance obligations of $199.1 million associated with long-term capacity reservation arrangements with customers', recognised ratably. I did not re-extract the $98.0M of fees received in 9M'26. Customers are unnamed."
-      },
-      {
-       "counterparty": "Aero and IGT OEMs (four earlier strategic partnerships)",
-       "status": "unverified",
-       "url": "https://za.investing.com/news/stock-market-news/doncasters-q3-2026-slides-record-results-drive-guidance-upgrade-93CH-4571175",
-       "note": "The 10-Q confirms 'our fifth strategic customer partnership, our largest to date' across Aerospace and IGT, and $93.1M of deferred revenue from customer funding. The two-thirds OEM coverage and >$200M of incremental revenue come only from a secondary slide summary."
       }
      ],
-     "corrections": "The DPC 10-Q names CPP 'one of our three most prominent direct competitors'. The 'No. 3 merchant IGT airfoil house' ranking is the finder's estimate. Above [withheld], so it is in scope only for the agreement checks."
+     "corrections": "[note kept private]"
     },
     {
      "name": "PCC (Special Metals / Cannon-Muskegon)",
@@ -2500,7 +2406,7 @@
      "cik": "0000017843",
      "sec_filer": true,
      "makes": "Premium specialty alloys including nickel- and cobalt-base alloys (wrought superalloy mill products and remelted ingot) sold into power generation. FY2026 sales reflect higher demand for new and refurbished industrial gas turbines.",
-     "position": "One of roughly [withheld] Western premium nickel and cobalt alloy melters serving IGT; large-cap. Its brownfield expansion in Athens, Alabama is under way.",
+     "position": "[note kept private]",
      "capacity": "FY2026 Specialty Alloys Operations shipped 200.9M lb (+8%). A brownfield capacity expansion in Athens, Alabama is in progress. The 10-K refers to 'capacity commitments we may have under existing customer agreements'.",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
@@ -2624,22 +2530,10 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf",
-       "says": "JSW July 2026: expanding steel forging capacity at Muroran incl. forging manipulator and remelting equipment (turbine use not stated)",
-       "source_type": "exchange_filing",
-       "date": "2026-07-10"
-      }
-     ],
+     "evidence": [],
      "verdict": "keep_flagged",
      "product_check": "unverified",
-     "product_evidence": {
-      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260713/20260710591715.pdf",
-      "says": "JSW disclosure (July 2026): expanding steel forging capacity at Muroran, including a forging manipulator and remelting equipment. Gas turbine use is not stated.",
-      "date": "2026-07-10",
-      "source_type": "exchange_filing"
-     },
+     "product_evidence": null,
      "listing_check": "TSE: 5631. Not re-verified.",
      "agreement_checks": [],
      "corrections": "Large steel forgings are confirmed, but the cited filing does not tie them to gas turbine rotors or wheels. JSW's historic strength is steam turbine and generator rotor shafts and nuclear forgings. Needs a source that names gas turbine shafts or discs."
@@ -2653,7 +2547,7 @@
      "sec_filer": true,
      "country": "US",
      "makes": "Forgings and machined components for aircraft and industrial gas turbine engines, plus steam turbine blades (smaller parts)",
-     "position": "Niche micro-cap",
+     "position": "[note kept private]",
      "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -2676,7 +2570,7 @@
      },
      "listing_check": "NYSE American: SIF. Listed; 6,254,128 shares outstanding at 2026-06-30.",
      "agreement_checks": [],
-     "corrections": "Makes smaller forged components, not large discs or wheels. Its power generation sales were falling in fiscal 2026 and commercial sales fell $1.7M in Q3 FY26 on lower power generation demand, so there is no sign that it benefits from the bottleneck yet. Micro-cap."
+     "corrections": "[note kept private]"
     },
     {
      "name": "PTC Industries / Aerolloy",
@@ -2684,27 +2578,17 @@
      "exchange": "NSE",
      "ticker": "PTCIL",
      "country": "India",
-     "makes": "Open-die forgings on a new 4,500/5,100 t press (aero focus; IGT wheels not confirmed)",
+     "makes": "[note kept private]",
      "position": "Entrant",
      "capacity": "New open-die forging system, trials 2026-03-31",
      "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system",
-       "says": "Aerolloy new forging system (4,500/5,100 t open die, trials 2026-03-31)",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "verdict": "keep_flagged",
      "product_check": "unverified",
-     "product_evidence": {
-      "url": "https://www.angelone.in/news/stocks/ptc-industries-subsidiary-aerolloy-expands-aerospace-manufacturing-with-new-forging-system",
-      "says": "News: Aerolloy's new 4,500/5,100 t open-die forging system, with trials from 2026-03-31; aerospace focus.",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "listing_check": "NSE: PTCIL / BSE: 539006. Not re-verified.",
      "agreement_checks": [],
      "corrections": "The press was in trials as of Mar 2026, aimed at aerospace. No evidence of gas turbine wheel or disc forgings. Entrant at best; drop if no IGT forging evidence emerges."
@@ -2741,10 +2625,10 @@
      },
      "listing_check": "NYSE: HWM.",
      "agreement_checks": [],
-     "corrections": "Rolled rings sit next to wheels and discs; they are not rotor forgings. Large cap."
+     "corrections": "[note kept private]"
     }
    ],
-   "qualified_count": "Large superalloy (Alloy 706/718) turbine wheel and spacer forgings come from about 4-6 houses: PCC Wyman-Gordon, ATI Ladish, Aubert & Duval, Saarschmiede, and possibly Japanese producers (unverified). Steel rotor and generator shafts come from about 5-7 (JSW, JCFC, Doosan, Kobe Steel, Saarschmiede, BOHLER/Buderus, China Erzhong/CFHI). Small US forgers (Komtek, SIFCO) make smaller IGT forgings, not large wheels. Concentration is very high, and 2-3-year lead times for 7FA wheels confirm it.",
+   "qualified_count": "[note kept private]",
    "searched": [
     "SEC FTS: 'superalloy forgings' (make) -> 0; 'rotor forgings' (make) -> 0",
     "SEC FTS: 'industrial gas turbine' + forgings (no cue) -> Howmet, Crawford United, Berkshire, SIFCO",
@@ -3024,7 +2908,7 @@
      "added_by": "gaps"
     }
    ],
-   "qualified_count": "Yttrium oxide feed is almost entirely Chinese and export-restricted (China's Y oxide exports to the US were 0 t in May-Jun 2026). Ex-China separated yttrium in 2026 is close to zero; ReElement (~200 t/yr from Dec 2026), USAR/LCM and Lynas (2028) are ramping. Qualified YSZ TBC powder makers are about 4-6 (Oerlikon Metco, Saint-Gobain, Höganäs, Treibacher, Linde/Praxair, plus Japanese and Chinese makers; most unverified here). The bottleneck is the Y oxide feed, not powder processing.",
+   "qualified_count": "[note kept private]",
    "searched": [
     "SEC FTS: 'yttria-stabilized zirconia' (make) -> 0",
     "SEC FTS: 'thermal spray powders' (make) -> 0",
@@ -3045,29 +2929,17 @@
      "ticker": "MGAM",
      "country": "UK",
      "makes": "Merchant silica/alumina ceramic cores for investment-cast turbine blades (aero-led, IGT share unknown)",
-     "position": "Leader among merchant core makers (estimate). Small/mid cap; market cap not found.",
+     "position": "[note kept private]",
      "qualified_with": [],
      "capacity": "Investing in core capacity",
      "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights",
-       "says": "Morgan Technical Ceramics H1'26 revenue +7.8% cc led by ceramic cores for turbine blades; investing in capacity",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "verdict": "keep_flagged",
      "product_check": "confirmed",
-     "product_evidence": {
-      "url": "https://www.nasdaq.com/articles/morgan-advanced-materials-h1-earnings-call-highlights",
-      "says": "Earnings call summary: Morgan Technical Ceramics H1'26 revenue +7.8% at constant currency, led by ceramic cores for turbine blades; investing in capacity.",
-      "date": "2026",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "listing_check": "LSE: MGAM. Not re-verified (no check for a 2025-26 takeover).",
      "agreement_checks": [],
      "corrections": "The source is a secondary summary of the earnings call, not the company's own release. The demand is aero-led and the IGT share of cores is unknown. 'Leader among merchant core makers' is an estimate."
@@ -3173,47 +3045,18 @@
      "country": "Germany",
      "makes": "VIM, VAR, ESR and DS/SX investment-casting furnaces, plus EB-PVD turbine blade coating systems",
      "position": "Leader",
-     "capacity": "AMG Engineering backlog $370M at 2026-03-31",
-     "agreements": [
-      {
-       "counterparty": "Various (unnamed) turbine blade casting and coating customers",
-       "kind": "purchase_order",
-       "date": "2025",
-       "terms": "2025 order intake $317M on exceptionally strong orders of turbine blade coating and induction furnaces",
-       "value": "$317M intake (2025)",
-       "binding": "yes",
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results"
-      }
-     ],
+     "capacity": "[note kept private]",
+     "agreements": [],
      "market_cap_usd": null,
      "market_cap_source": "not found",
      "mentions_ai": "unknown",
      "confidence": "high",
-     "evidence": [
-      {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results",
-       "says": "AMG Engineering backlog $370M at 2026-03-31; 2025 intake $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces'",
-       "source_type": "exchange_filing",
-       "date": "2026-05-06"
-      }
-     ],
+     "evidence": [],
      "verdict": "keep",
      "product_check": "confirmed",
-     "product_evidence": {
-      "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results",
-      "says": "AMG Q1'26 release on Euronext: Engineering backlog $370M at 2026-03-31; 2025 order intake $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces'. Another agent's notes cite the Q3'26 release (globenewswire 2026-11-05): Engineering orders of $85M 'driven largely by strong orders of turbine blade coating and induction furnaces', backlog $366M.",
-      "date": "2026-05-06",
-      "source_type": "exchange_filing"
-     },
+     "product_evidence": null,
      "listing_check": "ALD is a subsidiary of AMG Critical Materials N.V. (Euronext Amsterdam: AMG).",
-     "agreement_checks": [
-      {
-       "counterparty": "Unnamed turbine blade casting and coating customers (aggregate order intake)",
-       "status": "unverified",
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results",
-       "note": "Aggregate order intake, not an identifiable agreement: no counterparty, date or individual value."
-      }
-     ],
+     "agreement_checks": [],
      "corrections": "The specific product list (DS/SX casting furnaces, EB-PVD coaters) comes from background knowledge and is consistent with the release, not quoted. ALD is a minority of AMG's value, so exposure is diluted."
     },
     {
@@ -3245,12 +3088,6 @@
        "url": "https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/",
        "says": "Retech to supply two customized VIM casting systems (EQ and DS) to a customer serving the power generation turbine industry",
        "source_type": "trade_press"
-      },
-      {
-       "url": "https://stockanalysis.com/quote/wse/SWG/market-cap/",
-       "says": "Seco/Warwick market cap [withheld]",
-       "source_type": "web_snippet",
-       "date": "2026-11-07"
       }
      ],
      "verdict": "keep",
@@ -3269,7 +3106,7 @@
        "note": "The order is reported, but the counterparty, date and value are not disclosed, and the source is only trade press."
       }
      ],
-     "corrections": "Micro-cap parent. Retech's share of SECO/WARWICK revenue is unknown."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Centorr Vacuum Industries",
@@ -3300,7 +3137,7 @@
     "SEC FTS: 'vacuum arc remelting' (make) -> 0; 'electroslag remelting' (make) -> 0",
     "SEC FTS: 'vacuum furnaces' + turbine -> 0",
     "LIMITATION: web-search budget exhausted, so no German/Polish/Japanese/Chinese searches were run.",
-    "UNVERIFIED LEADS (memory, not checked): Consarc (Inductotherm Group, private); INTECO (private, Austria) ESR/VAR; PVA TePla (ETR:TPE; brief: mkt cap [withheld] May 2026, turbine link unconfirmed); Shenyang Vacuum Technology Institute (China); ULVAC (TYO:6728) metallurgical vacuum furnaces; IHI Machinery & Furnace (IHI subsidiary); Chugai Ro (TYO:1964); Ipsen, ECM Technologies (private); SMS group (private); Ajax Tocco (Park-Ohio, NASDAQ:PKOH) induction"
+    "[note kept private]"
    ]
   },
   "eb-pvd-coaters": {
@@ -3342,12 +3179,6 @@
        "source_type": "company_release",
        "date": "2026-11-05",
        "says": "AMG Engineering signed $85M new orders in Q3 2026, driven largely by strong orders of turbine blade coating and induction furnaces (0.80x book-to-bill); backlog $366M at Sep 30, 2026 vs $391M at Jun 30; site selection stage for US expansion for aerospace end markets"
-      },
-      {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-02-25-amg-reports-solid-set-full-year-2025-results",
-       "source_type": "exchange_filing",
-       "date": "2026-02-25",
-       "says": "AMG Engineering 2025 order intake driven by turbine blade coating and induction furnaces; Hanau TBC business for aerospace turbine blades"
       },
       {
        "url": "https://www.ald-vt.com/?p=16072",
@@ -3467,7 +3298,7 @@
    "searched": [
     "SEC FTS 'electron beam physical vapor deposition' (make cue): 0 hits",
     "SEC FTS 'thermal barrier coating' (no cue): only Carbon Revolution (wheels), not relevant",
-    "Web: EB-PVD coater orders 2026; AMG Q3 2026 results; VON ARDENNE TUBA customers; Paton ICEBT EB-PVD; Honeywell Greer EBPVD expansion; AMG market cap",
+    "[note kept private]",
     "Web (Chinese): 电子束物理气相沉积 设备 国产 热障涂层 涡轮叶片; 北京航空制造工程研究所 EB-PVD — no named Chinese equipment builder found",
     "Web (Japanese): EB-PVD 遮熱コーティング 装置 メーカー — no Japanese builder found",
     "Web: EB-PVD coater India/Korea/China — ARCI/DMRL India R&D facility only",
@@ -3499,12 +3330,6 @@
        "source_type": "sec_filing",
        "date": "2026-11-19",
        "says": "'Power Generation – The demand for power generation, driven in part by rising data center requirements, remained robust in fiscal year 2026.' 'Our Industrial segment has experienced increased demand for products used in data center applications and is investing capital to support anticipated growth.' Products include fuel pumps, metering units, actuators, air valves, specialty valves, fuel nozzles."
-      },
-      {
-       "url": "https://www.fool.com/earnings/call-transcripts/2025/11/24/woodward-wwd-q4-2025-earnings-call-transcript/",
-       "source_type": "company_release",
-       "date": "2025-11-24",
-       "says": "Woodward power generation sales rose 22% on gas turbine systems demand"
       }
      ],
      "verdict": "keep",
@@ -3517,7 +3342,7 @@
      },
      "listing_check": "NASDAQ Global Select Market: WWD, confirmed on the FY2026 10-K cover (filed 2026-11-19).",
      "agreement_checks": [],
-     "corrections": "Large cap, far above the [withheld] screen. The 10-K lists fuel nozzles under the Aerospace segment, not Industrial. For IGT the confirmed products are fuel injection systems, valves, actuators, pumps, ignition and control systems. DLN premixer or fuel nozzle supply for IGT is still unverified. The FY2025 '[withheld] power generation' figure comes from a fool.com transcript (an aggregator, wrongly labeled company_release) and was not re-checked."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Azad Engineering Ltd",
@@ -3676,7 +3501,7 @@
        "note": "Woodward's 10-K says 'GE Aerospace has a joint venture with Parker Hannifin for the supply of fuel nozzles', and Parker's 10-K names the Advanced Atomization Technologies JV. This is an aero-engine JV. Nothing ties it to IGT combustion hardware."
       }
      ],
-     "corrections": "Large cap, far above [withheld]. The only evidence is for aero fuel nozzles. Parker's IGT combustion role is unproven, so this is not a confirmed maker for this node."
+     "corrections": "[note kept private]"
     }
    ],
    "qualified_count": "OEM in-house production dominates new units (GE Vernova, Siemens Energy, MHI). Five independent suppliers have filing or news evidence this run: Woodward, Azad, Doncasters/DPC, Parker (aero nozzles) and CECO (adjacent). Known aftermarket or independent fabricators not re-verified this run: PSM (Hanwha Aerospace), Chromalloy, EthosEnergy, Sulzer. Estimate: fewer than 10 independent suppliers worldwide qualified with the big three OEMs for new-unit combustion parts.",
@@ -3711,15 +3536,6 @@
      "capacity": "unknown",
      "agreements": [
       {
-       "counterparty": "GE Vernova International",
-       "kind": "supply_agreement",
-       "date": "unknown (reported in upstox article)",
-       "value": "Rs960 crore",
-       "terms": "Long-term supply agreement for rotating and stationary airfoils for advanced gas turbines",
-       "binding": "yes",
-       "url": "https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628"
-      },
-      {
        "counterparty": "BHEL",
        "kind": "supply_agreement",
        "date": "2026-10",
@@ -3744,11 +3560,6 @@
      "confidence": "high",
      "evidence": [
       {
-       "url": "https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628",
-       "source_type": "news",
-       "says": "Rs960 crore GE Vernova long-term supply agreement for rotating and stationary airfoils for advanced gas turbines"
-      },
-      {
        "url": "https://freepressjournal.in/business/azad-engineering-secures-5268-crore-bhel-contract-for-turbine-components",
        "source_type": "news",
        "date": "2026-10",
@@ -3757,19 +3568,9 @@
      ],
      "verdict": "keep_flagged",
      "product_check": "unverified",
-     "product_evidence": {
-      "url": "https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628",
-      "source_type": "news",
-      "says": "News report: Rs960 crore long-term supply agreement with GE Vernova International for rotating and stationary airfoils for advanced gas turbines. It does not say whether these are compressor or turbine airfoils, and the date is not given."
-     },
+     "product_evidence": null,
      "listing_check": "NSE/BSE, ticker AZAD, as claimed. Not re-verified this run.",
      "agreement_checks": [
-      {
-       "counterparty": "GE Vernova International",
-       "status": "unverified",
-       "url": "https://upstox.com/news/market-news/stocks/azad-engineering-share-price-jumps-10-on-960-crore-order-from-ge-vernova-international/article-140628",
-       "note": "Only a market-news article. Date unknown. No NSE/BSE disclosure checked. Binding status and term are unconfirmed."
-      },
       {
        "counterparty": "BHEL",
        "status": "unverified",
@@ -3794,7 +3595,7 @@
      "country": "United States",
      "sec_filer": true,
      "makes": "Forged OEM and aftermarket components for aircraft and industrial gas turbine engines, and steam turbine blades, in steel, high-temperature alloys, nickel alloys, titanium and aluminum. Whether it makes gas turbine compressor airfoils specifically is not confirmed.",
-     "position": "Niche small-cap forger",
+     "position": "[note kept private]",
      "qualified_with": [],
      "capacity": "unknown",
      "agreements": [],
@@ -3871,7 +3672,7 @@
      },
      "listing_check": "NYSE: HWM, confirmed on the 10-Q cover",
      "agreement_checks": [],
-     "corrections": "Large cap. The filing confirms gas turbine airfoils and rings, but not IGT casings or frames. Structural castings are described generally and are mostly aero. Keep it in seamless-rolled-rings. For casings-frames it is unproven."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Guizhou Hangyu Technology Development Co., Ltd.",
@@ -3886,27 +3687,11 @@
       "Unnamed gas turbine customers (LTAs)"
      ],
      "capacity": "Shawen plant for aero and gas turbine forgings due by end-2026",
-     "agreements": [
-      {
-       "counterparty": "Unnamed gas turbine customers",
-       "kind": "supply_agreement",
-       "date": "1H 2026",
-       "value": "Backlog RMB8.876bn at 1H26 (+48.73%)",
-       "terms": "New long-term agreements mainly from the gas turbine business",
-       "binding": "unknown",
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html"
-      }
-     ],
+     "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "medium",
      "evidence": [
-      {
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-       "source_type": "news",
-       "date": "2026-10-20",
-       "says": "Hangyu backlog RMB8.876bn at 1H26 (+48.73%); new LTAs mainly from gas turbine business; Shawen plant for aero and gas turbine forgings by end-2026"
-      },
       {
        "url": "https://www.industrialsage.com/gas-turbine-manufacturing-capacity-bottleneck/",
        "source_type": "trade_press",
@@ -3915,21 +3700,9 @@
      ],
      "verdict": "keep_flagged",
      "product_check": "unverified",
-     "product_evidence": {
-      "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-      "source_type": "news",
-      "date": "2026-10-20",
-      "says": "Eastmoney news (secondary): backlog RMB8.876bn at 1H26 (+48.73%); new long-term agreements mainly from the gas turbine business; Shawen plant for aero and gas turbine forgings due by end-2026. No SSE filing or company report was checked."
-     },
+     "product_evidence": null,
      "listing_check": "Shanghai STAR Market 688239, as claimed. Not re-verified this run.",
-     "agreement_checks": [
-      {
-       "counterparty": "Unnamed gas turbine customers",
-       "status": "unverified",
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-       "note": "News portal only. Counterparties are unnamed and binding status is unknown. The RMB8.876bn figure is a total backlog, not a gas turbine contract value. The same claim is valued at 'Backlog RMB8.876bn' in this node and 'unknown' in seamless-rolled-rings, which is inconsistent."
-      }
-     ],
+     "agreement_checks": [],
      "corrections": "Needs the 1H 2026 interim report from SSE or the company to confirm gas turbine ring and casing-flange products and the LTAs. Ring forgings for casing flanges are plausible, but casings and frames themselves are unconfirmed."
     }
    ],
@@ -3955,32 +3728,12 @@
      "country": "United States",
      "sec_filer": true,
      "makes": "Precision-machined gearing components and gearboxes for midsized natural gas turbines (for an unnamed leading OEM). Its Industrial Solutions segment provides supply chain solutions, light fabrication, kitting and assembly for the combined cycle natural gas turbine market.",
-     "position": "Niche micro-cap. A qualified gearing supplier to a leading midsized-GT OEM. Q3 2026: Gearing revenue +36%, Gearing orders -38% (no repeat of the prior-year large power-gen order), Industrial Solutions revenue +32% on gas turbine shipments, Industrial Solutions orders +42% on new gas turbine projects.",
+     "position": "[note kept private]",
      "qualified_with": [
       "Unnamed leading OEM of natural gas turbines (midsized)"
      ],
      "capacity": "unknown",
-     "agreements": [
-      {
-       "counterparty": "Unnamed leading OEM of midsized natural gas turbines",
-       "kind": "supply_agreement",
-       "date": "2025-07",
-       "term": "2 years (fulfillment 2026-2027)",
-       "value": ">$6M",
-       "terms": "Follow-on order that is the minimum first-year commitment of a two-year agreement",
-       "binding": "yes",
-       "url": "https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803"
-      },
-      {
-       "counterparty": "Unnamed leading OEM of midsized natural gas turbines",
-       "kind": "purchase_order",
-       "date": "2026-03",
-       "value": "$6.0M",
-       "terms": "Follow-on order for precision machined gearing components used in midsized natural gas turbines powering data centers",
-       "binding": "yes",
-       "url": "https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products"
-      }
-     ],
+     "agreements": [],
      "market_cap_usd": null,
      "market_cap_date": null,
      "market_cap_source": "withheld: not from a filing (full value in private/)",
@@ -3993,12 +3746,6 @@
        "source_type": "sec_filing",
        "date": "2026-11-12",
        "says": "'38% decrease in Gearing segment orders primarily due to the absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period.' 'Industrial Solutions orders increased by 42% ... due to an increase in demand associated with new gas turbine projects.' Industrial Solutions provides 'supply chain solutions, light fabrication, inventory management and kitting and assembly services, primarily serving the combined cycle natural gas turbine market.'"
-      },
-      {
-       "url": "https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products",
-       "source_type": "company_release",
-       "date": "2026-03",
-       "says": "$6.0M follow-on order for precision machined gearing components used in midsized natural gas turbines powering data centers"
       }
      ],
      "verdict": "keep",
@@ -4009,22 +3756,9 @@
       "date": "2026-11-12",
       "says": "Q3 2026 10-Q: 'Gearing: The Company provides gearing, gearboxes and precision machined components to ... power generation ...' 'a 38% decrease in Gearing segment orders primarily due to the absence of a significant power generation order from a leading Original Equipment Manufacturer (\"OEM\") of natural gas turbines received in the prior year period.' Industrial Solutions 'primarily serving the combined cycle natural gas turbine market'. Industrial Solutions revenue rose 32% 'due to increased shipments to new and aftermarket gas turbine customers'. Q3 2026 revenue: Gearing $9.6M, Industrial Solutions $10.4M, total $22.3M."
      },
-     "listing_check": "NASDAQ Capital Market: BWEN, confirmed on the Q3 2026 10-Q cover. 23,965,650 shares outstanding.",
-     "agreement_checks": [
-      {
-       "counterparty": "Unnamed leading OEM of midsized natural gas turbines (2025 order)",
-       "status": "confirmed",
-       "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
-       "note": "The Q3 2026 10-Q confirms a 'significant power generation order from a leading OEM of natural gas turbines' in Q3 2025. The >[withheld] value and two-year agreement terms come only from an investing.com copy of the release. The OEM is not named."
-      },
-      {
-       "counterparty": "Unnamed leading OEM of midsized natural gas turbines (March 2026 follow-on)",
-       "status": "confirmed",
-       "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926016321/bwen20260331_10q.htm",
-       "note": "The Q1 2026 10-Q says Gearing orders rose 66%, 'most notably in power generation which reflects significant orders from a leading Original Equipment Manufacturer (\"OEM\") of natural gas turbines.' This confirms the order and its timing. The [withheld] value and the data-center use come only from a finviz copy of the release."
-      }
-     ],
-     "corrections": "Micro-cap. The OEM is never named in filings. Gearing orders fell 38% in Q3 2026 with no repeat large gas turbine order, so the order book is lumpy."
+     "listing_check": "[note kept private]",
+     "agreement_checks": [],
+     "corrections": "[note kept private]"
     }
    ],
    "qualified_count": "Only Broadwind (Brad Foote) has filing and release evidence this run, as a supplier to a leading OEM of midsized natural gas turbines. Established turbo-gear houses not re-verified this run: RENK, Flender, Allen Gears, Philadelphia Gear (Timken), Voith BHS. Estimate: about 6-10 qualified load-gearbox and gear-set suppliers globally.",
@@ -4047,20 +3781,10 @@
      "country": "United States",
      "sec_filer": true,
      "makes": "Emissions-control and exhaust systems (exhaust, SCR/emissions management) for large natural gas power generation projects. Its Engineered Systems segment serves power generation. Thermon (heat tracing) was acquired in 2026.",
-     "position": "Leader among independent gas turbine exhaust and emissions specialists. Record orders: Q2 2026 orders $798.5M (+191%), backlog $1,819.1M (+164%). Q1 2026 included its largest-ever single order, ~$300M, for natural gas power generation.",
+     "position": "[note kept private]",
      "qualified_with": [],
      "capacity": "unknown",
-     "agreements": [
-      {
-       "counterparty": "Unnamed customer (natural gas power generation)",
-       "kind": "purchase_order",
-       "date": "2026-Q1",
-       "value": "~$300M",
-       "terms": "Largest single order in company history, for natural gas power generation solutions",
-       "binding": "yes",
-       "url": "https://www.financialcontent.com/article/gnwcq-2026-4-28-ceco-environmental-reports-first-quarter-2026-results"
-      }
-     ],
+     "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "high",
@@ -4070,18 +3794,6 @@
        "source_type": "sec_filing",
        "date": "2026-11-09",
        "says": "'The increase is primarily driven by demand for the Company's emissions and exhaust systems applications supporting large-scale natural gas power generation projects.' Completed the acquisition of Thermon Group Holdings during 9M 2026."
-      },
-      {
-       "url": "https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results",
-       "source_type": "company_release",
-       "date": "2026-07",
-       "says": "Q2'26 orders $798.5M (+191%), backlog $1,819.1M (+164%)"
-      },
-      {
-       "url": "https://www.financialcontent.com/article/gnwcq-2026-4-28-ceco-environmental-reports-first-quarter-2026-results",
-       "source_type": "company_release",
-       "date": "2026-04-28",
-       "says": "Q1'26 included largest single order in company history, ~$300M, for natural gas power generation solutions"
       }
      ],
      "verdict": "keep",
@@ -4092,16 +3804,9 @@
       "date": "2026-11-09",
       "says": "Q3 2026 10-Q: 'The increase is primarily driven by demand for the Company's emissions and exhaust systems applications supporting large-scale natural gas power generation projects.' 'Backlog increased to $2,193.5 million as of September 30, 2026, from $793.1 million as of December 31, 2025.' Completed the acquisition of Thermon Group Holdings during 9M 2026."
      },
-     "listing_check": "Exchange changed: Texas Stock Exchange (TXSE), ticker CECO. The 10-Q cover and subsequent-events note say the stock 'ceased trading on Nasdaq at the market close on Friday, October 16, 2026, and began trading on TXSE at the market open on Monday, October 19, 2026.'",
-     "agreement_checks": [
-      {
-       "counterparty": "Unnamed customer (natural gas power generation), ~$300M Q1 2026 order",
-       "status": "unverified",
-       "url": "https://www.financialcontent.com/article/gnwcq-2026-4-28-ceco-environmental-reports-first-quarter-2026-results",
-       "note": "The only source is a syndicated copy of the release on an aggregator. The Q3 10-Q has no matching statement. The customer is unnamed. Record backlog in the 10-Q is consistent with a large order."
-      }
-     ],
-     "corrections": "The exchange should be TXSE, not NASDAQ, since 2026-10-19. Backlog is now $2,193.5M at Q3 2026, above the $1,819.1M Q2 figure cited. The Q2 order and backlog figures come from a barchart copy of the release and were not re-checked."
+     "listing_check": "[note kept private]",
+     "agreement_checks": [],
+     "corrections": "[note kept private]"
     }
    ],
    "qualified_count": "CECO Environmental has strong filing evidence. Other makers carried from known_makers but not re-verified this run: Donaldson, Parker Hannifin, Camfil (inlet filtration); Cormetech, Johnson Matthey (SCR/CO catalysts). Estimate: about 10-20 fabricators and catalyst makers globally, of which a handful hold large OEM frame programs.",
@@ -4153,7 +3858,7 @@
      },
      "listing_check": "NYSE: HWM, confirmed",
      "agreement_checks": [],
-     "corrections": "Large cap, far above [withheld]. The filing does not say rings are 'mostly nickel superalloy'. Gas Turbines revenue is reported for the whole Engine Products segment, not for rings."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Guizhou Hangyu Technology Development Co., Ltd.",
@@ -4163,50 +3868,21 @@
      "country": "China",
      "sec_filer": false,
      "makes": "Ring-rolled forgings (superalloy, titanium, steel) for aero engines and gas turbines",
-     "position": "Challenger; new LTAs mainly from gas turbines; backlog RMB8.876bn at 1H 2026 (+48.73%)",
+     "position": "[note kept private]",
      "qualified_with": [
       "Unnamed gas turbine OEMs (LTAs)"
      ],
      "capacity": "Shawen plant for aero and gas turbine forgings due by end-2026",
-     "agreements": [
-      {
-       "counterparty": "Unnamed gas turbine customers",
-       "kind": "supply_agreement",
-       "date": "1H 2026",
-       "value": "unknown",
-       "terms": "New long-term agreements mainly from the gas turbine business",
-       "binding": "unknown",
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html"
-      }
-     ],
+     "agreements": [],
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-       "source_type": "news",
-       "date": "2026-10-20",
-       "says": "Hangyu backlog RMB8.876bn at 1H26 (+48.73%); new LTAs mainly from gas turbine business; Shawen plant for aero and gas turbine forgings by end-2026"
-      }
-     ],
+     "evidence": [],
      "verdict": "keep_flagged",
      "product_check": "unverified",
-     "product_evidence": {
-      "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-      "source_type": "news",
-      "date": "2026-10-20",
-      "says": "Eastmoney news (secondary): new LTAs mainly from gas turbine business; backlog RMB8.876bn at 1H26 (+48.73%); Shawen plant for aero and gas turbine forgings by end-2026."
-     },
+     "product_evidence": null,
      "listing_check": "Shanghai STAR Market 688239, as claimed. Not re-verified this run.",
-     "agreement_checks": [
-      {
-       "counterparty": "Unnamed gas turbine customers",
-       "status": "unverified",
-       "url": "https://wap.eastmoney.com/a/202610203901579850.html",
-       "note": "News portal only. Counterparties unnamed, value and binding status unknown."
-      }
-     ],
+     "agreement_checks": [],
      "corrections": "Ring forgings for aero engines and gas turbines are plausible for this company, but no primary source (SSE announcement or interim report) was checked. Web search was unavailable this turn."
     },
     {
@@ -4310,7 +3986,7 @@
      },
      "listing_check": "NYSE: ATI, confirmed on the 10-K cover",
      "agreement_checks": [],
-     "corrections": "Large cap. Nickel alloy sheet is confirmed and gas turbines are named as an energy end market. Specific combustor grades (e.g. Hastelloy X / 230 / 263 equivalents) are not confirmed. The 10-K also cites 'large diameter components used in natural gas land-based turbines', which is a forging/billet product, not sheet."
+     "corrections": "[note kept private]"
     }
    ],
    "qualified_count": "Two makers confirmed this run: Haynes (Hastelloy X and Haynes 230/282 for IGT combustion parts) and ATI (nickel alloy sheet and strip, energy/gas turbine focus). Others carried from known_makers but not re-verified: VDM Metals (Acerinox) and Special Metals (PCC). Estimate: 4-6 Western qualified cold-rolled sheet producers, plus Japanese and Chinese producers not verified.",
@@ -4365,7 +4041,7 @@
      },
      "listing_check": "NYSE: ATI, confirmed",
      "agreement_checks": [],
-     "corrections": "Large cap. The 10-K ties hafnium to nuclear and military uses. It does not say ATI sells hafnium to superalloy melters for turbine castings, and it gives no tonnage. 'Only confirmed Western public producer' was not verified; other Western producers such as Framatome are not public US filers."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Framatome",
@@ -4524,7 +4200,7 @@
        "note": "Per the 20-F: a 'five-year tolling contract and amended feed purchase agreement with Glencore (December 2021)'. Electra expects a material share of its feed to come from Glencore and ERG. The refinery is not yet operating, so the contract is dormant, and its output would be battery sulfate."
       }
      ],
-     "corrections": "The finder's evidence was only a homepage. The product is now supported by a 2026 SEC filing from a third party. The Chilean Cobalt link is an equity stake plus an envisioned, non-binding partnership. It is not a supply agreement. Large-cap, so it is not a small-cap target. Web search budget was exhausted, so Glencore's own reports were not retrieved."
+     "corrections": "[note kept private]"
     },
     {
      "name": "CMOC Group",
@@ -4634,16 +4310,10 @@
      "ticker": "S",
      "country": "Canada",
      "makes": "Refined cobalt (powder/briquettes) at the Fort Saskatchewan refinery, from mixed sulphides from the Moa joint venture in Cuba (prior knowledge)",
-     "position": "Niche Western cobalt refiner and a small-cap. Supply depends on Cuban feed.",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.sherritt.com",
-       "source_type": "company_site",
-       "says": "Homepage only; not retrieved this session. From prior knowledge: the Moa JV (50/50 with Cuba's General Nickel Company) and Fort Saskatchewan produce nickel and cobalt. Current output and market cap were not verified."
-      }
-     ],
+     "evidence": [],
      "verdict": "keep_flagged",
      "product_check": "confirmed",
      "product_evidence": {
@@ -4691,7 +4361,7 @@
     "SEC FTS 'electrolytic cobalt' (cue none): 0 hits",
     "SEC FTS 'cobalt refinery' (cue none): Electra Battery Materials, Vale",
     "SEC quotes: GE Vernova FY2024 10-K (cobalt), Vale 2025 20-F, Chilean Cobalt Q3'26 10-Q, Electra 2025 20-F, Howmet FY2025 10-K, TMC FY2025 10-K",
-    "WebSearch was not available: the shared 200-call per-turn budget was used up before this agent's first query, so non-SEC makers carry homepage-only evidence from prior knowledge"
+    "[note kept private]"
    ]
   },
   "mcraly-bond-coats": {
@@ -4837,7 +4507,7 @@
       "says": "'The gas turbines market constitutes turbine parts with advanced cooling and coatings for use in heavy-duty gas turbine units...' and 'Turbines across these size ranges serve growing demand for electricity generation, driven by accelerating data center build-out.' Products include 'investment castings, advanced coatings'."
      },
      "listing_check": "NYSE: HWM",
-     "corrections": "The coatings are captive and MCrAlY is not named. The >[withheld] casting share comes from Zacks per a parallel agent's notes, a secondary source that is unverified. Not a small-cap."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Castolin Eutectic",
@@ -4887,7 +4557,7 @@
      "ticker": "5384",
      "country": "Japan",
      "makes": "Thermal-spray powders. Whether it makes MCrAlY grades, and whether it is qualified on IGT parts, was not verified.",
-     "position": "Niche (Japanese small/mid-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -4996,7 +4666,7 @@
        "note": "Vector furnace for blades and turbine parts. Counterparty not named, value undisclosed."
       }
      ],
-     "corrections": "The product rests on company releases plus well-known product lines. The market cap figure is second-hand and should be refreshed."
+     "corrections": "[note kept private]"
     },
     {
      "name": "Ipsen",
@@ -5049,7 +4719,7 @@
      "position": "Niche in this node",
      "market_cap_usd": null,
      "market_cap_date": null,
-     "market_cap_source": "Edison Investment Research gave [withheld] in May 2026 (per parallel agent notes). Left null because the figure is stale and in EUR.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5128,7 +4798,7 @@
      "ticker": "1964",
      "country": "Japan",
      "makes": "Industrial furnaces including vacuum heat-treatment furnaces. IGT exposure was not verified.",
-     "position": "Niche (Japanese small-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5203,7 +4873,7 @@
     }
    ],
    "qualified_count": "About 8-10 Western builders of large high-vacuum HPGQ heat-treat and braze furnaces used for IGT and aero castings: Ipsen, SECO/WARWICK, ALD (AMG), TAV, Solar Manufacturing, ECM, PVA TePla, G-M Enterprises and Vac Aero. Japan adds IHI, Chugai Ro and Ulvac. China adds BRIMET Huaxiang and Hunan Dingli/ACME, which serve its domestic market. This is an estimate. Only SECO/WARWICK, Ipsen and AMG have 2026 order evidence.",
-   "concentration": "Moderately concentrated. Ipsen and SECO/WARWICK lead in aerospace and energy vacuum furnaces, ALD is strong in turbine-blade coating and heat-treat furnaces, and the rest are niche. SECO/WARWICK is an unusual listed small-cap (about [withheld]) with direct, repeated gas-turbine-component orders. Toll services (Bodycote, Solar Atmospheres, Vac Aero, Aalberts) add capacity.",
+   "concentration": "[note kept private]",
    "searched": [
     "SEC FTS 'vacuum furnaces' (make cue and no cue): 0 hits",
     "SEC FTS 'vacuum brazing' (make cue): 0",
@@ -5320,7 +4990,7 @@
      "ticker": "3433",
      "country": "Japan",
      "makes": "Thermal-spray coating services. Gas-turbine hot-section exposure is unverified.",
-     "position": "Leading Japanese thermal-spray service company (small/mid-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5486,7 +5156,7 @@
      "ticker": "PWG",
      "country": "France",
      "makes": "DLP/MOVINGLight printers that can print technical ceramics. Use for casting cores was not verified.",
-     "position": "Niche (micro/small-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5634,7 +5304,7 @@
      "ticker": "STGN",
      "country": "Switzerland",
      "makes": "5-axis turbine blade and vane milling machines (prior knowledge)",
-     "position": "Leader niche in blade milling (small-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5661,7 +5331,7 @@
      "ticker": "6125",
      "country": "Japan",
      "makes": "Surface and creep-feed grinding machines",
-     "position": "Niche (small-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5688,7 +5358,7 @@
      "ticker": "6143",
      "country": "Japan",
      "makes": "EDM machines including small-hole EDM drilling",
-     "position": "Challenger (small-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5908,7 +5578,7 @@
      "ticker": "5406",
      "country": "Japan",
      "makes": "Large forging presses (it has built a 10,000 t press, per the node brief) and HIP equipment",
-     "position": "Niche builder (large-cap)",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -5974,7 +5644,7 @@
     }
    ],
    "qualified_count": "About 8-12 builders of heavy (10,000 t+) open- and closed-die presses, manipulators and radial-axial ring mills. West: SMS group (incl. ring rolling), Siempelkamp, Schuler/Andritz, Lasco, Danieli, Dango & Dienenthal (manipulators). Japan: Kobe Steel. China: China Erzhong, CITIC Heavy Industries, CFHI and Taiyuan Heavy, mostly serving the domestic market. Park-Ohio (Ajax-CECO-Erie Press) builds and services mechanical forging presses in North America. Estimate.",
-   "concentration": "Very concentrated at the largest sizes. Only a handful of presses worldwide can forge the largest frame-turbine wheels, and new presses take years to build and commission. Users are adding capacity: JSW is adding a forging manipulator and remelting at Muroran (July 2026 filing), PTC/Aerolloy is commissioning a 4,500/5,100 t press, and P&W is spending $200M on forging in Georgia. That demand is the order pipeline for these builders.",
+   "concentration": "[note kept private]",
    "searched": [
     "SEC FTS 'forging presses' (no cue): Park-Ohio",
     "SEC FTS 'ring rolling' (parallel agent): 0",
@@ -6201,7 +5871,7 @@
       "says": "HICoat XTR TBC for 1st and 2nd stage F-class buckets (Houston). Not re-retrieved by me."
      },
      "listing_check": "SIX: SUN",
-     "corrections": "Not a small-cap."
+     "corrections": "[note kept private]"
     },
     {
      "name": "PSM (Power Systems Mfg.)",
@@ -6315,7 +5985,7 @@
      "ticker": "051600",
      "country": "Korea",
      "makes": "Power plant maintenance, including gas turbine overhaul and hot-part repair (prior knowledge, unverified)",
-     "position": "Korean domestic leader (mid-cap); possibly overlooked",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "confidence": "low",
      "evidence": [
@@ -6502,7 +6172,7 @@
     "date": "2025-04-24",
     "source_type": "news"
    },
-   "listing_check": "KRX: 034020. Large cap.",
+   "listing_check": "[note kept private]",
    "agreement_checks": [],
    "corrections": "Doosan is a gas turbine OEM and a buyer of castings, not a confirmed caster. Belongs at the OEM node, not this one."
   },
@@ -6516,11 +6186,11 @@
    "sec_filer": true,
    "country": "US",
    "makes": "Closed-die forgings for aerospace and industrial gas turbines (smaller parts, not large wheels) at Komtek Forge, Worcester MA. CAD Enterprises machines nickel superalloy components.",
-   "position": "Niche. Brief cites market cap [withheld]; not re-verified.",
+   "position": "[note kept private]",
    "qualified_with": [],
    "agreements": [],
    "market_cap_usd": null,
-   "market_cap_source": "brief cites [withheld] (2026-02-05), source URL not supplied; not re-verified",
+   "market_cap_source": "[note kept private]",
    "mentions_ai": "unknown",
    "confidence": "medium",
    "evidence": [
@@ -6541,7 +6211,7 @@
    },
    "listing_check": "Delisted. Acquired by SPX Technologies (NYSE: SPXC) on 2026-02-06. Form 15-12G filed 2026-02-26 (https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm).",
    "agreement_checks": [],
-   "corrections": "CRAWA no longer exists as a listed company. Komtek Forge (IGT forgings) and CAD Enterprises were most likely part of the non-core businesses SPX sold on 2026-03-27 for $60M to an undisclosed buyer. Their current owner is unknown and probably private. The [withheld] market cap in the brief is stale."
+   "corrections": "[note kept private]"
   },
   {
    "node_id": "yttria-ysz-powder",
@@ -6603,9 +6273,9 @@
     "says": "News: Lynas will not produce yttrium until 2028.",
     "source_type": "news"
    },
-   "listing_check": "ASX: LYC. Large cap.",
+   "listing_check": "[note kept private]",
    "agreement_checks": [],
-   "corrections": "Not producing separated yttria today; a future ex-China source. Revisit in 2028. Also large cap."
+   "corrections": "[note kept private]"
   },
   {
    "node_id": "yttria-ysz-powder",
@@ -6652,7 +6322,7 @@
    "country": "United States",
    "sec_filer": true,
    "makes": "Komtek Forge makes highly engineered forgings for aerospace and industrial gas turbine customers. Whether it makes compressor airfoils specifically is not confirmed.",
-   "position": "Niche micro/small-cap forger",
+   "position": "[note kept private]",
    "qualified_with": [],
    "capacity": "unknown",
    "agreements": [],
@@ -6735,7 +6405,7 @@
    "sec_filer": true,
    "country": "USA / Chile",
    "makes": "No production. Explorer and developer of the La Cobaltera and El Cofre cobalt-copper projects in Chile, with a planned feed to USSM.",
-   "position": "Pre-production developer (micro-cap); a lead only",
+   "position": "[note kept private]",
    "mentions_ai": "no",
    "confidence": "high",
    "evidence": [
@@ -6764,7 +6434,7 @@
     "date": "2026-11-17",
     "says": "An explorer and developer of the La Cobaltera and El Cofre projects with no production. The 10-Q also mentions an EXIM non-binding letter of interest for up to $375M (approved 2026-08-04)."
    },
-   "listing_check": "OTCQB: COBA, per the 10-Q. The quoted close was [withheld], which is a share price, not a market cap.",
+   "listing_check": "[note kept private]",
    "agreement_checks": [
     {
      "counterparty": "US Strategic Metals",
@@ -6912,15 +6582,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
   },
   {
-   "supplier": "DPC Holdings PLC (Doncasters), NYSE:DPC",
-   "customer": "Aero and IGT OEMs across five strategic partnerships",
-   "instrument": "customer funding plus OEM-owned assets",
-   "date": "2026-11-12",
-   "value": "About two-thirds of total partnership investment; partnerships expected to add >$200M of incremental annual revenue",
-   "terms": "Volume commitments and take-or-pay. The first (aero) partnership funds airfoil capacity, with parts shipping in 2027.",
-   "url": "https://za.investing.com/news/stock-market-news/doncasters-q3-2026-slides-record-results-drive-guidance-upgrade-93CH-4571175"
-  },
-  {
    "supplier": "Consolidated Precision Products (private)",
    "customer": "GE Aerospace (NYSE:GE)",
    "instrument": "acquisition (100% equity)",
@@ -6976,7 +6637,7 @@
   }
  ],
  "gaps": [
-  "PROCESS LIMIT: the shared WebSearch budget (200 per turn) was exhausted before this critic ran. All new evidence below comes from SEC full-text search only (24 searches plus document quotes). Non-SEC makers in Japan, Korea, Taiwan, China, India, Germany and the Nordics could not be verified this run.",
+  "[note kept private]",
   "L1 makers: HRSG and turbogenerator still have no verified makers. HRSG candidates: SNT Energy (KRX:100840; an earlier run reported a KRW128.2bn HRSG contract), BHI (KOSDAQ:083650), Doosan Enerbility, Thermax (NSE), Xizi Clean Energy/Hangzhou Boiler (SZ:002534), plus Nooter/Eriksen and Vogt (private). Generator candidates: Fuji Electric (TSE:6504), Brush (private), WEG (B3:WEGE3), Dongfang and Harbin. None are SEC filers, so they need verification through DART, TDnet, BSE or cninfo.",
   "Missing L3 node, added: tungsten for superalloy melting. China imposed export controls in Feb 2025. APT went from US$330/MTU (Jan 2025) to about US$2,250/MTU (13 Mar 2026), per the Almonty AIF.",
   "Missing L3 node, added: superalloy-grade tantalum. It is 6-9 wt% of 2nd-gen single-crystal (SX) alloys. PCC and RTX both disclose concentrated or foreign dependence. No maker verified.",
@@ -6993,32 +6654,32 @@
   "India unverified: MIDHANI (NSE:MIDHANI) superalloys, Bharat Forge turbine forgings, BHEL, Thermax HRSGs, Triveni Turbine steam turbines.",
   "Germany, Switzerland and the Nordics unverified: VDM Metals (Acerinox), Saarschmiede, Leistritz Turbinentechnik, Otto Fuchs, VSG/Swiss Steel (retaining rings), MTU Maintenance (LM2500/LM6000 MRO), Alleima, GKN Trollhattan, Quintus.",
   "US leads found but product not confirmed, so not added as makers: (a) Loar Holdings (NYSE:LOAR). Its Q3'26 10-Q says non-aerospace sales rose 54.3%, 'primarily driven by higher demand for industrial gas-turbine components', but it does not say which parts. (b) Crawford United (CRAWA). Komtek Forge 'is a supplier of highly engineered forgings for the aerospace, industrial gas turbine...' industries, but part types are unknown, and the latest SEC filing found is a Nov 2025 10-Q, so check whether it still reports. (c) Graham Corp (NYSE:GHM) lists GE Vernova and MHI Compressor as customers (ejectors and condensers); relevance to gas turbines is unconfirmed.",
-  "Status correction: ReElement Technologies (yttria node, listed as private) was spun off by American Resources (NASDAQ:AREC). Distribution was 15 Feb 2025 and deconsolidation 26 Dec 2025 (AREC booked a $38.6M gain). AREC keeps an equity-method interest, so ReElement is a private affiliate of a listed micro-cap.",
+  "[note kept private]",
   "Yttria node: USA Rare Earth now owns Serra Verde (Pela Ema, Brazil) and began selling yttrium-bearing heavy mixed rare earth carbonate in Nov 2026 under a 15-year take-or-pay offtake. It still has no confirmed separated Y2O3 or YSZ output. Realloys (NASDAQ:ALOY) is only 'evaluating' Y oxide production, but its 10-Q confirms that the ex-China yttrium price premium was the widest of the rare earths in late Sep 2026.",
   "Thin coverage on high-priority nodes: hafnium has only ATI confirmed; rhenium has only Molymet as keep (Centerra's 40-F says only that Langeloth 'has the ability to produce' rhenium pellets); yttria has no verified ex-China separated-oxide producer; ceramic cores have no verified merchant maker (CoorsTek unchecked); EB-PVD has Von Ardenne unchecked.",
-  "Market caps are missing for most listed makers already in the tree (HWM, ATI, AZAD, PTCIL, JSW, SIF, WWD, CECO and others). Only DPC, Yingliu, BWEN, SWG and AMG carry a figure. Fill them from sources that state market capitalization, not public float.",
+  "[note kept private]",
   "Source types not yet used: patents (ceramic core and SX alloy patents show who can make H-class blades); state air permits (they name turbine model and count per data center site; the repo has a sectors/datacenter/permits module); PUC/CPCN filings (FirstEnergy's Maidsville CPCN cites a Siemens Energy reservation); OEM supplier awards (GE Vernova, Siemens Energy, Solar Turbines); job postings (SpaceX Bastrop, Howmet Wichita Falls, DPC Auburn AL foundry, which show when capacity starts); customs bills of lading (blade and vane imports from Yingliu and Azad to Siemens Energy and GE Vernova sites); exchange announcements (cninfo LTAs, DART single-sales contracts, BSE order disclosures).",
   "Customer-investment signals: three are now recorded (DPC capacity fees and customer funding, Venture Global/Baker Hughes capacity reservation at a GE Vernova plant, FirstEnergy/Siemens Energy reservation). Not recorded for lack of a re-verified URL this run: GE Aerospace acquiring CPP ($11.75bn), and SpaceX and Boom building captive foundries."
  ],
  "hypotheses": {
   "start_company": {
-   "answer": "Broadwind, Inc. (NASDAQ:BWEN). Market cap [withheld] (a licensed quote, kept in private/research/market_data/quotes.csv). The company left wind towers when it sold the Abilene plant on 2026-04-30. Its continuing business is two segments plus PRS (pressure reducing systems, kept in Corporate and Other), and from 2026-10-30 also MCM, a transmission and distribution parts maker.\n\n1) INDUSTRIAL SOLUTIONS (IS). This is the former Red Wolf Company in Sanford, NC, bought in 2017 as 'a kitter and assembler of industrial components primarily supporting the global gas turbine market' (10-K FY25).\n- What it does: 'supply chain solutions, light fabrication, inventory management, kitting and assembly services, primarily serving the combined cycle natural gas turbine market'. It 'leverages a global supply chain to provide instrumentation & controls, valve assemblies, sensor devices, fuel system components, electrical junction boxes & wiring, and electromechanical devices' and 'provides packaging solutions and fabricates panels and sub-assemblies' (10-K FY25).\n- So it supplies bought-in balance-of-package and accessory content: I&C, valves, fuel-system parts, wiring and panels. It does not make hot-section, rotor or casing parts.\n- Customers 'supply end-users with natural gas turbines and after-market replacement and efficiency upgrade packages' (10-K FY25). Q3'26 revenue rose on 'higher shipments to new and aftermarket gas turbine customers' (10-Q Q3'26).\n- Q3'26 results: revenue $10.4M (+32%); orders a record $19.6M (+42%, 'new gas turbine projects'); backlog $56.7M (+58%); segment EBITDA $1.4M, a 13.1% margin (EX-99.2 deck).\n- Footprint: a 105k sq ft leased site at YE2025 with 64 IS employees. A 2026 lease amendment 'increased the amount of square footage leased' (10-Q Q3'26).\n\nWhich OEM, turbine models and sites: none is named in any filing. GE Vernova was the only customer above 10% of revenue in 2025 ($100.6M, about 64% of $158.1M, derived), and that revenue was 'reported within the Heavy Fabrications segment and Industrial Solutions segment' (10-K FY25). So GE Vernova is a confirmed IS customer, but how its revenue splits between towers and IS is not disclosed. That the work is GE heavy-duty 7HA/9HA/7F packages for GE Vernova's Greenville, SC plant is my inference only, unverified. Turbine models and customer sites are unknown.\n\n2) GEARING (Brad Foote). Machining is in Cicero, IL (leased 301k sq ft, falling to about 197k from Dec 2026). Heat treat and gearbox repair are at Neville Island, PA (owned, 52k sq ft).\n- Products: 'gearing, gearboxes and precision machined components' plus gearbox repair and heat treat.\n- Markets: 'power generation, onshore and offshore oil and gas fracking and drilling, material handling, wind energy, surface and underground mining, steel, infrastructure, marine, defense' (10-K FY25).\n- Gas turbine content: precision-machined gearing for midsized natural gas turbines, sold to one unnamed 'leading OEM of natural gas turbines'. Orders were >[withheld] in Q1'25, then a [withheld] follow-on in July 2025 described as the minimum first-year commitment of a 2-year agreement (investing.com copy of the release), then [withheld] in Mar 2026 for delivery in Q4'[withheld]. The FY24 10-K calls this power generation market 'also known as aeroderivatives'. Who the OEM is (Solar/Caterpillar, Baker Hughes, Siemens Energy or GE Vernova) is unknown.\n- Q3'26 results: revenue $9.6M (+36%); orders $9.8M (-38%, 'absence of a significant power generation order from a leading OEM of natural gas turbines received in the prior year period'); backlog $37.8M (+64%); segment EBITDA $0.7M. It was the first operating profit since Q2'24.\n- Named competitors: Overton Chicago Gear, Cincinnati Gearing Systems, Milwaukee Gear, Horsburgh & Scott, plus OEMs' in-house gear shops and foreign makers (10-K FY25).\n\n3) WHERE THE PROFIT POOL IS, AND WHERE BROADWIND SITS.\n- OEMs: GE Vernova Power segment EBITDA rose 99% in Q3'26 'due to favorable pricing and higher volume'. Its Power equipment RPO was $54.4B at 2026-09-30, up from $24.7B at YE2025 (GEV 10-Q).\n- Hot-section castings: Howmet gas turbine revenue was $349M vs $241M (+45%), and it holds >50% of IGT blades. DPC grew Engine Products-Europe revenue 47% partly on 'value-based pricing', and OEMs fund about 80% of its capacity and pay reservation fees.\n- Forgings: 2-3 year wheel lead times (MD&A).\n- Coatings: the yttria shortage.\n- Services and aftermarket: the largest and most durable pool. Siemens Energy Gas Services backlog is EUR74bn; GEV Power services RPO is $76.4B.\n- Broadwind sits at the two lowest-barrier nodes in this tree: package kitting of purchased components (node rated low) and load or reduction gearing for mid-size units (rated medium, several qualified gear houses). Its aftermarket exposure is upgrade-package kitting, not hot-gas-path parts.\n\n4) MOAT AND PRICING POWER.\n- IS has no proprietary manufacturing. It resells and assembles purchased I&C, valve and wiring content and 'compete[s] with electrical supply distributors. Our key competitors include Gexpro and other small independent companies' (10-K FY25).\n- Sales are 'generally based on individual POs'. Customers 'may change production quantities or delay production with little advance notice'. Concentration 'may enable our customers to demand pricing and other terms unfavorable to us', and customers may 'become more vertically integrated' (10-K FY25).\n- Gearing has real process skill (gears over 1 m, heat treat, grinding) and holds a qualification with one midsize-GT OEM. That is a modest barrier, and the competitor set is named.\n- No pricing-power evidence:\n  - IS segment EBITDA margin was 10.8% in FY25 and 13.1% in Q3'26 (repo record).\n  - Company adjusted EBITDA was 2.0% of revenue in Q3'26, with a loss from continuing operations in every 2026 quarter.\n  - Capacity is 'available ... subject to labor availability', so it is not scarce.\n- CEO remarks (Q3'26 release, Eric Blashford): power generation was '>70% of our third-quarter order book', up 18% y/y, and 'continued investment in natural gas-fired power generation drove order growth, as Industrial Solutions segment orders and backlog increased to record levels'.\n- The earnings call transcript itself was not read: the web search budget was exhausted.\n\nVerdict: Broadwind is a volume beneficiary of gas turbine demand. It does not hold a bottleneck.",
+   "answer": "[note kept private]",
    "sources": [
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926007742/bwen20251231_10k.htm | 10-K FY2025: IS description, Red Wolf, Gexpro competitor, GE Vernova >10% across Heavy Fabrications and IS, gearing competitors, PO-based sales",
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm | 10-Q Q3 2026: segment orders/revenue, -38% Gearing orders, 'new and aftermarket gas turbine customers', Abilene sale",
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000117184326007370/exh_991.htm | Q3 2026 earnings release EX-99.1, CEO quotes",
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1120370/000117184326007370/exh_992.htm | Q3 2026 call deck EX-99.2: IS backlog $56.7M, Gearing backlog $37.8M, segment EBITDA",
     "sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm | GE Vernova 10-Q Q3 2026: Power EBITDA +99%, equipment RPO $54.4B",
-    "company_release | https://finviz.com/news/111411/broadwind-announces-6-million-follow-on-order-for-precision-machined-gearing-products | $6.0M gearing order for midsized natural gas turbines (Mar 2026)",
-    "company_release | https://ng.investing.com/news/company-news/broadwind-secures-6-million-followon-order-for-gas-turbine-components-93CH-2019803 | >$6M follow-on order, minimum first-year commitment of a two-year agreement (Jul 2025)",
-    "web_snippet | research/hypotheses/broadwind.md and private/research/market_data/quotes.csv | repo research record (segment margins, Sanford lease, MCM) and market cap [withheld]"
+    "[note kept private]",
+    "[note kept private]",
+    "[note kept private]"
    ]
   },
   "hypotheses": [
    {
     "id": "gt-h1-dpc-igt-airfoil-castings",
     "rank": 1,
-    "statement": "Global heavy-duty gas turbine production is expected to increase. GE Vernova shipped 54 heavy-duty units in 2025 (10-K) and plans 70-80 a year from 2026 (oilprice). Siemens Energy is lifting medium-GT capacity from ~50 to ~80 units a year. GE Vernova, Siemens Energy and MHI together are adding ~28 GW a year of capacity by 2030 (Guosen). Each heavy-duty unit requires several hundred DS/SX/EQ cast blades and vanes, plus roughly another set at each hot-gas-path interval (estimate, no source). Only about 5-7 merchant foundries are qualified for large IGT airfoils, and Howmet alone holds more than 50% of IGT blades (Howmet CEO). One of them, DPC Holdings / Doncasters (NYSE:DPC), has a market cap of ~[withheld]. It is adding capacity: Bochum large-core hall by end-2026, automated shell line mid-2027, and an Auburn, AL superalloy plant under construction. It signed a minimum 10-year contract with an IGT OEM from 2026-09-01 for some of the 'largest and most complex DS/SX IGT blade and vane castings in the world'. The customer pays ~80% of the Bochum capex, and the deal is expected to add more than $100M of revenue at full run rate by 2030/31. DPC also received $98.0M of capacity reservation fees in 9M 2026 (RPO $199.1M).",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7033,26 +6694,14 @@
      "text": "Several hundred cast airfoils per heavy-duty unit across about 4 turbine stages, with a further set consumed at each hot-gas-path repair interval. Estimate from the chain tree; no primary blade count was found. Merchant-foundry revenue confirms the volume: Howmet gas turbine revenue was $349M in Q3'26 vs $241M (+45%) and $954M in 9M vs $678M. DPC IGT revenue was $144.3M vs $100.9M (+43%).",
      "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | 'Gas Turbines 348 1 — — 349' (Q3'26) vs 'Gas Turbines 241' (Q3'25); sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'IGT 144.3 100.9'; estimate for airfoils per unit"
     },
-    "qualified": {
-     "count": "about 5-7 merchant foundries (estimate). Howmet has >50% of IGT blades; Howmet plus PCC likely hold more than two-thirds (estimate).",
-     "names": [
-      "Howmet Aerospace (NYSE:HWM)",
-      "PCC Airfoils (Berkshire Hathaway)",
-      "DPC Holdings / Doncasters (NYSE:DPC)",
-      "Consolidated Precision Products (being acquired by GE Aerospace for $11.75bn)",
-      "Anhui Yingliu (SSE:603308), Siemens Energy's sole China F/H blade source",
-      "Chromalloy (mostly repair; unverified)",
-      "captive: MHI Takasago; entrants: SpaceX Bastrop, Boom"
-     ],
-     "source": "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | CEO: >50% IGT blade share; sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'We believe we are one of a limited number of companies worldwide with the ... large-scale specialized casting equipment required to manufacture these mission-critical parts'"
-    },
+    "qualified": null,
     "candidate": {
      "name": "DPC Holdings PLC (Doncasters)",
      "ticker": "DPC",
      "exchange": "NYSE",
      "market_cap_usd": null,
      "market_cap_date": null,
-     "capacity": "Bochum, Germany expansion is ~80% customer-funded, with $31.2M of commitments at 2026-09-27. A 3,000 m2 large-core hall is due by end-2026 and an automated shell line by mid-2027 (foundrymag). A greenfield superalloy plant in Auburn, AL is under construction. Capex is elevated through 2027-28. Current utilization is not disclosed.",
+     "capacity": "[note kept private]",
      "agreements": "A minimum 10-year contract (with extension provisions) with an unnamed IGT OEM from 2026-09-01 for a defined annual portfolio of blades and vanes. The customer contributes ~80% of the Bochum capex, and more than $100M of incremental revenue is expected at full run rate by 2030/31 (10-Q). $98.0M of capacity reservation fees were received in 9M 2026 (FY2025: $10.1M), with $199.1M RPO on long-term capacity reservations and $93.1M of deferred revenue from customer funding (10-Q). This was the fifth and largest strategic partnership; three of the five are IGT.",
      "market_cap_source": "withheld: not from a filing (full value in private/)"
     },
@@ -7068,20 +6717,20 @@
     "next_steps": [
      "Read the DPC IPO prospectus (424B4, June 2026) and the FY2026 10-K (due Mar 2027) for customer concentration: is the 10-year IGT OEM Siemens Energy or GE Vernova, and how does the $199.1M RPO split between aero and IGT?",
      "Read the DPC Q3 2026 earnings call transcript (Nov 2026) for Bochum capacity in blades per year and the take-or-pay wording",
-     "Read the Howmet Q3 2026 earnings call transcript (late Oct 2026) to confirm the 'customers' 2031 IGT capacity sold out' remark, which so far comes only from Zacks/Finimize summaries",
-     "Find a current DPC market cap with a primary date (NYSE quote) and compare EV/EBITDA with Howmet"
+     "[note kept private]",
+     "[note kept private]"
     ],
     "unknowns": [
      "Number of cast airfoils per 7HA/9HA/SGT-8000H unit",
      "Identity of the 10-year IGT OEM",
      "DPC utilization and lead times",
-     "Source and basis of the [withheld] market cap figure (from the makers brief; primary quote not checked)"
+     "[note kept private]"
     ]
    },
    {
     "id": "gt-h2-secowarwick-casting-heat-treat-furnaces",
     "rank": 2,
-    "statement": "Global IGT casting capacity is expected to increase. Howmet is adding a ~$70M Wichita Falls foundry plus capacity in Japan, Europe and Virginia. DPC is expanding Bochum and building Auburn. GE Aerospace is buying CPP, and SpaceX and Boom are building captive foundries. The number of new furnace lines is not disclosed (unknown). Each new casting line requires several VIM/DS/SX casting furnaces, and every casting passes through several vacuum heat-treat cycles (estimate). Howmet says capacity committed now arrives about 2 years later because of equipment lead times. Only about 4-6 builders are qualified for VIM/DS/SX casting furnaces (ALD/AMG, Retech/SECO-WARWICK, Consarc, INTECO, Centorr), and about 8-10 for large vacuum heat-treat furnaces. One of them, SECO/WARWICK (WSE:SWG), has a market cap of [withheld] (~[withheld], converted). It discloses no capacity constraint. Its recent orders are repeat purchase orders, not multiyear agreements: a 10th Vector vacuum furnace for a gas-turbine-component partner (2026-08-26), and two custom VIM EQ/DS casting systems at its US subsidiary Retech for a power-generation turbine customer.",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7090,14 +6739,8 @@
      "vacuum-melting-casting-furnaces",
      "vacuum-heat-treat-braze"
     ],
-    "demand": {
-     "text": "Foundry capex is rising across the merchant base. Howmet: 'Capital expenditures are expected to remain elevated, with additional investments in capacity expansions to support aerospace and gas turbines market growth' (10-Q Q3'26), including a ~$70M Wichita Falls superalloy foundry for gas turbine blades and vanes. DPC: elevated capex through 2027-28, Bochum ~80% customer-funded. AMG Engineering cites 'exceptionally strong orders of turbine blade coating and induction furnaces' in 2025 ($317M intake). Ipsen USA booked more than $52M of vacuum furnaces in Q1'26 on energy and aerospace demand.",
-     "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm | 'additional investments in capacity expansions to support aerospace and gas turbines market growth'; news | https://www.areadevelopment.com/newsItems/9-29-2026/howmet-aerospace-wichita-falls-texas.shtml | ~$70M Wichita Falls foundry for gas turbine blades and vanes; exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results ; trade_press | https://www.metal-am.com/ipsen-ships-record-number-of-vacuum-furnaces/"
-    },
-    "content": {
-     "text": "Several DS/SX/VIM furnaces per casting line. Each furnace pours a handful of molds per shift, and every casting gets HIP plus several vacuum solution, age and braze cycles (estimate from the tree; no per-line furnace count sourced). Howmet: capacity committed in Aug 2026 arrives ~Aug 2028 because of equipment lead times.",
-     "source": "company_release | https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/ | capacity committed Aug 2026 arrives ~Aug 2028 (per brief); estimate for furnaces per line"
-    },
+    "demand": null,
+    "content": null,
     "qualified": {
      "count": "about 4-6 for VIM/DS/SX casting furnaces; about 8-10 Western builders of large high-vacuum heat-treat furnaces (estimates)",
      "names": [
@@ -7125,7 +6768,7 @@
      "agreements": "Purchase orders only, with no values and no counterparties named. A 10th Vector vacuum furnace for a partner 'producing high-performance gas turbine components' (company release 2026-08-26). A Vector furnace for blades and turbine parts for a Japanese customer (2026-06-24). Two customized VIM EQ and DS casting systems at Retech for a customer serving the power-generation turbine industry (trade press, undated). No multiyear agreement or customer investment.",
      "market_cap_source": "withheld: not from a filing (full value in private/)"
     },
-    "profit_impact": "This is a very small market cap (~[withheld]) against a capex wave at Howmet, DPC, CPP/GE and new captive foundries. A few custom VIM/DS casting systems or a run of Vector furnaces could be material to orders. SECO/WARWICK revenue, margins and energy share were not retrieved, so the size of the effect is unknown. Furnace builders sell one-off capital goods with project-margin risk; the recurring stream is service and spares, not contracted volume.",
+    "profit_impact": "[note kept private]",
     "evidence_quality": "medium",
     "falsifiers": [
      "SECO/WARWICK quarterly reports show flat or falling order backlog through 2026-27, or energy/aerospace is a small share of orders",
@@ -7149,7 +6792,7 @@
    {
     "id": "gt-h3-ceco-exhaust-scr",
     "rank": 3,
-    "statement": "Global gas turbine orders are rising sharply. GE Vernova booked 112 gas turbine units in Q3 2026 vs 29, and 262 vs 114 over 9M (10-Q); its Power equipment RPO rose to $54.4B from $24.7B at YE2025. Each new unit requires one exhaust system and, for high-utilization US units, one SCR/CO emissions system (tree; regulatory basis not re-sourced this run). About 10-20 fabricators and catalyst makers exist, and only a handful hold large-frame programs (estimate). One of them, CECO Environmental (NASDAQ:CECO), has a market cap that was not found this run. Its backlog was [withheld] at 2026-09-30, up from [withheld] at YE2025 ([withheld] of it from the Thermon acquisition). Q3 2026 orders were $777.6M (+234%; +174% organic), 'primarily driven by demand for the Company's emissions and exhaust systems applications supporting large-scale natural gas power generation projects'. In Q1 2026 it booked a ~$300M order, its largest ever, for natural gas power generation (customer unnamed).",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7181,7 +6824,7 @@
      "market_cap_usd": null,
      "market_cap_date": null,
      "capacity": "Not disclosed. The 10-Q says projects ran 'without experiencing material delays', so no capacity constraint is reported.",
-     "agreements": "Purchase orders and backlog, not multiyear agreements. The ~[withheld] Q1 2026 order (largest single order in company history, natural gas power generation; customer unnamed) is seen only in an aggregator copy of the release (unverified). 'Our customers may have the right to cancel' (10-Q)."
+     "agreements": "[note kept private]"
     },
     "profit_impact": "Engineered Systems Q3'26 segment profit was $50.0M vs $29.8M. 9M segment sales were $518.5M (+31% organic), 'led by backlog execution on large scale natural gas power generation projects'. With backlog up ~2.8x since YE2025, revenue visibility runs through 2027-28. The constraint is shop capacity and catalyst lead time, not qualification, so margin expansion depends on pricing discipline. Thermon integration adds a net-loss drag (Thermon net loss $28.6M in Q3).",
     "evidence_quality": "high",
@@ -7194,11 +6837,11 @@
     "next_steps": [
      "Read the CECO Q3 2026 earnings call transcript (Nov 2026) for the power generation share of backlog, pricing and shop capacity",
      "Read the CECO FY2026 10-K (due ~Mar 2027) for customer concentration and backlog conversion timing",
-     "Get a current CECO market cap with date from an exchange quote",
+     "[note kept private]",
      "Check the EPA NSPS subpart KKKKa final rule text for which new combustion turbines need SCR"
     ],
     "unknowns": [
-     "CECO market cap",
+     "[note kept private]",
      "Dollar content of exhaust plus SCR per heavy-duty unit",
      "CECO share of large-frame programs at GEV, Siemens Energy and MHI",
      "Catalyst supply constraints"
@@ -7207,7 +6850,7 @@
    {
     "id": "gt-h4-azad-hot-section-finishing",
     "rank": 4,
-    "statement": "Global gas turbine production is expected to increase. MHI plans to double GT capacity vs FY2024 by FY2030 (Nikkan Kogyo). GE Vernova targets 70-80 heavy-duty units a year from 2026 (oilprice). Siemens Energy is raising medium-GT output from ~50 to ~80 units a year. Each unit requires finished hot-section vane segments and airfoils, several hundred per heavy-duty unit (estimate). Only about 5-7 merchant makers are qualified for finished IGT hot-section airfoils. One of them, Azad Engineering (NSE/BSE:AZAD), has a market cap not found this run and capacity unknown. It reportedly holds:\n- an 8-year single-source LTCPA with MHI for hot-section nozzle vane segments (March 2026, USD156.36M; blog only, unverified);\n- a Rs960 crore long-term supply agreement with GE Vernova for rotating and stationary airfoils (news);\n- a EUR90.1M six-year Siemens Energy contract for combustion commodities, blades and vanes (news).",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7216,25 +6859,13 @@
     ],
     "demand": {
      "text": "MHI: GT backlog above JPY5tn at 2026-03-31, with capacity in Japan and the US doubling vs FY2024 by FY2030. GE Vernova heavy-duty orders: 135 units in 9M'26 vs 47 shipped (10-Q).",
-     "source": "trade_press | https://newswitch.jp/p/50699 | backlog >[withheld], capacity [withheld] FY2024 by FY2030; sec_filing | https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm | 'Heavy-Duty Gas Turbines 55 20 [withheld] 69'"
+     "source": "[note kept private]"
     },
     "content": {
      "text": "Several hundred hot-section airfoils and vane segments per heavy-duty unit, plus 1,000-2,000 compressor airfoils (estimates from the tree). Whether Azad finishes castings bought from foundries or casts in-house is not known.",
      "source": "industry_report | chain tree nodes hot-section-airfoils, compressor-airfoils (estimates)"
     },
-    "qualified": {
-     "count": "about 5-7 merchant finished hot-section airfoil makers (estimate); Azad is reported as single source to MHI for certain nozzle vane segments",
-     "names": [
-      "Howmet",
-      "PCC Airfoils",
-      "DPC/Doncasters",
-      "CPP",
-      "Yingliu",
-      "Azad (machining/finishing, MHI)",
-      "Chromalloy (unverified)"
-     ],
-     "source": "web_snippet | https://abhaysterminal.substack.com/p/azad-engineering | single-source MHI vane segments (blog); news | https://www.business-standard.com/markets/news/azad-engineering-stock-flies-14-after-order-win-from-japan-s-mitsubishi-124110400167_1.html | MHI order Nov 2024"
-    },
+    "qualified": null,
     "candidate": {
      "name": "Azad Engineering Ltd",
      "ticker": "AZAD",
@@ -7242,23 +6873,23 @@
      "market_cap_usd": null,
      "market_cap_date": null,
      "capacity": "unknown",
-     "agreements": "MHI: 8-year LTCPA (Mar 2026, USD156.36M), from a blog only and unverified. GE Vernova International: Rs960 crore long-term supply agreement for rotating and stationary airfoils (upstox news; date unknown; unverified). Siemens Energy: EUR90.1M over 6 years (Jan 2025; news; unverified). BHEL: Rs52.68 crore rate contract (Oct 2026; news; a rate contract may not commit volume)."
+     "agreements": "[note kept private]"
     },
-    "profit_impact": "If verified, these are multi-year contracts with all three major OEMs from a low-cost-country supplier. Single-source status at MHI would give pricing leverage. Azad revenue, margins and market cap were not retrieved, so the size relative to the company is unknown. The contract values ([withheld] + [withheld] + [withheld]) spread over [withheld] years could be large relative to a mid-cap Indian engineering firm.",
+    "profit_impact": "[note kept private]",
     "evidence_quality": "low",
     "falsifiers": [
      "NSE/BSE disclosures show the MHI contract is smaller, non-exclusive, or covers non-hot-section parts",
      "Azad only machines castings supplied by OEM-nominated foundries, so the casting bottleneck does not accrue to it",
-     "The valuation already discounts the contracts (check P/E)",
+     "[note kept private]",
      "Qualification delays on new part numbers"
     ],
     "next_steps": [
      "Read Azad's NSE/BSE corporate announcements (Mar 2026 MHI LTCPA; GE Vernova Rs960 crore order) for value, term and exclusivity",
      "Read the Azad FY2026 annual report (Mar 2026 year-end) for revenue by customer and energy vs aerospace",
-     "Get the market cap from the NSE quote page with date"
+     "[note kept private]"
     ],
     "unknowns": [
-     "Market cap",
+     "[note kept private]",
      "Whether Azad casts or only machines",
      "Contract exclusivity and take-or-pay terms",
      "Capacity and lead times"
@@ -7267,7 +6898,7 @@
    {
     "id": "gt-h5-ati-large-superalloy-forgings",
     "rank": 5,
-    "statement": "Global heavy-duty gas turbine production is expected to increase from 54 GE Vernova units in 2025 to 70-80 a year from 2026 (10-K; oilprice). The 7FA fleet hitting rotor life limits adds replacement wheel demand (MD&A). Each heavy-duty rotor requires about 4 turbine wheels plus about 15-18 compressor discs and spacers, each 7,500-24,000 lb (estimate/patent). Only about 4-6 forge houses make large Alloy 706/718 wheel forgings, and wheel lead times are 2-3 years (MD&A, POWER). One of them, ATI Inc. (NYSE:ATI), has a market cap not found this run. It is adding a fifth VIM furnace at Monroe, NC (Argus) and says data center energy demand will keep driving demand. No IGT multiyear agreement or customer investment was found.",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7303,7 +6934,7 @@
      "capacity": "Melting at Monroe and Bakers NC, Richland WA and Lockport NY (VIM, VAR, ESR). Adding a fifth VIM furnace at Monroe. Industry-wide, new VIM/VAR capacity arrives late 2027-2030 (Argus).",
      "agreements": "None specific to IGT found. ATI's 10-K says specialty energy 'includes nuclear power generation and gas turbines' and that 'energy requirements to support data center growth will continue to drive demand'."
     },
-    "profit_impact": "The constraint is the most severe in the tree after hot-section castings: 2-3 year lead times and very few presses. But ATI is a large, aerospace-led company where gas turbines are one part of specialty energy, so the profit change is moderate. No small-cap pure play with a confirmed large-wheel qualification was found. Guizhou Hangyu (rings, unknown cap) and Japan Steel Works (steel rotor shafts; turbine use not stated) are only adjacent.",
+    "profit_impact": "[note kept private]",
     "evidence_quality": "medium",
     "falsifiers": [
      "ATI specialty energy revenue grows slower than aerospace through 2027, so IGT is not a material driver",
@@ -7316,7 +6947,7 @@
      "Check Japan Steel Works TSE filings (Muroran expansion, July 2026) for turbine rotor content"
     ],
     "unknowns": [
-     "ATI market cap",
+     "[note kept private]",
      "ATI IGT revenue share",
      "Which forge houses supply GEV 7HA/9HA wheels",
      "Lead times for HA-class wheels vs 7FA replacements"
@@ -7325,7 +6956,7 @@
    {
     "id": "gt-h6-amg-ald-ebpvd-and-vim",
     "rank": 6,
-    "statement": "Global hot-section airfoil output is expected to rise with GE Vernova heavy-duty production going from 54 to 70-80 units a year, plus aero-engine build rates. The number of coaters needed is unknown. Each XXL EB-PVD coater handles up to 200,000 blades a year (vendor figure). Only 2 Western builders make production EB-PVD coaters (ALD/AMG and VON ARDENNE), and about 4-6 make VIM/DS/SX furnaces. One of them, AMG Critical Materials (Euronext Amsterdam:AMG, owner of ALD), has a market cap of ~[withheld] (year inferred from snippet). AMG Engineering is selecting a US expansion site. Q3 2026 orders were $85M, 'driven largely by strong orders of turbine blade coating and induction furnaces', but book-to-bill was 0.80x and backlog fell to $366M from $391M. No multiyear agreement was found.",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7333,10 +6964,7 @@
      "yttria-ysz-powder",
      "eb-pvd-coaters"
     ],
-    "demand": {
-     "text": "AMG Engineering: 2025 order intake was $317M on 'exceptionally strong orders of turbine blade coating and induction furnaces', with backlog $370M at 2026-03-31 and $366M at 2026-09-30. Demand is aero plus IGT; the split is not disclosed.",
-     "source": "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results | backlog $370M; 2025 intake $317M; Q3'26 figures per AMG release 2026-11-05 (GlobeNewswire; URL not captured)"
-    },
+    "demand": null,
     "content": {
      "text": "One XXL coater coats up to 200,000 blades a year (vendor). Sizing estimate: if GE Vernova adds ~20 heavy-duty units a year with ~100-200 TBC-coated first- and second-stage airfoils each, that is roughly 2,000-4,000 extra blades a year, or 1-2% of one XXL coater. IGT growth alone therefore does not fill EB-PVD capacity; aero does. Many IGT vanes and combustors use APS TBC instead.",
      "source": "company_site | https://www.ald-vt.com/?p=1509 | XXL EB/PVD coaters, up to 200,000 turbine blades p.a.; estimate (my arithmetic)"
@@ -7373,19 +7001,19 @@
     "next_steps": [
      "Read the AMG Q3 2026 release (GlobeNewswire 2026-11-05) and AMG Annual Report 2025 for Engineering segment EBITDA and the share of turbine-related orders",
      "Ask in the AMG Q4 2026 call (Feb 2027) for EB-PVD coater lead times and IGT vs aero split",
-     "Find a current dated AMG market cap"
+     "[note kept private]"
     ],
     "unknowns": [
      "Engineering segment profit share of AMG",
      "IGT share of coater and furnace orders",
      "Coater lead time",
-     "Market cap date certainty"
+     "[note kept private]"
     ]
    },
    {
     "id": "gt-h7-usar-yttrium-tbc",
     "rank": 7,
-    "statement": "Global coated hot-section part output is expected to rise with turbine production (GE Vernova heavy-duty 54 to 70-80 a year; aero units 39 shipped in 9M'26 vs 16). Each coated blade, vane and combustor part requires a YSZ thermal barrier coat with about 7-8 wt% Y2O3, reapplied at each repair (estimate). Ex-China separated yttrium supply was near zero in 2026. China's yttrium oxide exports to the US were 0 t in May-Jun 2026, two North American coating firms paused production, and GE Vernova called yttrium a 'daily focus'. Only ReElement (~200 t/yr from Dec 2026) and Lynas (2028) are ramping. One adjacent company, USA Rare Earth (NASDAQ:USAR), has a market cap not found this run. It began selling yttrium-bearing heavy MREC from Serra Verde in Nov 2026 under a 15-year, 100% take-or-pay offtake with price floors. It does not make Y2O3 or YSZ powder.",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7434,7 +7062,7 @@
      "Read USGS Mineral Commodity Summaries 2027 (Jan 2027) for yttrium import data"
     ],
     "unknowns": [
-     "USAR market cap",
+     "[note kept private]",
      "Yttrium tonnes in Serra Verde MREC",
      "Who separates and converts to YSZ",
      "Coater inventory cover in days"
@@ -7443,7 +7071,7 @@
    {
     "id": "gt-h8-broadwind-kitting-gearing",
     "rank": 8,
-    "statement": "Global gas turbine package output is expected to increase: GE Vernova sold 86 gas turbine units in 9M 2026 vs 60 (+43%) and ordered 262 vs 114 (10-Q). Each package needs one kit of bought-in instrumentation & controls, valve assemblies, sensors, fuel-system components, junction boxes and wiring. Each mid-size or aeroderivative genset with a speed mismatch needs one load gearbox (10-K FY25; estimate). Qualified suppliers are many, not few: Broadwind names 'electrical supply distributors ... Gexpro and other small independent companies' in kitting, and four named gear houses plus OEM in-house capacity in gearing. One of them, Broadwind (NASDAQ:BWEN), has a market cap of [withheld]. It has spare capacity 'subject to labor availability' and expanded its Sanford, NC lease in 2026. Its only multi-year arrangement is a 2-year gearing agreement with an unnamed midsize-GT OEM (>$6M minimum first-year commitment; release copy). IS sales are purchase orders. The evidence does not support a bottleneck hypothesis here.",
+    "statement": "[note kept private]",
     "chain_path": [
      "L0",
      "gt-heavy-duty",
@@ -7480,10 +7108,10 @@
      "market_cap_usd": null,
      "market_cap_date": null,
      "capacity": "Not constrained. The 10-K says 'Subject to labor availability, we have manufacturing capacity available that could support a significant increase in our annual revenues for gearing and industrial solutions'. Sanford IS lease enlarged in 2026. Cicero gearing lease cut to ~197k sq ft from Dec 2026.",
-     "agreements": "Gearing: a 2-year agreement with an unnamed 'leading OEM of midsized natural gas turbines', with a >[withheld] minimum first-year commitment (Jul 2025; investing.com copy of the release) and a [withheld] follow-on in Mar 2026. The order is confirmed in the 10-Q; values come from release copies only. IS: 'sales are generally based on individual POs'. GE Vernova is the >10% customer across IS and the former towers business. No customer investment.",
+     "agreements": "[note kept private]",
      "market_cap_source": "withheld: not from a filing (full value in private/)"
     },
-    "profit_impact": "Volume leverage is real: IS revenue [withheld] and Gearing [withheld] in Q3'26, and continuing revenue is ~[withheld] annualized against a [withheld] market cap. But company adjusted EBITDA was 2.0% of revenue in Q3'26, continuing operations lost money in every 2026 quarter, and IS EBITDA margins range 10.8-17%. Corporate cost absorbs segment profit. Without pricing power, the turbine boom mainly lifts revenue, not margin.",
+    "profit_impact": "[note kept private]",
     "evidence_quality": "high",
     "falsifiers": [
      "(Of the no-bottleneck view) Broadwind discloses a multi-year, take-or-pay or customer-funded agreement with a GT OEM",
@@ -7512,7 +7140,7 @@
       "ticker": "DPC",
       "exchange": "NYSE",
       "market_cap_usd": null,
-      "note": "IGT revenue [withheld] in Q3'26 (+43%). 10-year IGT OEM contract with the customer funding ~80% of capex. [withheld] of reservation fees in 9M'26. 10-Q confirmed.",
+      "note": "[note kept private]",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -7520,14 +7148,14 @@
       "ticker": "HWM",
       "exchange": "NYSE",
       "market_cap_usd": null,
-      "note": "Over 50% of IGT blades. Gas turbine revenue $349M in Q3'26 (+45%). Large cap; market cap not retrieved."
+      "note": "[note kept private]"
      },
      {
       "name": "Anhui Yingliu Electromechanical",
       "ticker": "603308",
       "exchange": "SSE",
       "market_cap_usd": null,
-      "note": "About RMB33.73bn at 2026-09-09 (10jqka). Siemens Energy's sole China source for F/H blades (news only).",
+      "note": "[note kept private]",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -7576,7 +7204,7 @@
       "ticker": "603308",
       "exchange": "SSE",
       "market_cap_usd": null,
-      "note": "Siemens Energy F/H-class blades (news).",
+      "note": "[note kept private]",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      }
     ]
@@ -7637,7 +7265,7 @@
       "ticker": "SIF",
       "exchange": "NYSE American",
       "market_cap_usd": null,
-      "note": "Micro-cap. Forgings for aircraft and IGT engines and steam turbine blades; smaller parts, not large wheels."
+      "note": "[note kept private]"
      },
      {
       "name": "PTC Industries / Aerolloy",
@@ -7656,7 +7284,7 @@
       "ticker": "688239",
       "exchange": "Shanghai STAR",
       "market_cap_usd": null,
-      "note": "Backlog RMB8.876bn at 1H26 (+48.7%); new LTAs mainly gas turbine (eastmoney, unverified)."
+      "note": "[note kept private]"
      },
      {
       "name": "Howmet Aerospace",
@@ -7675,7 +7303,7 @@
       "ticker": "SWG",
       "exchange": "WSE",
       "market_cap_usd": null,
-      "note": "[withheld] (converted). Retech has two VIM EQ/DS casting systems on order for a power-gen turbine customer.",
+      "note": "[note kept private]",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      },
      {
@@ -7813,7 +7441,7 @@
       "ticker": "BWEN",
       "exchange": "NASDAQ",
       "market_cap_usd": null,
-      "note": "Gearing for midsized GTs for one unnamed OEM. Q3'26 Gearing orders -38%, backlog $37.8M.",
+      "note": "[note kept private]",
       "market_cap_source": "withheld: not from a filing (full value in private/)"
      }
     ]
@@ -7973,66 +7601,66 @@
   "fully_priced": [
    {
     "name": "Howmet Aerospace (NYSE:HWM)",
-    "why": "It holds the strongest position in the chain: over [withheld] of IGT blades, gas turbine revenue [withheld] in Q3'26, and customers reportedly sold out to 2031. But it is a large cap where gas turbines are about [withheld] of revenue ([withheld] of [withheld] in [withheld]'26, derived). The bottleneck is widely known and very likely priced in. No market cap was retrieved this run."
+    "why": "[note kept private]"
    },
    {
     "name": "GE Vernova (NYSE:GEV)",
-    "why": "Its Power segment EBITDA rose [withheld] in Q3'26 on pricing, and Power equipment RPO more than doubled to [withheld]. It is the main beneficiary of the turbine shortage and the most widely followed name in the theme."
+    "why": "[note kept private]"
    },
    {
-    "name": "Anhui Yingliu (SSE:603308)",
-    "why": "Market cap ~[withheld] (~[withheld]) against reported aero-engine and gas turbine orders of just over [withheld] in 2025. Its sole-source Siemens Energy F/H blade status is real but rests on news only. The valuation looks to already discount years of growth."
+    "name": "[note kept private]",
+    "why": "[note kept private]"
    },
    {
     "name": "Woodward (NASDAQ:WWD)",
-    "why": "It is a qualified incumbent in GT fuel and combustion control, and its FY2026 10-K cites data-center-driven power gen demand. But it is a large, aero-heavy company where IGT is a slice of the Industrial segment."
+    "why": "[note kept private]"
    },
    {
     "name": "ATI and Carpenter (NYSE:ATI, NYSE:CRS)",
-    "why": "Both are qualified superalloy melters and forgers with rising IGT demand, but both are large caps led by aerospace. IGT moves their earnings only modestly, and the aerospace supercycle is already in consensus."
+    "why": "[note kept private]"
    },
    {
     "name": "Siemens Energy, MHI, Linde (LAMT), Berkshire (PCC)",
-    "why": "These hold bottleneck positions inside much larger groups, so there is no direct leverage to the IGT constraint."
+    "why": "[note kept private]"
    }
   ],
   "cheap_no_moat": [
    {
     "name": "Broadwind (NASDAQ:BWEN)",
-    "why": "Market cap [withheld] against ~[withheld] of annualized continuing revenue with record gas turbine backlog. But IS kits purchased components and competes with distributors (Gexpro). Sales are cancellable POs, capacity is not scarce, adjusted EBITDA is [withheld] of revenue, and continuing operations lose money. It has volume exposure without a bottleneck."
+    "why": "[note kept private]"
    },
    {
     "name": "SIFCO Industries (NYSE American:SIF)",
-    "why": "A micro-cap forger of IGT and aero components and steam turbine blades. It makes smaller parts, not the large wheels that are scarce, and no IGT agreement or qualification evidence was found. Market cap not retrieved."
+    "why": "[note kept private]"
    },
    {
     "name": "Centerra Gold (TSX:CG / NYSE:CGAU)",
-    "why": "It owns one of very few US rhenium roasters (Langeloth), but rhenium is an immaterial by-product to a gold, copper and moly miner. The rhenium squeeze does not move its earnings."
+    "why": "[note kept private]"
    },
    {
     "name": "Almonty Industries (NASDAQ:ALM)",
-    "why": "It is an ex-China tungsten source with China-driven APT price upside. But superalloys are a small share of tungsten demand, its concentrate goes to GTP/Plansee, and the gas turbine pull is negligible to its economics."
+    "why": "[note kept private]"
    },
    {
     "name": "Park-Ohio (NASDAQ:PKOH)",
-    "why": "It builds and services mechanical forging presses in North America, not the [withheld] t hydraulic presses that limit IGT wheel forging."
+    "why": "[note kept private]"
    },
    {
     "name": "USA Rare Earth (NASDAQ:USAR)",
-    "why": "It has real yttrium-bearing feed under a 15-year take-or-pay offtake, but it does not make Y2O3 or YSZ, and the TBC shortage reaches it only indirectly. Market cap not retrieved, so whether it is cheap is unknown."
+    "why": "[note kept private]"
    }
   ],
   "evidence_gaps": [
-   "The web search budget was exhausted before this step. Market caps are missing for HWM, ATI, CRS, CECO, WWD, Azad, PTC Industries, Hangyu, JSW, Morgan Advanced Materials, USAR, Almonty, SIFCO, Oerlikon and Sulzer. The only sourced caps are DPC [withheld], Yingliu ~[withheld], SECO/WARWICK [withheld], AMG [withheld] (year inferred) and Broadwind [withheld].",
+   "[note kept private]",
    "Airfoils per heavy-duty unit (blades and vanes by stage for 7HA/9HA/SGT-8000H/M501J) are estimates. No primary count was found, which weakens every hot-section content figure.",
    "Production vs plan conflict: GE Vernova shipped 47 heavy-duty units in 9M'26 (vs 44), about a 63/yr run-rate, while the oilprice article cites a 70-80/yr plan from 2026. The binding constraint behind flat shipments (castings, forgings or assembly) is not proven.",
-   "The DPC 10-year IGT OEM counterparty is unnamed. The split of the $199.1M RPO and $98.0M reservation fees between aero and IGT is not disclosed. The >$200M project size and take-or-pay wording come only from release and slide summaries.",
+   "[note kept private]",
    "Howmet's 'customers' 2031 IGT capacity sold out' and '~2 years from commitment to capacity because of equipment lead times' come from secondary summaries and the Q2 transcript cited in the brief, not re-read this run.",
    "SECO/WARWICK: order values, customer names, backlog and the energy share of revenue are all unknown. The Retech VIM EQ/DS order is undated.",
    "Azad: every agreement (MHI LTCPA, GEV Rs960 crore, Siemens Energy EUR90.1M) rests on blogs or news. No NSE/BSE filing was checked, and whether Azad casts or only machines is unknown.",
    "EB-PVD vs APS TBC usage on IGT blades is not quantified, so the AMG/ALD link to IGT is mostly inferred.",
    "Yttrium: coater inventory cover, actual yttria consumption per turbine, and whether any listed company is a pure ex-China YSZ supplier are all unknown.",
-   "Large forgings: no small or mid-cap with a confirmed large-wheel (Alloy 706/718) IGT qualification was identified. Japan Steel Works' turbine use is not stated.",
+   "[note kept private]",
    "Broadwind: the gas turbine OEM(s), turbine models and customer sites are not disclosed. The GE Vernova revenue split between wind and IS is not disclosed. The Q3 2026 earnings call transcript was not read.",
    "CECO: dollar content per turbine and the share of backlog tied to data-center-driven projects are not disclosed."
   ]
@@ -8042,7 +7670,7 @@
    "id": "gt-h1-dpc-igt-airfoil-castings",
    "refuted": false,
    "problems": [
-    "Market cap not verified. The [withheld] (2026-11-06) figure has no primary source; the hypothesis itself says the quote was not checked. The web search budget for this turn ran out (200-call shared limit), so no current quote could be found. The 10-Q cover lists [withheld] shares outstanding at 2026-11-02, so [withheld] would mean about [withheld] a share, below the [withheld] IPO price. That is derived, not sourced. Under the evidence rules market_cap_usd should be null until a dated figure is found.",
+    "[note kept private]",
     "The per-unit content number (several hundred DS/SX/EQ airfoils per heavy-duty unit, plus a set at each hot-gas-path interval) still has no source. Merchant casting revenue backs up overall volume but not the per-unit count.",
     "The demand evidence leans on GE Vernova, but DPC's own prospectus points to Siemens Energy as its key heavy-frame customer: 'our content is critical to major heavy-frame gas turbine programs such as the F-class and H-class turbines manufactured by Siemens Energy', and 'trusted by major OEMs in the IGT end market, including Siemens Energy, as evidenced by our LTAs'. The 10-year OEM is not named; Siemens Energy is plausible but unconfirmed. GE Vernova unit numbers are therefore only indirect evidence for DPC.",
     "GE Vernova output has not yet reached 70-80 heavy-duty units a year. 9M'26 heavy-duty sales were 47 vs 44 (+7%), gas turbine GW shipped 12.8 vs 12.2 (+5%), and HA-class units fell to 15 from 19. Q3'26 (19 units, about 76 annualized) does show the ramp. Calendar 2026 reaches 70 only if Q4 is 23 or more units, against 10 in Q4'25. The 70-80 plan comes only from secondary press (oilprice), not a filing.",
@@ -8057,7 +7685,7 @@
     "Customer concentration is high: the top two customers were 38% of 2025 revenue (Customer A 22%, Customer B 16%) and 43% in Q1'26 (S-1).",
     "The maker count is roughly right but misframed. DPC's S-1 names four globally scaled casters: Howmet, PCC, CPP and DPC. CPP is being bought by GE Aerospace, whose 10-Q calls it a maker of castings 'primarily for the commercial aerospace and defense markets', so CPP may matter less as an IGT merchant. Howmet's 10-Q says capex will 'remain elevated, with additional investments in capacity expansions to support aerospace and gas turbines market growth'. The dominant incumbent adding capacity threatens how long the bottleneck lasts.",
     "The Howmet '>50% IGT blade share' claim comes from a Motley Fool transcript. That is a third-party transcript and should be labelled news or web_snippet, not company_release.",
-    "evidence_quality should be cut from high to medium: the market cap is unverified, the blade count is unsourced, the OEM is not identified, take-or-pay is unverified, and the reservation fees are not split by end market."
+    "[note kept private]"
    ],
    "revised_confidence": "medium",
    "missed_makers": [
@@ -8068,11 +7696,6 @@
     "Russian domestic makers (UEC/ODK) serve only their own turbines; not relevant to Western supply"
    ],
    "corrections": [
-    {
-     "claim": "DPC Holdings has a market cap of ~[withheld]",
-     "correction": "Unverified; set market_cap_usd to null. Shares outstanding were [withheld] at 2026-11-02. [withheld] would mean about [withheld] a share, below the [withheld] IPO price (derived, not sourced). No dated market cap source was found because the web search budget was exhausted.",
-     "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm | 'As of November 2, 2026, the registrant had 149,393,016 ordinary shares, no par value, outstanding.'"
-    },
     {
      "claim": "DPC is adding capacity including an Auburn, AL superalloy plant (implied IGT capacity)",
      "correction": "The Auburn greenfield superalloy plant is tied to the aerospace partnerships, not IGT. IGT capacity additions are at Bochum (Germany) and the UK.",
@@ -8120,16 +7743,16 @@
    "refuted": true,
    "problems": [
     "Core numbers have no source, so the default-to-refuted rule applies. The number of new casting lines is 'unknown'. 'Several VIM/DS/SX furnaces per line' and 'several vacuum heat-treat cycles per casting' are labelled estimates from the tree. The 4-6 and 8-10 qualified-builder counts cite only 'industry_report | makers list ... (estimate)', which is the engine's own node list, not an outside source. SECO/WARWICK capacity, backlog, revenue and gas-turbine share are all 'unknown'. Without units of demand, content per unit, or the candidate's revenue, nothing here can be sized.",
-    "The market leader's order book does not show a furnace squeeze. AMG Engineering (ALD) backlog was $370M at 2026-03-31 (euronext Q1 release) and $366M after Q3'26, with Q3 orders of $85M (AMG Q3 release 2026-11-05, recorded in shared notes /tmp/chainwork-gas-turbines/notes.md; the URL was not recorded). Q3 orders of $85M are about the 2025 run-rate of ~$79M a quarter ($317M a year). A flat backlog at the dominant VIM/DS/SX and coating-furnace builder argues against a builder-capacity bottleneck.",
+    "[note kept private]",
     "Competing builders are taking orders, which points to supply responding rather than a 4-6 builder chokepoint. Ipsen USA booked a record >$52M of vacuum furnaces in Q1'26 on energy and aerospace demand (the hypothesis's own metal-am source). The engine's tree records Centorr with 'orders for multiple VIM furnaces' and $18M 1H26 revenue (metal-am.com/?p=117489). For the vacuum heat-treat node, the engine's own tree (sectors/datacenter/chains/gas-turbines.json) rates substitution 'Moderate: several qualified builders'.",
     "SECO/WARWICK's confirmed gas-turbine evidence sits mostly in the non-bottleneck node. The 10th Vector furnace (2026-08-26) and the Japanese Vector order (2026-06-24) are standard single-chamber vacuum heat-treat furnaces in a crowded market. The only evidence in the tight casting-furnace node is one undated trade-press item: Retech, two VIM EQ/DS systems for an unnamed power-generation turbine customer (themachinemaker.com). Its date, value and counterparty are unknown, and so is whether the customer is an IGT-OEM-qualified foundry.",
     "The candidate discloses no capacity constraint, so it is not shown to hold a bottleneck or pricing power. At best it shares in a capex cycle. Its orders are one-off purchase orders with no values and no named counterparties. There is no binding multiyear agreement, take-or-pay, prepayment or customer investment.",
     "Materiality cannot be assessed. The hypothesis has no SECO/WARWICK revenue, order-intake or segment split, and no order values. Vector furnaces are a catalog product line, so a 10th unit to one customer is repeat business of unknown size. The planned step of reading the Q3 2026 ESPI report was not done, and I could not do it either: the shared web-search budget was exhausted this turn.",
     "The demand framing overstates furnace-relevant capex. Howmet Engine Products capex was $231M for 9M'26 vs $232M for 9M'25, flat year to date, though Q3 total segment capex rose to $142M from $105M. Howmet guides total 2026 capex to about 5% of sales (Howmet Q3'26 10-Q). DPC spent only $33.6M on PP&E in 9M'26. Its unspent commitments are $62.4M, of which $31.2M is for the Bochum expansion, and the customer funds about 80% of Bochum (DPC Q3'26 10-Q). DPC Auburn is described as a 'greenfield superalloy facility' (VIM melt, master alloy), not a DS/SX casting foundry. GE Aerospace buying CPP transfers existing capacity and does not add furnaces by itself.",
-    "The attribution of the 2-year lag to equipment is unverified. The Howmet claim ('capacity committed Aug 2026 arrives ~Aug 2028 because of equipment lead times') is cited 'per brief' from a fool.com transcript the hypothesis did not read. Howmet's Q3'26 10-Q has no lead-time statement. It is not established whether the long pole is DS/SX furnaces, HIP, core tooling, wax and shell automation, building permits, or OEM part qualification.",
+    "[note kept private]",
     "The maker count leaves out makers already in the engine's own tree. The vacuum-melting-casting-furnaces node lists Shenyang Vacuum Technology (China) and PVA TePla, which the hypothesis omits from its VIM/DS/SX count. The same tree tags INTECO as ESR/VAR remelt, not DS/SX airfoil casting. Centorr's evidence is VIM orders, not production DS/SX airfoil furnaces. ULVAC (via ULVAC Korea) also sells vacuum induction melting furnaces (EMAT 10-Q 2026-11-16), though for rare-earth use. Whether foundries or OEMs build or modify furnaces in-house is not examined.",
     "Export controls and China are not addressed. DS/SX casting equipment for gas-turbine superalloys is, to my knowledge, a controlled dual-use item (Wassenaar/EU/US category 9B001; not verified in this run). That would limit Retech's and SECO/WARWICK's sales into China, while Chinese foundries (Yingliu, Hangyu, AECC) are expanding IGT blade output with domestic or ALD furnaces. Neither the export-license position nor the Chinese builders' share was checked.",
-    "The market cap is stale and second-hand. [withheld] is a stockanalysis.com web snippet dated about 2026-11-07, almost 4 weeks before 2026-12-04. The USD figure of $68.5M is a conversion, not a stated figure. I could not refresh it because the web-search budget was exhausted."
+    "[note kept private]"
    ],
    "revised_confidence": "medium",
    "corrections": [
@@ -8142,11 +7765,6 @@
      "claim": "About 8-10 Western builders of large vacuum heat-treat furnaces, implying a constrained node that SECO/WARWICK's Vector orders benefit from",
      "correction": "The engine's own node rates substitution 'Moderate: several qualified builders'. Ipsen reports record vacuum-furnace shipments and >$52M of Q1'26 bookings. This node is competitive, not a bottleneck, and it is where most of SECO/WARWICK's confirmed gas-turbine orders sit.",
      "source": "trade_press | https://www.metal-am.com/ipsen-ships-record-number-of-vacuum-furnaces/ | Ipsen USA Q1'26 vacuum furnace bookings >$52M on energy and aerospace demand; industry_report | gas-turbines.json node vacuum-heat-treat-braze substitution field"
-    },
-    {
-     "claim": "Furnace builders face a capex wave that exceeds their capacity (implied by Howmet's equipment lead time)",
-     "correction": "AMG Engineering (ALD), the leading builder, held a flat backlog: $370M at 2026-03-31 and $366M after Q3'26, with Q3 orders of $85M, about the 2025 run-rate of ~$79M a quarter. That does not show a furnace backlog surge.",
-     "source": "exchange_filing | https://live.euronext.com/en/products/equities/company-news/2026-05-06-amg-reports-better-expected-first-quarter-2026-results | backlog $370M; news | AMG Q3 2026 results release 2026-11-05 (globenewswire; URL not recorded in shared notes) | Engineering orders $85M, backlog $366M"
     },
     {
      "claim": "Foundry capex is rising across the merchant base (Howmet elevated capex)",
@@ -8167,11 +7785,6 @@
      "claim": "Retech has two custom VIM EQ/DS casting systems on order for a power-generation turbine customer",
      "correction": "This rests on one undated trade-press item. Its date, value and customer are unknown, and so is whether the customer is an IGT-OEM-qualified foundry. It cannot be treated as current or material.",
      "source": "trade_press | https://themachinemaker.com/news/retech-secures-order-for-two-custom-vim-casting-systems-for-turbine-manufacturing/ (as cited in hypothesis; date not stated)"
-    },
-    {
-     "claim": "Market cap ~[withheld]",
-     "correction": "The stated figure is [withheld] from a stockanalysis.com web snippet dated about 2026-11-07, almost 4 weeks old. The USD figure is a conversion, not a stated market cap. I could not refresh it because the web-search budget was exhausted, so the current value is unverified.",
-     "source": "web_snippet | https://stockanalysis.com/quote/wse/SWG/market-cap/"
     }
    ],
    "missed_makers": [
@@ -8186,7 +7799,7 @@
    "id": "gt-h3-ceco-exhaust-scr",
    "refuted": true,
    "problems": [
-    "Refuted as a bottleneck thesis, not as a demand story. The GE Vernova order data and CECO's orders, backlog and margins check out against the 10-Q filings. The parts that make it a bottleneck do not: a few qualified makers, scarce shop capacity, fixed content per unit and a small-cap candidate. Each of these is either unsourced or contradicted by CECO's own filings.",
+    "[note kept private]",
     "Qualified-maker count has no source, and CECO's own FY2025 10-K contradicts it. The 10-K (https://www.sec.gov/Archives/edgar/data/3197/000119312526085815/ceco-20251231.htm) says: 'The markets we serve are highly fragmented with numerous small and regional participants. We believe no single company competes with us across the full range of our solutions.' The '10-20 makers, a handful on large-frame programs' figure is an estimate with no source.",
     "The maker list is wrong for this node. Donaldson and Camfil make inlet filtration and do not compete in exhaust or SCR. It leaves out the HRSG makers, who supply the stack and the integrated SCR/CO section in combined-cycle plants. The repo's own hrsg node lists them: Nooter/Eriksen, Vogt Power, Doosan Enerbility, BHI, SNT Energy, John Cockerill, Thermax, Hangzhou Boiler/Xizi and NEM. In combined cycle, CECO is one possible supplier among these, not the default.",
     "The shop-capacity constraint is not supported. CECO's 10-K says 'Typically, on turnkey projects, we subcontract manufacturing...' and 'Our current capacity, with limited capital additions, is expected to be sufficient to meet production requirements for the near future.' The Q3 2026 10-Q says projects ran 'without experiencing material delays'. CECO can ship more, but its fabrication is outsourced and contestable, so the scarce capacity is not CECO's to price. The catalyst lead-time constraint has no source.",
@@ -8195,11 +7808,11 @@
     "Nothing links GE Vernova units to CECO. CECO's 10-K says no customer was 10% or more of revenue in 2023-2025, its customers are unnamed, and the 10-K never uses the word 'turbine'. That CECO's backlog sits on GEV frames, rather than Siemens or MHI frames or HRSG packages, is plausible but unconfirmed.",
     "The ~$300M Q1 2026 order is wrong on timing and unverified on size. The Q1 2026 release filed with the SEC (8-K Ex-99.1, 2026-04-28, https://www.sec.gov/Archives/edgar/data/3197/000119312526183496/ceco-ex99_1.htm) says that in April 2026, i.e. Q2, CECO 'booked approximately over $450 million in new orders including the largest ever order in the Natural Gas Power market'. It gives no size. The earlier record was an order of more than $135M in Q4 2025 for a Texas natural gas power plant (10-K).",
     "The exchange is wrong. CECO moved its primary listing from Nasdaq to the Texas Stock Exchange (TXSE), trading there from 2026-10-19 under the same ticker (Q3 10-Q, subsequent events).",
-    "Market cap is still null; no source in reach states one, and the web search budget ran out before one could be looked for. The Q3 10-Q gives a closing price of [withheld] on 2026-06-01 and [withheld] shares outstanding at 2026-11-04. Multiplying those gives a derived ~[withheld], which is an indication only and not a market cap. The 10-K's [withheld] (2025-06-28) is public float, not market cap. CECO guides 2027 revenue of [withheld] and adjusted EBITDA of [withheld] (Q3 release), so it is now a mid-cap and no longer a small company.",
+    "[note kept private]",
     "The order trend has softened sequentially. Engineered Systems orders were $383.0M in Q1, $672.1M in Q2 and $534.2M in Q3 2026. The Q3 release has a defensive tone: 'While we anticipate additional orders to be realized in power markets, I would emphasize that demand for our environmental, industrial and thermal solutions remain equally robust', and it cites 'recent headlines and U.S. election developments' causing equity-market volatility.",
     "Some of the hypothesis holds up and should stay. Q3 10-Q figures: backlog $2,193.5M (Thermon $273.3M), Q3 orders $777.6M (+234%, +174% organic), and Engineered Systems segment profit $50.0M vs $29.8M. Engineered Systems margin rose to 25.8% from 20.8%, 'primarily attributed to market demand for natural gas generation infrastructure products'. Gross margin excluding Thermon was 34.5%, 'driven by margin expansion for products in power generation', so the pricing-power falsifier is not triggered yet. Thermon's Q3 net loss was $28.6M. 'Substantially all backlog is expected to be delivered within 12 to 24 months.' Orders can be cancelled, but 'historically, cancellations have not been significant', and the Q3 release says 'the vast majority' of backlog 'is permitted and underway'.",
     "The exposure is material. Engineered Systems was $194.3M of $404.4M Q3 revenue and $1,589.3M of $2,025.6M 9M orders, and the filings name power generation as the largest growth driver. The power-generation share is not disclosed, and Thermon (~$148.5M of Q3 revenue) dilutes it.",
-    "Coverage limit: the web search budget for this turn was already used up, so nothing here was checked against non-SEC sources. That covers the competitor list, catalyst makers, Chinese and Korean fabricators, OEM in-house scope and a current share price. Missed makers drawn from memory are marked unverified."
+    "[note kept private]"
    ],
    "revised_confidence": "low",
    "corrections": [
@@ -8232,11 +7845,6 @@
      "claim": "One SCR/CO system per high-utilization US unit; simple-cycle peakers count",
      "correction": "The federal NSPS revision finalized in January 2026 requires SCR-level NOx control only for large, high-utilization gas turbines. Smaller and lower-utilization turbines, which covers most peakers and aeroderivatives, need only combustion controls. State permits may require more but were not checked. Non-US units are outside the rule.",
      "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm | 'The new standards for NOX require a level of performance equivalent to the application of selective catalytic reduction for large, high-utilization natural gas-fired turbines, but establish various levels of combustion controls as the best system of emission reductions for smaller and lower-utilization turbines.'"
-    },
-    {
-     "claim": "CECO market cap not found this run (implicitly a small public company)",
-     "correction": "Market cap stays null because no source states one. SEC data gives a [withheld] closing price on 2026-06-01 and [withheld] shares at 2026-11-04; their product (~[withheld]) is derived, not a market cap. The 10-K figure of [withheld] is public float as of 2025-06-28 and must not be used. CECO's 2027 guidance of [withheld] revenue and [withheld] adjusted EBITDA puts it in mid-cap territory, not small-cap.",
-     "source": "sec_filing | https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm | 'CECO Common Stock closing price as of June 1, 2026 [withheld]'; '58,627,222 shares of common stock ... as of November 4, 2026'; https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm | 2027 outlook"
     },
     {
      "claim": "Falsifier: gross margin on the power generation backlog falls, showing volume without pricing power",

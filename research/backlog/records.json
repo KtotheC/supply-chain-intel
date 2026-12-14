@@ -928,7 +928,7 @@
     }
    ],
    "summary": "Dover does not publish a usable total backlog number. Its disclosed RPO is small ($348M) and up 4.5% year on year. The better signal is the heat-exchanger-driven segment where Q3 bookings rose 43% with a book-to-bill of 1.23 and longer lead-time orders, and management says a significant portion of backlog ships in 2027.",
-   "problems": "No quantified backlog; RPO excludes short contracts. Book-to-bill is given for segments only. Mega-cap (float about [withheld]).",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "Verified in the 10-Q: RPO $348,332 thousand (Sep 2026) vs $333,272 thousand (Sep 2025), +4.52%. Units are thousands, so $348M. The 10-Q has no backlog figure (grep found nothing). The press release only says 'a significant portion of our backlog is scheduled for delivery in 2027', with no number. CST bookings +43.1% and book-to-bill 1.23 are confirmed, but the book-to-bill quote joins two sentences that are not adjacent in the filing. RPO excludes contracts of one year or less, so it is a weak proxy for order backlog. Mixed is acceptable, and it is effectively not disclosed.",
@@ -1369,7 +1369,7 @@
    "problems": "Backlog is not split by segment or by the parts we track. The Q3 10-Q does not give a next-12-month conversion share. The XBRL RPO series matches the year-end backlog.",
    "check": {
     "status": "ok",
-    "reason": "The Q3 2026 10-Q MD&A table shows backlog of $351,489K versus $230,984K, a 52% rise, in thousands. 351,489/230,984 - 1 = 52.17%. The 10-K year-end figures ($232,925K versus $230,788K, +1%) and the 3-9 month conversion and not-reliable-indicator language are also verbatim. Backlog is company-wide, not split by the parts we track, as the extractor says. Bookings rose 64% in Q3 and 42% year to date, which supports growing.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -2421,7 +2421,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm"
     }
    ],
-   "summary": "RTX total backlog rose to $340B from $251B a year earlier, but the jump is mainly Raytheon missile awards and Pratt & Whitney engine services. The Collins unit that makes the engine controls and fuel parts had about $42B backlog at year-end 2025, up from $36B. Mega-cap (float about [withheld]), so backlog growth at Collins level is modest and not a clear mispricing signal.",
+   "summary": "[note kept private]",
    "problems": "Collins backlog is only given at fiscal year-end, not quarterly. Prior-year Q3 backlog (251B) comes from the Q3 2025 10-Q (https://www.sec.gov/Archives/edgar/data/101829/000010182925000042/rtx-20250930.htm). Engine controls part is a small piece of Collins.",
    "check": {
     "status": "corrected",
@@ -3631,7 +3631,7 @@
     }
    ],
    "guidance": [],
-   "summary": "Albany's long-dated order obligations, mostly at its aerospace composites segment that weaves LEAP engine fan parts, fell to $877M from about $1.1B a year earlier, about a 20% decline. Segment backlog was $1.4B at end 2025. AEC has had large losses on the CH-53K helicopter contract, and Safran is 37% of AEC sales.",
+   "summary": "[note kept private]",
    "problems": "Year-ago RPO is rounded to $1.1B so growth is approximate. Machine Clothing backlog is flagged by the company as not a strong indicator. AEC prior-year backlog not found. XBRL series (rounded billions) agrees.",
    "check": {
     "status": "ok",
@@ -4319,7 +4319,7 @@
    "problems": "I did not open the prior-year Q3 10-Q, so the like-for-like RPO figure comes only from the supplied XBRL series, not a verified quote. Backlog split of Clyde's contribution is not given.",
    "check": {
     "status": "ok",
-    "reason": "The 10-K backlog table (in millions, firm orders by segment) matches. Jan 3 2026: Flow Control 80.5, Industrial Processing 162.5, Material Handling 45.2, total 288.2. Dec 28 2024: 82.3, 121.9, 53.2, total 257.4. 288.2/257.4 = 1.1196. The RPO figures check out: $24,459,000 at 3 Oct 2026 in the 10-Q, with 61% within 12 months, and $29,153,000 at year-end 2025 in the 10-K. The Q3 10-Q has no total backlog. 'Mixed' is supported: Flow Control (-2%) and Material Handling (-15%) fell, Industrial Processing rose 33% with acquisitions (Babbini July 2025, Clyde October 2025) in the base, and the long-contract RPO fell. The link to the target themes is weak, since the part is a paper-machine product.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -4912,7 +4912,7 @@
    "problems": "Latest filing is the Sept 2024 10-Q because Aperam acquired the company, so there is no 2025 or 2026 data. The 2023 and 2022 year-end figures are an older pair, so they are not a basis for current growth. Revenue and float dates (2024, 2023) are stale.",
    "check": {
     "status": "ok",
-    "reason": "All figures are confirmed: $260.1M at 2024-09-30 (Q3 10-Q), $296.5M at 2024-06-30 (Q2 10-Q), and $318.2M vs $287.9M at year-end 2023 and 2022 (10-K, excluding surcharges). Backlog fell [withheld] from Dec 2023 to Sep 2024, so the shrinking trend holds on sequential data. No same-quarter prior-year figure was found, so yoy_growth stays null. The data is about two years stale, the company agreed in Oct 2024 to be acquired by Aperam, and there are no later filings. It is not usable as a current standalone candidate. The backlog is for all products, not just the superalloy melt stock.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -5353,7 +5353,7 @@
    "disclosed": "yes",
    "trend": "shrinking",
    "yoy_growth": -0.0318,
-   "yoy_basis": "RPO $1,370M (2026-09-30, FY2026 10-K) vs $1,415M (2025-09-30, FY2025 10-K; the filing text misprints it as '$ 1.415 million', the XBRL value is 1,415 million). Same measure, same date a year apart. No acquisition effect noted. The FY2026 10-K no longer shows the order backlog table; the last one (FY2025) fell 6.9% (2,878 vs 3,091) and Intelligent Devices fell 4.5%.",
+   "yoy_basis": "[note kept private]",
    "measures": [
     {
      "measure": "rpo",
@@ -5415,7 +5415,7 @@
    "problems": "FY2025 10-K typo '$ 1.415 million' for RPO (really $1,415 million, consistent with XBRL series). The XBRL series entry of 1,415,000 for 2025-09-30 is a scale error in the supplied data. FY2026 10-K has no backlog table (grep for 'acklog' returned nothing).",
    "check": {
     "status": "ok",
-    "reason": "Reopened both 10-Ks. FY2026 10-K quote is present: RPO about $1,370M at 2026-09-30, $785M due in 12 months (share 0.573 is correct). The FY2025 10-K prints the prior RPO as '$ 1.415 million', a misprint. The $1,415M reading rests on the XBRL series, not on filing text. (1370-1415)/1415 = -3.18%, so the arithmetic holds. The FY2025 backlog table is present as quoted: total 2,878 vs 3,091 (-6.9%), Intelligent Devices 704 vs 737. Units are $ millions, scope is correct, and both dates are correct. FY2026 10-K has no backlog table (grep found none). Shrinking is supported by both RPO and backlog. Caveat: the prior RPO depends on the misprint reading. Rockwell is services-heavy (Lifecycle Services 1,520 of 2,878).",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -6040,7 +6040,7 @@
    "problems": "AXT is the strongest backlog signal in this batch, but there is no year-over-year pair. The long-term agreements are new in 2026. The 'orders awaiting export permits' remark is an unquantified backlog. I did not check customer concentration or dilution. Public float is only $84 million as of 2025-06-30, which is an old date.",
    "check": {
     "status": "ok",
-    "reason": "The 293.5 million RPO at 2026-09-30 is verbatim, with the 15.5 / 196.4 / 81.6 million schedule. 98.5 million at 2026-06-30 is verbatim, though its scope wording is 'under the long-term supply agreements'. The advances are 179.5 million contractual, of which 92.4 million received and refundable in part, and the export-permit backlog quote is verbatim. The sequential rise of 98.5 to 293.5 million (+198%) is right. The year-earlier comparison is not available: advances from customers were only 103 thousand at 2025-12-31, so there was effectively no RPO a year earlier. Growing is supported, but the YoY figure cannot be computed. The permit backlog is unquantified. The 1.7x TTM revenue ratio checks out (293.5 / 171).",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -6681,7 +6681,7 @@
    "problems": "Backlog is disclosed only in the annual 10-K. The 10-Qs for Q2 and Q3 2026 have no backlog passage. The Q3 press release gives no bookings or backlog amount. The most recent backlog date is therefore 2025-12-31.",
    "check": {
     "status": "ok",
-    "reason": "The quote is verbatim in the 10-K: systems backlog including deferred systems revenue was $457.0M and $645.8M at 2025-12-31 and 2024-12-31. 457.0/645.8 - 1 = -29.2%. The 10-K also gives Q4 2025 bookings of $127.6M versus $84.5M. The Q3 2026 10-Q has no backlog or bookings figure, so there is no newer pair. The year-end figure is stale and the trend is down for 2025. The 'mixed' label is defensible because bookings were rising late in the period and management cites a strong rise in bookings in Q3 2026. The Veeco closing quote and the guidance quote are in the cited filings. Scope is systems only, which is the part, so it matches.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -6977,7 +6977,7 @@
    "problems": "No backlog, RPO or book-to-bill disclosed; 10-Q states contracts are one year or less so RPO is not disclosed. The 10-Q has no Backlog section; the 10-K quote is the source for the cancellable-order statement.",
    "check": {
     "status": "ok",
-    "reason": "Confirmed in the 10-Q: contracts are one year or less so RPO is not disclosed. The $928.8M purchase commitments quote, the top-three customer percentages (41/28/23%) and the LTA quote (10% of certain 1.6T products, June 2026 to May 2029, no dollar amount) are all verbatim. The 10-K Backlog section states that orders are short-term and cancellable and that backlog is not a reliable indicator. Data-center revenue of [withheld] at [withheld] implies about [withheld] total, matching the claimed [withheld]. The 10-K mentions 'order backlog' only qualitatively, with no number. No measures, so nothing to check numerically. Missed figures: none.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }
@@ -7664,7 +7664,7 @@
    ],
    "guidance": [],
    "summary": "Compass Diversified is a holding company; only its Arnold unit makes the magnets. Arnold's firm backlog rose 42% to $113.9 million in 2025. The Sept 2026 filing says Arnold's quarterly sales rose 19% on demand for non-China magnets, but gives no new backlog number.",
-   "problems": "CODI's own filings give backlog only by subsidiary, for year-end, and the latest quarterly report omits it. CODI is a diversified holding company, so its valuation and float are not an Arnold-only exposure. Arnold's operating results were weak in 2025 (goodwill impairment test triggered).",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "Reopened the FY2025 10-K. 'Arnold had firm backlog orders totaling approximately $113.9 million and $80.3 million, respectively, at December 31, 2025 and 2024' is verbatim. 113.9/80.3 = +41.8%. The Sept 2026 10-Q states only that Arnold's backlog 'continued to grow', with no number. The data is about 11 months old and is segment-only. The other segment backlogs are small and unrelated: 5.11 $15.1m, PrimaLoft $14.7m, Sterno $10.7m, Velocity $2.2m. CODI is a diversified holding company, so exposure to the magnet business is diluted.",
@@ -8572,7 +8572,7 @@
     }
    ],
    "summary": "Eaton reports firm-order backlog of $26.2B at 30 Sep 2026, with the segments that make the confirmed parts (Electrical Americas, Aerospace) each up about 33% year over year and book-to-bill of 1.2 to 1.3. Most of the total-backlog jump versus year-end 2025 comes from acquisitions such as Boyd Thermal, so use the segment numbers. About 72% of backlog is due to ship within 12 months.",
-   "problems": "No same-date prior-year total backlog was found in the filings opened; total comparison is year-end only. Segment table columns were read from flattened text. Market cap is very large (public float [withheld]), so it is unlikely to be undervalued.",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "Reopened the Q3 2026 10-Q and confirmed every quoted figure. Total backlog is $26.2B at 2026-09-30 with 72% due within twelve months. The segment table shows Electrical Americas $15,993M vs $12,009M, Aerospace $5,601M vs $4,197M, and Electrical Global $4,381M vs $1,983M, all in $ millions. Book-to-bill 1.3 and 1.2 is defined in the filing as the average of the last four quarters, so the period label is right. The $1.15B capex quote is in the filing. The 10-K confirms total backlog of $19.8B at 2025-12-31. yoy_growth compares the same segment and date: 15,993/12,009 = +33.2%. The extractor was right not to use the total backlog comparison, which is year-end vs September and acquisition-inflated. I found no same-date prior-year total backlog and no missed backlog figure.",
@@ -8794,7 +8794,7 @@
     }
    ],
    "summary": "Lumentum does not publish a backlog or remaining-performance-obligation figure in its latest annual and quarterly reports, so backlog growth cannot be measured. The filings do show demand exceeding supply, supply being allocated, a customer capacity-reservation deal with a $100 million payment, and management citing over $5 billion of purchase commitments on a new co-packaged optics win. One customer was 26.6 percent of FY2026 revenue, and the company has agreed to a merger with Marvell.",
-   "problems": "10-K defines remaining performance obligations as contract liabilities plus non-cancellable backlog but states no amount in the text I read. Company is party to a merger agreement with Marvell signed 2026-11-01 (subsequent event note), which affects any valuation work. Cannot rule out that RPO is in an XBRL tag not surfaced by the tool.",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "No backlog or RPO amount is disclosed. A search of the 10-K and the Q1 FY27 10-Q found only generic backlog risk language and the 'Order backlog' intangible, which is fully amortised. The quotes I checked are present: demand outpacing supply, the capacity reservation agreement, the Marvell merger note, and the 'purchase commitments exceeding $5 billion' line in the EX-99. The $5 billion purchase commitments are management commentary, not a backlog measure, so 'not_disclosed' is correct.",
@@ -9575,7 +9575,7 @@
     }
    ],
    "summary": "Broadcom reports firmly committed remaining performance obligations of $179.2B at Aug 2, 2026, up from $33.3B at fiscal year-end Nov 2025. The jump comes from a long-term custom AI accelerator contract signed in the quarter ended May 2026. Only about a quarter is expected to convert to revenue within 12 months, and the number is not specific to the optical parts we track.",
-   "problems": "RPO is not split by segment, so the optical-parts share cannot be isolated. It is dominated by a custom AI accelerator contract, not optical parts. It excludes contracts terminable for convenience, and the company says it is not indicative of future revenue. Only about 25% is expected within 12 months. Public float of [withheld] means it is unlikely to be undervalued.",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "All three RPO quotes were found at the cited URLs: $179.2B at 2026-08-02, $164.6B at 2026-05-03 and $33.3B at 2025-11-02. The 25%, 30% and 35% next-12-month shares match. The 10-Q ties the jump to a custom AI accelerator contract signed in the quarter to May 2026. $179.2B vs $33.3B is 5.38x (+438%), which is right but nine months apart, so a null yoy_growth is correct. RPO is not split by segment and covers software too, so it is not specific to the optical parts. The Dec 2026 8-K earnings release has no newer RPO figure.",
@@ -9857,7 +9857,7 @@
    ],
    "guidance": [],
    "summary": "Lucid does not disclose a backlog or order book in its filings; order cancellation is only mentioned as a risk. It is a captive motor user with large losses and a stated need for more financing, so it is not a useful supplier backlog signal.",
-   "problems": "Filings only mention backlog in a manufacturing-delay context and orders in risk factors. Weighted shares rose from [withheld] to [withheld] (Q3 2025 vs Q3 2026), indicating heavy dilution.",
+   "problems": "[note kept private]",
    "check": {
     "status": "ok",
     "reason": "Searched the Q3 2026 10-Q and FY2025 10-K for backlog and RPO. The only hits are 'backlog' in manufacturing-delay risk language and the order-cancellation risk. There is no order or RPO figure, so empty measures is correct. The risk quotes are verbatim: weighted shares 394,598,004 vs 312,166,297, the cancelled-orders language, and the additional-capital language. The supply-constraint quote is also verbatim (it appears in the 10-K). Lucid's drive units are captive, so this is not a supplier backlog signal.",
@@ -10488,7 +10488,7 @@
    "problems": "No book-to-bill ratio is stated by the company. Sold-out language and lead times were not found in the 10-Q beyond slot reservation agreements. Public float $144B dated 2025-06-30 is stale. Wind RPO is declining.",
    "check": {
     "status": "ok",
-    "reason": "Reopened the 10-Q. Total RPO $196,721M and $135,269M at 2025-09-30 match the text (growth 45.4%; the filing says 45%). Power table ($130,854M vs $84,216M, equipment $54,422M vs $18,977M) and Electrification table ($46,148M vs $29,772M) are correct and in $ millions. The Prolec GE $5.0B effect is stated in the filing. The 112 vs 29 gas turbine orders are in the Power orders-in-units table. Slot-reservation and pricing quotes exist. Wind RPO fell 7% ($19,952M vs $21,508M), which the extractor noted only in passing. The scope labels and arithmetic are fine.",
+    "reason": "[note kept private]",
     "corrections": [],
     "missed": null
    }

@@ -30,9 +30,10 @@ Investment opportunity      Is it a good investment at today's price?
                                         (STALE_DAYS) older than the latest reported period, so any figure from a prior fiscal
                                         year-end, is not used
   capacity scalability ........... 15   judgment
-  dilution risk .................. 10   share count change YoY, plus convertible notes outstanding; unknown when a customer
-                                        note or warrant cannot be sized and that could change the points, or when the share
-                                        count is more than 300 days older than the latest reported period
+  dilution risk .................. 10   share count change YoY (share_dilution: cover-page counts 330 to 400 days apart,
+                                        the same figure as the backlog screen), plus convertible notes outstanding; unknown
+                                        when a customer note or warrant cannot be sized and that could change the points,
+                                        or when the share count is more than 300 days older than the latest reported period
 
 Evidence confidence         How much of this do we actually know?
   primary source verification .... 30   reviewed contract with a filed document, high-confidence filing passage
@@ -77,7 +78,14 @@ Run: python -m engine.scoring.score --sector datacenter [--tickers BWEN,TGEN] [-
 In:  discovered.json, relationships.json, contracts.json (engine.valuation.contracts), chains/*.json,
      research/scores/judgments.json; when the fundamentals do not carry the pre-tax breakdown
      (pretax_income_ttm, one_off_items), it is read from XBRL company facts in the local SEC cache
-     (never fetched here)
+     (never fetched here). Listing identity (D1, A2): a company's ticker is its SEC equity_ticker (the exchange-listed,
+     else OTC, line of its CIK that a cover page types common, ordinary, ADS or LP units; engine.ingestion.sec.identity),
+     the only symbol priced. A company with an eligibility reason (NOT_REPORTING, REPORTS_NOT_CURRENT, EQUITY_DELISTED,
+     EQUITY_PENDING, EQUITY_UNRESOLVED, EQUITY_NOT_LISTED) is not scored: it is listed under not_scored with the reason
+     and the SEC filing ("equity delisted, not scored", ...), the rule of the pillar universe
+     (engine.scoring.pillars.universe). Read from the local SEC cache (never fetched here); a discovered.json record's own
+     identity fields are used only when the cache cannot give them. Fails closed: when SEC's ticker file cannot be read,
+     no company is scored (each "listing not checked, not scored", with the reason)
 Out: research/scores/<sector>.json, research/scores/<sector>.md, sectors/<sector>/site/scores.json
 """
 import datetime, gzip, hashlib, json, os, re, sys
@@ -126,6 +134,45 @@ def stale_shares(f):
     if _date(sd) and ref and (_date(ref) - _date(sd)).days > STALE_DAYS:
         return sd, ref
     return None
+
+def share_dilution(f):
+    """(change, code, reason): one-year share dilution, the one definition (docs/GLOSSARY.md, "Share dilution, one year")
+    that the backlog screen (engine.valuation.backlog.share_change) and the score's dilution criterion both read.
+    The change is fundamentals' shares_yoy: latest cover-page shares outstanding over the cover count closest to 365 days
+    earlier, within 330 to 400 days (COVER_PAIR_DAYS), split-adjusted; code and reason are None. Unavailable, with
+    (None, code, reason):
+      SHARES_STALE      the latest cover count is more than STALE_DAYS older than the latest reported period
+      SPLIT_UNRESOLVED  the count jumped and no split explains it (fundamentals.split_unresolved gives the reason)
+      TAG_MISSING       no cover count, or none 330 to 400 days before the latest one
+    There is no fallback to weighted average shares."""
+    from engine.valuation.fundamentals import COVER_PAIR_DAYS
+    y, old = f.get("shares_yoy"), stale_shares(f)
+    if old:
+        return None, "SHARES_STALE", (f"cover-page share count dated {old[0]}, more than {STALE_DAYS} days before the latest "
+                                      f"reported period ({old[1]})")
+    if f.get("split_unresolved"):
+        return None, "SPLIT_UNRESOLVED", f["split_unresolved"]
+    if y is None:
+        if f.get("shares_date") is None and f.get("shares_to_date") is None:
+            return None, "TAG_MISSING", "no cover-page share count (dei:EntityCommonStockSharesOutstanding)"
+        return None, "TAG_MISSING", (f"no cover-page share count {COVER_PAIR_DAYS[0]} to {COVER_PAIR_DAYS[1]} days before the latest "
+                                     f"({f.get('shares_to_date') or f.get('shares_date')})")
+    a, b = _date(f.get("shares_from_date") or ""), _date(f.get("shares_to_date") or "")
+    if a and b and not COVER_PAIR_DAYS[0] <= (b - a).days <= COVER_PAIR_DAYS[1]:
+        return None, "TAG_MISSING", (f"cover counts dated {a} and {b} are {(b - a).days} days apart, outside "
+                                     f"{COVER_PAIR_DAYS[0]} to {COVER_PAIR_DAYS[1]}")
+    return y, None, None
+
+def current_share_fields(f, cik, facts=None):
+    """f with its cover-page share fields (shares_yoy, shares_from/_to with dates and accessions) recomputed from cached
+    company facts when f was built before the 330-to-400-day pair window (it has no shares_to_date), so the score reads the
+    same dilution figure as the backlog screen (and the SPLIT_UNRESOLVED check, split_unresolved). f unchanged when the
+    cache has no facts for the CIK."""
+    if "shares_to_date" in f and "split_unresolved" in f: return f
+    from engine.valuation.fundamentals import cover_change
+    facts = facts or cached_companyfacts(cik)
+    cc = cover_change(facts) if facts else None
+    return dict(f, **cc) if cc else f
 
 def balance_inputs(ctx):
     """Cash and debt that may be scored, each with its date. A figure dated more than STALE_DAYS before
@@ -302,6 +349,49 @@ def cached_companyfacts(cik):
         return json.loads(gzip.open(fn).read()).get("facts") or None
     except (OSError, EOFError, ValueError, AttributeError):
         return None
+
+def cached_fetch(url):
+    """Bytes of an SEC URL from the local cache (engine.ingestion.sec.http); never makes a request (raises when not cached)."""
+    from engine.ingestion.sec.http import CACHE
+    with gzip.open(os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".gz")) as fh: return fh.read()
+
+def cached_identity(today=None):
+    """SEC listing identity (engine.ingestion.sec.identity) read from the local SEC cache only: SEC's ticker file and the
+    submissions discovery already fetched."""
+    from engine.ingestion.sec import identity as ID
+    return ID.Identity(fetch=cached_fetch, today=today)
+
+UNREADABLE = "SEC's company_tickers_exchange.json could not be read, so the listing was not checked"
+
+def ticker_file_readable(ident):
+    """True when SEC's ticker file can be read through ident (the local cache for cached_identity)."""
+    from engine.ingestion.sec import identity as ID
+    try:
+        ident.owner("A")
+        return True
+    except ID.IdentityUnavailable:
+        return False
+
+def sec_listing(c, ident):
+    """(tickers, identity) of a discovered company, from SEC's files in the local cache. identity: the fields of
+    identity.compact_record (listing_status, reporting_status, securities, equity_ticker, equity_reason); tickers: the
+    equity ticker alone (the only symbol priced), or [] when the company has an eligibility reason (no quote is asked for a
+    symbol that is not its verified equity). When the cache gives nothing for the CIK (no SEC ticker, submissions not
+    cached), the record's own identity fields (written by sec_search.profile) are used if they are in the current form;
+    when neither is, the identity is unknown (None) and the record's own tickers are kept: nothing is assumed, but main()
+    never prices one of them that SEC's ticker file gives another CIK (_other_owns). When SEC's ticker file cannot be read:
+    ([], None), and main() scores nothing (fails closed)."""
+    from engine.ingestion.sec import identity as ID
+    from engine.scoring.pillars import universe as U
+    try:
+        rec = ident.record(c["cik"])
+    except ID.IdentityUnavailable:
+        return [], None
+    x = ID.compact_record(rec) if rec.get("known") and ID.status_known(rec.get("listing_status")) else None
+    if x is None and "equity_reason" in c and ID.status_known(c.get("listing_status")):
+        x = {k: c.get(k) for k in ID.IDENTITY_FIELDS}
+    if x is None: return list(c.get("tickers") or []), None
+    return ([] if U.excluded(x) or not x.get("equity_ticker") else [x["equity_ticker"]]), x
 
 def _current(f, key):
     """f[key + '_ttm'] when its twelve months end at the latest reported period (within 12 days), else None."""
@@ -537,16 +627,18 @@ def dilution(ctx):
     makes the criterion unknown, unless the points cannot change: the 2% is already passed, or the points
     are already 0. Shares already in the share count are not counted again (engine.valuation.contracts).
     A share count more than STALE_DAYS older than the latest reported period is not current: unknown."""
-    y = ctx["f"].get("shares_yoy")
-    if y is None: return None, "share count history unknown"
-    old = stale_shares(ctx["f"])
-    if old:
-        return None, f"share count dated {old[0]}, more than {STALE_DAYS} days before the latest reported period ({old[1]}): its {y:+.0%} change is not current"
+    y, code, reason = share_dilution(ctx["f"])
+    if code == "SHARES_STALE":
+        old, raw = stale_shares(ctx["f"]), ctx["f"].get("shares_yoy")
+        return None, f"share count dated {old[0]}, more than {STALE_DAYS} days before the latest reported period ({old[1]})" + (
+            f": its {raw:+.1%} change is not current" if raw is not None else "")
+    if code == "SPLIT_UNRESOLVED": return None, f"share count change unresolved (SPLIT_UNRESOLVED: {reason})"
+    if y is None: return None, f"share count history unknown ({reason})" if reason else "share count history unknown"
     pts = steps(-y, [(-0.02, 10), (-0.05, 7), (-0.10, 4), (-0.25, 2)])
     k = ctx["contracts"]
     d = ((k or {}).get("totals") or {}).get("customer_investment_dilution")
     n = unsized_customer_instruments(k)
-    why = f"shares {y:+.0%} YoY"
+    why = f"shares {y:+.1%} YoY"
     if d and d > 0.02:
         pts = max(0, pts - 2); why += f"; customer notes or warrants could add about {d:.0%} more shares"
         if n: why += f" (and {n} more customer instrument(s) of unknown size)"
@@ -683,7 +775,35 @@ def chain_makers(sector):
                                                                   agreements=m.get("agreements")))
     return out
 
-def main(sector, tickers=None, private=False):
+def _other_owns(ident, sym, cik):
+    """True when SEC's ticker file gives sym to a CIK other than cik. False when it gives it to none, or the file cannot be
+    read (main() then scores nothing: every company is "listing not checked, not scored", as ticker_file_readable tells)."""
+    from engine.ingestion.sec import identity as ID
+    try:
+        o = ident.owner(sym)
+    except ID.IdentityUnavailable:
+        return False
+    return bool(o) and str(o.get("cik") or "").lstrip("0") != str(cik).lstrip("0")
+
+def _not_other(ident, sym, cik):
+    """True when SEC's ticker file gives sym to no CIK, or to this one (an old symbol a research file still keys)."""
+    from engine.ingestion.sec import identity as ID
+    try:
+        o = ident.owner(sym)
+    except ID.IdentityUnavailable:
+        return False
+    return not o or str(o.get("cik") or "").lstrip("0") == str(cik).lstrip("0")
+
+def main(sector, tickers=None, private=False, ident=None):
+    """Score the sector's discovered companies. ident: the SEC listing identity (default: cached_identity, the local SEC
+    cache only). A company's ticker is its SEC equity_ticker. A company with an eligibility reason (not reporting, SEC
+    reports not current, equity delisted, pending, unresolved or not listed) is not scored: it is listed under not_scored
+    with the reason (engine.scoring.pillars.universe, the same rule as the pillar universe). Fails closed: when
+    SEC's ticker file cannot be read, no company is scored ("listing not checked, not scored", with the reason) and no
+    quote is asked for. A company whose own status SEC's data cannot give (no SEC ticker, submissions not cached) keeps
+    its own ticker, but gets no quote and no price history for a symbol SEC gives another CIK."""
+    from engine.ingestion.sec import identity as ID
+    from engine.scoring.pillars import universe as U
     today = datetime.date.today()
     d = config.data_dir(sector)
     D = json.load(open(f"{d}/discovered.json"))["companies"]
@@ -701,33 +821,67 @@ def main(sector, tickers=None, private=False):
     # quote-site market caps are typed into private/research/market_data/quotes.csv: licensed, so tracked files never hold them
     from engine.ingestion import market_data
     from engine.valuation.metrics import metrics as market_metrics
+    ident = ident or cached_identity(today)
+    readable = ticker_file_readable(ident)
+    SEC = {c["cik"]: sec_listing(c, ident) if readable else ([], None) for c in D}
+    unknown = sum(ls is None for _, ls in SEC.values())
+    if not readable: print("SEC's ticker file could not be read from the cache: no company is scored (listing not checked)", file=sys.stderr)
+    elif unknown: print(f"{unknown} companies with no readable SEC listing status: scored on their own tickers", file=sys.stderr)
+    # a company whose status is unknown is never priced with a symbol SEC gives another CIK (its quote is that company's)
+    priced = lambda t, cik, ls: bool(t) and (ls is not None or not _other_owns(ident, t, cik))
+    # quotes only for the equity ticker: a debt, preferred, warrant, right, unit or unknown-type line is never priced
     QUOTES = {t: x for t, x in market_data.CSVProvider().quotes(
-        [x for c in D for x in (c.get("tickers") or [])]).items() if x.get("licensed")}
-    rows = []
+        [SEC[c["cik"]][0][0] for c in D if SEC[c["cik"]][0] and priced(SEC[c["cik"]][0][0], c["cik"], SEC[c["cik"]][1])]).items() if x.get("licensed")}
+    rows, not_scored, K = [], [], dict(K)
     for c in D:
-        cik = c["cik"]; t = (c.get("tickers") or [""])[0]
-        if want is not None and t.upper() not in want: continue
-        if want is None and "cik:" + cik not in has_rel and cik not in CM and t not in K and t not in J: continue
+        cik = c["cik"]; sec_t, ls = SEC[cik]; t = (sec_t or [""])[0]
+        # research files may key an older symbol: the record's own tickers, then its former_tickers (discovered.json since D1)
+        names = sec_t + [x for x in dict.fromkeys((c.get("tickers") or []) + (c.get("former_tickers") or [])) if x not in sec_t]
+        if want is not None and not want & {x.upper() for x in names}: continue
+        if want is None and "cik:" + cik not in has_rel and cik not in CM and not any(x in K or x in J for x in names): continue
+        if U.excluded(ls) or not readable:
+            el = U.reasons(ls) if readable else []
+            # a symbol SEC's ticker file still gives the CIK (a debt, preferred or unknown-type line) is not a former ticker
+            olines = [x for x in (ls or {}).get("securities") or [] if x.get("ticker") and x["ticker"] not in sec_t
+                      and x.get("listing") in ("exchange_listed", "otc")]
+            other = [x["ticker"] for x in olines]
+            former = [x for x in names if x not in sec_t and x not in other] or ([] if other else names)
+            # R5 F23: each such line carries its class's type (the cover page's or Form 25's class title, else "type
+            # unknown"): none of them is the company's verified equity, so none is shown bare
+            other = [f'{x["ticker"]} ({ID.TYPE_WORDS.get(x.get("security_type") or "unknown") or "type unknown"})' for x in olines]
+            not_scored.append(dict(ticker=None, former_tickers=former, **({"other_sec_lines": other} if other else {}), cik=cik, name=c.get("name"),
+                                   **{k: (ls or {}).get(k) for k in ID.IDENTITY_FIELDS if k != "securities"},
+                                   eligibility=[{k: e.get(k) for k in ("code", "form", "accession", "date")} for e in el],
+                                   situation=U.not_scored_label(ls) if readable else U.UNCHECKED,
+                                   reason="; ".join(e["text"].rstrip(".") for e in el) if el else UNREADABLE))
+            continue
+        kt = next((x for x in names if x in K), t)
+        if t and kt != t and t not in K: K[t] = K[kt]
+        jt = next((x for x in names if x in J), t)
         m = dict(c.get("metrics") or {})
         for x in ("cash", "debt"):   # metrics keeps one balance_sheet_date; the profile has each figure's own date
             p = c.get(x)
             if isinstance(p, dict) and p.get("end") and p.get("val") == m.get(x): m.setdefault(f"{x}_date", p["end"])
-        v = (V.get(t) or {}).get("now")
+        # the valuation file may key an older symbol, as K and J do; never one SEC now gives another CIK
+        vt = next((x for x in names if x in V and (x in sec_t or _not_other(ident, x, cik))), t)
+        v = (V.get(vt) or {}).get("now") if priced(vt, cik, ls) else None     # unknown status: see priced
         if v and v.get("market_cap") and (v.get("date") or "") >= (m.get("price_date") or ""):
             # price history beats a one-off quote: market cap, EV and fully diluted values computed from SEC filings
             m.update(market_cap=v["market_cap"], fd_market_cap=v.get("fd_market_cap"), enterprise_value=v.get("ev"), price_date=v["date"],
-                     market_source=V[t].get("source"), market_cap_licensed="market_cap" in (v.get("licensed") or []))
-        q = QUOTES.get(t.upper())
+                     market_source=V[vt].get("source"), market_cap_licensed="market_cap" in (v.get("licensed") or []))
+        q = QUOTES.get(t.upper()) if priced(t, cik, ls) else None
         if q and (q.get("date") or "") >= (m.get("price_date") or ""):
             mm = market_metrics(c, q)   # the discovered file's own market figures (if any) are older or the same quote
             if mm["market_cap"] is not None:
                 m.update(market_cap=mm["market_cap"], fd_market_cap=None, enterprise_value=mm["enterprise_value"], price=mm["price"],
                          price_date=mm["price_date"], market_source=mm["market_source"], market_cap_licensed=True)
         f = dict(c.get("fundamentals") or {})
+        facts = None
         if "pretax_income_ttm" not in f:   # fundamentals built without the pre-tax breakdown: take it from cached company facts
             facts = cached_companyfacts(cik)
             if facts: f.update(earnings_inputs(facts))
-        ctx = dict(f=f, m=m, v=v, j=J.get(t, {}), rels=by_subj.get("cik:" + cik, []),
+        f = current_share_fields(f, cik, facts)
+        ctx = dict(f=f, m=m, v=v, j=J.get(jt, {}), rels=by_subj.get("cik:" + cik, []),
                    contracts=K.get(t), makers=CM.get(cik, []), today=today)
         # the market cap is withheld from tracked files for any reason: licensed (a quote-site row, a provider price) or a
         # label that is not an SEC filing or the public typed quotes.csv row (a quote-site URL, a user-supplied note, none).
@@ -752,6 +906,7 @@ def main(sector, tickers=None, private=False):
                         licensing.tag(parts[k], ["why"]); parts[k]["why_public"] = pub_why
         s = {g: tally(parts, g) for g in SCORES}
         row = dict(ticker=t, cik=cik, name=c.get("name"), scores=s, situation=situation(s, parts), parts=parts,
+                   equity_ticker=(ls or {}).get("equity_ticker"), reporting_status=(ls or {}).get("reporting_status"),
                          market_cap=ctx["m"].get("market_cap"), market_cap_date=ctx["m"].get("price_date"), market_source=ctx["m"].get("market_source"),
                          public_float=ctx["m"].get("public_float"), public_float_date=ctx["m"].get("public_float_date"),
                          fundamentals=ctx["f"], judged_by=ctx["j"].get("by"), theme=ctx["j"].get("theme"), user_rank=ctx["j"].get("user_rank"),
@@ -766,13 +921,37 @@ def main(sector, tickers=None, private=False):
             licensing.tag(row, keys)
         rows.append(row)
     rows.sort(key=lambda r: (-(r["scores"]["business"]["earned"] + r["scores"]["investment"]["earned"]), -r["scores"]["evidence"]["earned"]))
-    write(sector, rows, K, private)
+    not_scored.sort(key=lambda r: (r["name"] or "", r["cik"]))
+    write(sector, rows, K, private, not_scored=not_scored)
     return rows
 
 def fmt(s):
     return f"{s['earned']}/{s['assessed']}" + (f" ({s['low']}-{s['high']})" if s["assessed"] < 100 else "")
 
-def md_text(sector, rows):
+def not_scored_md(not_scored):
+    """Markdown lines for the companies left out because SEC shows no current listing, then (only when there are any) those
+    whose listing could not be checked."""
+    if not not_scored: return ""
+    def line(r):
+        ft, ot = ", ".join(r.get("former_tickers") or []), ", ".join(r.get("other_sec_lines") or [])
+        return (f'- {r["name"]} (CIK {int(r["cik"])}' + (f", former ticker {ft}" if ft else "") +
+                (f", SEC lines not verified as its equity: {ot}" if ot else "") + f'): {r["situation"]}'
+                + (f'; {r["reason"]}' if r.get("reason") else "") + ".\n")
+    gone = [r for r in not_scored if r.get("eligibility")]
+    unk = [r for r in not_scored if not r.get("eligibility")]
+    out = []
+    if gone:
+        out.append("\n## Not scored: not an investable equity\n\nSEC's filings and ticker file show why, with the reporting status "
+                   "(periodic reports, Form 15) and the equity's listing (Form 25, ticker file, cover page) kept apart. "
+                   "They are left out of the scores (and of the pillar universe).\n\n")
+        out += [line(r) for r in gone]
+    if unk:
+        out.append("\n## Not scored: listing not checked\n\nSEC's ticker file could not be read, so these listings were not "
+                   "checked and they are left out (nothing is assumed).\n\n")
+        out += [line(r) for r in unk]
+    return "".join(out)
+
+def md_text(sector, rows, not_scored=()):
     """The scores page for rows as given: pass public_view(rows) for the tracked file."""
     out = [f"# Three scores: {sector}\n\nGenerated by `engine.scoring.score`. Each score is points earned / points assessed, "
            "with the range it could still reach in brackets when some criteria are unknown. Unknown is never counted as zero or half. "
@@ -783,6 +962,7 @@ def md_text(sector, rows):
         unk = ", ".join(s["business"]["unknown"] + s["investment"]["unknown"])
         mc = f'${r["market_cap"]/1e6:,.0f}M ({r["market_cap_date"]})' if r.get("market_cap") else (licensing.NOTE if r.get("withheld") else "not refreshed")
         out.append(f'| {r["ticker"]} | {fmt(s["business"])} | {fmt(s["investment"])} | {s["evidence"]["earned"]} | {r["situation"]} | {unk} | {mc} |\n')
+    out.append(not_scored_md(not_scored))
     out.append("\n## Why\n\n")
     for r in rows[:120]:
         out.append(f'### {r["ticker"]} {r["name"]}\n\n')
@@ -805,23 +985,48 @@ def site_rows(rows, K):
                                                  investments=k["customer_investments"]))(K.get(r["ticker"])))
             for r in rows]
 
-def write(sector, rows, K, private=False):
-    """Tracked files get licensing.public_view(rows): licensed values dropped, "price data private" kept. private: the full
-    files too, under private/ (research/scores/<sector>.json and .md, sectors/<sector>/site/ with the page files)."""
+def site_obj(rows, K, gen, not_scored=()):
+    """The full site scores.json object. A row with licensed values keeps them tagged licensed, with the public alternate
+    (<key>_public: that field of site_rows of the row's public_view) of every top-level field that differs, so
+    licensing.public_copy of this object is the tracked site file and the private twin is the full one."""
+    out = []
+    for r, row in zip(rows, site_rows(rows, K)):
+        if isinstance(r.get("licensed"), list):
+            pub = site_rows([licensing.public_view(r)], K)[0]
+            keys = [k for k in row if row[k] != pub.get(k)]
+            for k in keys: row[k + "_public"] = pub.get(k)
+            row["licensed"] = keys
+        out.append(row)
+    return dict(scores=SCORES, generated=gen, companies=out, not_scored=list(not_scored))
+
+def write(sector, rows, K, private=False, not_scored=()):
+    """Tracked files get licensing.public_copy of the full objects (licensing.public_view: licensed values dropped, "price
+    data private" kept; then scrub), so each equals public_copy of its private twin. private: the full files too, under
+    private/ (research/scores/<sector>.json and .md, sectors/<sector>/site/ with the page files). not_scored: companies left
+    out with an eligibility reason (SEC facts only), in every file as not_scored."""
     out = os.path.join(config.ROOT, "research", "scores")
-    pub = licensing.public_view(rows)
+    full = dict(sector=sector, scores=SCORES, companies=rows, not_scored=list(not_scored))
     jp = f"{out}/{sector}.json"
-    licensing.write_text(jp, json.dumps(dict(sector=sector, scores=SCORES, companies=pub), indent=1))
-    licensing.write_text(f"{out}/{sector}.md", md_text(sector, pub))
+    # the public copies are for these tracked paths, so the text freeze (licensing.public_copy path=, write_text for the
+    # report) is their last step
+    pubj = licensing.public_copy(full, path=jp)
+    ns = pubj["not_scored"]
+    licensing.write_text(jp, json.dumps(pubj, indent=1))
+    # the report is rendered from the licensing public copy without the text freeze (licensed values dropped and market
+    # strings withheld whole, numbers kept), not from the frozen JSON copy, whose numbers the freeze may null; write_text then
+    # freezes the report text itself
+    licensing.write_text(f"{out}/{sector}.md", md_text(sector, licensing.public_copy(full)["companies"], list(not_scored)))
     gen = datetime.date.today().isoformat()
     sp = os.path.join(config.sector_dir(sector), "site", "scores.json")
-    licensing.write_text(sp, json.dumps(dict(scores=SCORES, generated=gen, companies=site_rows(pub, K)), separators=(",", ":")))
+    so = site_obj(rows, K, gen, not_scored)
+    licensing.write_text(sp, json.dumps(licensing.public_copy(so, path=sp), separators=(",", ":")))
     if private:
-        licensing.write_text(licensing.private_twin(jp), json.dumps(dict(sector=sector, scores=SCORES, companies=rows), indent=1))
-        licensing.write_text(licensing.private_twin(f"{out}/{sector}.md"), md_text(sector, rows))
-        dst = licensing.copy_site(sector, {"scores.json": dict(scores=SCORES, generated=gen, companies=site_rows(rows, K))})
+        nf = list(not_scored)
+        licensing.write_text(licensing.private_twin(jp), json.dumps(full, indent=1))
+        licensing.write_text(licensing.private_twin(f"{out}/{sector}.md"), md_text(sector, rows, nf))
+        dst = licensing.copy_site(sector, {"scores.json": so})
         print(f"private copies -> {os.path.relpath(dst, config.ROOT)}, private/research/scores/", file=sys.stderr)
-    print(f"{len(rows)} companies scored -> research/scores/{sector}.md, site/scores.json", file=sys.stderr)
+    print(f"{len(rows)} companies scored, {len(ns)} not scored (no current listing) -> research/scores/{sector}.md, site/scores.json", file=sys.stderr)
 
 if __name__ == "__main__":
     import argparse

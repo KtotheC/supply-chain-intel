@@ -8,20 +8,20 @@ How well is each claim backed? Every "company X makes part Y" entry is scored by
 |---|---|
 | filing | The company's own SEC filing says it makes or supplies the part (or a verified product check rests on an SEC filing). Strongest. |
 | company | The product was confirmed from a primary source with a real link (company site or release, exchange filing, patent, government), or a verifier kept it with a verified source that has a real link. |
-| unconfirmed | Not yet confirmed: a research lead (whether or not a verifier looked at it), only data-aggregator pages (stockanalysis, Wikipedia, LinkedIn and similar), or no source. |
+| unconfirmed | [note kept private] |
 
 ## Makers by confidence, per chain
 
 | Chain | Makers | filing | company | unconfirmed | Public: filing | company | unconfirmed | Conflicts |
 |---|---|---|---|---|---|---|---|---|
-| aero-engines | 659 | 68 | 10 | 581 | 68 | 9 | 375 | 3 |
-| ai-chips | 958 | 136 | 25 | 797 | 136 | 24 | 606 | 8 |
-| cooling | 450 | 66 | 7 | 377 | 66 | 6 | 251 | 9 |
-| electrical-distribution | 501 | 43 | 8 | 450 | 43 | 8 | 288 | 1 |
-| gas-turbines | 824 | 69 | 18 | 737 | 69 | 15 | 487 | 6 |
-| optical | 681 | 75 | 14 | 592 | 75 | 12 | 425 | 4 |
-| rare-earth-magnets | 569 | 61 | 13 | 495 | 61 | 13 | 315 | 12 |
-| **All** | 4642 | 518 | 95 | 4029 | 518 | 87 | 2747 | 43 |
+| aero-engines | [note kept private] | 69 | 10 | [note kept private] | 68 | 9 | [note kept private] | 3 |
+| ai-chips | [note kept private] | 136 | 25 | 798 | 136 | 24 | 606 | 8 |
+| cooling | [note kept private] | 66 | 7 | [note kept private] | [note kept private] | 6 | 257 | 9 |
+| electrical-distribution | [note kept private] | 43 | 8 | 456 | 42 | 8 | [note kept private] | 1 |
+| gas-turbines | [note kept private] | 69 | 18 | [note kept private] | 68 | 15 | 495 | 6 |
+| optical | [note kept private] | 75 | 14 | [note kept private] | 75 | 12 | [note kept private] | 5 |
+| rare-earth-magnets | [note kept private] | 61 | 13 | [note kept private] | 61 | 13 | [note kept private] | 12 |
+| **All** | [note kept private] | [note kept private] | 95 | [note kept private] | [note kept private] | 87 | [note kept private] | 44 |
 
 Public means a listed company or a subsidiary of one. A conflict means the SEC filing suggests the company buys the part rather than making it, or the verifier found the product claim false. Companies listed in the parts dataset only as buyers (no triage) count as buyers.
 
@@ -75,7 +75,7 @@ None.
 - **cooling**: fin-tube-coils: Ampco-Pittsburgh (Aerofin, Air & Liquid segment): SEC filing suggests AMPCO PITTSBURGH CORP buys or uses this part rather than making it; mag-bearing-motors: Garrett Motion Inc.: Verifier found the product claim false; ndfeb-magnets: Evolution Metals & Technologies Corp.: SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it; ndpr-metal-alloy: ReAlloys Inc.: SEC filing suggests REALLOYS INC. buys or uses this part rather than making it; power-semis-sic-igbt: onsemi: SEC filing suggests ON SEMICONDUCTOR CORP buys or uses this part rather than making it; rdhx: Super Micro Computer: SEC filing suggests Super Micro Computer, Inc. buys or uses this part rather than making it; refrigerants: Dow Inc.: SEC filing suggests DOW INC. buys or uses this part rather than making it; samarium-cobalt: Arnold Magnetic Technologies (RECOMA SmCo): SEC filing suggests Compass Diversified Holdings buys or uses this part rather than making it; thin-gauge-electrical-steel: Worthington Steel: SEC filing suggests Worthington Steel, Inc. buys or uses this part rather than making it
 - **electrical-distribution**: sf6-free: GE Vernova: SEC filing suggests GE Vernova Inc. buys or uses this part rather than making it
 - **gas-turbines**: ceramic-cores-shell: Howmet Aerospace (captive cores): SEC filing suggests Howmet Aerospace Inc. buys or uses this part rather than making it; gt-industrial-midsize: Capstone Green Energy Holdings (Capstone Energy Plus): SEC filing suggests Capstone Green Energy Holdings, Inc. buys or uses this part rather than making it; inlet-exhaust-emissions: Parker-Hannifin (filtration): SEC filing suggests Parker-Hannifin Corp is unrelated to this part rather than making it; sic-substrates: onsemi: SEC filing suggests ON SEMICONDUCTOR CORP buys or uses this part rather than making it; tungsten: Blue Moon Metals Inc.: SEC filing suggests Blue Moon Metals Inc. buys or uses this part rather than making it; tungsten: Guardian Metal Resources plc: SEC filing suggests Guardian Metal Resources PLC buys or uses this part rather than making it
-- **optical**: cpo-optical-engines: Himax Technologies: SEC filing suggests Himax Technologies, Inc. is unrelated to this part rather than making it; laser-submounts-ceramic-packages: Broadcom, MACOM (buyers only): SEC filing suggests Broadcom Inc. buys or uses this part rather than making it; mocvd-gas-delivery-mfc: CVD Equipment Corp: SEC filing suggests CVD EQUIPMENT CORP buys or uses this part rather than making it; vgf-crystal-growth-furnaces: AXT Inc / Beijing Tongmei Xtal (in-house): SEC filing suggests AXT INC buys or uses this part rather than making it
+- **optical**: cpo-optical-engines: Himax Technologies: SEC filing suggests Himax Technologies, Inc. is unrelated to this part rather than making it; laser-submounts-ceramic-packages: Broadcom: SEC filing suggests Broadcom Inc. buys or uses this part rather than making it; laser-submounts-ceramic-packages: MACOM Technology Solutions: SEC filing suggests MACOM Technology Solutions Holdings, Inc. buys or uses this part rather than making it; mocvd-gas-delivery-mfc: CVD Equipment Corp: SEC filing suggests CVD EQUIPMENT CORP buys or uses this part rather than making it; vgf-crystal-growth-furnaces: AXT Inc / Beijing Tongmei Xtal (in-house): SEC filing suggests AXT INC buys or uses this part rather than making it
 - **rare-earth-magnets**: bonded-hot-deformed-ndfeb: Evolution Metals & Technologies Corp. (Korean operating companies): SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it; end-of-life-magnet-collection-dismantling: MP Materials Corp.: SEC filing suggests MP Materials Corp. / DE buys or uses this part rather than making it; ev-traction-motors: Allient Inc.: SEC filing suggests ALLIENT INC buys or uses this part rather than making it; heavy-rare-earths-dy-tb: Critical Metals Corp. (Tanbreez, Greenland): Verifier found the product claim false; heavy-rare-earths-dy-tb: Rare Earths Americas, Inc.: Verifier found the product claim false; ionic-clay-heavy-rare-earth-feed: Energy Fuels Inc.: SEC filing suggests ENERGY FUELS INC buys or uses this part rather than making it; magnet-recycling-alternatives: American Resources Corp (ReElement Technologies): SEC filing suggests American Resources Corp is unrelated to this part rather than making it; magnet-recycling-alternatives: USA Rare Earth, Inc.: SEC filing suggests USA Rare Earth, Inc. is unrelated to this part rather than making it; magnet-swarf-and-end-of-life-recycled-feed: USA Rare Earth, Inc.: SEC filing suggests USA Rare Earth, Inc. buys or uses this part rather than making it; ndpr-metal-alloy: REalloys Inc.: SEC filing suggests REALLOYS INC. buys or uses this part rather than making it; rare-earth-mining-concentrate: Energy Fuels Inc.: SEC filing suggests ENERGY FUELS INC buys or uses this part rather than making it; sintered-ndfeb-magnets: Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded): SEC filing suggests Evolution Metals & Technologies Corp. buys or uses this part rather than making it
 
 ## Researched parts with makers but none confirmed

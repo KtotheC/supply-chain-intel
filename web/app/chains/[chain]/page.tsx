@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getChain, chainName, getChains, chainColor, tickerOf, CONFIDENCE_LEVELS, confidenceLabel, auditSentence } from "@/lib/data";
+import { getChain, chainName, getChains, chainColor, listedKey, CONFIDENCE_LEVELS, confidenceLabel, auditSentence } from "@/lib/data";
 import { Badge, Card, ChainDot, Ext, PageHeader, PriorityBadge, Section, StatGrid, StatTile, safeDecode } from "@/components/ui";
 import Lanes from "@/components/Lanes";
 
@@ -16,7 +16,7 @@ export default async function ChainPage({ params }: { params: Promise<{ chain: s
   const col = chainColor(all, c.chain);
   const levels = [...new Set([0, ...c.nodes.map((n) => n.level)])].sort((a, b) => a - b);   // Level 0 (end demand) always has a lane
   const demand = Array.isArray(c.end_demand) ? c.end_demand : [];
-  const tickers = new Set(c.makers.map((m) => tickerOf(m.listing)).filter(Boolean));
+  const tickers = new Set(c.makers.map(listedKey).filter(Boolean));
   const high = c.nodes.filter((n) => n.priority === "high").length;
   return (
     <div>

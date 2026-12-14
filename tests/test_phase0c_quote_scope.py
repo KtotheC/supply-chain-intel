@@ -64,28 +64,34 @@ class TestWithheldCapInText(unittest.TestCase):
     def test_a_figure_within_one_percent_is_cut_wherever_it_sits_in_the_companys_string(self):
         out = L.scrub(self.rec(answer="My read is that $123M prices roughly the new contracts in."))
         self.assertIsNone(out["market_cap"])
-        self.assertEqual(out["answer"], "My read is that [withheld] prices roughly the new contracts in.")
+        self.assertEqual(out["answer"], L.STUB)                                 # R5 (stricter): the string goes whole
         for s in ("We think $0.123B is a fair read.", "About 123.5 million today.", "ZZQ at $124M"):
             self.assertNotIn("12", L.scrub(self.rec(note=s))["note"].replace("[withheld]", ""), s)
 
     def test_a_string_elsewhere_that_names_the_company_is_cut_and_one_that_does_not_is_kept(self):
         d = dict(companies=[self.rec()], notes=["Zed Quartz: about $123M on the day.", "ZZQ trades near $123.4M.", "Backlog of $123M at Other Co."])
         out = L.scrub(d)
-        self.assertEqual(out["notes"][:2], ["Zed Quartz: about [withheld] on the day.", "ZZQ trades near [withheld]."])
-        self.assertEqual(out["notes"][2], "Backlog of $123M at Other Co.")      # neither the company nor its record
+        self.assertEqual(out["notes"][:2], [L.STUB, L.STUB])                     # R5 (stricter): whole
+        # R5 (stricter): the two notes above withhold this figure in the same document, so a third string that gives it at
+        # its written precision would give it back: it goes whole too. Alone (neither the company nor its record) it stays.
+        self.assertEqual(out["notes"][2], L.STUB)
+        alone = L.scrub(dict(companies=[self.rec()], notes=["Backlog of $123M at Other Co."]))
+        self.assertEqual(alone["notes"], ["Backlog of $123M at Other Co."])
 
     def test_kept_a_figure_off_by_more_than_one_percent_a_url_and_a_labelled_filing_figure(self):
         out = L.scrub(self.rec(a="My read is that $126M prices roughly.", b="See https://www.sec.gov/Archives/edgar/data/123450/x.htm",
                                c="Backlog of about $123M at year end, up from $90M."))
         self.assertEqual(out["a"], "My read is that $126M prices roughly.")
         self.assertIn("123450", out["b"])
-        self.assertEqual(out["c"], "Backlog of about $123M at year end, up from $90M.")     # a filing metric, no valuation words
+        # R5 (stricter): a string that gives the withheld cap's figure at its written precision is market data, whatever it
+        # labels: it goes whole
+        self.assertEqual(out["c"], L.STUB)
         out = L.scrub(self.rec(c="Backlog of about $123M; the stock prices it in."))
         self.assertNotIn("$123M", out["c"])                                     # valuation words: cut after all
 
     def test_a_bare_decimal_mantissa_is_cut(self):
         out = L.scrub(self.rec(note="ZZQ: 123.45 / 7.1 = 17.4"))
-        self.assertTrue(out["note"].startswith("ZZQ: [withheld] / 7.1"), out["note"])
+        self.assertEqual(out["note"], L.STUB)                                   # R5 (stricter): whole
 
     def test_text_quoted_from_a_filing_is_kept(self):
         q = dict(passage="We sold the unit for $123M.", accession="0001-26-000001", url=SEC)
@@ -98,7 +104,7 @@ class TestWithheldCapInText(unittest.TestCase):
             full = dict(hypotheses=dict(start_company=self.rec(answer="My read is that $123M prices roughly the contracts in.")))
             L.write_split(p, full, indent=1)
             pub = read(p)
-            self.assertIn("My read is that [withheld] prices roughly", pub)
+            self.assertIn(L.STUB, pub); self.assertNotIn("123", pub); self.assertNotIn("prices roughly", pub)    # R5 (stricter)
             self.assertEqual(G.value_leaks([("research/chains/raw/x.json", pub, ".json")], guard_target("ZZQ", "Zed Quartz Inc")), [])
             self.assertEqual(json.loads(read(L.private_twin(p, create=False))), full)
 
@@ -136,8 +142,7 @@ class TestScoreWithholdsANonPublicLabelledCap(TempRoot):
             self.assertNotIn("future earnings proxy", text, rel)                # the multiple of the cap
         pub = {r["ticker"]: r for r in json.loads(outs["research/scores/t.json"])["companies"]}
         self.assertEqual(pub["LLL"]["parts"]["valuation"]["points"], 0)       # decided without the price: points public
-        self.assertTrue(pub["LLL"]["parts"]["valuation"]["why"].startswith("earnings not positive"))
-        self.assertIn(S.NO_EARNINGS_RULE, pub["LLL"]["parts"]["valuation"]["why"])
+        self.assertEqual(pub["LLL"]["parts"]["valuation"]["why"], L.STUB)       # R5 (stricter): its private reason names the cap
         self.assertIsNone(pub["PPP"]["parts"]["valuation"]["points"])           # from the price: unassessed in public
         self.assertIsNone(pub["LLL"].get("market_cap")); self.assertIsNone(pub["PPP"].get("market_cap"))
         # the private twin keeps them
@@ -147,7 +152,7 @@ class TestScoreWithholdsANonPublicLabelledCap(TempRoot):
     def test_the_scores_page_states_the_rule(self):
         outs, _ = self.run_main()
         self.assertIn("Rule: " + S.NO_EARNINGS_RULE + ".", outs["research/scores/t.md"])
-        self.assertIn("valuation 0/30 (earnings not positive", outs["research/scores/t.md"])
+        self.assertIn("valuation 0/30 (" + L.STUB, outs["research/scores/t.md"])          # R5 (stricter): the reason goes whole
 
 
 class TestQuoteSiteRowInThePublicCsvIsLicensed(TempRoot):

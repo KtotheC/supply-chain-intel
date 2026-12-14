@@ -1,7 +1,7 @@
 {
  "chain": "electrical-distribution",
  "title": "AI data center electrical distribution: grid and site transformers, switchgear and the materials and parts they are built from",
- "updated": "2026-12-11",
+ "updated": "[note kept private]",
  "end_demand": [
   {
    "metric": "US power transformer supply deficit (2025 est.)",
@@ -142,7 +142,7 @@
    ],
    "added_by": "research",
    "kind": "equipment",
-   "product": "Oil-filled power transformers rated 100 MVA and above at 115-765 kV, including generator step-up (GSU) units and substation autotransformers. Built to order, tested to IEEE C57 / IEC 60076 (impulse, temperature rise, short-circuit withstand), shipped as 200-500+ tonne units by special rail or heavy-haul.",
+   "product": "[note kept private]",
    "demand_growth_2030": {
     "value": "Strong growth but no unit-volume CAGR to 2030 found. Rystad (2026-06) puts global grid capex above USD 650 billion in 2026 and expects a capacity-expansion wave through 2028. Hyosung raised its annual order target from 8.4 to 12 trillion won; HD Hyundai Electric from USD 4.222 to 5.185 billion.",
     "class": "hypothesis",
@@ -208,21 +208,6 @@
      "class": "hypothesis"
     },
     {
-     "company": "HD Hyundai Electric",
-     "what": "Second Alabama plant, about USD 200M, 765 kV-class capability, about +50% US capacity",
-     "status": "under_construction",
-     "timing": "completion April 2027",
-     "capacity_added": "about +50%",
-     "source": {
-      "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-      "says": "Groundbreaking for second US plant, completion April next year",
-      "class": "management_projection",
-      "source_type": "company_release",
-      "date": "2026"
-     },
-     "class": "management_projection"
-    },
-    {
      "company": "Hyosung Heavy Industries",
      "what": "Memphis plant USD 157M phase, capacity +50% by 2028; USD 300M total",
      "status": "under_construction",
@@ -252,7 +237,7 @@
     }
    ],
    "qualification": {
-    "requirements": "Utility and EPC vendor qualification: proven design with short-circuit and impulse test records, factory audits, IEEE C57 / IEC 60076 type and routine tests, 765 kV needs a 765 kV-capable test floor; US federal AD/CVD on Korean large power transformers applies (Kenon 20-F).",
+    "requirements": "[note kept private]",
     "lead_time": "WoodMac Q2 2025: about 128 weeks power transformers, about 143-144 weeks GSUs; Rystad 2026: two to three years in Europe and North America; CRS April 2026: up to four years.",
     "class": "hypothesis",
     "sources": [
@@ -1356,11 +1341,11 @@
      "id": "copper-busbar-aluminium",
      "name": "Copper and aluminium busbar, bar and sheet",
      "kind": "material",
-     "why": "Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says busbars serve switchgear, panel boards and busway.",
+     "why": "[note kept private]",
      "constrained": "unknown",
      "terminal": false,
      "known_makers": [
-      "Xinxu Copper (XXC)",
+      "[note kept private]",
       "Mueller Industries",
       "Mersen"
      ],
@@ -1814,7 +1799,7 @@
    "added_by": "research",
    "product": "Cold-rolled silicon steel (about 3% Si) with Goss texture, coated, 0.18-0.35 mm strip. Conventional CGO, high-permeability Hi-B, and laser or mechanically domain-refined Hi-B grades for large power and distribution transformer cores. Supplied as slit coil.",
    "demand_growth_2030": {
-    "value": "No global tonnage forecast to 2030 verified. Indicative: thyssenkrupp says demand keeps growing (one report: triple by 2050). China grid investment plan of RMB 4 trillion for 2026-2030 (15th Five-Year Plan) is cited as demand support. Indian demand growth cited by JFE Steel for the India expansion.",
+    "value": "[note kept private]",
     "class": "hypothesis",
     "basis": "Secondary reports and search snippets only. US demand context: the Cleveland-Cliffs 10-Q is read, but it contains no tonnage forecast. Quantified 2030 demand is unknown.",
     "sources": [
@@ -1824,13 +1809,6 @@
       "class": "hypothesis",
       "source_type": "trade_press",
       "date": "2026-03"
-     },
-     {
-      "url": "https://finance.eastmoney.com/a/202604113701969863.html",
-      "says": "Mysteel/Shanghai analyst: RMB 4 trillion grid investment under 15th FYP plus US and EU grid upgrades support demand for Chinese product; 2026 price may drift up",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-04"
      }
     ]
    },
@@ -1902,22 +1880,6 @@
       "class": "hypothesis",
       "source_type": "news",
       "date": "2026"
-     }
-    },
-    {
-     "company": "Chinese mills (Hunan Valin 000932.SZ reported, Baotou Weifeng, Puyang, Hongwang, Jiugang)",
-     "what": "Hunan Valin (Valin Steel) reported phase 1 100 kt/yr plus phase 2 in H1 2027 toward 200 kt/yr (low-reliability retail forum post). Jiugang reported successful trial of high-induction GOES (Nov 2026).",
-     "capex": "unknown",
-     "capacity_added": "100-200 kt/yr (Valin)",
-     "timing": "2027",
-     "status": "announced",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-      "says": "Hunan Valin phase 1 100 kt, phase 2 H1 2027, target 200 kt",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-04"
      }
     },
     {
@@ -2405,33 +2367,19 @@
       "class": "hypothesis",
       "source_type": "trade_press",
       "date": "2025"
-     },
-     {
-      "url": "https://www.cls.cn/detail/1972840",
-      "says": "Search snippet: overseas grid ageing lifts power-transformer demand, overseas customer order books for magnet-wire makers rising",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2025"
      }
     ]
    },
    "capacity": {
-    "value": "Global total not found. Known points: Apar CTC 7,350 t/yr rising to 20,490 t/yr (target Q3 FY26); Jingbei Electric (Jinbei Dianggong) flat magnet-wire theoretical 110,000 t/yr (all flat wire, not only transformer grade), dedicated transformer flat wire 20,000 t/yr.",
+    "value": "[note kept private]",
     "class": "hypothesis",
-    "basis": "Search-result snippets (powerpeakdigest, cls.cn, broker PDF) that I could not open; figures are company-stated plans or broker-reported.",
+    "basis": "[note kept private]",
     "sources": [
      {
       "url": "https://powerpeakdigest.com/tag/ctc-expansion/",
       "says": "Apar Industries to triple CTC capacity from 7,350 tpa to 20,490 tpa by Q3 FY26",
       "class": "hypothesis",
       "source_type": "trade_press",
-      "date": "2025"
-     },
-     {
-      "url": "https://www.cls.cn/detail/1972840",
-      "says": "Jinbei Electric (002533.SZ) flat magnet wire theoretical capacity 110,000 t/yr, plans Czech plant with first phase 8,000 t",
-      "class": "hypothesis",
-      "source_type": "news",
       "date": "2025"
      }
     ]
@@ -2450,22 +2398,6 @@
       "says": "Apar to triple CTC capacity by Q3 FY26",
       "class": "management_projection",
       "source_type": "trade_press",
-      "date": "2025"
-     }
-    },
-    {
-     "company": "Jinbei Electric (Hunan)",
-     "what": "Phase III flat magnet-wire expansion (due 2025) and Czech overseas plant",
-     "capacity_added": "Czech phase 1: 8,000 t/yr",
-     "timing": "2025-2026",
-     "status": "announced",
-     "capex": "not found",
-     "class": "management_projection",
-     "source": {
-      "url": "https://www.cls.cn/detail/1972840",
-      "says": "Plans Czech overseas base, first-phase 8,000 t",
-      "class": "hypothesis",
-      "source_type": "news",
       "date": "2025"
      }
     }
@@ -2506,19 +2438,7 @@
      }
     }
    ],
-   "pricing_power": [
-    {
-     "claim": "Hongyuan reported 2024 CTC revenue of RMB 1.634bn, up 47.9% y/y, showing volume growth; margin or price-increase evidence not found.",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://www.cls.cn/detail/1972840",
-      "says": "Search summary (broker report): Hongyuan Co. 2024 transposed-conductor revenue RMB 1.634bn, +47.9%",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2025"
-     }
-    }
-   ],
+   "pricing_power": [],
    "terminal": {
     "is_terminal": false
    },
@@ -3208,7 +3128,7 @@
    "known_makers": [
     "Maschinenfabrik Reinhausen (private)",
     "Hitachi Energy",
-    "Shanghai Huaming (002270.SZ)",
+    "[note kept private]",
     "Hyosung HICO",
     "CGTech",
     "Siemens (via Trench/Reinhausen license history)"
@@ -3241,7 +3161,7 @@
     ]
    },
    "capacity": {
-    "value": "Unknown. No primary-source global or per-maker unit capacity found. Concentration: Huaming prospectus (Frost & Sullivan, via third-party) puts top 3 at ~82.5% of revenue; a broker note puts MR at 50.2% and Huaming at 17.9% global share in 2024.",
+    "value": "[note kept private]",
     "class": "hypothesis",
     "basis": "Both figures are secondary snippets (Energy Solutions Intelligence; May-2026 broker research summarised in search result), not opened.",
     "sources": [
@@ -3251,13 +3171,6 @@
       "class": "hypothesis",
       "source_type": "web_snippet",
       "date": "2026"
-     },
-     {
-      "url": "https://stock.stockstar.com/notice/SN2026022600035889.shtml",
-      "says": "Huaming 2025 annual report (published 2026-02-26); a May-2026 broker report cites MR 50.2% and Huaming 17.9% global share in 2024, tap-changer gross margin 59.6% in 2025",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-02-26"
      }
     ]
    },
@@ -3277,38 +3190,6 @@
       "date": "2025-12"
      },
      "class": "verified"
-    },
-    {
-     "company": "Hitachi Energy (parent Hitachi, TSE 6501)",
-     "what": "Transformer components factory in Dilovasi, Turkiye (13,000 sq m) opened 2026; USD 300m China transformer and components expansion",
-     "capex": "USD 300m (China, per secondary snippet)",
-     "timing": "2026",
-     "status": "completed",
-     "capacity_added": "Not stated",
-     "source": {
-      "url": "https://www.hitachienergy.com/jp/ja/news-and-events/features/2026/04/powering-the-next-chapter-hitachi-energy-inaugurates-transformer-components-factory-in-dilovas-turkiye",
-      "says": "Hitachi Energy inaugurates transformer components factory in Dilovasi, Turkiye",
-      "class": "verified",
-      "source_type": "company_release",
-      "date": "2026-04"
-     },
-     "class": "verified"
-    },
-    {
-     "company": "Shandong Huaming / Jiangsu Huaming Power Equipment (SZSE 002270)",
-     "what": "No specific 2025-26 expansion found in search",
-     "capex": "unknown",
-     "timing": "unknown",
-     "status": "unknown",
-     "capacity_added": "unknown",
-     "source": {
-      "url": "https://stock.stockstar.com/notice/SN2026022600035889.shtml",
-      "says": "2025 annual report; expansion details not seen",
-      "class": "hypothesis",
-      "source_type": "exchange_filing",
-      "date": "2026-02-26"
-     },
-     "class": "hypothesis"
     }
    ],
    "qualification": {
@@ -3373,19 +3254,7 @@
      "class": "hypothesis"
     }
    ],
-   "pricing_power": [
-    {
-     "claim": "Huaming tap-changer gross margin stable above 50% over 2016-2025, 59.6% in 2025 (broker report via snippet) indicates pricing power",
-     "source": {
-      "url": "https://stock.stockstar.com/notice/SN2026022600035889.shtml",
-      "says": "Core tap-changer business gross margin 59.6% in 2025",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-05"
-     },
-     "class": "hypothesis"
-    }
-   ],
+   "pricing_power": [],
    "terminal": {
     "is_terminal": false
    },
@@ -3485,7 +3354,7 @@
     "transformer enclosures"
    ],
    "sources": [
-    "Broadwind Q3 2026 release via https://www.morningstar.com/news/globe-newswire/9875868/broadwind-announces-third-quarter-2026-results"
+    "[note kept private]"
    ],
    "added_by": "research",
    "kind": "process",
@@ -3784,20 +3653,7 @@
     ],
     "class_before": "verified"
    },
-   "expansions": [
-    {
-     "company": "Cargill",
-     "what": "Expanded production capacity said to serve grid and data center markets (product and plant not identified in the snippet)",
-     "status": "unknown",
-     "source": {
-      "url": "https://www.webull.com/news/15259996102812672",
-      "says": "July 2026 press release snippet; not opened.",
-      "class": "hypothesis",
-      "source_type": "news"
-     },
-     "class": "hypothesis"
-    }
-   ],
+   "expansions": [],
    "qualification": {
     "requirements": "Fluid must meet IEC/ASTM specs; transformer makers and utilities approve fluids for their designs, and esters need design checks (viscosity, aging). Lead time not found.",
     "class": "hypothesis"
@@ -3951,18 +3807,10 @@
     ]
    },
    "capacity": {
-    "value": "Unknown globally. Only Shaanxi Baoguang volume found: more than 1.53 million vacuum interrupters produced and sold in 2025.",
+    "value": "[note kept private]",
     "class": "hypothesis",
     "basis": "Single Chinese broker-report snippet via search. Not opened, no primary filing read.",
-    "sources": [
-     {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202608211828260135_1.pdf",
-      "says": "Search snippet: Baoguang 2025 vacuum interrupter output and sales above 1.53 million units, domestic share number one",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026"
-     }
-    ]
+    "sources": []
    },
    "expansions": [
     {
@@ -3979,22 +3827,6 @@
       "class": "hypothesis",
       "source_type": "trade_press",
       "date": "2025-10-21"
-     }
-    },
-    {
-     "company": "Shaanxi Baoguang (SSE 600379)",
-     "what": "126 kV interrupter in engineering validation, 252 kV single-break nearing completion of type tests. No capacity expansion capex found.",
-     "capex": "unknown",
-     "timing": "2025 annual-report period",
-     "status": "unknown",
-     "capacity_added": "unknown",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf",
-      "says": "Search snippet from broker note on Baoguang high-voltage product progress",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026"
      }
     }
    ],
@@ -5989,17 +5821,10 @@
    "priority": "medium",
    "product": "Proprietary process recipe and IP for high-permeability (Hi-B), domain-refined GOES: steelmaking chemistry (3% Si, AlN/MnS or Cu-based inhibitors), hot-band normalisation, cold rolling, decarburisation/nitriding, MgO annealing-separator formulation and coating, high-temperature box anneal (secondary recrystallisation, Goss texture), insulating tension-coating, and laser/mechanical/chemical domain refinement. Held as patents plus tacit plant know-how; transferred only via JV, licence or acquisition.",
    "demand_growth_2030": {
-    "value": "Not found as a know-how-specific figure. Indirect: JFE/JSW JV plans GOES capacity in India to rise to 350 kt/yr (Vijayanagar ~100 kt, Nashik ~250 kt) by FY2030; China has >2 Mt/yr of further GOES capacity waiting to start 2026-2030 (SMM, search snippet). Demand for licensable know-how is tied to new-entrant projects.",
+    "value": "[note kept private]",
     "class": "hypothesis",
     "basis": "Web-search snippets only; no primary document opened.",
     "sources": [
-     {
-      "url": "https://monoist.itmedia.co.jp/mn/spv/2508/07/news026.html",
-      "says": "JFE Steel and JSW to invest about 120 bn yen to expand GOES in India to 350 kt/yr; Vijayanagar ~100 kt, Nashik ~50 kt to ~250 kt",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2025-08-07"
-     },
      {
       "url": "https://news.metal.com/newscontent/103781937-smm-silicon-steel-in-depth---capacity-chapter-silicon-steel-landscape-undergoes-dramatic-changes-high-end-surges-low-end",
       "says": "China GOES capacity ~4.51 Mt in 2025 (+26.7% y/y); over 2 Mt more awaiting start-up 2026-2030",
@@ -6024,38 +5849,6 @@
     ]
    },
    "expansions": [
-    {
-     "company": "JSW JFE Electrical Steel (50:50 JSW Steel / JFE Steel)",
-     "what": "GOES expansion to 350 kt/yr total in India",
-     "capex": "About 120 bn yen additional; total about 290 bn yen incl. 2024 set-up and 2025 Nashik acquisition (Japanese press)",
-     "timing": "Vijayanagar full production FY2027; Nashik FY2028 to FY2030",
-     "status": "announced",
-     "capacity_added": "350 kt/yr combined",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://machinist.in/2025/08/jsw-steel-and-jfe-steel-to-expand-goes-capacity-in-india-to-350000-tpa/",
-      "says": "JSW Steel and JFE Steel to expand GOES capacity in India to 350,000 tpa",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2025-08"
-     }
-    },
-    {
-     "company": "Hualing Steel (Valin Group)",
-     "what": "Stage 1 100 kt/yr high-induction GOES; stage 2 second 100 kt line 1H2027; 300 kt by 2029",
-     "capex": "unknown",
-     "timing": "2027-2029",
-     "status": "announced",
-     "capacity_added": "+200 kt",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-      "says": "Retail commentary on Hualing GOES expansion (limited credibility)",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-04-12"
-     }
-    },
     {
      "company": "Nippon Steel / US Steel",
      "what": "Reported GOES line at Big River, volume production 2028 or later",
@@ -6095,28 +5888,16 @@
     },
     {
      "what": "Buying finished GOES instead of licensing know-how",
-     "feasibility": "Feasible for conventional grades; Chinese entrants develop own know-how (Jiugang trial of high-induction GOES Nov 2026; Hualing 100 kt/yr).",
+     "feasibility": "[note kept private]",
      "class": "hypothesis"
     },
     {
      "what": "Independent in-house development (Chinese route)",
-     "feasibility": "Proven but took decades; Baosteel ~500 kt of China's 620 kt output in 2023 (snippet).",
+     "feasibility": "[note kept private]",
      "class": "hypothesis"
     }
    ],
-   "shortage_evidence": [
-    {
-     "claim": "No global shortage evidenced: Chinese GOES prices reported near the bottom in April 2026 despite transformer export boom; thyssenkrupp curtailing output. US is the supply-constrained region.",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://www.cls.cn/detail/2341238",
-      "says": "Transformer exports hot but GOES prices still at bottom; 15th-Five-Year grid tenders started",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-04"
-     }
-    }
-   ],
+   "shortage_evidence": [],
    "pricing_power": [
     {
      "claim": "US exposure: Cleveland-Cliffs Butler is the only US GOES source; trade protection exists (Mexico GOES-containing product export monitoring regime noted in a US 10-K). Pricing power is regional: Europe is oversupplied with Asian imports and thyssenkrupp cut/halted GOES output.",
@@ -6135,7 +5916,7 @@
     "reason": "Know-how/IP and tacit process knowledge cannot be decomposed physically; investable upstream items are MgO separator and laser/line equipment."
    },
    "what": "Proprietary process recipe and IP for high-permeability (Hi-B), domain-refined GOES: steelmaking chemistry (3% Si, AlN/MnS or Cu-based inhibitors), hot-band normalisation, cold rolling, decarburisation/nitriding, MgO annealing-separator formulation and coating, high-temperature box anneal (secondary recrystallisation, Goss texture), insulating tension-coating, and laser/mechanical/chemical domain refinement. Held as patents plus tacit plant know-how; transferred only via JV, licence or acquisition.",
-   "substitution": "Amorphous metal cores (Forgent says new US standards require amorphous in part of its transformer line) (Real but partial; amorphous steel price is significantly higher than GOES per Forgent 10-K; ribbon supply is narrow.); Buying finished GOES instead of licensing know-how (Feasible for conventional grades; Chinese entrants develop own know-how (Jiugang trial of high-induction GOES Nov 2026; Hualing 100 kt/yr).); Independent in-house development (Chinese route) (Proven but took decades; Baosteel ~500 kt of China's 620 kt output in 2023 (snippet).)",
+   "substitution": "[note kept private]",
    "suppliers": [
     {
      "id": "mgo-annealing-separator",
@@ -6248,37 +6029,12 @@
     ]
    },
    "capacity": {
-    "value": "Unknown. No maker has published CuCr tonnage. Sirui claims about 60% China and about 50% global share of CuCr contacts (Nov 2024 broker report), which implies it is the largest single supplier.",
+    "value": "[note kept private]",
     "class": "unknown",
     "basis": "No capacity data found; share claim is a broker-report snippet.",
-    "sources": [
-     {
-      "url": "https://www.cls.cn/detail/2128185",
-      "says": "Search result summary: Sirui CuCr contact domestic share over 60%, global about 50% (as of Nov 2024 research report)",
-      "source_type": "web_snippet",
-      "date": "2024-11",
-      "class": "hypothesis"
-     }
-    ]
+    "sources": []
    },
-   "expansions": [
-    {
-     "company": "Xuguang Electronics (SSE 600353)",
-     "what": "Up to RMB 355m for phase 1 of high-voltage (126 kV and above) vacuum interrupter industrialization, 20,000 units per year. Interrupter expansion, not CuCr, but adds CuCr demand at 126 kV+.",
-     "status": "announced",
-     "timing": "announced April 2025",
-     "capex": "up to RMB 355m",
-     "capacity_added": "20,000 HV interrupters/yr",
-     "class": "management_projection",
-     "source": {
-      "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-      "says": "Plan to invest up to RMB 355m in HV vacuum interrupter phase 1, 20,000/yr",
-      "source_type": "news",
-      "date": "2025-04",
-      "class": "hypothesis"
-     }
-    }
-   ],
+   "expansions": [],
    "qualification": {
     "requirements": "Interrupter makers qualify contact material per type via interrupting-capability, chopping-current, dielectric and life tests (IEC 62271-100). Gas content, Cr particle size and density control are critical. Full chain control (in-house CuCr) is common at ABB-type integrated makers and at Baoguang.",
     "lead_time": "Not found; type-test cycles typically many months (hypothesis).",
@@ -6310,19 +6066,7 @@
      "class": "hypothesis"
     }
    ],
-   "shortage_evidence": [
-    {
-     "claim": "No shortage, allocation or lead-time evidence found. Baoguang 2025 report cites price pressure from falling vacuum switch prices and copper/silver cost, i.e. downstream is price-competitive, not tight.",
-     "source": {
-      "url": "https://basic.10jqka.com.cn/600379/operate.html",
-      "says": "Search summary: 2025 annual report notes domestic distribution competition and price drops passing through; copper and silver price effects",
-      "source_type": "web_snippet",
-      "date": "2026-04",
-      "class": "hypothesis"
-     },
-     "class": "hypothesis"
-    }
-   ],
+   "shortage_evidence": [],
    "terminal": {
     "is_terminal": false
    },
@@ -6418,7 +6162,7 @@
    "added_by": "discovery",
    "phrases": [],
    "priority": "medium",
-   "product": "Tubular 92-96% Al2O3 ceramic cylinders (often glazed) with Mo-Mn (moly-manganese) metallized ends plus Ni plating, hermetic and vacuum-tight, brazed to Cu/stainless end caps to form the vacuum interrupter envelope. Rated roughly 0.38 kV to 252 kV (Baoguang) or about 6-80 kV (Kyocera MV tubes). Needs tight dimensional tolerance and leak-free metallization.",
+   "product": "[note kept private]",
    "demand_growth_2030": {
     "value": "No unit or tonne figure found. Only a market-report figure: global vacuum interrupter market of about USD 3.18bn in 2025 growing about 4.6% CAGR to 2032 (QYResearch via newscast.jp). Ceramic envelope demand follows vacuum interrupter units, plus a shift of MV switchgear to vacuum and SF6-free designs, and OLTC vacuum designs.",
     "class": "hypothesis",
@@ -6434,50 +6178,12 @@
     ]
    },
    "capacity": {
-    "value": "Unknown. No total or by-maker envelope capacity found. Xuguang plans 20,000 high-voltage vacuum interrupters per year (interrupters, not ceramic tubes).",
+    "value": "[note kept private]",
     "class": "unknown",
     "basis": "Searches returned no capacity figures for any ceramic maker. Baoguang annual report would hold it but was not opened.",
-    "sources": [
-     {
-      "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-      "says": "Xuguang Electronics plans a project of up to RMB 355m for 20,000 HV vacuum interrupters per year",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2025"
-     }
-    ]
+    "sources": []
    },
    "expansions": [
-    {
-     "company": "Chengdu Xuguang Electronics (600353.SS)",
-     "what": "Project to build industrialization (phase 1) of high-voltage vacuum interrupters, 20,000 per year; 126 kV product passed type tests. This is interrupters, which implies in-house ceramic demand.",
-     "status": "announced",
-     "capex": "up to RMB 355m",
-     "timing": "announced 2025; progress not verified",
-     "source": {
-      "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-      "says": "Up to RMB 3.55bn? no: up to RMB 355m (3.55 hundred-million yuan) for 20,000 HV vacuum interrupters per year",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2025"
-     },
-     "class": "hypothesis"
-    },
-    {
-     "company": "Shaanxi Baoguang (600379.SS)",
-     "what": "Metallized ceramics pushed into 126 kV and 252 kV single-break products plus CT tube, X-ray tube, accelerator and semiconductor equipment uses. No capacity figure found.",
-     "status": "unknown",
-     "capex": "unknown",
-     "timing": "2026",
-     "source": {
-      "url": "https://stock.10jqka.com.cn/20261022/c680971009.shtml",
-      "says": "Dongwu Securities report: metallized ceramics open second growth curve",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-10-22"
-     },
-     "class": "hypothesis"
-    },
     {
      "company": "ABB (SIX:ABBN)",
      "what": "USD 22m investment at Nashik including vacuum interrupter factory expansion (interrupters, not ceramic).",
@@ -6541,7 +6247,7 @@
    "terminal": {
     "is_terminal": false
    },
-   "what": "Tubular 92-96% Al2O3 ceramic cylinders (often glazed) with Mo-Mn (moly-manganese) metallized ends plus Ni plating, hermetic and vacuum-tight, brazed to Cu/stainless end caps to form the vacuum interrupter envelope. Rated roughly 0.38 kV to 252 kV (Baoguang) or about 6-80 kV (Kyocera MV tubes). Needs tight dimensional tolerance and leak-free metallization.",
+   "what": "[note kept private]",
    "substitution": "Glass envelopes (Used historically and in niche products; low for modern high-current or high-voltage interrupters.); Higher-purity or other ceramics (e.g. 99% alumina) and in-house production by interrupter makers (In-house production is already the model for Baoguang and apparently Xuguang; this removes merchant supply rather than substituting the material.); Non-vacuum technology (SF6, dry air) for switchgear (Reduces envelope need only where vacuum is avoided; the SF6-free trend favors vacuum.)",
    "suppliers": [
     {
@@ -6613,7 +6319,7 @@
     "Chengdu Xuguang",
     "Maruwa (unverified)"
    ],
-   "explain": "Tubular 92-96% Al2O3 ceramic cylinders (often glazed) with Mo-Mn (moly-manganese) metallized ends plus Ni plating, hermetic and vacuum-tight, brazed to Cu/stainless end caps to form the vacuum interrupter envelope. Rated roughly 0.38 kV to 252 kV (Baoguang) or about 6-80 kV (Kyocera MV tubes). Needs tight dimensional tolerance and leak-free metallization.",
+   "explain": "[note kept private]",
    "explain_from": "what"
   },
   {
@@ -10007,46 +9713,16 @@
    "demand_growth_2030": {
     "value": "No chromium-powder-specific forecast found. Demand follows vacuum interrupters and MV switchgear, which are growing with grid and data-center buildout.",
     "class": "hypothesis",
-    "basis": "Qualitative inference only. Sirui's reported powder output rose from [withheld] t (2024) to [withheld] t (2025), about [withheld] (calculated from a third-party aggregator).",
-    "sources": [
-     {
-      "url": "https://basic.10jqka.com.cn/688102/operate.html",
-      "says": "Sirui high-performance chromium powder output 1290.22 t (2025 year-end basis) vs 1133.29 t (2024 basis)",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-12"
-     }
-    ]
+    "basis": "[note kept private]",
+    "sources": []
    },
    "capacity": {
-    "value": "Total unknown. Sirui reports output of about 1,290 t/yr of high-performance chromium powder (output, not nameplate). A private Chinese vendor page, not opened, claims 400 t/yr of hydrogen-reduced high-purity Cr.",
+    "value": "[note kept private]",
     "class": "hypothesis",
-    "basis": "Aggregator figure from a search snippet and an unopened vendor page. No global total found.",
-    "sources": [
-     {
-      "url": "https://basic.10jqka.com.cn/688102/operate.html",
-      "says": "Output of high-performance metal chromium powder 1290.22 t",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-12"
-     }
-    ]
+    "basis": "[note kept private]",
+    "sources": []
    },
-   "expansions": [
-    {
-     "company": "Shaanxi Sirui Advanced Materials (SSE STAR:688102)",
-     "what": "IPO proceeds (about CNY 420m) for 40,000 t/yr Cu-Fe and CrZrCu alloy project (phase 1 20,000 t). Not chromium powder, shown for context.",
-     "source": {
-      "url": "https://basic.10jqka.com.cn/688102/operate.html",
-      "says": "IPO 2022 raised about CNY 4.2bn-class project funding per snippet; 40,000 t/yr copper-iron and chromium-zirconium-copper project",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-12"
-     },
-     "status": "unknown",
-     "class": "hypothesis"
-    }
-   ],
+   "expansions": [],
    "qualification": {
     "requirements": "Oxygen and gas content, particle size distribution and lot consistency are checked by the contact maker and then by the interrupter maker through vacuum-life and breaking tests. Customer-specific qualification, with no public standard found.",
     "lead_time": "Unknown. Contact and interrupter type-testing typically takes months (hypothesis).",
@@ -11432,7 +11108,7 @@
    "demand_growth_2030": {
     "value": "Not directly measured. Demand follows silicon-steel MgO: about 44,000 t/year in 2025 per a paid market-research summary. China alone has over 2 million t of grain-oriented steel capacity awaiting commissioning in 2026-2030, mostly 2026-27, plus India (JSW JFE Vijayanagar 100,000 t/yr by 2027) and US (Flux Steel Ohio plant, planned). Equipment demand would rise with new MgO lines, but no figure was found.",
     "class": "hypothesis",
-    "basis": "Derived from steel-side expansions and a market-research aggregator figure; not a primary source.",
+    "basis": "[note kept private]",
     "sources": [
      {
       "url": "https://news.metal.com/newscontent/103781937-smm-silicon-steel-in-depth---capacity-chapter-silicon-steel-landscape-undergoes-dramatic-changes-high-end-surges-low-end",
@@ -12211,10 +11887,10 @@
    ],
    "name": "Copper and aluminium busbar, bar and sheet",
    "kind": "material",
-   "what": "Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says busbars serve switchgear, panel boards and busway.",
+   "what": "[note kept private]",
    "constraint": "",
    "known_makers": [
-    "Xinxu Copper (XXC)",
+    "[note kept private]",
     "Mueller Industries",
     "Mersen"
    ],
@@ -12224,7 +11900,7 @@
    "phrases": [],
    "priority": "medium",
    "recurse": false,
-   "explain": "Conductor in busway and PDUs; Xinxu Copper (NYSE-listed 20-F filer XXC) says busbars serve switchgear, panel boards and busway.",
+   "explain": "[note kept private]",
    "explain_from": "what"
   },
   {
@@ -14059,7 +13735,7 @@
     "class_before": "verified"
    },
    "listing_check": "NYSE:CLF (not re-verified this session; no acquisition evidence found)",
-   "corrections": "Keep for GOES. Sole-US-producer and Butler claims need a primary source (10-K properties section). Market cap not found in any source: null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Product claim is a company statement that GOES is in its offering today: verified is fair. 'Only US maker' and 'Butler Works' are NOT in the 10-Q/10-K text I could retrieve (Butler Works search returned nothing); treat as hypothesis. The hit that mentions only-producer language in the 10-K refers to HBI, not GOES. No high-permeability/domain-refined grade evidence."
    ]
@@ -14150,7 +13826,7 @@
     "source_type": "news"
    },
    "listing_check": "TSE:5401 (not re-verified)",
-   "corrections": "US Steel 10-K FY2024 (SEC) shows Big River has a 200 kt NGO (non-grain) line, not GOES; no GOES facility text found in SEC filings. The US Steel/Nippon ownership of X was not re-verified. Need nipponsteel.com product page or integrated report. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Plan is a management_projection at best, and here only hypothesis (press snippet). Current Nippon Steel Hi-B/domain-refined output not confirmed by a primary source."
    ],
@@ -14206,7 +13882,7 @@
     "source_type": "trade_press"
    },
    "listing_check": "TSE:5411 (not re-verified)",
-   "corrections": "JFE making GOES in Japan is well known but no primary source read here. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Capacity 350 kt/yr is a plan, not a fact."
    ],
@@ -14270,7 +13946,7 @@
     "source_type": "trade_press"
    },
    "listing_check": "NSE/BSE:JSWSTEEL (not re-verified)",
-   "corrections": "JSW is a diversified steelmaker; GOES is a small share. Current production vs plan not established. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Plan capacity is management_projection/hypothesis, not verified."
    ],
@@ -14337,7 +14013,7 @@
     "class_before": "verified"
    },
    "listing_check": "NYSE ADR: PKX; KRX: 005490 (ticker from filer; not re-verified). Note PKX is POSCO Holdings ADR.",
-   "corrections": "Keep only as an electrical steel maker; GOES share unknown. The 'Q3 2026 report' item earlier marked hit-only is now read. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "The 20-F hit only shows POSCO-Poggenamp Electrical Steel Pvt in the subsidiary list: that proves a related entity exists, not that it makes GOES. Upgraded evidence: electrical steel production is verified, but the table does not split GOES from NGO (POSCO is predominantly NGO by volume). GOES/Hi-B at Pohang remains unconfirmed by primary source."
    ]
@@ -14372,31 +14048,13 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.stcn.com/article/detail/1230184.html",
-    "says": "Search result title: Baosteel grain-oriented silicon steel total capacity raised to 1.16 Mt, world number one (project fully on stream, June 2024, per search summary). Snippet only; Securities Times news.",
-    "class": "hypothesis",
-    "date": "2024-06",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600019 (not re-verified)",
-   "corrections": "Plausibly strong (Baosteel is widely reported as the leading Hi-B GOES maker) but needs the annual report on SSE. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
-    "Zhiyan list (chyxx) is an industry report and stays hypothesis. The 1.16 Mt figure is press, hypothesis; it conflicts with the earlier '~500 kt of China's 620 kt' snippet in the other node, so the capacity numbers are unreliable."
+    "[note kept private]"
    ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "No primary source opened. General knowledge says Baosteel is a major Hi-B GOES producer, which the file's snippet about 1.16 Mt capacity supports, but only through trade press.",
-    "source": {
-     "url": "https://www.stcn.com/article/detail/1230184.html",
-     "says": "Search-summary title: Baosteel grain-oriented silicon steel total capacity raised to 1.16 Mt (not opened).",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Shougang Co., Ltd (Shougang Zhixin / Qian'an)",
@@ -14436,7 +14094,7 @@
     "source_type": "industry_report"
    },
    "listing_check": "SZSE:000959 (not re-verified)",
-   "corrections": "Shougang Co. is the listed entity but GOES may sit in Shougang Group's Zhixin (non-listed) unit; unresolved. Ticker for Shougang Co. 000959 is Shenzhen, not re-verified. Market cap null.",
+   "corrections": "[note kept private]",
    "confirmation": {
     "date": "2026-12-11",
     "verdict": "cannot_tell",
@@ -14457,23 +14115,15 @@
    "exchange": "SZSE",
    "ticker": "000932",
    "country": "China",
-   "makes": "Reported new GOES lines: phase 1 100 kt, phase 2 H1 2027",
+   "makes": "[note kept private]",
    "position": "New entrant (retail post, low reliability)",
-   "capacity": "100 kt reported",
+   "capacity": "[note kept private]",
    "product_revenue_share": "unknown",
    "market_cap_usd": null,
    "mentions_ai": "unknown",
    "new_to_engine": true,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-     "says": "Phase 1 100 kt, phase 2 H1 2027, target 200 kt",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-04"
-    }
-   ],
+   "evidence": [],
    "agreements": [],
    "node_id": "goes",
    "found_by": [
@@ -14481,31 +14131,13 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-    "says": "Third-party Eastmoney (caifuhao) article, April 2026: phase 1 has formed 100 kt/yr GOES finished-product capacity; phase 2 targets 200 kt/yr; long-term 300 kt by 2029. Search summary notes the article is third-party and needs verification.",
-    "class": "hypothesis",
-    "date": "2026-04-12",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SZSE:000932 (not re-verified)",
-   "corrections": "Need Valin SZSE announcement. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Phase 2 and 2029 figures are projections; not verified. The earlier 'H1 2027' phase 2 timing is not confirmed in my summary."
    ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "The only evidence on file is a third-party article about new lines (phase 1 100 kt formed, phase 2 planned). I found no primary source showing commercial GOES output, and the ramp-up and domain-refined grades are unconfirmed.",
-    "source": {
-     "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-     "says": "Phase 1 100 kt, phase 2 H1 2027 (third-party article, not opened by me).",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Ansteel (Angang Steel) and Taiyuan Iron & Steel (TISCO)",
@@ -14586,7 +14218,7 @@
     "source_type": "company_release"
    },
    "listing_check": "XETRA:TKA (thyssenkrupp AG; not re-verified)",
-   "corrections": "Ownership caveat: thyssenkrupp Steel Europe stake sale talks with Jindal Steel International were paused/called off in May 2026 (Morningstar/Dow Jones, gmk.center, trade press), so no sale of tkES is confirmed; the listed parent remains thyssenkrupp AG. Also output is being cut, not expanded. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "A company release would be verified if read, but I could not open it; keep hypothesis."
    ],
@@ -14642,8 +14274,8 @@
     "date": "2010-2026",
     "source_type": "web_snippet"
    },
-   "listing_check": "WSE:STP (ISIN PLSTLPD00017 seen on strefainwestorow.pl; ticker not re-verified)",
-   "corrections": "Need Stalprodukt annual report to determine whether it manufactures or only processes GOES. Market cap null.",
+   "listing_check": "[note kept private]",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Earlier node said 'no evidence found'; I found weak indirect evidence that Stalprodukt (Bochnia) sells transformer sheet, but it is likely a processor/slitter and cutter of imported GOES coil, not a melt-to-coil maker. Not resolved."
    ],
@@ -14791,7 +14423,7 @@
    "exchange": "TSE",
    "country": "Sweden/Switzerland (global)",
    "makes": "OIP, RIP and dry bushings to 800 kV AC and HVDC; also captive supply for its transformers",
-   "position": "Global leader, large cap, one line only",
+   "position": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.hitachienergy.com/in/en/news-and-events/press-releases/2025/08/hitachi-energy-invests-106-million-usd-to-expand-transformer-component-manufacturing-capacity-at-facility-in-alamo-tennessee",
@@ -15130,7 +14762,7 @@
    "ticker": "002270",
    "country": "China",
    "makes": "On-load tap changers (core business, incl. vacuum OLTCs), de-energized tap changers, transformer accessories",
-   "position": "Global #2 by a broker-quoted 17.9% share in 2024; tap-changer gross margin 59.6% in 2025; exports CNY 367m direct (2025)",
+   "position": "[note kept private]",
    "product_revenue_share": "Tap changers are the core business (exact share of revenue not found)",
    "market_cap_usd": null,
    "market_cap_source": "not found",
@@ -15138,34 +14770,14 @@
    "mentions_ai": "unknown",
    "confidence": "medium",
    "capacity": "unknown",
-   "evidence": [
-    {
-     "url": "https://stock.stockstar.com/notice/SN2026022600035889.shtml",
-     "says": "2025 annual report published 2026-02-26; dividend CNY 2.10 per 10 shares on 896,225,431 shares; broker note: 17.9% global share, direct exports CNY 3.67bn? (stated 3.67亿 = CNY 367m) in 2025",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-02-26"
-    }
-   ],
+   "evidence": [],
    "sec_filer": false,
    "node_id": "oltc",
    "found_by": [
     "research"
    ],
    "verdict": "not_checked",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "Search results quote the annual report summary saying its power equipment business is transformer on-load and de-energized tap changers (R&D, manufacture, sale, maintenance). I did not open the filing, and the stockstar link on file is only a notice page. Likely a maker.",
-    "source": {
-     "url": "https://stock.stockstar.com/notice/SN2026022600035890.shtml",
-     "says": "公司的电力设备业务主要为变压器有载分接开关和无励磁分接开关以及其它输变电设备的研发、制造、销售和全生命周期的运维检修 (search summary, page not opened)",
-     "source_type": "exchange_filing",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Maschinenfabrik Reinhausen GmbH (MR)",
@@ -15207,7 +14819,7 @@
     }
    ],
    "confidence": "medium",
-   "position": "Global top-3 (large cap, one line)",
+   "position": "[note kept private]",
    "node_id": "oltc",
    "found_by": [
     "research"
@@ -15321,55 +14933,6 @@
    "verdict": "not_checked"
   },
   {
-   "name": "ABB / Mitsubishi Electric (vacuum interrupters)",
-   "status": "public",
-   "country": "Switzerland/Japan",
-   "makes": "Vacuum interrupters; Mitsubishi lists interrupters for OLTC",
-   "evidence": [
-    {
-     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
-     "says": "Mitsubishi vacuum interrupters product page",
-     "class": "verified",
-     "source_type": "company_site",
-     "date": "2026"
-    }
-   ],
-   "confidence": "medium",
-   "ticker": "TSE:6503 / SIX:ABBN",
-   "node_id": "oltc",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep_flagged",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
-    "says": "Mitsubishi vacuum interrupter product page. Page was not opened; that it lists interrupters for OLTC is unconfirmed. This entry mixes two companies and is about vacuum interrupters, not OLTCs.",
-    "class": "hypothesis",
-    "source_type": "company_site",
-    "date": "2026"
-   },
-   "listing_check": "Split into separate entries; ABB's OLTC business is now Hitachi Energy, so ABB (SIX:ABBN) should not be listed as an OLTC maker.",
-   "corrections": "Split into two companies. Neither is an OLTC maker in the evidence provided; ABB tap-changer status unverified. Class 'verified' was too generous.",
-   "class_corrections": [
-    "Mitsubishi interrupter page: hypothesis, unread"
-   ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "The entry mixes two companies and describes vacuum interrupters, a component used inside vacuum OLTCs, not a tap changer. I could not open the Mitsubishi page to confirm even the interrupter claim. ABB does make vacuum OLTCs (ABB news on a vacuum OLTC portfolio appeared in search, but that is the Hitachi Energy business now).",
-    "source": {
-     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
-     "says": "Mitsubishi vacuum interrupter product page (not opened; fetch blocked)",
-     "source_type": "company_site",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Vacuum interrupters (component supplied to switchgear and possibly tap changers)"
-   }
-  },
-  {
    "name": "Huntsman Corporation (Advanced Materials, Araldite)",
    "status": "public",
    "exchange": "NYSE",
@@ -15381,7 +14944,7 @@
    "position": "Resin supplier. I could not confirm that it supplies RIP/RIS impregnation resin for any named bushing maker.",
    "product_revenue_share": "unknown: the 10-K does not break out electrical insulation revenue; it sits inside the Advanced Materials segment",
    "market_cap_usd": null,
-   "market_cap_source": "The 10-K gives only non-affiliate float of USD 1,706,900,085 at USD 10.42 per share on 2025-06-30. That is float, not market cap.",
+   "market_cap_source": "[note kept private]",
    "new_to_engine": true,
    "mentions_ai": "unknown",
    "confidence": "medium",
@@ -15434,7 +14997,7 @@
    "position": "Bushing maker moving into cores. This is an indirect play on the core material.",
    "product_revenue_share": "unknown, but bushings are its main business",
    "market_cap_usd": null,
-   "market_cap_source": "ICICIdirect: [withheld] crore as of 2026-11-20 (web snippet, not opened). I did not convert to USD, so the field is left null.",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
    "market_cap_date": null,
    "new_to_engine": true,
    "mentions_ai": "unknown",
@@ -15446,13 +15009,6 @@
      "class": "hypothesis",
      "source_type": "trade_press",
      "date": "2026"
-    },
-    {
-     "url": "https://www.icicidirect.com/stocks/yash-highvoltage-ltd-share-price",
-     "says": "Market cap [withheld] Cr",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-11-20"
     }
    ],
    "node_id": "ri-paper-resin-cores",
@@ -15469,10 +15025,10 @@
     "source_type": "trade_press"
    },
    "listing_check": "BSE:544310 only (ISIN INE00GK01023; not on NSE per search results)",
-   "corrections": "Screener's description (aggregator) says the business is specialized high-voltage and high-current transformer bushings, but no source I found says RIP. Core production is a plan only (management_projection per the trade press, not verified). Today it buys cores, so it is a customer of the core node, not a maker. The market cap figure is hypothesis, as it comes from an aggregator. It rose from about [withheld] Cr in 2026-03 (aggregator), which is a stock-price move worth noting.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "in-house RIP/RIS core plan: management_projection, not verified",
-    "market cap: hypothesis (aggregator)"
+    "[note kept private]"
    ]
   },
   {
@@ -15558,7 +15114,7 @@
    "cik": "0000048898",
    "sec_filer": true,
    "country": "US",
-   "makes": "Utility T&D components including bushings. Large cap, one line only; not confirmed as HV condenser bushing maker.",
+   "makes": "[note kept private]",
    "market_cap_usd": null,
    "new_to_engine": true,
    "mentions_ai": "unknown",
@@ -15684,7 +15240,7 @@
     "source_type": "trade_press"
    },
    "listing_check": "NYSE:GEV",
-   "corrections": "Needs the GE Vernova release or product page. Mega-cap, with negligible exposure to this node."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Fives Group (Fives Stein / Fives Pillard)",
@@ -15804,7 +15360,7 @@
    "confidence": "low",
    "new_to_engine": true,
    "market_cap_usd": null,
-   "product_revenue_share": "unknown; large cap, one line only",
+   "product_revenue_share": "[note kept private]",
    "mentions_ai": "unknown",
    "node_id": "goes-annealing-furnaces",
    "found_by": [
@@ -16072,17 +15628,11 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://konoshima.co.jp/eng/corporate/outline.html",
-    "says": "Company site result confirms the company and, per TipRanks, that it makes building materials, chemicals and ceramics. No evidence in my results that it supplies MgO annealing separator for GOES. Patent US 11097955 assignee not verified.",
-    "class": "hypothesis",
-    "date": "2026",
-    "source_type": "company_site"
-   },
-   "listing_check": "TSE 4026 (per konoshima.co.jp/eng/corporate/outline and TipRanks result; Standard market per atsoho aggregator; ticker corroborated by 2 web results, not by a JPX page I read)",
-   "corrections": "Listing resolved (4026) but product link to GOES unconfirmed. Market cap null.",
+   "product_evidence": null,
+   "listing_check": "[note kept private]",
+   "corrections": "[note kept private]",
    "class_corrections": [
-    "Patent snippet with unverified assignee is hypothesis; the earlier listing 'unverified' is resolved to 4026."
+    "[note kept private]"
    ]
   },
   {
@@ -16177,50 +15727,29 @@
    "ticker": "600379",
    "exchange": "SSE",
    "country": "China",
-   "makes": "Vacuum interrupters (MV, with 126 kV and 252 kV in development). Largest Chinese maker by its own claim.",
-   "position": "Domestic share number one, stated in a broker report",
-   "capacity": "2025 output and sales above 1.53 million units",
+   "makes": "[note kept private]",
+   "position": "[note kept private]",
+   "capacity": "[note kept private]",
    "product_revenue_share": "Core business. Share not stated in the snippet. Overseas revenue was RMB 147M (about 12% of revenue), so total revenue is roughly RMB 1.2B by arithmetic (calculated, unverified).",
    "mentions_ai": "unknown",
    "new_to_engine": true,
    "market_cap_usd": null,
    "market_cap_source": "Not found",
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://pdf.dfcfw.com/pdf/H3_AP202608211828260135_1.pdf",
-     "says": "2025 output above 1.53M units, domestic share number one, only maker with full chain from key parts to finished product",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    },
-    {
-     "url": "https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf",
-     "says": "126 kV in engineering validation; 252 kV single-break main tests done; overseas revenue RMB 0.88B (2022) to 1.47B (2025) as stated, but the 12% share implies the 1.47 figure is in RMB 100M units",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "vac-interrupter",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://stock.10jqka.com.cn/20261022/c680971009.shtml",
-    "says": "Dongwu Securities (2026-10-22): global vacuum interrupter leader, metallized ceramics second growth curve; 9M 2026 revenue RMB 1.035bn, net profit RMB 60m. Broker reports only; no annual report or product page read.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-10-22"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600379",
-   "corrections": "Market cap in the earlier entry ([withheld]) was the [withheld] value, now stale. 'Largest in China', 1.53M units and full-chain claims, and 126/252 kV status are broker/company-report snippets: hypothesis. The 'RMB 1.47 (100M units)' overseas revenue ambiguity cannot be resolved without opening the report. Sold-off sharply in May 2026 (exchange abnormal-volatility notice).",
+   "corrections": "[note kept private]",
    "class_corrections": [
-    "126/252 kV development status: hypothesis (management claim via broker)",
-    "Output 1.53M units, domestic #1: hypothesis",
-    "Overseas revenue 0.88B to 1.47B: unresolved units, hypothesis"
+    "[note kept private]",
+    "[note kept private]",
+    "[note kept private]"
    ]
   },
   {
@@ -16258,7 +15787,7 @@
     "date": "2025-10-21"
    },
    "listing_check": "TSE:6508",
-   "corrections": "Listing TSE:6508 consistent with aggregator pages. Search found nothing on vacuum interrupter output scale. Market cap rose about [withheld] from July to October 2026, so any figure is stale.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Interrupter manufacture: hypothesis (trade press)"
    ]
@@ -16290,15 +15819,9 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://finance.eastmoney.com/a/202609283885236183.html",
-    "says": "Sep 2026 press: company plans to expand high-voltage (72.5 kV+) vacuum interrupter capacity, RMB 370m of a total RMB 559m project, within a private placement of up to RMB 1bn (SSE review passed 2026-08-17, CSRC registration pending). Press, not a filing I read.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-28"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600353",
-   "corrections": "Listing correct. It is a mixed company: market cap is driven by aluminum nitride ceramics and AI-chip packaging themes, interrupters are a minor line, so it is not a clean oltc/interrupter exposure. Vendor-list evidence from market-report sites is worthless; replaced by press on the placement project.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Capacity expansion plan: management_projection (via press)",
     "Vendor list mention: hypothesis"
@@ -16347,7 +15870,7 @@
    "ticker": "ETN",
    "exchange": "NYSE",
    "country": "US/Ireland",
-   "makes": "Vacuum interrupters for its VCBs and Cooper OLTCs. Large cap, one line only.",
+   "makes": "[note kept private]",
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
@@ -16377,7 +15900,7 @@
     "date": "2026"
    },
    "listing_check": "NYSE:ETN",
-   "corrections": "Large cap, interrupters immaterial. Eaton does make vacuum interrupters per general knowledge; no primary source read."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Siemens AG",
@@ -16385,7 +15908,7 @@
    "ticker": "SIE",
    "exchange": "XETRA",
    "country": "Germany",
-   "makes": "Vacuum interrupters (in-house for switchgear). Large cap.",
+   "makes": "[note kept private]",
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
@@ -16413,7 +15936,7 @@
     "date": "2026"
    },
    "listing_check": "XETRA:SIE",
-   "corrections": "Large cap, immaterial exposure; no primary source read."
+   "corrections": "[note kept private]"
   },
   {
    "name": "ABB Ltd",
@@ -16421,7 +15944,7 @@
    "ticker": "ABBN",
    "exchange": "SIX",
    "country": "Switzerland",
-   "makes": "Vacuum interrupters for its own VCBs. Large cap.",
+   "makes": "[note kept private]",
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
@@ -16449,7 +15972,7 @@
     "date": "2026"
    },
    "listing_check": "SIX:ABBN",
-   "corrections": "Large cap, immaterial; product page is the right primary source but I did not read it."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Mitsubishi Electric Corporation",
@@ -16457,7 +15980,7 @@
    "ticker": "6503",
    "exchange": "TSE",
    "country": "Japan",
-   "makes": "Vacuum interrupters for its own VCBs. Large cap.",
+   "makes": "[note kept private]",
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
@@ -16485,7 +16008,7 @@
     "date": "2026"
    },
    "listing_check": "TSE:6503",
-   "corrections": "Large cap, immaterial exposure."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Maschinenfabrik Reinhausen (MR)",
@@ -16602,7 +16125,7 @@
    "confidence": "medium",
    "new_to_engine": true,
    "market_cap_usd": null,
-   "product_revenue_share": "unknown; FY2024 revenue [withheld] total (aggregator, hypothesis)",
+   "product_revenue_share": "[note kept private]",
    "mentions_ai": "unknown",
    "capacity": "Total paper 277 kt (2025); electrotechnical share unknown",
    "node_id": "rip-core-paper-foil",
@@ -16902,17 +16425,11 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.stcn.com/article/detail/1230184.html",
-    "says": "Securities Times headline: Baosteel GOES capacity raised to 1.16 Mt, world number one (June 2024). Snippet only.",
-    "class": "hypothesis",
-    "date": "2024-06",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600019",
    "corrections": "Duplicate of goes/Baosteel.",
    "class_corrections": [
-    "'~500 kt of 620 kt' figure conflicts with 1.16 Mt press figure and the chyxx 4.51 Mt (2025) China total; do not use either."
+    "[note kept private]"
    ]
   },
   {
@@ -16921,16 +16438,8 @@
    "ticker": "000932",
    "exchange": "SZSE",
    "country": "China",
-   "makes": "High-induction GOES, 100 kt/yr, expanding",
-   "evidence": [
-    {
-     "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-     "says": "Stage 1 100 kt/yr; stage 2 1H2027; 300 kt by 2029",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-04-12"
-    }
-   ],
+   "makes": "[note kept private]",
+   "evidence": [],
    "confidence": "low",
    "new_to_engine": true,
    "market_cap_usd": null,
@@ -16942,13 +16451,7 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://caifuhao.eastmoney.com/news/20260412093339043132990",
-    "says": "Third-party article: phase 1 100 kt/yr formed; target 200 kt after phase 2; 300 kt by 2029 long-term.",
-    "class": "hypothesis",
-    "date": "2026-04-12",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SZSE:000932",
    "corrections": "Duplicate of goes/Hunan Valin.",
    "class_corrections": [
@@ -17076,10 +16579,10 @@
    "ticker": "688102",
    "country": "China",
    "makes": "CuCr and CuW medium/high-voltage contact products (contact discs) plus high-strength high-conductivity copper alloys, optical module bases, space thrust-chamber parts",
-   "position": "Largest CuCr contact maker by claimed share: >60% China, ~50% global (Nov 2024 broker report)",
+   "position": "[note kept private]",
    "product_revenue_share": "Unknown. 2025 total revenue RMB 1.572bn (+18.2%), net profit RMB 148m; electrical contact segment revenue not found in search. Only optical-module bases (RMB 73.8m, +208%) disclosed as a growth segment.",
    "market_cap_usd": null,
-   "market_cap_source": "Hualong Securities broker report (via Eastmoney): total market cap about [withheld] at [withheld]/share (May 2026). Not converted to USD: no FX source used; this is a snippet, not a primary figure.",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
    "market_cap_date": null,
    "mentions_ai": "yes",
    "new_to_engine": true,
@@ -17093,20 +16596,6 @@
      "class": "hypothesis",
      "source_type": "web_snippet",
      "date": "2026"
-    },
-    {
-     "url": "https://news.10jqka.com.cn/20260924/c680273547.shtml",
-     "says": "Company's medium/high-voltage electrical contact products comprise CuCr and CuW contacts used in MV to UHV switchgear (19 institutions survey, Sep 2026)",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-09-24"
-    },
-    {
-     "url": "https://data.eastmoney.com/report/info/AP202605081822070784.html",
-     "says": "Broker report listing market cap and price (May 2026)",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-05"
     }
    ],
    "node_id": "cucr-contact",
@@ -17115,15 +16604,9 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://news.10jqka.com.cn/20260924/c680273547.shtml",
-    "says": "Institutional survey note (2026-09-24): company's MV/HV electrical contact products are CuCr and CuW contacts used in MV to UHV switchgear. Secondhand news; annual report not opened.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-24"
-   },
+   "product_evidence": null,
    "listing_check": "SSE STAR:688102",
-   "corrections": "2025 revenue [withheld] and net profit [withheld] come from an aggregator (fxbaogao) snippet: hypothesis. Contacts are one of several lines (copper alloys, optical module bases, space parts).",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Revenue and profit figures: hypothesis"
    ]
@@ -17142,28 +16625,14 @@
    "new_to_engine": true,
    "sec_filer": false,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://basic.10jqka.com.cn/600379/operate.html",
-     "says": "2025 annual report summary: price pressure in domestic distribution market, copper and silver costs",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-04"
-    }
-   ],
+   "evidence": [],
    "node_id": "cucr-contact",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://basic.10jqka.com.cn/600379/operate.html",
-    "says": "Only a 2025 annual report summary snippet on price pressure and copper and silver costs; no CuCr statement seen.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026-04"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600379",
    "corrections": "Duplicate of Shaanxi Baoguang Vacuum Electric Device (SSE:600379); 'Zhejiang' is a wrong prefix. In-house CuCr is only an engine note; not confirmed.",
    "class_corrections": [
@@ -17181,30 +16650,16 @@
    "market_cap_usd": null,
    "new_to_engine": true,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-     "says": "Plan up to RMB 355m for 20,000 HV vacuum interrupters per year",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025-04"
-    }
-   ],
+   "evidence": [],
    "node_id": "cucr-contact",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-    "says": "News: plan up to RMB 355m for 20,000 HV vacuum interrupters per year. Nothing on CuCr.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2025-04"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600353",
-   "corrections": "No evidence it makes CuCr contacts; dropped from this node (kept under vac-interrupter). Project size figures differ between sources (RMB 355m phase 1 vs RMB 559m total in 2026 press).",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Capacity plan: management_projection"
    ]
@@ -17356,7 +16811,7 @@
    "status": "public",
    "country": "Switzerland",
    "exchange": "SIX: ABBN",
-   "makes": "In-house contact manufacturing for its vacuum interrupters; large cap, one line",
+   "makes": "[note kept private]",
    "market_cap_usd": null,
    "confidence": "medium",
    "evidence": [
@@ -17382,7 +16837,7 @@
     "date": "2026"
    },
    "listing_check": "SIX:ABBN",
-   "corrections": "In-house contacts are an inference; no CuCr statement; large cap with one immaterial line.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Company-site claim stays hypothesis"
    ]
@@ -17394,39 +16849,17 @@
    "exchange": "SSE",
    "country": "China",
    "makes": "Metallized alumina ceramic envelopes for vacuum interrupters (0.38-252 kV) alongside its own vacuum interrupters; powder, forming, sintering, metallization and vacuum brazing in-house; extending to CT/X-ray tube and semiconductor-equipment ceramics",
-   "position": "Global vacuum interrupter leader per a broker report; metallized ceramics called a second growth engine",
-   "product_revenue_share": "Metallized ceramics 'emerging business' above 10% of 2025 revenue of RMB 1.261bn (search summary of annual report); exact figure not confirmed",
+   "position": "[note kept private]",
+   "product_revenue_share": "[note kept private]",
    "market_cap_usd": null,
-   "market_cap_source": "Dongwu Securities report: total market cap [withheld] at close [withheld], [withheld] shares (broker PDF, not opened). No FX rate sourced, so USD left null",
+   "market_cap_source": "withheld: not from a filing (full value in private/)",
    "market_cap_date": null,
    "new_to_engine": true,
    "mentions_ai": "unknown",
    "sec_filer": false,
    "capacity": "unknown",
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://stock.10jqka.com.cn/20261022/c680971009.shtml",
-     "says": "Dongwu Securities maintains Buy; metallized ceramics opens second growth curve; 50+ years alumina metallization experience",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-10-22"
-    },
-    {
-     "url": "https://pdf.dfcfw.com/pdf/H3_AP202609111829261657_1.pdf",
-     "says": "Broker report: market cap [withheld], price [withheld]; [withheld] kV in engineering validation, [withheld] kV single-break main tests done",
-     "class": "hypothesis",
-     "source_type": "industry_report",
-     "date": "2026-09-11"
-    },
-    {
-     "url": "https://basic.10jqka.com.cn/600379/operate.html",
-     "says": "Company operations page: 2025 revenue RMB 1.261bn, down 13.88%; net profit RMB 51.3m, down 43.23%",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "qualified_with": [
     "vacuum interrupter makers (own use)"
    ],
@@ -17436,15 +16869,9 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://stock.10jqka.com.cn/20261022/c680971009.shtml",
-    "says": "Dongwu Securities 2026-10-22: metallized ceramics opens second growth curve; in-house powder, forming, sintering, metallization and vacuum brazing; extending to CT/X-ray tube and semiconductor ceramics. Broker, not a company filing.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-10-22"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600379",
-   "corrections": "Earlier cap RMB 4,807.73m was 2026-09-11 and is stale. Another listed claim, '50+ years of metallization experience', is a broker line: hypothesis.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "In-house envelope process chain: hypothesis (broker)"
    ]
@@ -17460,34 +16887,20 @@
    "new_to_engine": true,
    "mentions_ai": "unknown",
    "sec_filer": false,
-   "capacity": "Planned 20,000 HV vacuum interrupters per year",
+   "capacity": "[note kept private]",
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-     "says": "Plans RMB up to 355m phase-1 project, 20,000 HV vacuum interrupters per year; 126 kV passed type tests and is in grid service",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025"
-    }
-   ],
+   "evidence": [],
    "node_id": "metallized-alumina-envelope",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://finance.eastmoney.com/a/202609283885236183.html",
-    "says": "Search found no statement that its interrupter ceramic shells are made in-house; its ceramics news concerns aluminum nitride powder/substrates and HTCC packages for AI chips, a different product.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-28"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600353",
    "corrections": "Do not infer interrupter envelopes from its AlN/HTCC ceramics. Dropped from this node; kept under vac-interrupter as flagged.",
    "class_corrections": [
-    "'126 kV passed type tests and in grid service': hypothesis (news)"
+    "[note kept private]"
    ]
   },
   {
@@ -17543,7 +16956,7 @@
    "exchange": "TSE",
    "country": "Japan",
    "makes": "Ceramic insulator tubes (metallized) for vacuum interrupters, MV switchgear about 6-80 kV, with dedicated mass-production line",
-   "product_revenue_share": "Immaterial at group level (large cap, one line)",
+   "product_revenue_share": "[note kept private]",
    "market_cap_usd": null,
    "new_to_engine": false,
    "confidence": "high",
@@ -17572,7 +16985,7 @@
     "date": "2026"
    },
    "listing_check": "TSE:6971",
-   "corrections": "Large cap; interrupter ceramics immaterial. Upgrade to keep once the product page is read."
+   "corrections": "[note kept private]"
   },
   {
    "name": "CeramTec GmbH",
@@ -17756,14 +17169,7 @@
    "market_cap_usd": null,
    "product_revenue_share": "unknown",
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.nipponsteel.com/news/20201106_100.html",
-     "says": "No Konoshima evidence found; listed only because the task named it. Market cap and revenue share not found.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
+   "evidence": [],
    "node_id": "mgo-annealing-separator",
    "found_by": [
     "research"
@@ -17780,7 +17186,7 @@
    "listing_check": "TSE 4026 (web results; Standard market per aggregator)",
    "corrections": "Contradictory to goes-mgo-coating verdict of keep_flagged: both rest on the same no-evidence basis; default drop here, but could be upgraded in the other node if a primary source on separator supply appears.",
    "class_corrections": [
-    "Original node itself said 'no evidence found'; Nippon Steel news URL cited (20201106_100) did not mention it in my sources."
+    "[note kept private]"
    ]
   },
   {
@@ -17922,37 +17328,23 @@
    "ticker": "688102",
    "country": "China",
    "makes": "High-performance metal chromium powder (used internally for CuCr contacts, also sold for superalloy and targets), plus CuCr contacts",
-   "capacity": "Output about 1,290 t (2025) and 1,133 t (2024); nameplate unknown",
+   "capacity": "[note kept private]",
    "market_cap_usd": null,
    "new_to_engine": false,
    "mentions_ai": "unknown",
    "sec_filer": false,
    "confidence": "medium",
    "product_revenue_share": "Unknown. Chromium powder is one of four named core product lines.",
-   "evidence": [
-    {
-     "url": "https://basic.10jqka.com.cn/688102/operate.html",
-     "says": "Four core products incl. high-performance metal chromium powder; output 1290.22 t (2025 basis)",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026-12"
-    }
-   ],
+   "evidence": [],
    "node_id": "cr-powder",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://basic.10jqka.com.cn/688102/operate.html",
-    "says": "Aggregator page listing chromium powder as a core product, [withheld] t output.",
-    "class": "hypothesis",
-    "source_type": "web_snippet",
-    "date": "2026-12"
-   },
+   "product_evidence": null,
    "listing_check": "SSE STAR:688102",
-   "corrections": "The only source is a 10jqka aggregator page (hypothesis class, correctly marked). It is a Chinese filer outside SEC search. Chromium powder is probably captive for CuCr; need the company annual report to confirm it is sold or used."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Plansee Group (Plansee SE)",
@@ -18210,30 +17602,6 @@
     {
      "url": "https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239",
      "says": "No source; own knowledge.",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
-   "confidence": "low",
-   "node_id": "high-purity-alumina-powder",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "not_checked"
-  },
-  {
-   "name": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
-   "status": "public",
-   "makes": "Prepare ceramic body powder in-house for their own envelopes (captive, per map)",
-   "exchange": "SSE",
-   "ticker": "600379",
-   "country": "China",
-   "new_to_engine": false,
-   "evidence": [
-    {
-     "url": "https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239",
-     "says": "No new source; relies on map record.",
      "class": "hypothesis",
      "source_type": "web_snippet",
      "date": "2026"
@@ -18623,14 +17991,7 @@
    "name": "Baoshan Iron & Steel (Baosteel)",
    "status": "public",
    "makes": "In-house domain-refinement lines for its own GOES (captive). Hypothesis.",
-   "evidence": [
-    {
-     "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-     "says": "Chinese search surfaced silicon-steel makers Baosteel (600019), Shougang (000959) and Wangbian Electric (603191); no scribing equipment detail.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "exchange": "SSE",
    "ticker": "600019",
@@ -18641,12 +18002,7 @@
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-    "says": "Lists silicon-steel makers; no scribing equipment detail.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600019",
    "corrections": "Same: a steelmaker that uses scribing lines, not a laser machine seller. The cited Chinese search snippet mentions Baosteel as a silicon-steel maker only."
   },
@@ -18654,14 +18010,7 @@
    "name": "Han's Laser Technology",
    "status": "public",
    "makes": "General industrial laser systems; whether it sells GOES scribing machines is unconfirmed.",
-   "evidence": [
-    {
-     "url": "https://finance.ifeng.com/c/8s1sPlz8kGK",
-     "says": "Generic laser-brand ranking; no mention of silicon-steel scribing.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "exchange": "SZSE",
    "ticker": "002008",
@@ -18672,12 +18021,7 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://finance.ifeng.com/c/8s1sPlz8kGK",
-    "says": "Generic laser brand ranking; no silicon-steel scribing.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SZSE:002008 (not re-verified)",
    "corrections": "The source is a generic laser brand ranking with no silicon-steel scribing mention. It is a plausible seller of industrial laser systems, but no GOES scribing evidence."
   },
@@ -19057,7 +18401,7 @@
    "ticker": "FLS",
    "exchange": "Nasdaq Copenhagen",
    "country": "Denmark",
-   "makes": "Rotary kilns and calciners for minerals (large-cap, one line)",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.flsmidth.com/",
@@ -19089,7 +18433,7 @@
    "ticker": "METSO",
    "exchange": "Nasdaq Helsinki",
    "country": "Finland",
-   "makes": "Kilns, calciners and grinding and classifying equipment for minerals (large-cap, one line)",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.metso.com/",
@@ -19324,7 +18668,7 @@
     "date": "2026-11-12"
    },
    "listing_check": "Ticker FPS per filing XBRL (fps-20260930, Class A/B stock); exchange not confirmed in text read (assumed NYSE; the other agent's mv-switchgear record says NYSE). Listed via IPO in 2026.",
-   "corrections": "Market cap not found; compute only from a stated figure. Offering terms ($49.00, share counts) were not checked in this pass."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Eaton Corporation plc (Cooper Power Systems)",
@@ -19333,7 +18677,7 @@
    "ticker": "ETN",
    "country": "Ireland/US",
    "makes": "Pad-mount and substation liquid-filled and dry-type transformers, unit substations",
-   "position": "Large cap",
+   "position": "[note kept private]",
    "market_cap_usd": null,
    "new_to_engine": false,
    "confidence": "medium",
@@ -19927,53 +19271,6 @@
    }
   },
   {
-   "name": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
-   "status": "public",
-   "exchange": "KRX",
-   "ticker": "103590 / 033100 / 017040",
-   "country": "South Korea",
-   "makes": "Distribution transformers (pad-mount exports to US); small caps",
-   "market_cap_usd": null,
-   "new_to_engine": true,
-   "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
-     "says": "Search found no specific information on these firms; candidates from knowledge only",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-07-03"
-    }
-   ],
-   "node_id": "dist-xfmr",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep_flagged",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
-    "says": "Search found no specific information on these firms.",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
-   "listing_check": "KRX:103590 / 033100 / 017040 (from knowledge)",
-   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "This is a bundle of three small caps, and no source specific to them was found. Pad-mount exports to the US are not verified for any of them.",
-    "source": {
-     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
-     "says": "Search found no specific information on these firms (per file).",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
-  },
-  {
    "name": "WEG S.A.",
    "status": "public",
    "exchange": "B3",
@@ -20213,14 +19510,8 @@
    "ticker": "267260",
    "exchange": "KRX",
    "country": "South Korea",
-   "makes": "Extra-high-voltage power transformers up to 765 kV; Ulsan, Montgomery Alabama",
-   "evidence": [
-    {
-     "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-     "says": "Second US plant groundbreaking, completion April 2027",
-     "class": "management_projection"
-    }
-   ],
+   "makes": "[note kept private]",
+   "evidence": [],
    "confidence": "high",
    "market_cap_usd": null,
    "new_to_engine": true,
@@ -20231,30 +19522,13 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-    "says": "Second US plant groundbreaking, completion April 2027 (press release repost).",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "KRX:267260",
    "corrections": "The proposer's class management_projection is too generous: an aggregator repost is hypothesis. The April 2027 completion is a plan. Already known to the engine under another name.",
    "class_corrections": [
     "management_projection -> hypothesis (aggregator repost, not the primary release)"
    ],
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "The only source on file is a press-release repost about a second US plant due April 2027, which is a plan, not production. From memory HD Hyundai Electric does make EHV transformers up to 765 kV in Ulsan and has an Alabama plant, but I could not open a primary source.",
-    "source": {
-     "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-     "says": "Second US plant groundbreaking, completion April 2027 (press release repost); not opened by me.",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "LS Electric",
@@ -21782,33 +21056,13 @@
    "new_to_engine": false,
    "sec_filer": false,
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Chinese press on switchgear market for data centers; company inclusion from knowledge",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "mv-switchgear",
    "found_by": [
     "research"
    ],
    "verdict": "not_checked",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "No source found. The only source on file is a press item and the inclusion came from memory. Sieyuan is known for HV GIS, transformers and relays, and a search turned up nothing on its medium-voltage cabinets.",
-    "source": {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Not opened; no company product evidence found",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Zhejiang Chint Electrics",
@@ -21822,27 +21076,14 @@
    "new_to_engine": true,
    "sec_filer": false,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Knowledge-based, not verified",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "mv-switchgear",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cls.cn/detail/2317507",
-    "says": "Not opened.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:601877 (from knowledge)",
    "confirmation": {
     "date": "2026-12-11",
@@ -21870,41 +21111,16 @@
    "new_to_engine": true,
    "sec_filer": false,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Knowledge-based, not verified",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "mv-switchgear",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cls.cn/detail/2317507",
-    "says": "Not opened.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SZSE:002350 (from knowledge)",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "No source was opened. Kelin is known for distribution automation equipment such as ring main units and switchgear, but whether it makes the arc-resistant 5-38 kV draw-out switchgear and e-houses described is unverified.",
-    "source": {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Not opened; own knowledge only",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "CG Power and Industrial Solutions",
@@ -21918,33 +21134,13 @@
    "new_to_engine": false,
    "sec_filer": false,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Knowledge-based, not verified",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "mv-switchgear",
    "found_by": [
     "research"
    ],
    "verdict": "not_checked",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "No source was opened. Own knowledge says CG Power makes MV switchgear in its industrial systems business, but this is unverified.",
-    "source": {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Not opened; own knowledge only",
-     "source_type": "own_knowledge",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Larsen & Toubro (Electrical and Automation)",
@@ -21958,15 +21154,7 @@
    "new_to_engine": false,
    "sec_filer": false,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2317507",
-     "says": "Knowledge-based, not verified",
-     "class": "hypothesis",
-     "source_type": "web_snippet",
-     "date": "2026"
-    }
-   ],
+   "evidence": [],
    "node_id": "mv-switchgear",
    "found_by": [
     "research"
@@ -22229,33 +21417,13 @@
    "new_to_engine": false,
    "confidence": "low",
    "market_cap_usd": null,
-   "evidence": [
-    {
-     "url": "https://magazine.hankyung.com/money/article/202608104622c",
-     "says": "Korean press coverage of the transformer boom. Core detail not verified.",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-08"
-    }
-   ],
+   "evidence": [],
    "node_id": "core",
    "found_by": [
     "research"
    ],
    "verdict": "not_checked",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "The only evidence is a general press article, and the engine itself says the core detail is inferred and not verified. I found no primary source.",
-    "source": {
-     "url": "https://magazine.hankyung.com/money/article/202608104622c",
-     "says": "Korean press coverage of the transformer boom; core detail not verified.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Ilijin Electric",
@@ -22470,21 +21638,13 @@
    "ticker": "920018",
    "country": "China",
    "makes": "Transformer magnet wire, CTC (transposed conductor), paper-insulated wire",
-   "product_revenue_share": "CTC revenue RMB 1.634bn in 2024 (hypothesis, broker report); share of total revenue not found",
+   "product_revenue_share": "[note kept private]",
    "market_cap_usd": null,
    "mentions_ai": "unknown",
    "new_to_engine": true,
    "position": "Named a national single-champion in magnet wire for transformers; UHV supplier",
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/1972840",
-     "says": "Hongyuan: 2024 CTC revenue RMB 1.634bn +47.9%; supplies HV/EHV/UHV transformers",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025"
-    }
-   ],
+   "evidence": [],
    "node_id": "winding-wire",
    "found_by": [
     "research"
@@ -22505,15 +21665,7 @@
    "new_to_engine": true,
    "position": "Described by brokers as the leader in transformer flat magnet wire in China",
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/1972840",
-     "says": "Capacity and H1 2025 revenue figures; Czech base planned",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025"
-    }
-   ],
+   "evidence": [],
    "node_id": "winding-wire",
    "found_by": [
     "research"
@@ -22594,7 +21746,9 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "cik": "0001437672",
+   "cik_basis": "same issuer as another row: its research listing Borsa Italiana:PRY is a home listing of CIK 1437672 named on another row of the issuer"
   },
   {
    "name": "WEG S.A.",
@@ -22794,7 +21948,7 @@
    "sec_filer": true,
    "makes": "UPS (incl. Tripp Lite), PDUs, busway (50% stake in Jiangsu YiNeng busway in China), switchgear",
    "mentions_ai": "yes",
-   "position": "Large cap; major UPS and busway supplier",
+   "position": "[note kept private]",
    "market_cap_usd": null,
    "evidence": [
     {
@@ -22818,7 +21972,7 @@
    "ticker": "SU",
    "exchange": "Euronext Paris",
    "makes": "UPS, busway, PDUs, switchgear",
-   "position": "Global top-tier; large cap",
+   "position": "[note kept private]",
    "market_cap_usd": null,
    "evidence": [
     {
@@ -22852,7 +22006,7 @@
    "ticker": "LR",
    "exchange": "Euronext Paris",
    "makes": "Starline track busway, rack PDUs, UPS",
-   "position": "Strong in busway/rack PDU; mid-large cap",
+   "position": "[note kept private]",
    "market_cap_usd": null,
    "evidence": [
     {
@@ -24007,7 +23161,7 @@
     "class": "hypothesis",
     "source_type": "industry_report"
    },
-   "corrections": "Aggregator snippet only; ticker [withheld] unverified."
+   "corrections": "[note kept private]"
   },
   {
    "name": "China XD Electric",
@@ -24037,7 +23191,7 @@
     "class": "hypothesis",
     "source_type": "industry_report"
    },
-   "corrections": "Aggregator snippet only; listing as SSE:601179 unverified (may be China XD Electric [withheld], fine, but no primary source)."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Pinggao Electric",
@@ -24067,7 +23221,7 @@
     "class": "hypothesis",
     "source_type": "industry_report"
    },
-   "corrections": "Aggregator snippet only; SSE:600312 unverified by source."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Bharat Heavy Electricals",
@@ -24426,9 +23580,9 @@
   },
   {
    "name": "Xinxu Copper Industry Technology (Anhui Xinxu)",
-   "status": "public",
-   "exchange": "Nasdaq",
-   "ticker": "XXC",
+   "status": "unknown",
+   "exchange": null,
+   "ticker": null,
    "sec_filer": true,
    "cik": "0001875994",
    "country": "China",
@@ -24460,7 +23614,32 @@
     "source_type": "sec_filing",
     "date": "2025-11-18"
    },
-   "corrections": "Product confirmed by re-reading the 20-F (T2 copper busbars, tin-plated bars). Listing Nasdaq:XXC taken from the filing index but current listing status and market cap not verified; micro-cap foreign filer."
+   "corrections": "[note kept private]",
+   "listing_unconfirmed": null,
+   "listing_check": "[note kept private]",
+   "listing_status": null,
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2025-11-18",
+    "form": "20-F",
+    "accession": "0001213900-25-111691",
+    "knowable_at": "2025-11-18T00:57:53.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/ea0265744-20f_xinxu.htm",
+    "overdue": {
+     "form": "20-F",
+     "fiscal_year_end": "2026-06-30",
+     "due": "2026-10-31",
+     "latest_annual": {
+      "form": "20-F",
+      "date": "2025-11-18",
+      "accession": "0001213900-25-111691",
+      "period": "2025-06-30"
+     }
+    }
+   },
+   "securities": [],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_NOT_LISTED"
   },
   {
    "name": "Steel Dynamics",
@@ -24541,7 +23720,9 @@
      "date": "2026-12-11",
      "says": "Encore Wire has an in-house copper rod mill; SEC search found no hits as Encore no longer files."
     }
-   }
+   },
+   "cik": "0001437672",
+   "cik_basis": "same issuer as another row: its research listing Borsa Italiana:PRY is a home listing of CIK 1437672 named on another row of the issuer"
   },
   {
    "name": "Mueller Industries",
@@ -25112,15 +24293,7 @@
    "status": "private",
    "country": "US",
    "makes": "Envirotemp FR3 natural ester fluid",
-   "evidence": [
-    {
-     "url": "https://www.webull.com/news/15259996102812672",
-     "says": "Cargill says expanded capacity serves grid and data center markets (snippet).",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-07"
-    }
-   ],
+   "evidence": [],
    "confidence": "medium",
    "node_id": "insulating-fluid",
    "found_by": [
@@ -25194,7 +24367,7 @@
   {
    "name": "Shell, Idemitsu, ENEOS, Sinopec, PetroChina Kunlun, Apar Industries, Gandhar Oil, Savita Oil",
    "status": "public",
-   "makes": "Transformer oil from my knowledge (not verified here); candidates for follow-up with tickers and market caps",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://nynas.com",
@@ -25321,7 +24494,7 @@
     "date": "2026-12"
    },
    "listing_check": "SZSE:002270",
-   "corrections": "OLTC maker plausible; the aggregator page does not show in-house component machining."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Hyosung HICO",
@@ -26152,7 +25325,7 @@
     "date": "2026-02-18"
    },
    "listing_check": "NYSE:HUN",
-   "corrections": "The 10-K quote was re-checked in the filing text and matches. It states supply of insulating materials for insulators and bushings. Market cap not found from a permitted source."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Elantas (Altana AG)",
@@ -26620,13 +25793,9 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://energy-solutions.co/supply-chain/grid-equipment/transformer-test-bay-capacity-and-delays",
-    "says": "Ludvika test hall expansion (aggregator snippet)",
-    "class": "hypothesis"
-   },
+   "product_evidence": null,
    "listing_check": "Subsidiary of Hitachi TSE:6501; not separately listed",
-   "corrections": "Uses VPD and test halls in-house for its own transformers. That makes it a user, not a seller of this equipment or process. The only source is an aggregator page."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Maschinenfabrik Reinhausen (MR)",
@@ -29230,7 +28399,7 @@
    "status": "public",
    "ticker": "COHR",
    "exchange": "NYSE",
-   "makes": "Industrial fibre and solid-state lasers (large cap, one line)",
+   "makes": "[note kept private]",
    "country": "US",
    "cik": "0000820318",
    "sec_filer": true,
@@ -29726,35 +28895,6 @@
    "product_check": "unverified",
    "listing_check": "TSE:4091 (knowledge)",
    "corrections": "Industrial gas supplier; supply to GOES annealing lines not shown. A gas supplier is plausible but unverified.",
-   "class_corrections": [
-    "hypothesis"
-   ]
-  },
-  {
-   "name": "Linde plc / Air Liquide / Air Products",
-   "status": "public",
-   "exchange": "NYSE/Euronext Paris",
-   "ticker": "LIN / AI / APD",
-   "makes": "Industrial hydrogen and nitrogen gases and on-site supply",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/",
-     "says": "Large caps, known to engine; hypothesis for this use.",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "node_id": "hydrogen-atmosphere-and-refractories",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep_flagged",
-   "cik": "0001707925",
-   "sec_filer": true,
-   "product_check": "unverified",
-   "listing_check": "Linde is listed on Nasdaq (LIN), not NYSE; Air Liquide Euronext Paris:AI; Air Products NYSE:APD (knowledge)",
-   "corrections": "Three separate companies lumped in one entry; split them. Gas supply to GOES mills not shown.",
    "class_corrections": [
     "hypothesis"
    ]
@@ -31165,7 +30305,7 @@
     "class": "verified"
    },
    "listing_check": "Nasdaq Helsinki:VAIAS (from knowledge, not re-verified)",
-   "corrections": "Product-level claim (OPT100 DGA monitor) not confirmed by a primary source I could read; competitor mention in a US filing is indirect. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Vaisala OPT100 / hydrogen+moisture sensor claim stays hypothesis (snippet unopened)"
    ],
@@ -31955,6 +31095,438 @@
     }
    ],
    "moved_from": "goes"
+  },
+  {
+   "name": "ABB",
+   "label": "ABB / Mitsubishi Electric (vacuum interrupters)",
+   "split_from": "ABB / Mitsubishi Electric (vacuum interrupters)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Switzerland",
+   "ticker": "ABBN",
+   "exchange": "SIX",
+   "listing_check": "SIX:ABBN as the composite research row gave it [hypothesis]",
+   "node_id": "oltc",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Vacuum interrupters; Mitsubishi lists interrupters for OLTC",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+    "says": "Mitsubishi vacuum interrupter product page. Page was not opened; that it lists interrupters for OLTC is unconfirmed. This entry mixes two companies and is about vacuum interrupters, not OLTCs.",
+    "class": "hypothesis",
+    "source_type": "company_site",
+    "date": "2026"
+   },
+   "corrections": "Split into two companies. Neither is an OLTC maker in the evidence provided; ABB tap-changer status unverified. Class 'verified' was too generous.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The entry mixes two companies and describes vacuum interrupters, a component used inside vacuum OLTCs, not a tap changer. I could not open the Mitsubishi page to confirm even the interrupter claim. ABB does make vacuum OLTCs (ABB news on a vacuum OLTC portfolio appeared in search, but that is the Hitachi Energy business now).",
+    "source": {
+     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+     "says": "Mitsubishi vacuum interrupter product page (not opened; fetch blocked)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Vacuum interrupters (component supplied to switchgear and possibly tap changers)"
+   },
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+     "says": "Mitsubishi vacuum interrupters product page",
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026"
+    }
+   ],
+   "class_corrections": [
+    "Mitsubishi interrupter page: hypothesis, unread"
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "label": "ABB / Mitsubishi Electric (vacuum interrupters)",
+   "split_from": "ABB / Mitsubishi Electric (vacuum interrupters)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Japan",
+   "ticker": "6503",
+   "exchange": "TSE",
+   "listing_check": "TSE:6503 as the composite research row gave it [hypothesis]",
+   "node_id": "oltc",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Vacuum interrupters; Mitsubishi lists interrupters for OLTC",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+    "says": "Mitsubishi vacuum interrupter product page. Page was not opened; that it lists interrupters for OLTC is unconfirmed. This entry mixes two companies and is about vacuum interrupters, not OLTCs.",
+    "class": "hypothesis",
+    "source_type": "company_site",
+    "date": "2026"
+   },
+   "corrections": "Split into two companies. Neither is an OLTC maker in the evidence provided; ABB tap-changer status unverified. Class 'verified' was too generous.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "partly",
+    "match": "related",
+    "reason": "The entry mixes two companies and describes vacuum interrupters, a component used inside vacuum OLTCs, not a tap changer. I could not open the Mitsubishi page to confirm even the interrupter claim. ABB does make vacuum OLTCs (ABB news on a vacuum OLTC portfolio appeared in search, but that is the Hitachi Energy business now).",
+    "source": {
+     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+     "says": "Mitsubishi vacuum interrupter product page (not opened; fetch blocked)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    },
+    "related_product": "Vacuum interrupters (component supplied to switchgear and possibly tap changers)"
+   },
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.mitsubishielectric.com/eig/energysystems/products/switchgear/vi/index.html",
+     "says": "Mitsubishi vacuum interrupters product page",
+     "class": "verified",
+     "source_type": "company_site",
+     "date": "2026"
+    }
+   ],
+   "class_corrections": [
+    "Mitsubishi interrupter page: hypothesis, unread"
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Shaanxi Baoguang",
+   "label": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+   "split_from": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "China",
+   "ticker": "600379",
+   "exchange": "SSE",
+   "listing_check": "SSE:600379 as the composite research row gave it [hypothesis]",
+   "node_id": "high-purity-alumina-powder",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Prepare ceramic body powder in-house for their own envelopes (captive, per map)",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239",
+     "says": "No new source; relies on map record.",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Chengdu Xuguang",
+   "label": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+   "split_from": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+   "why": "[note kept private]",
+   "status": "unknown",
+   "country": "China",
+   "node_id": "high-purity-alumina-powder",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Prepare ceramic body powder in-house for their own envelopes (captive, per map)",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.alcircle.com/news/high-purity-alumina-market-by-2036-supply-shifts-price-volatility-and-future-growth-drivers-118239",
+     "says": "No new source; relies on map record.",
+     "class": "hypothesis",
+     "source_type": "web_snippet",
+     "date": "2026"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Iljin Electric",
+   "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "South Korea",
+   "ticker": "103590 (unverified)",
+   "exchange": "KRX",
+   "listing_check": "KRX:103590 as the composite research row gave it; not checked against the exchange [hypothesis]",
+   "node_id": "dist-xfmr",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+    "says": "Search found no specific information on these firms.",
+    "class": "hypothesis",
+    "source_type": "news"
+   },
+   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked.",
+   "confirmation": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+     "says": "Search found no specific information on these firms; candidates from knowledge only",
+     "class": "hypothesis",
+     "source_type": "news",
+     "date": "2026-07-03"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Jeryong Electric",
+   "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "South Korea",
+   "ticker": "033100 (unverified)",
+   "exchange": "KRX",
+   "listing_check": "KRX:033100 as the composite research row gave it; not checked against the exchange [hypothesis]",
+   "node_id": "dist-xfmr",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+    "says": "Search found no specific information on these firms.",
+    "class": "hypothesis",
+    "source_type": "news"
+   },
+   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked.",
+   "confirmation": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+     "says": "Search found no specific information on these firms; candidates from knowledge only",
+     "class": "hypothesis",
+     "source_type": "news",
+     "date": "2026-07-03"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Kwangmyung Electric",
+   "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "South Korea",
+   "ticker": "017040 (unverified)",
+   "exchange": "KRX",
+   "listing_check": "KRX:017040 as the composite research row gave it; not checked against the exchange [hypothesis]",
+   "node_id": "dist-xfmr",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+    "says": "Search found no specific information on these firms.",
+    "class": "hypothesis",
+    "source_type": "news"
+   },
+   "corrections": "The cited source says nothing about them. Split into three separate records with a source each. Tickers not checked.",
+   "confirmation": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://news.mtn.co.kr/news-detail/2026070311081899237",
+     "says": "Search found no specific information on these firms; candidates from knowledge only",
+     "class": "hypothesis",
+     "source_type": "news",
+     "date": "2026-07-03"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Linde plc",
+   "label": "Linde plc / Air Liquide / Air Products",
+   "split_from": "Linde plc / Air Liquide / Air Products",
+   "why": "[note kept private]",
+   "status": "public",
+   "cik": "0001707925",
+   "ticker": "LIN",
+   "exchange": "Nasdaq",
+   "sec_filer": true,
+   "listing_check": "[note kept private]",
+   "node_id": "hydrogen-atmosphere-and-refractories",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Industrial hydrogen and nitrogen gases and on-site supply",
+   "product_check": "unverified",
+   "corrections": "Three separate companies lumped in one entry; split them. Gas supply to GOES mills not shown.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/",
+     "says": "Large caps, known to engine; hypothesis for this use.",
+     "class": "hypothesis"
+    }
+   ],
+   "class_corrections": [
+    "hypothesis"
+   ],
+   "verdict": "keep_flagged",
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0001628280-26-068079",
+    "knowable_at": "2026-10-29T14:48:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/R1.htm",
+    "ticker": "LIN",
+    "exchange": "Nasdaq",
+    "security_type": "ordinary",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-29",
+    "form": "10-Q",
+    "accession": "0001628280-26-068079",
+    "knowable_at": "2026-10-29T14:48:04.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm"
+   },
+   "securities": [
+    {
+     "ticker": "LIN",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001628280-26-068079",
+      "date": "2026-10-29"
+     }
+    }
+   ],
+   "equity_ticker": "LIN",
+   "equity_reason": null
+  },
+  {
+   "name": "Air Liquide",
+   "label": "Linde plc / Air Liquide / Air Products",
+   "split_from": "Linde plc / Air Liquide / Air Products",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "France",
+   "ticker": "AI",
+   "exchange": "Euronext Paris",
+   "listing_check": "Euronext Paris:AI as the composite research row gave it [hypothesis]",
+   "node_id": "hydrogen-atmosphere-and-refractories",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Industrial hydrogen and nitrogen gases and on-site supply",
+   "product_check": "unverified",
+   "corrections": "Three separate companies lumped in one entry; split them. Gas supply to GOES mills not shown.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/",
+     "says": "Large caps, known to engine; hypothesis for this use.",
+     "class": "hypothesis"
+    }
+   ],
+   "class_corrections": [
+    "hypothesis"
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Air Products and Chemicals",
+   "label": "Linde plc / Air Liquide / Air Products",
+   "split_from": "Linde plc / Air Liquide / Air Products",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "US",
+   "cik": "0000002969",
+   "ticker": "APD",
+   "exchange": "NYSE",
+   "sec_filer": true,
+   "listing_check": "SEC: CIK 2969 (Air Products & Chemicals, Inc.); reporting: current (10-K 2026-11-19, 0000002969-26-000050); equity: NYSE:APD (common; cover page 10-K 0000002969-26-000050).",
+   "node_id": "hydrogen-atmosphere-and-refractories",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Industrial hydrogen and nitrogen gases and on-site supply",
+   "product_check": "unverified",
+   "corrections": "Three separate companies lumped in one entry; split them. Gas supply to GOES mills not shown.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/",
+     "says": "Large caps, known to engine; hypothesis for this use.",
+     "class": "hypothesis"
+    }
+   ],
+   "class_corrections": [
+    "hypothesis"
+   ],
+   "verdict": "keep_flagged",
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-19",
+    "form": "10-K",
+    "accession": "0000002969-26-000050",
+    "knowable_at": "2026-11-19T15:12:06.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/R1.htm",
+    "ticker": "APD",
+    "exchange": "NYSE",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-19",
+    "form": "10-K",
+    "accession": "0000002969-26-000050",
+    "knowable_at": "2026-11-19T15:12:06.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm"
+   },
+   "securities": [
+    {
+     "ticker": "APD",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-K",
+      "accession": "0000002969-26-000050",
+      "date": "2026-11-19"
+     }
+    }
+   ],
+   "equity_ticker": "APD",
+   "equity_reason": null
   }
  ],
  "buyers": [],
@@ -32137,14 +31709,7 @@
    "market_cap_usd": null,
    "product_revenue_share": "unknown",
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://www.nipponsteel.com/news/20201106_100.html",
-     "says": "No Konoshima evidence found; listed only because the task named it. Market cap and revenue share not found.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
+   "evidence": [],
    "node_id": "mgo-annealing-separator",
    "found_by": [
     "research"
@@ -32161,7 +31726,7 @@
    "listing_check": "TSE 4026 (web results; Standard market per aggregator)",
    "corrections": "Contradictory to goes-mgo-coating verdict of keep_flagged: both rest on the same no-evidence basis; default drop here, but could be upgraded in the other node if a primary source on separator supply appears.",
    "class_corrections": [
-    "Original node itself said 'no evidence found'; Nippon Steel news URL cited (20201106_100) did not mention it in my sources."
+    "[note kept private]"
    ]
   },
   {
@@ -32315,30 +31880,16 @@
    "market_cap_usd": null,
    "new_to_engine": true,
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-     "says": "Plan up to RMB 355m for 20,000 HV vacuum interrupters per year",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025-04"
-    }
-   ],
+   "evidence": [],
    "node_id": "cucr-contact",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-    "says": "News: plan up to RMB 355m for 20,000 HV vacuum interrupters per year. Nothing on CuCr.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2025-04"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600353",
-   "corrections": "No evidence it makes CuCr contacts; dropped from this node (kept under vac-interrupter). Project size figures differ between sources (RMB 355m phase 1 vs RMB 559m total in 2026 press).",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Capacity plan: management_projection"
    ]
@@ -32387,34 +31938,20 @@
    "new_to_engine": true,
    "mentions_ai": "unknown",
    "sec_filer": false,
-   "capacity": "Planned 20,000 HV vacuum interrupters per year",
+   "capacity": "[note kept private]",
    "confidence": "low",
-   "evidence": [
-    {
-     "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002bv54",
-     "says": "Plans RMB up to 355m phase-1 project, 20,000 HV vacuum interrupters per year; 126 kV passed type tests and is in grid service",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025"
-    }
-   ],
+   "evidence": [],
    "node_id": "metallized-alumina-envelope",
    "found_by": [
     "research"
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://finance.eastmoney.com/a/202609283885236183.html",
-    "says": "Search found no statement that its interrupter ceramic shells are made in-house; its ceramics news concerns aluminum nitride powder/substrates and HTCC packages for AI chips, a different product.",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-28"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600353",
    "corrections": "Do not infer interrupter envelopes from its AlN/HTCC ceramics. Dropped from this node; kept under vac-interrupter as flagged.",
    "class_corrections": [
-    "'126 kV passed type tests and in grid service': hypothesis (news)"
+    "[note kept private]"
    ]
   },
   {
@@ -32422,7 +31959,7 @@
    "status": "public",
    "country": "Switzerland",
    "exchange": "SIX: ABBN",
-   "makes": "In-house contact manufacturing for its vacuum interrupters; large cap, one line",
+   "makes": "[note kept private]",
    "market_cap_usd": null,
    "confidence": "medium",
    "evidence": [
@@ -32448,7 +31985,7 @@
     "date": "2026"
    },
    "listing_check": "SIX:ABBN",
-   "corrections": "In-house contacts are an inference; no CuCr statement; large cap with one immaterial line.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Company-site claim stays hypothesis"
    ]
@@ -32692,14 +32229,7 @@
    "name": "Baoshan Iron & Steel (Baosteel)",
    "status": "public",
    "makes": "In-house domain-refinement lines for its own GOES (captive). Hypothesis.",
-   "evidence": [
-    {
-     "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-     "says": "Chinese search surfaced silicon-steel makers Baosteel (600019), Shougang (000959) and Wangbian Electric (603191); no scribing equipment detail.",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "exchange": "SSE",
    "ticker": "600019",
@@ -32710,12 +32240,7 @@
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-    "says": "Lists silicon-steel makers; no scribing equipment detail.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600019",
    "corrections": "Same: a steelmaker that uses scribing lines, not a laser machine seller. The cited Chinese search snippet mentions Baosteel as a silicon-steel maker only."
   },
@@ -34055,63 +33580,9 @@
  "runs": [
   {
    "kind": "discovery",
-   "date": "2026-12-04",
-   "source": "research/chains/raw/electrical-distribution-discovery.json",
-   "digest": "a8b14ea5c3e2",
-   "new_chain": true,
-   "start": "Companies from the user's list: Broadwind (BWEN) and MCM. Question: where in transformers and switchgear is supply really constrained, and who outside the large OEMs captures the profit?",
-   "node_agents": 14,
-   "nodes": 14,
-   "warnings": [
-    "cucr-contact.substitutes[0]: no class; treated as hypothesis",
-    "cucr-contact.substitutes[1]: no class; treated as hypothesis",
-    "cucr-contact.substitutes[2]: no class; treated as hypothesis",
-    "vac-interrupter is at level 2, not below oltc (level 2); parent link not added",
-    "goes.Nippon Steel Corporation: class correction 'Plan is a management_projection at best, and here only hypot' names no claim; kept as text only",
-    "goes.Hunan Valin Steel (Hunan Hualing): class correction 'Phase 2 and 2029 figures are projections; not verified. The ' names no claim; kept as text only",
-    "goes.thyssenkrupp Electrical Steel (Gelsenkirchen, Isbergues): class correction 'A company release would be verified if read, but I could not' names no claim; kept as text only",
-    "goes.Stalprodukt S.A.: class correction \"Earlier node said 'no evidence found'; I found weak indirect\" names no claim; kept as text only",
-    "goes.Forgent Power Solutions, Inc.: class correction 'The cited document fps-20260930 is a later (apparently quart' names no claim; kept as text only",
-    "goes-annealing-furnaces.Andritz (Andritz Metals): class correction 'Candidate says mainly NGO; GOES relevance unproven.' names no claim; kept as text only",
-    "goes-mgo-coating.Tateho Chemical Industries Co., Ltd.: class correction \"Marketresearch.com listing of 'major makers' is an industry-\" names no claim; kept as text only",
-    "goes-mgo-coating.Konoshima Chemical Co., Ltd.: class correction 'Patent snippet with unverified assignee is hypothesis; the e' names no claim; kept as text only",
-    "goes-process-licences.JFE Holdings (JFE Steel): class correction 'Duplicate of goes/JFE node; same verdict.' names no claim; kept as text only",
-    "goes-process-licences.Nippon Steel Corp: class correction \"'Using Nippon Steel technology' is not in the snippet I saw.\" names no claim; kept as text only",
-    "goes-process-licences.POSCO Holdings (POSCO): class correction 'Electrical steel verified; GOES/Hi-B and any licensing agree' names no claim; kept as text only",
-    "goes-process-licences.Baoshan Iron & Steel (Baosteel): class correction \"'~500 kt of 620 kt' figure conflicts with 1.16 Mt press figu\" names no claim; kept as text only",
-    "goes-process-licences.Hualing Steel (Valin): class correction 'Targets are projections.' names no claim; kept as text only",
-    "mgo-annealing-separator.Tateho Chemical Industries Co., Ltd.: class correction \"JP6472767B2 patent reference and 'leads MLCC-grade MgO' clai\" names no claim; kept as text only",
-    "mgo-annealing-separator.Konoshima Chemical Co., Ltd.: class correction \"Original node itself said 'no evidence found'; Nippon Steel \" names no claim; kept as text only",
-    "ri-paper-resin-cores.Yash Highvoltage Ltd: class correction 'in-house RIP/RIS core plan: management_projection, not verif' names no claim; kept as text only",
-    "ri-paper-resin-cores.Yash Highvoltage Ltd: class correction 'market cap: hypothesis (aggregator)' names no claim; kept as text only",
-    "ri-paper-resin-cores.CG Power and Industrial Solutions: class correction '650%: hypothesis' names no claim; kept as text only",
-    "ri-paper-resin-cores.Hubbell Inc: class correction 'verified applies to the sentence only, not to HV or RIP' names no claim; kept as text only",
-    "ri-paper-resin-cores.Hitachi Energy (ABB heritage): class correction 'in-house cores: hypothesis' names no claim; kept as text only",
-    "verifier check for Hitachi Energy (in-house RIS core winding) at rip-core-paper-foil matched no maker",
-    "verifier check for Huaming Power Equipment (华明装备) at oltc matched no maker",
-    "oltc.Hyosung Heavy Industries (tap changers): class correction \"Mordor 'gaining share' claim stays hypothesis\" names no claim; kept as text only",
-    "vac-interrupter.Shaanxi Baoguang Vacuum Electric Device (宝光股份): class correction 'Output 1.53M units, domestic #1: hypothesis' names no claim; kept as text only",
-    "vac-interrupter.Shaanxi Baoguang Vacuum Electric Device (宝光股份): class correction '126/252 kV development status: hypothesis (management claim ' names no claim; kept as text only",
-    "vac-interrupter.Shaanxi Baoguang Vacuum Electric Device (宝光股份): class correction 'Overseas revenue 0.88B to 1.47B: unresolved units, hypothesi' names no claim; kept as text only",
-    "vac-interrupter.Meidensha Corporation: class correction 'Interrupter manufacture: hypothesis (trade press)' names no claim; kept as text only",
-    "vac-interrupter.Chengdu Xuguang Electronics (旭光电子): class correction 'Vendor list mention: hypothesis' names no claim; kept as text only",
-    "cucr-contact.Shaanxi Sirui Advanced Materials (斯瑞新材): class correction 'Revenue and profit figures: hypothesis' names no claim; kept as text only",
-    "cucr-contact.Zhejiang Baoguang (宝光股份, Baoguang Co.): class correction 'Full chain / in-house CuCr: hypothesis' names no claim; kept as text only",
-    "verifier check for Modison Limited (listed as Modison Metals Limited) at cucr-contact matched no maker",
-    "cucr-contact.Meidensha (Japan): class correction 'Ultra-high-purity CuCr leadership: hypothesis' names no claim; kept as text only",
-    "metallized-alumina-envelope.Shaanxi Baoguang Vacuum Electric Device (宝光股份): class correction 'In-house envelope process chain: hypothesis (broker)' names no claim; kept as text only",
-    "metallized-alumina-envelope.Chengdu Xuguang Electronics (旭光电子): class correction \"'126 kV passed type tests and in grid service': hypothesis (\" names no claim; kept as text only",
-    "metallized-alumina-envelope.Carborundum Universal Ltd (CUMI) - Murugappa Group: class correction 'World no. 2 supplier: management claim, hypothesis' names no claim; kept as text only",
-    "verifier check for Hitachi Energy (parent Hitachi Ltd) at oltc matched no maker",
-    "oltc.ABB / Mitsubishi Electric (vacuum interrupters): class correction 'Mitsubishi interrupter page: hypothesis, unread' names no claim; kept as text only",
-    "cucr-contact.ABB (in-house): class correction 'Company-site claim stays hypothesis' names no claim; kept as text only"
-   ]
-  },
-  {
-   "kind": "discovery",
    "date": "2026-12-11",
    "source": "research/chains/raw/electrical-distribution-deepen-1.json",
-   "digest": "e8c481d9c96e",
+   "digest": "7c60ca06b57f",
    "new_chain": false,
    "start": "deepen pass: parts on the map not yet researched",
    "node_agents": 45,
@@ -34196,6 +33667,21 @@
     "verifier check for Qualitrol (Ralliant Corporation) at gas-monitoring matched no maker",
     "sf6-free.GE Vernova: class correction \"Downgrade from verified to hypothesis for 'makes today': fil\" names no claim; kept as text only"
    ]
+  },
+  {
+   "kind": "research",
+   "date": "2026-12-12",
+   "source": "[note kept private]"
+  },
+  {
+   "kind": "research",
+   "date": "[note kept private]",
+   "source": "[note kept private]"
+  },
+  {
+   "kind": "research",
+   "date": "[note kept private]",
+   "source": "[note kept private]"
   }
  ],
  "context": [
@@ -34225,7 +33711,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "Tap changers are its core business, with a reported global share of about 17.9% in 2024 and a gross margin on tap changers of 59.6% in 2025 (broker report). Both are hypothesis-class. OLTC is a concentrated niche: the top 3 hold about 82.5% of revenue per a prospectus-derived figure, and MR (private) leads. Earnings would move if power-transformer orders from grid and data-center load lift OLTC volumes, and if it wins export share. Overseas revenue is reported as RMB 479m in 2025 (about 19.7% of revenue; third-party, hypothesis). Not a pure play: it also has CNC equipment and a loss-making power engineering segment.",
+    "why": "[note kept private]",
     "constraint_evidence": "Few global-scale OLTC makers (about 3). Stable gross margin above 50% over 2016-2025 implies pricing power. Vacuum OLTC lead times of 65-90 weeks come from a single third-party estimate, and MR's marketing claims 10-16 weeks, so the two conflict and the point is unresolved. All hypothesis.",
     "evidence_strength": "moderate",
     "primary_sources": [
@@ -34236,7 +33722,7 @@
      "Real global share, which is a broker figure.",
      "Capacity and utilisation.",
      "Export growth, and any US/EU qualification.",
-     "Market cap (stock re-rated in 2026, so any figure goes stale)."
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34253,8 +33739,8 @@
     "parent": "",
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "A figure of [withheld] (2026-09-11, aggregator) is stale per the verifier; no current figure found, so left null",
-    "market_cap_date": "",
+    "market_cap_source": "withheld: not from a filing (full value in private/)",
+    "market_cap_date": null,
     "why": "It is a vertically integrated vacuum-interrupter maker, with metallized ceramics as an emerging line above 10% of 2025 revenue and claimed in-house CuCr. Reported 2025 revenue is about RMB 1.26bn (search summary), more than 1.53m interrupters were sold, and overseas revenue is about 12%. Earnings could move with SF6-free MV switchgear demand, vacuum-type OLTC demand, and export growth. Caveat: the company's own 2025 report cites price pressure from falling vacuum-switch prices and copper/silver costs. This is a price-competitive market, not a tight one.",
     "constraint_evidence": "None direct. No shortage, allocation or price-increase evidence was found, and the interrupter node's constraint is inferred only from the small number of makers and captive supply. The stock sold off sharply in May 2026 (exchange volatility notice).",
     "evidence_strength": "weak",
@@ -34265,7 +33751,7 @@
      "Whether it makes OLTC-grade interrupters (about 400 A, 1,500 V step, 600k operations).",
      "Ceramic envelope revenue.",
      "In-house CuCr.",
-     "The current market cap.",
+     "[note kept private]",
      "Revenue and margin trend."
     ],
     "verifier_dropped": false
@@ -34283,18 +33769,18 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "It claims about 60% of China's and about 50% of global CuCr contact supply (Nov 2024 broker report, hypothesis). That would make it the largest single supplier of the contact material used in vacuum interrupters and OLTC interrupters. Reported 2025 revenue is [withheld] ([withheld]) and net profit [withheld] (aggregator, hypothesis). Earnings drivers are vacuum-interrupter volume growth from SF6-free MV switchgear, plus other growth lines (optical-module bases of RMB 73.8m, +208%).",
+    "why": "[note kept private]",
     "constraint_evidence": "None found. No shortage or lead-time evidence for CuCr. Demand is only a promotional market-report figure (6.5% CAGR).",
     "evidence_strength": "weak",
     "primary_sources": [
-     "Broker report and aggregator snippets only; STAR Market annual report not read."
+     "[note kept private]"
     ],
     "open_questions": [
      "Electrical-contact segment revenue and margin.",
      "Whether the share claim holds.",
      "Customer concentration (Chinese interrupter makers).",
      "Cr powder supply (unexplored branch).",
-     "Market cap."
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34310,7 +33796,7 @@
     "parent": "",
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "An aggregator (Screener) figure exists, dated 2026-11-20 and marked hypothesis; the stock rose strongly from about [withheld] Cr in 2026-03. I did not convert it or confirm it as stated market cap, so null.",
+    "market_cap_source": "withheld: not from a filing (full value in private/)",
     "market_cap_date": null,
     "why": "Bushings are its main business (aggregator description: high-voltage and high-current transformer bushings). It plans about 6,000 more RIP/RIS bushings per year (trade press, management_projection, unverified). Earnings would rise if Indian and export transformer makers need non-GE/non-Hitachi bushing supply. It currently buys cores, so it is a customer of the core node rather than a maker.",
     "constraint_evidence": "GE Vernova T&D India imports 765 kV bushings with lead times of more than 15-18 months; a Trench CEO interview mentions two-year lead times (snippet only). Both hypothesis. Qualified HV makers are few, mostly Hitachi Energy and Trench.",
@@ -34322,7 +33808,7 @@
      "Voltage classes actually made (RIP or OIP; 245 kV or higher).",
      "Capacity and order book.",
      "Customers.",
-     "Whether the cap has already re-rated.",
+     "[note kept private]",
      "The 2025 listing prospectus."
     ],
     "verifier_dropped": false
@@ -34406,7 +33892,7 @@
      "GOES tonnage and revenue.",
      "Butler capacity and the status of the DOE-funded expansion.",
      "Whether this is material to earnings.",
-     "Market cap."
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34434,7 +33920,7 @@
      "GOES revenue share.",
      "The EU safeguard decision date and duty level.",
      "Plants page confirmation of capacity.",
-     "Market cap."
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34452,7 +33938,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none found",
     "market_cap_date": "",
-    "why": "A small-cap Japanese magnesia and ceramics chemical maker. Listing 4026 is corroborated by the company outline and two web results. The link to GOES annealing separator MgO is NOT confirmed. The verifier kept it flagged on the GOES coating node and dropped it on the separator node. I include it only as a low-confidence discovery lead because the separator is a real specialist input, with Tateho (listing unresolved) and the private Shanxi Yinsheng as peers. Earnings could change if it is a qualified supplier to Japanese or Indian GOES lines under expansion (JFE/JSW to 350 kt; Nippon Steel Hirohata).",
+    "why": "[note kept private]",
     "constraint_evidence": "None. No shortage, qualification or price evidence found for MgO separator.",
     "evidence_strength": "weak",
     "primary_sources": [
@@ -34460,7 +33946,7 @@
     ],
     "open_questions": [
      "Whether it makes silicon-steel-grade MgO at all.",
-     "Market cap.",
+     "[note kept private]",
      "Customers."
     ],
     "verifier_dropped": true
@@ -34487,7 +33973,7 @@
     "open_questions": [
      "Whether it supplies interrupter envelopes.",
      "Ceramics segment revenue split.",
-     "Market cap."
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34502,11 +33988,11 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Powell builds the medium-voltage switchgear lineups and prefabricated power control rooms (a switchgear room built in a factory and shipped as a module) that take utility-voltage power into industrial sites and data centers. It is a mid-cap whose revenue is almost entirely this kind of gear, so data center demand moves earnings directly. The map record cites a data center mega-order above [withheld] in April 2026 (company release, not opened here).",
+    "why": "[note kept private]",
     "constraint_evidence": "The FY2026 10-K (filed 2026-11-17) lists its principal products as power control rooms, e-houses, traditional and arc-resistant distribution switchgear, medium-voltage circuit breakers, motor control centers and bus duct. Its forward-looking statement defines 'mega' orders as above $50M and cites data center demand. Evidence class: verified for the product; the April 2026 $400M order is hypothesis until the 8-K or release is read. Constraint is custom engineered-to-order capacity and long lead times, not a single scarce material. No backlog figure was extracted from the 10-K in this pass.",
     "evidence_strength": "strong",
     "market_cap_usd": null,
-    "market_cap_source": "none found; no stated market capitalization read",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm (10-K, 2026-11-17, products list, verified)"
@@ -34515,7 +34001,7 @@
      "FY2026 backlog and data center share of backlog",
      "Capacity expansion and book-to-bill",
      "Margin trend and tariff exposure",
-     "Current market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34542,7 +34028,7 @@
      "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/fps-20260930.htm (10-Q, 2026-11-12)"
     ],
     "open_questions": [
-     "Market cap and recent IPO lock-up dates",
+     "[note kept private]",
      "Share of revenue from data centers and customer concentration",
      "Where core steel and core cutting come from (supplier concentration)",
      "Debt and sponsor ownership"
@@ -34560,7 +34046,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "AMSC, historically a grid power-electronics company, bought Comtrafo, a Brazilian maker of large power and distribution transformers, giving a small-cap an actual transformer factory in a market with multi-year lead times. Transformers are now a new, material revenue line, but the company is not a pure play and must show Comtrafo can sell into the US.",
+    "why": "[note kept private]",
     "constraint_evidence": "10-Q for the quarter ended 2026-09-30 (filed 2026-11-04) describes Comtrafo as a Brazil-based manufacturer of large power and distribution transformers, acquired under a Stock Exchange Agreement dated 2025-12-05. Verified for the product and acquisition. Capacity, voltage ratings and export qualification not extracted. Shortage context (lead times up to four years) is hypothesis from the map.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
@@ -34573,7 +34059,7 @@
      "Comtrafo revenue, order backlog and capacity",
      "Can Comtrafo products be qualified for US utilities and data centers",
      "Purchase price and dilution",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34600,7 +34086,7 @@
      "Transformer oil volume and price vs. other naphthenic uses",
      "Leverage and renewable diesel project dominating the equity story",
      "Any qualification by transformer OEMs",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34614,7 +34100,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Owns one of the few naphthenic lubricant refineries in North America, a possible transformer-oil feedstock source. A micro-cap partnership with a refinery whose output is only partly electrical grade; the link to transformer oil is plausible but unconfirmed.",
+    "why": "[note kept private]",
     "constraint_evidence": "FY2025 10-K (2026-02-23): owns one naphthenic lubricants refinery in Smackover, Arkansas with capacity of 7,700 barrels per day. Verified for the refinery and capacity. No filing text read tying it to transformer oil (hypothesis).",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -34626,13 +34112,13 @@
     "open_questions": [
      "Share of Smackover output sold as transformer oil",
      "Debt and distribution status",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
    {
     "name": "Xinxu Copper Industry Technology",
-    "ticker": "XXC",
+    "ticker": null,
     "exchange": "NASDAQ",
     "country": "China",
     "node_ids": [
@@ -34652,7 +34138,7 @@
     "open_questions": [
      "Customers (data center or grid vs. general industry)",
      "Liquidity and governance of a very small Nasdaq listing",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34666,7 +34152,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "A mid-cap dry-type transformer maker (Guelph, Mexico) with a data center push; dry-type units step power down inside buildings and are a core data center component. Evidence this pass is only the map record, not a filing.",
+    "why": "[note kept private]",
     "constraint_evidence": "None primary read this pass; no SEC filings exist (Canadian filer on SEDAR). Hypothesis from the map record only. Needs the annual report and MD&A.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -34679,7 +34165,7 @@
      "Data center share of sales and backlog",
      "Capacity additions",
      "Lead times",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -34693,7 +34179,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Continuously transposed cable (CTC) is the specialized braided copper conductor used in transformer windings, made by only a handful of specialists; Apar is one and is reported to be tripling CTC capacity. It is mid-cap with the conductors segment a material part of revenue, and also sells transformer oil.",
+    "why": "[note kept private]",
     "constraint_evidence": "Map record names Apar among a small CTC specialist group and notes tripling capacity (hypothesis). No primary source read this pass. Needs annual report segment data.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -34705,7 +34191,7 @@
     "open_questions": [
      "CTC revenue share and export mix",
      "Capacity expansion timing and customers (Hitachi Energy, Siemens Energy?)",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    }
@@ -34796,7 +34282,7 @@
    },
    {
     "name": "Nippon Steel, JFE Holdings, POSCO Holdings, Baosteel",
-    "why": "Large caps. GOES is plausibly material for none of them in earnings terms. Product unverified for Nippon Steel (the US Steel 10-K shows Big River with a non-grain-oriented line, not GOES). JFE/JSW JV figures (JPY 120bn, 350 kt) are trade press only. POSCO's 20-F lists the POSCO-Poggenamp electrical steel JV (verified) but shows no GOES volume."
+    "why": "[note kept private]"
    },
    {
     "name": "JSW Steel",
@@ -34816,7 +34302,7 @@
    },
    {
     "name": "Siemens Energy, GE Vernova, Hitachi Energy (Hitachi Ltd), Eaton, Siemens AG, ABB, Mitsubishi Electric, Kyocera, Meidensha",
-    "why": "Either buyers/OEMs (Siemens Energy, GE Vernova) or mega-caps with negligible exposure to a single component line. Hitachi Energy bushing capex ([withheld] total, [withheld] initial per the Tennessee state release) is a management projection with mid-2027 timing. Meidensha rose about [withheld] from July to October 2026, and its interrupter scale is unknown."
+    "why": "[note kept private]"
    },
    {
     "name": "Hubbell (HUBB)",
@@ -34828,7 +34314,7 @@
    },
    {
     "name": "Chengdu Xuguang Electronics (600353)",
-    "why": "Mixed company whose market value is driven by aluminum nitride ceramics and AI-chip packaging themes. Interrupters are a minor line, and the verifier dropped it from the CuCr and envelope nodes."
+    "why": "[note kept private]"
    },
    {
     "name": "Ube Material Industries, Maruwa, Jiangyin Electrical Alloy, ABB in-house CuCr",
@@ -34844,7 +34330,7 @@
    },
    {
     "name": "Eaton, Hubbell, GE Vernova, ABB, Siemens, Siemens Energy, Schneider, Hitachi, Mitsubishi Electric, Vertiv, nVent",
-    "why": "Large caps where this chain is a minor share of revenue; Hubbell already on the engine's list for this chain."
+    "why": "[note kept private]"
    },
    {
     "name": "Hyosung Heavy, HD Hyundai Electric, LS Electric, Iljin, TBEA, Sieyuan, China XD, CG Power, Hitachi Energy India, TARIL",
@@ -34894,18 +34380,18 @@
   "chain_findings": [
    "The clearest hard constraint is at the transformer level, not the materials level. A Presidential proclamation quoted in the US Steel 10-K says transformers are in short supply, and steel derivative tariffs were extended to certain transformers. Wood Mackenzie lead times (128 weeks for power transformers, 144 weeks for GSUs) are hypothesis.",
    "GOES is regionally tight, not globally tight. The US is the supply-constrained region (Cleveland-Cliffs Butler is the only US source; expansion finishes early 2028, DOE schedule 2029). China has surplus low-end capacity (prices near the bottom in April 2026, more than 2 Mt more awaiting commissioning 2026-2030), and thyssenkrupp cut GOES output in Europe because of Asian imports. Premium domain-refined Hi-B is held by about 4-6 firms (Nippon Steel, JFE, POSCO, Baosteel, thyssenkrupp, partly Cliffs), which is not verified.",
-   "The strongest-sounding bottleneck evidence is for HV bushings ([withheld] kV delivery more than [withheld] months at GE Vernova India; two-year leadtimes in a Trench interview), but it is all hypothesis and the leading makers (Hitachi Energy, Trench, MR) are private or buried inside mega-caps. Listed pure-ish exposure is scarce (Yash Highvoltage, CG Power).",
+   "[note kept private]",
    "OLTC is the most concentrated node (top 3 about 82.5% of revenue, a broker-derived figure), and the one listed non-captive maker found is Huaming. MR is family-owned. OLTC lead times conflict (10-16 weeks marketed by MR versus 65-90 weeks for vacuum OLTCs per a single estimate), so the bottleneck is unproven.",
    "Upstream materials nodes (CuCr, ceramic envelopes, MgO separator, nonwoven web, crepe paper) show no shortage, allocation or price-increase evidence. Baoguang's own report cites price pressure in vacuum switches. These nodes are plausible suppliers rather than demonstrated bottlenecks. Do not treat them as constraints without new evidence.",
-   "SEC full-text search found no US filer mentioning tap changers, and the only bushing maker among US filers is Standex (a single sentence). The constrained supply base is therefore mostly non-US, unlisted or inside mega-caps, and discovery would need exchange filings in China, Japan and India. I did not have access to them: no web searches were used and no non-SEC filing was read, so the Asian candidates rest on the upstream agents' search snippets.",
-   "Unchecked: no WebSearch was used by me. Market caps are all null (no source stating market capitalization with a date was read); Yash Highvoltage's aggregator figure is excluded.",
+   "[note kept private]",
+   "[note kept private]",
    "The binding constraints are finished-equipment capacity (large power and distribution transformers, MV switchgear), not the upstream sub-parts. For nearly every node mapped upstream (alumina powder, brazing and sintering furnaces, spunbond lines, kilns, lasers, cold-rolling mills, epoxy) the pass found no shortage evidence, and several (lasers, epoxy) show overcapacity and price pressure.",
    "SEC filings confirm integrated US data-center electrical makers: Forgent (10-K, FY ended June 2026) says it makes MV switchgear and dry-type transformers in-house to offer short lead times, and Powell (10-K filed 2026-11-17) lists PCRs, e-houses, arc-resistant switchgear and MV breakers; both are new to the engine and not on the earlier shortlist.",
    "Vertical integration is the differentiator: companies that make both transformers and switchgear in-house (Forgent) can quote shorter lead times than integrators that buy transformers, which links the dist-xfmr and mv-switchgear nodes.",
-   "Large power transformer capacity is held mostly by non-US listed makers (Korean, Japanese, European, Chinese, Indian) with no SEC filings; public-company coverage of lpt through EDGAR alone is thin, so exchange filings are needed. Only AMSC (via Comtrafo, Brazil) offers a small-cap US-listed transformer maker found here.",
+   "[note kept private]",
    "Naphthenic transformer oil is a niche inside refiners: Calumet and Martin Midstream (Smackover, 7,700 bpd) are the US-listed makers found, but transformer oil is a small part of their output and the filings do not quantify it.",
-   "Copper bar and busbar stock appears unconstrained as a part; the only dedicated public maker found by SEC search is Xinxu (tiny Nasdaq-listed Chinese filer), and the exposure is copper price, not scarcity.",
-   "Not checked: web search budget unused and no market caps read, so all market caps are null and shortage claims from the map (Wood Mackenzie deficits, Hitachi pressboard doubling, amorphous lead times) remain hypothesis.",
+   "[note kept private]",
+   "[note kept private]",
    "Cross-links: busbar/switchgear parts share copper and silver inputs with the vacuum interrupter chain nodes (cu-cr-contact, Baoguang), and vacuum furnace makers (PVA TePla, SECO/WARWICK, ALD/AMG) also appear in the gas-turbine and aero-engine chains' LMC furnace nodes, competing for the same furnace capacity."
   ],
   "source": "research/chains/raw/electrical-distribution-deepen-1.json"
@@ -34980,5 +34466,41 @@
    "name": "On-load tap changers and de-energized tap changers for power transformers"
   }
  ],
- "map_notes": "Value-capture view, mostly hypothesis. (1) Binding constraint is not the OEM final assembly alone. It is the upstream: GOES (very few makers, Cleveland-Cliffs the sole US producer), HV bushings and OLTCs (small, partly private/foreign oligopolies), plus factory/test capacity; new OEM plants only arrive 2027-2029. (2) Listed names outside the big OEMs that look like candidates, ranked by evidence in hand: Cleveland-Cliffs (CLF; GOES; new_to_engine per grep, 10-Q 2026-10-20 read in part), Worthington Steel (WS; transformer core laminations, Monterrey transformer-core ramp; 10-K 2026-07-30 read, new_to_engine), Forgent (FPS; IPO Feb 2026; transformers plus switchgear; 10-K 2026-09-15 read), Powell (POWL; $2.7B backlog 8-K 2026-11-16, URL seen but not opened), AZZ, nVent, ESCO (DGA), Compass Diversified (Arnold thin metals, weak), AMSC (small transformers up to 245kV, per 10-K snippet). Foreign candidates need checks: Shanghai Huaming (OLTC), Proterial (Metglas), JFE/Nippon Steel/POSCO (GOES), Hyosung Heavy, HD Hyundai Electric, LS Electric. None checked in primary sources; known.txt returned no hits for most of these, but the file is small (477 rows). (3) User start companies: Broadwind (BWEN) is a weak fit. Its Q3 2026 release (web summary of https://www.morningstar.com/news/globe-newswire/9875868/broadwind-announces-third-quarter-2026-results) shows revenue $22.3M, backlog $37.8M, Industrial Solutions gearing for gas turbines; heavy fabrication reclassified to discontinued, Abilene facility sold; no transformer or data center mention found. SEC search for 'Broadwind' with 'transformer' returned 0 hits. Its link is via gas turbines (on-site power), not transformers. Market cap not found; stays null. MCM resolved as Mission Critical Group (MCG): private, it appears as a portfolio loan name in BDC 10-Qs (Main Street, MSC Income Fund, Monroe Capital Income Plus, First Eagle Private Credit, Nov 2026) and announced a merger with CORE Transformers on 2026-07-24 (press via financialcontent/datacenter.news, hypothesis). Not investable directly; its public-market exposure is via Main Street (MAIN) and similar BDCs, which is weak. I could not confirm that MCM means Mission Critical Group; flag as an assumption. (4) Not checked, or tools returned nothing: SEC full-text returned 0 hits for on-load tap changer, transformer bushings, pressboard, vacuum interrupters, natural ester, which is itself a finding: the specialist component makers are mostly private or foreign (MR, Weidmann, Trench, Nynas, Cargill) and file nothing with the SEC. Web budget (6 of 6) is used. All market caps are null; no figure was found. Quote tool sometimes returned XBRL header junk for Forgent/Cleveland-Cliffs; evidence quoted came only from sentences that read cleanly. Ordering for next-pass depth: goes, hv-bushings, oltc, then core-lines, winding-wire."
+ "map_notes": "[note kept private]",
+ "splits": [
+  {
+   "node_id": "oltc",
+   "name": "ABB / Mitsubishi Electric (vacuum interrupters)",
+   "into": [
+    "ABB",
+    "Mitsubishi Electric"
+   ]
+  },
+  {
+   "node_id": "high-purity-alumina-powder",
+   "name": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+   "into": [
+    "Shaanxi Baoguang",
+    "Chengdu Xuguang"
+   ]
+  },
+  {
+   "node_id": "dist-xfmr",
+   "name": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+   "into": [
+    "Iljin Electric",
+    "Jeryong Electric",
+    "Kwangmyung Electric"
+   ]
+  },
+  {
+   "node_id": "hydrogen-atmosphere-and-refractories",
+   "name": "Linde plc / Air Liquide / Air Products",
+   "into": [
+    "Linde plc",
+    "Air Liquide",
+    "Air Products and Chemicals"
+   ]
+  }
+ ]
 }

@@ -145,17 +145,6 @@
        "source_type": "web_snippet"
       },
       "class": "hypothesis"
-     },
-     {
-      "claim": "Chinese industry research says domestic builders lag in control software and precision weighing for VAR, so Chinese casters import from ALD (Germany) or Consarc (US); implies few qualified suppliers.",
-      "source": {
-       "url": "https://cj.sina.com.cn/articles/view/7426890874/1baad5c7a001014vmx",
-       "says": "Domestic vacuum arc furnaces are weak in control software and weighing; imports from ALD or Consarc.",
-       "class": "hypothesis",
-       "date": "undated",
-       "source_type": "web_snippet"
-      },
-      "class": "hypothesis"
      }
     ],
     "pricing_power": [
@@ -269,7 +258,7 @@
      "ticker": "SWG",
      "exchange": "Warsaw Stock Exchange",
      "market_cap_usd": null,
-     "market_cap_source": "Context file states [withheld] around 2026-11-07, not confirmed by me; left null pending verification and FX conversion.",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "sec_filer": false
@@ -281,15 +270,7 @@
      "country": "USA (Rancocas NJ)",
      "makes": "VIM, VAR, EBCHM, DS/SX furnaces.",
      "position": "Major Western builder",
-     "evidence": [
-      {
-       "url": "https://cj.sina.com.cn/articles/view/7426890874/1baad5c7a001014vmx",
-       "says": "Chinese casters import vacuum arc furnaces from ALD or Consarc.",
-       "class": "hypothesis",
-       "date": "undated",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null,
      "new_to_engine": false,
@@ -338,15 +319,7 @@
      "status": "unknown",
      "country": "China",
      "makes": "Domestic vacuum melting and DS furnaces; not found as a listed company, still behind Western makers in control software.",
-     "evidence": [
-      {
-       "url": "https://cj.sina.com.cn/articles/view/7426890874/1baad5c7a001014vmx",
-       "says": "Domestic furnaces weak in control and weighing.",
-       "class": "hypothesis",
-       "date": "undated",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null,
      "new_to_engine": true
@@ -439,7 +412,7 @@
     "Builder-disclosed DS/SX furnace lead times and unit prices",
     "Chinese listed furnace makers (A-share) and Japanese/Korean DS builders beyond ULVAC",
     "PVA TePla turbine exposure",
-    "AMG and SWG stated market caps with dates and FX",
+    "[note kept private]",
     "Howmet/PCC/DPC/Chromalloy statements that furnaces gate expansion (only Howmet 10-K captive-furnace line found)",
     "Seed crystals, grain selectors, ceramic shell slurries, HIP and VIM remelt ingot (parent-level, not researched)",
     "Customer investments in furnace builders: none found"
@@ -750,7 +723,7 @@
    "concentration": "Captive-dominated: Howmet, PCC, Doncasters and Chromalloy make most cores in-house; merchant cores come from a handful (Morgan/Certech, CoorsTek, Noritake, Avignon, Chinese makers). Not quantified.",
    "qualified_count": "unknown",
    "not_checked": [
-    "Market caps for all public makers (none sourced)",
+    "[note kept private]",
     "CoorsTek, Avignon Ceramics, Chromalloy details",
     "Chinese and Indian listed core makers (A-share search found none)",
     "Korean/Taiwan makers",
@@ -1006,15 +979,7 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/",
-       "says": "FY26 guidance upgrade driven by materials strength; H1 2026 orders up on aviation and power generation.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Bodycote",
@@ -1264,7 +1229,7 @@
    "not_checked": [
     "Web budget: 3 of 5 searches used.",
     "No primary-source read of Chromalloy, Linde, Oerlikon, Sulzer, Tocalo, Tosoh or Daiichi Kigenso; names and claims for several come from the chain map or task hint only.",
-    "No market caps found for any new-to-engine maker.",
+    "[note kept private]",
     "No coating-specific demand growth, capacity or price data; no EBC makers identified.",
     "Non-US coaters (China, India, Korea) and Chinese YSZ makers not searched.",
     "SEC full-text search is thin for this node; the SEC hits were Howmet, rare-earth miners and unrelated filers."
@@ -1281,9 +1246,9 @@
     "name": "Large water-cooled vacuum chambers, high-power induction power supplies and furnace control software",
     "product": "Sub-assemblies of VIM/DS/SX casting furnaces: water-cooled stainless vacuum chambers (typically 25-200+ kg melt class, up to 1700C+ nickel and cobalt melts), medium-frequency solid-state induction power supplies (hundreds of kW to MW class), vacuum pumping, withdrawal/mold-heater (Bridgman or LMC) mechanics, and PLC/thermal control and weighing software. Built to order per furnace.",
     "demand_growth_2030": {
-     "value": "unknown (no unit-level forecast found); proxy: turbine OEM slot reservations 122 GW at GE Vernova (Q3 2026) and SECO/WARWICK China DS/SX furnace orders in 2025",
+     "value": "[note kept private]",
      "class": "unknown",
-     "basis": "No furnace-unit demand series found. Proxies only: GEV backlog+reservations 122 GW; AMG Engineering backlog $366M at 30 Sep 2026 (down from $402M a year earlier). A market-report snippet cites 18-24 month lead times for DS furnaces (hypothesis, unopened).",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/",
@@ -1291,13 +1256,6 @@
        "class": "hypothesis",
        "source_type": "company_release",
        "date": "2025-09"
-      },
-      {
-       "url": "https://www.trivano.com/persbericht/772836-772836.html",
-       "says": "AMG Engineering order backlog $366M; entering site selection for US expansion; Q3 2026",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-11"
       }
      ]
     },
@@ -1341,30 +1299,7 @@
      "is_terminal": false
     },
     "priority": "medium",
-    "shortage_evidence": [
-     {
-      "claim": "AMG Engineering (ALD Vacuum) order backlog $366M at Q3 2026 vs $402M a year before; 'very strong' quarter, US expansion site selection under way",
-      "source": {
-       "url": "https://www.trivano.com/persbericht/772836-772836.html",
-       "says": "AMG Engineering ongoing high order backlog of $366 million; entering site selection for US expansion",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-11"
-      },
-      "class": "hypothesis"
-     },
-     {
-      "claim": "AMG Q3 2025: strong sales of turbine blade coating furnaces; Engineering orders $87M driven by induction furnaces",
-      "source": {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2025-11-05-amg-reports-strong-third-quarter-2025-results",
-       "says": "strong sales in Engineering of turbine blade coating furnaces; orders mainly induction furnaces",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025-11-05"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "expansions": [
      {
@@ -1544,15 +1479,7 @@
      "product_revenue_share": "unknown",
      "mentions_ai": "yes",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://stock3.com/news/pva-tepla-reitet-auf-der-ki-welle-auftragseingang-164-17061611",
-       "says": "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; 2026 revenue guidance EUR255-275M; no market cap found",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     }
    ],
    "children": [
@@ -1616,7 +1543,7 @@
    "concentration": "Few qualified DS/SX furnace builders (SECO/WARWICK, ALD/AMG, Consarc and a few Chinese in-house or domestic builders). Sub-assembly supplier data is not publicly disclosed.",
    "not_checked": [
     "Japanese, Korean and Chinese furnace builders (no search hit)",
-    "Market caps for SWG, AMG, PKOH, TPE",
+    "[note kept private]",
     "Primary-source reading of SECO/WARWICK and AMG releases (only search snippets)",
     "Inductotherm/Consarc ownership",
     "Capacity by maker",
@@ -1674,7 +1601,7 @@
     "priority": "medium",
     "shortage_evidence": [
      {
-      "claim": "Adjacent, NOT isostatic: GrafTech (EAF graphite electrodes) announced closure of its Monterrey Mexico plant (capacity after closure [withheld] kt/yr); press reports electrode price rises of [withheld]/t (March 2026) and at least [withheld] (Sept 2026). Shows synthetic-graphite tightness in the electrode segment only; no direct evidence for isostatic grades.",
+      "claim": "[note kept private]",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/931148/000093114826000085/a2026-3qearningspressrelea.htm",
        "says": "In September 2026, we announced the planned closure of our graphite electrode manufacturing facility in Monterrey, Mexico... annual graphite electrode production capacity expected to be approximately 127 thousand MT.",
@@ -1765,14 +1692,7 @@
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "product_revenue_share": "unknown",
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026",
-       "says": "Generic graphite market page; no Mersen-specific evidence read. Maker status comes from node context and background knowledge.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "sec_filer": false
     },
@@ -1788,14 +1708,7 @@
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "product_revenue_share": "unknown",
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026",
-       "says": "No SGL-specific evidence read; listing from node context and background knowledge.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "sec_filer": false
     },
@@ -1845,7 +1758,7 @@
      "ticker": "ENTG",
      "country": "United States",
      "makes": "POCO specialty fine-grain graphite, mainly semiconductor and EDM",
-     "position": "US specialty graphite; large cap",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "yes",
      "market_cap_usd": null,
@@ -1973,7 +1886,7 @@
    "concentration": "Isostatic graphite appears concentrated in a few Japanese and Western makers (Toyo Tanso, Tokai Carbon, Ibiden, SGL, Mersen, Entegris/POCO, Schunk) plus a growing Chinese tier; unverified, from background knowledge.",
    "qualified_count": "unknown; casting-specific qualified count not found",
    "not_checked": [
-    "Market caps for all public makers (none sourced; all null)",
+    "[note kept private]",
     "Primary-source confirmation of any maker's isostatic graphite capacity, revenue share or DS/SX customer link",
     "Qualification time and lead times for hot-zone parts",
     "Isostatic graphite price trend and allocation",
@@ -2117,7 +2030,7 @@
      "status": "public",
      "ticker": "HWM",
      "exchange": "NYSE",
-     "makes": "Captive core dies and core injection for its own airfoils (large cap, one line)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://patents.google.com/patent/US11541452",
@@ -2215,7 +2128,7 @@
     }
    ],
    "not_checked": [
-    "Real market caps for all public names",
+    "[note kept private]",
     "Whether Gardner entity is public or private and its ownership",
     "Die lead times and prices",
     "Japanese/Korean die makers (no results)",
@@ -2349,13 +2262,6 @@
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
        "says": "Zircon is used ... in refractories, as molding sand in foundries; weak Chinese ceramics demand and rising Chinese zircon sand output add to global supply",
-       "class": "verified",
-       "source_type": "sec_filing",
-       "date": "2026-02-20"
-      },
-      {
-       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
-       "says": "Aggregate market value of shares held by non-affiliates at 2025-06-30 was about $613 million (float, NOT market cap; not used)",
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-02-20"
@@ -2561,7 +2467,7 @@
      "kind": "raw_material",
      "relation": "input",
      "constrained": "yes",
-     "constraint_basis": "Zircon is a co-product; output is set by titanium feedstock mining, not zircon demand. Iluka Q2 2026 zircon production fell (per summaries), Kenmare H1 2026 primary zircon down [withheld], and Iluka's Q3 contracted price rises [withheld]/t on top of [withheld]/t in Q2. Hypothesis class (search summaries).",
+     "constraint_basis": "[note kept private]",
      "why": "The raw feed for calcining and milling; tight ex-China supply drives price",
      "known_makers": [
       "Iluka (ASX:ILU)",
@@ -2607,7 +2513,7 @@
    "expansions": "[]",
    "shortage_evidence": "[{\"claim\":\"Iluka Q2 2026 contracted zircon sand price US$1,546/t (up US$55/t), Q3 average to rise US$215/t; management attributes to supply tightness\",\"class\":\"hypothesis\",\"date\":\"2026-07-28\",\"source\":{\"url\":\"https://announcements.asx.com.au/asxpdf/20260728/pdf/0723lrry1qs81t.pdf\",\"says\":\"Search-result summary of Iluka Q2 review (not opened)\",\"class\":\"hypothesis\",\"source_type\":\"exchange_filing\",\"date\":\"2026-07-28\"}},{\"claim\":\"Kenmare: zircon prices improving, supply-led, tighter availability outside China; 2026 H1 primary zircon down 26%\",\"class\":\"hypothesis\",\"date\":\"2026-10-15\",\"source\":{\"url\":\"https://www.miningweekly.com/article/ilmenite-market-conditions-remained-challenging-zircon-market-continued-to-tighten-in-q3-kenmare-2026-10-15\",\"says\":\"Zircon market continued to tighten in Q3\",\"class\":\"hypothesis\",\"source_type\":\"trade_press\",\"date\":\"2026-10-15\"}},{\"claim\":\"Counter-signal: Tronox says Chinese ceramics demand is weak and Chinese domestic zircon sand output is rising, adding to supply\",\"class\":\"verified\",\"date\":\"2026-02-20\",\"source\":{\"url\":\"https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm\",\"says\":\"weakening demand in domestic Chinese ceramics end-market and increase in domestic Chinese zircon sand production\",\"class\":\"verified\",\"source_type\":\"sec_filing\",\"date\":\"2026-02-20\"}}]",
    "not_checked": [
-    "Market caps of all public makers (only Tronox non-affiliate float found, not usable)",
+    "[note kept private]",
     "Casting-grade flour capacity by maker and world total",
     "Capacity expansion announcements for calcining/milling specifically",
     "Customer qualification times and prepayments or long-term agreements for flour",
@@ -2698,7 +2604,7 @@
      "market_cap_usd": null,
      "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "product_revenue_share": "Sensors segment $38.4M of $85.1M GAAP Q3 FY2026 revenue (~45%, my calculation); load-cell/weighing portion of that and the furnace-weighing slice are unknown.",
+     "product_revenue_share": "[note kept private]",
      "position": "Component maker (generic weighing); furnace link unconfirmed",
      "confidence": "low",
      "evidence": [
@@ -2708,13 +2614,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-02-27"
-      },
-      {
-       "url": "https://finviz.com/news/415145/vpg-reports-third-quarter-adjusted-revenue-of-874-million-orders-exceed-100-million-and-reflect-continued-strength-in-key-markets",
-       "says": "Sensors Q3 2026 revenue $38.4M (+21.3%), bookings $51.7M record, book-to-bill 1.35.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
       }
      ]
     },
@@ -2728,7 +2627,7 @@
      "mentions_ai": "unknown",
      "makes": "DS/SC and VIM furnaces with in-house PLC/PC control and closed-loop temperature and withdrawal control.",
      "market_cap_usd": null,
-     "market_cap_source": "Chain context cites [withheld] ~2026-11-07; not re-verified here.",
+     "market_cap_source": "[note kept private]",
      "product_revenue_share": "unknown",
      "position": "Builder with in-house controls",
      "confidence": "medium",
@@ -2830,7 +2729,7 @@
     "Eurotherm/Schneider, Siemens, Watlow, Advanced Energy (Mikron/LumaSense), Mettler-Toledo, Minebea/HBM and Japanese/Korean/Taiwanese control vendors: no evidence searched",
     "Chinese furnace builders (e.g. Shenyang Vacuum Technology) and their control suppliers",
     "Furnace-level lead times and pricing",
-    "VPG market cap as of December 2026 (only Aug 2026 aggregator figure)",
+    "[note kept private]",
     "Hot-zone graphite suppliers"
    ],
    "web_searches_used": 5,
@@ -3074,7 +2973,7 @@
    ],
    "concentration": "Few named Western builders (Inductotherm, Ajax Tocco, Pillar, Trumpf, Ultraflex). I found no verified share data and no shortage evidence. The Chinese, Japanese, Korean and Indian induction vendors were not researched.",
    "not_checked": [
-    "Market caps (Park-Ohio is the only listed maker found, none stated)",
+    "[note kept private]",
     "Chinese, Japanese, Korean, Indian and European induction power supply makers (e.g. Otto Junker, ABB, EFD, Meidensha, Neturen, Electrotherm)",
     "Capacity, lead times and expansions",
     "Which supplier the vacuum furnace builders actually buy from",
@@ -3137,20 +3036,7 @@
      "is_terminal": false
     },
     "priority": "high",
-    "shortage_evidence": [
-     {
-      "claim": "Yttrium oxide priced far higher outside China; one source cites about 125x Europe vs China, and the existing chain map cites a 75% drop in US yttrium shipments and coating firms pausing production (Reuters via Kitco, 2026-02-26).",
-      "source": {
-       "url": "https://www.miningweekly.com/article/how-obscure-yttrium-became-a-global-flashpoint---reuters-column-2026-09-14",
-       "says": "Reuters column on yttrium as a global flashpoint (title only seen in search results; not opened).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09-14"
-      },
-      "class": "hypothesis",
-      "date": "2026-09"
-     }
-    ],
+    "shortage_evidence": [],
     "expansions": [
      {
       "company": "USA Rare Earth",
@@ -3352,7 +3238,7 @@
    ],
    "not_checked": [
     "YSZ powder capacity by maker",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Demand forecast to 2030",
     "Qualification lead times",
     "Japanese, Chinese, Korean maker coverage (Tosoh, Daiichi Kigenso, Chinese yttrium separators) not searched",
@@ -3513,7 +3399,7 @@
      "market_cap_source": "withheld: not from a filing (full value in private/)",
      "mentions_ai": "unknown",
      "new_to_engine": true,
-     "position": "Coal tar pitch supplier, listed small cap",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -3522,13 +3408,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-06"
-      },
-      {
-       "url": "https://disfold.com/company/koppers-holdings-inc/",
-       "says": "Market cap [withheld] USD",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-08-05"
       }
      ]
     },
@@ -3564,10 +3443,10 @@
      "ticker": "PSX",
      "country": "US",
      "makes": "Petroleum needle coke (specialty), named by GrafTech and Novonix as a producer/supplier",
-     "product_revenue_share": "negligible (large cap refiner)",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": true,
-     "position": "Large cap, one line only",
+     "position": "[note kept private]",
      "confidence": "high",
      "evidence": [
       {
@@ -3669,7 +3548,7 @@
     "Binder pitch makers in India, Japan, Korea, Europe (Himadri, Rain, Deza, Orlen)",
     "Whether isostatic graphite makers (Tokai Carbon, Toyo Tanso, SGL, Mersen, Ibiden, Entegris/Poco, Fangda) disclose coke/pitch shortages",
     "Fourth ex-China needle coke producer name (quote truncated)",
-    "Koppers CMC revenue share; GrafTech and Phillips 66 market cap",
+    "[note kept private]",
     "Real shortage or pricing evidence for isostatic-grade coke; 18-month lead time claim is unverified"
    ],
    "web_searches_used": 5,
@@ -3955,7 +3834,7 @@
    "not_checked": [
     "Number and lead times of large graphite CIPs globally",
     "Kobe Steel/Quintus ownership not verified",
-    "Market caps for all public makers not found",
+    "[note kept private]",
     "Chinese CIP and furnace makers (listed) not identified",
     "SEC search found no relevant filers apart from SCI Engineered Materials (own CIP, not a supplier) and NOVONIX (own graphitisation furnace)",
     "Japanese and Korean sources not searched"
@@ -4021,20 +3900,7 @@
      "is_terminal": false
     },
     "priority": "medium",
-    "pricing_power": [
-     {
-      "claim": "No hot-zone-specific price increase found. Adjacent: GrafTech raised graphite electrode prices (minimum 30% reported, Sept 2026); electrodes are a different grade.",
-      "source": {
-       "url": "https://www.morningstar.com/news/business-wire/20260904871949/graftech-announces-graphite-electrode-price-increase",
-       "says": "GrafTech announces graphite electrode price increase (title only; body not opened)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-04"
-      },
-      "class": "hypothesis",
-      "date": "2026-09"
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [
      {
       "claim": "ATI 10-K says graphite electrodes and helium/argon used in melting are at times limited and subject to price inflation. Adjacent product (melting electrodes), not hot-zone graphite.",
@@ -4047,18 +3913,6 @@
       },
       "class": "verified",
       "date": "2026-02-20"
-     },
-     {
-      "claim": "English and Japanese searches found no isostatic graphite allocation or lead-time stress. A Nasdaq/Benchmark piece describes graphite oversupply in 2025, and Toyo Tanso expects limited FY2026 recovery. This node is probably not a hard bottleneck today.",
-      "source": {
-       "url": "https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026",
-       "says": "Graphite market dominated by oversupply, trade disputes and Chinese control (search snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      "class": "hypothesis",
-      "date": "2026"
      }
     ],
     "expansions": [
@@ -4336,7 +4190,7 @@
    "customer_investments": [],
    "not_checked": [
     "Mersen, SGL and Tokai Carbon annual reports (no Euronext, Xetra or TSE filings reachable)",
-    "Market caps of all non-US makers",
+    "[note kept private]",
     "Any source naming graphite suppliers to ALD, Consarc, Retech, Seco/Warwick, PCC, Howmet, CPP",
     "DS/SX-specific graphite grades and purity specs",
     "Chinese isostatic graphite capacity and graphite export controls",
@@ -4354,39 +4208,16 @@
     "name": "High-current IGBT and SiC MOSFET power modules (1200V and above)",
     "product": "Isolated power modules, 1200V to 3300V class, 300 A to >1,000 A per module (62 mm, EconoDUAL/PrimePACK/XHP-type, or custom half-bridge/full-bridge/IPM), silicon IGBT with FWD or SiC MOSFET dies on DBC or AMB ceramic substrates with Cu baseplate, used as the switching element of 100-1000 kW class medium-frequency (1-10 kHz or higher with SiC) induction furnace inverters. Industrial grade, not automotive-qualified.",
     "demand_growth_2030": {
-     "value": "Unknown for induction-furnace use specifically. Broader power-semiconductor demand is rising on AI data centers (Infineon CEO reportedly expects ~EUR2.5bn AI data center revenue in FY2027). Induction furnace inverters are a tiny share of total module demand.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Only press-level (CLS / TMTPost) figures for AI data centers; nothing found for induction heating or vacuum casting furnaces. Their buying volume is negligible next to EV and data center demand; they compete for the same modules.",
-     "sources": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon price-hike coverage May 2026; AI data center deployment cited as cause of power switch shortages; CEO FY2027 AI revenue ~EUR2.5bn",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "No total capacity figure found. The binding constraint is 8-inch (200 mm) silicon wafer capacity: TrendForce forecasts global 8-inch capacity down ~2.4% in 2026, with contraction through at least 1H27; new capacity takes 2-3 years to ramp.",
      "class": "hypothesis",
-     "basis": "Chinese press summaries (Eastmoney/10jqka) of TrendForce; not read at primary level. Mitsubishi Electric earlier planned to double power semiconductor capacity over 5 years (JPY130bn, 2021 plan) with a 12-inch fab; not verified in a filing here.",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202602273656950791.html",
-       "says": "Cost pressure plus AI demand drive power semiconductor price hikes; 8-inch capacity tight",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02-27"
-      },
-      {
-       "url": "https://eetimes.itmedia.co.jp/ee/spv/2111/10/news066_2.html",
-       "says": "Mitsubishi Electric to invest JPY130bn over 5 years in power semiconductors, doubling capacity, 12-inch fab",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2021-11-10"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "qualification": {
      "requirements": "Furnace OEMs qualify modules per inverter platform: thermal cycling, short-circuit ruggedness, gate-driver and busbar compatibility, EMI/dv-dt. Industrial redesign to a different module footprint typically takes months to a couple of years. Drop-in footprints (62 mm, EconoDUAL) are multi-sourced, so second-sourcing is easier than for custom IPMs. Not verified by a source.",
@@ -4425,30 +4256,6 @@
     "priority": "low",
     "shortage_evidence": [
      {
-      "claim": "Infineon issued second 2026 price notice (26 May, effective 1 July) citing AI data center deployment causing supply shortages of several power switches and ICs; first adjustment in April. Price rises of [withheld] reported across power semiconductors; automotive-grade Si IGBT [withheld] (TrendForce analyst).",
-      "class": "hypothesis",
-      "date": "2026-05",
-      "source": {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon price letter: AI-dedicated data center deployment causes supply shortage of several power switches and ICs",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      }
-     },
-     {
-      "claim": "Macmic (688711.SH) said it raised prices on some IGBTs by ~10%; many Chinese makers absorbed costs rather than follow.",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "Search result summarised by WebSearch: Macmic raised some IGBT prices ~10%",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
-      }
-     },
-     {
       "claim": "Tom's Hardware reports Infineon allegedly hiking prices on power switches amid AI boom.",
       "class": "hypothesis",
       "date": "2026",
@@ -4461,36 +4268,8 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Infineon able to push two price rounds in 2026; but Chinese domestic makers partly absorbing, limiting pricing power for the sector",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202602253653831114.html",
-       "says": "Infineon price hike triggers industry reshuffle; power semiconductor beneficiaries",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02-25"
-      },
-      "class": "hypothesis",
-      "date": "2026-02-25"
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
-     {
-      "company": "Mitsubishi Electric",
-      "what": "New power semiconductor plant in Fukuoka (design-to-production), full operation planned Oct 2026; 8-inch SiC wafer fab under construction in Kikuchi, Kumamoto (prototyping)",
-      "capex": "unknown (earlier plan JPY130bn/5 years from 2021)",
-      "timing": "Full operation Oct 2026",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://eetimes.itmedia.co.jp/ee/spv/2604/16/news070.html",
-       "says": "Mitsubishi Electric Fukuoka new power semiconductor plant, full operation from Oct 2026",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-04-16"
-      }
-     },
      {
       "company": "Infineon",
       "what": "EUR5bn Dresden Smart Power Fab (200/300 mm) start-up planned summer 2026; extra EUR500m to accelerate AI power capacity",
@@ -4504,21 +4283,6 @@
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2026"
-      }
-     },
-     {
-      "company": "StarPower (603290.SH)",
-      "what": "Convertible bond up to RMB1.5bn approved, mainly for automotive-grade SiC MOSFET module and GaN module capacity",
-      "capex": "up to RMB1.5bn",
-      "timing": "unknown",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "StarPower RMB1.5bn convertible bond approved for SiC/GaN module capacity",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
       }
      },
      {
@@ -4549,16 +4313,8 @@
      "ticker": "IFX",
      "country": "Germany",
      "makes": "IGBT and SiC modules (EconoDUAL, PrimePACK, XHP, 62 mm) - market leader in IGBT modules",
-     "position": "Largest power module maker; large cap, one line",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Infineon issued two 2026 price rounds, citing AI data center supply shortage",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      }
-     ],
+     "position": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "yes",
@@ -4665,22 +4421,14 @@
      "product_revenue_share": "unknown; power modules a minor line vs materials and devices. SEC full-text search returned no Wolfspeed hits, so no filing was read."
     },
     {
-     "name": "StarPower Semiconductor (\u65af\u8fbe\u534a\u5bfc\u4f53)",
+     "name": "StarPower Semiconductor (斯达半导体)",
      "status": "public",
      "exchange": "SSE",
      "ticker": "603290",
      "country": "China",
-     "makes": "IGBT modules (1200V-1700V) for industrial, new energy, EV; SiC modules; 2025 revenue RMB4.012bn (+18.3%)",
-     "position": "Largest Chinese IGBT module maker; RMB1.5bn convertible approved for SiC/GaN module capacity",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "StarPower 2025 revenue RMB4.012bn; RMB1.5bn convertible for SiC/GaN modules",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
-      }
-     ],
+     "makes": "[note kept private]",
+     "position": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "mentions_ai": "unknown",
@@ -4688,22 +4436,14 @@
      "product_revenue_share": "IGBT/SiC modules are essentially the whole business (module maker), but induction share unknown"
     },
     {
-     "name": "Macmic Science & Technology (\u5b8f\u5fae\u79d1\u6280)",
+     "name": "Macmic Science & Technology (宏微科技)",
      "status": "public",
      "exchange": "SSE STAR",
      "ticker": "688711",
      "country": "China",
      "makes": "IGBT and fast-recovery diode modules, SiC modules",
-     "position": "Small-cap Chinese IGBT module maker; raised some IGBT prices [withheld] in 2026",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-       "says": "Macmic raised some IGBT prices ~10%",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-12"
-      }
-     ],
+     "position": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "mentions_ai": "unknown",
@@ -4741,7 +4481,7 @@
      "ticker": "LFUS",
      "country": "US",
      "makes": "IGBT and SiC power semiconductors and modules (IXYS heritage); SEC search flags Littelfuse as IGBT maker (10 hits)",
-     "position": "Mid-cap; power modules a minority of revenue",
+     "position": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/889331/000162828026067807/lfus-20260926.htm",
@@ -4765,16 +4505,8 @@
      "ticker": "STM",
      "country": "Switzerland/France/Italy",
      "makes": "SiC MOSFET and IGBT devices and modules (ACEPACK)",
-     "position": "Top-4 power semiconductor firm per Omdia (via CLS); large cap, one line",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Omdia lists Infineon, onsemi, STMicroelectronics, Mitsubishi Electric as top four power semiconductor suppliers",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05"
-      }
-     ],
+     "position": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "mentions_ai": "yes",
@@ -4924,7 +4656,7 @@
    "concentration": "Large-module supply concentrated in about five or six firms (Infineon, Mitsubishi Electric, Fuji Electric, Semikron Danfoss, onsemi/ST, plus Chinese StarPower and Macmic); roughly based on press rankings (Omdia, Yole), unverified. Furnace OEMs are minor buyers.",
    "qualified_count": "At least 8 credible module makers for 1200V+ (Infineon, Mitsubishi, Fuji, Semikron Danfoss, Wolfspeed, StarPower, Macmic, Littelfuse and others); standard footprints are multi-sourced.",
    "not_checked": [
-    "Market caps for all public makers (none found as stated market capitalisation; all null)",
+    "[note kept private]",
     "Wolfspeed filings (SEC full-text search returned no Wolfspeed hits; evidence from a search snippet only)",
     "Fuji Electric, Semikron Danfoss, Hitachi Energy, Korean (e.g. Hyundai/Jusung), Taiwanese and Indian module makers not searched",
     "Littelfuse and ST passages not readable",
@@ -4990,12 +4722,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "corrections": "Cited URL is a generic graphite market page with no Mersen content. No primary source read. Graphite hot-zone input, not DS/SX equipment.",
-     "product_evidence": {
-      "url": "https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026",
-      "says": "Generic market page, nothing Mersen-specific.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5006,12 +4733,7 @@
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "corrections": "No SGL-specific evidence read; generic market page cited.",
-     "product_evidence": {
-      "url": "https://www.nasdaq.com/articles/graphite-market-forecast-top-trends-graphite-2026",
-      "says": "Generic market page, nothing SGL-specific.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5151,7 +4873,7 @@
      "product": "unverified",
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "corrections": "Duplicate of earlier Toyo Tanso entry; aggregator snippets only. Financial figures are hypothesis.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://edinetdb.jp/company/E01223/text?fy=2025",
       "says": "FY2025 sales 46,189m JPY (snippet).",
@@ -5248,36 +4970,24 @@
     },
     {
      "node_id": "sic-igbt-power-modules",
-     "name": "StarPower Semiconductor (\u65af\u8fbe\u534a\u5bfc\u4f53)",
+     "name": "StarPower Semiconductor (斯达半导体)",
      "listing": "SSE:603290",
      "product": "unverified",
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "corrections": "News snippet only.",
-     "product_evidence": {
-      "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-      "says": "2025 revenue RMB4.012bn.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-07-12"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
      "node_id": "sic-igbt-power-modules",
-     "name": "Macmic Science & Technology (\u5b8f\u5fae\u79d1\u6280)",
+     "name": "Macmic Science & Technology (宏微科技)",
      "listing": "SSE STAR:688711",
      "product": "unverified",
      "verdict": "keep_flagged",
      "market_cap_usd": null,
      "corrections": "Price increase is a news claim, hypothesis.",
-     "product_evidence": {
-      "url": "https://finance.sina.cn/stock/jdts/2026-07-12/detail-inihpucx7855644.d.html",
-      "says": "Macmic raised some IGBT prices ~10%.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-07-12"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5361,7 +5071,7 @@
      "product": "unverified",
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "corrections": "10-K confirms carbon pitch (verified), but isostatic binder use is unconfirmed. Market cap of [withheld] from the disfold aggregator is hypothesis, so set to null.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1315257/000131525726000058/kop-20260930.htm",
       "says": "CMC segment is primarily a manufacturer of creosote, carbon pitch, naphthalene and carbon black feedstock.",
@@ -5370,7 +5080,7 @@
       "source_type": "sec_filing"
      },
      "agreements": [],
-     "market_cap_source": "disfold.com aggregator (not accepted)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null
     },
     {
@@ -5380,7 +5090,7 @@
      "product": "unverified",
      "verdict": "keep_flagged",
      "market_cap_usd": null,
-     "corrections": "Search found ALD is the AMG Engineering division making turbine blade coating and crystallization furnaces, but no source describing DS/SX or LMC furnaces specifically. Backlog and Hanau expansion claims are hypothesis (snippet/trade press). No market cap found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://amg-nv.com/wp-content/uploads/AMG-Fact-Sheet_AMG-Engineering_230607.pdf",
       "says": "AMG fact sheet (2023): vacuum metallurgical processes allow large-scale mass production of turbine blades; ALD is AMG Engineering (search summary).",
@@ -5421,12 +5131,7 @@
      "verdict": "drop",
      "market_cap_usd": null,
      "corrections": "Private, no listed parent; only a Chinese web snippet.",
-     "product_evidence": {
-      "url": "https://cj.sina.com.cn/articles/view/7426890874/1baad5c7a001014vmx",
-      "says": "Chinese casters import vacuum arc furnaces from ALD or Consarc.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5452,7 +5157,7 @@
      "product": "confirmed",
      "verdict": "keep",
      "market_cap_usd": null,
-     "corrections": "Parent of Retech; DS/SC product confirmed by company release on JetCaster DS/SC and the March 2026 Retech DS order. Chinese contracts are company releases with unnamed counterparties; no values. Classes stay hypothesis as pages were not opened. No market cap found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.secowarwick.com/en/news/secowarwick-signs-a-new-contract-in-the-chinese-aviation-sector/",
       "says": "Contract with Chinese aviation company for a Vector vacuum furnace and a JetCaster for DS and SC castings (search listing).",
@@ -5519,7 +5224,7 @@
      "product": "unverified",
      "listing": "NYSE:TROX (not contradicted)",
      "market_cap_usd": null,
-     "market_cap_source": "Only non-affiliate float (about $613M at 2025-06-30) found; float is not market cap, not used",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
       "says": "Zircon is used in refractories, as molding sand in foundries; foundry applications use zircon for high-quality castings where accurate sizing is crucial (aerospace etc.). The phrase 'investment casting' does not appear. Tronox sells zircon as a mineral sands co-product.",
@@ -5611,7 +5316,7 @@
       "source_type": "company_site"
      },
      "agreements": [],
-     "corrections": "Undated datasheet could be legacy; fused silica is not calcined zircon and immaterial to a very large cap. Confirm the product is still sold.",
+     "corrections": "[note kept private]",
      "class_corrections": []
     },
     {
@@ -5855,7 +5560,7 @@
      "product": "confirmed",
      "listing": "EPA:SGO (not re-verified in a filing; no 2025-26 delisting known)",
      "market_cap_usd": null,
-     "corrections": "Saint-Gobain Coating Solutions sells YSZ thermal spray powders (8YSZ #204, #204HP, 20YSZ #202) and states 20YSZ is used for thermal barriers in hot zones of aircraft and industrial gas turbines. Source is the company product page and datasheets (primary, company_site), dated about 2022; I saw it only as a search result with summary, not opened, so evidence class is conservative. Market cap not found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.coatingsolutions.saint-gobain.com/products/thermal-spray/plasma-spray/powders/zirconia-based",
       "says": "Zirconia-based thermal spray powders including 8YSZ (204) and 20YSZ (202) for thermal barrier applications in gas turbines",
@@ -5933,7 +5638,7 @@
      "product": "confirmed",
      "listing": "NYSE:HWM",
      "market_cap_usd": null,
-     "corrections": "10-K FY2025 (filed 2026-02-12) states Howmet produces investment castings, advanced coatings, seamless rings and forgings, and offers airfoils with advanced cooling and coatings. Confirmed as in-house coater and captive user, not a merchant powder seller. Market cap not found in sources read.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
       "says": "Produces ... investment castings, advanced coatings, seamless rings, forgings; airfoils with advanced cooling and coatings for extreme temperature applications",
@@ -5951,7 +5656,7 @@
      "product": "unverified",
      "listing": "Parent Linde plc NYSE:LIN (and Frankfurt); subsidiary not separately listed",
      "market_cap_usd": null,
-     "corrections": "Linde 10-K exhibit 21 (2026-02-25) confirms the subsidiaries 'Praxair Surface Technologies Montreal L.P.' and 'Linde Advanced Material Technologies Inc.' exist. That confirms the entities only, not hot-section coating products. Aviation Week marketplace page is an aggregator snippet. Whether Linde still owns this business (divestiture) unchecked.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lindeplc10k-ex2101.htm",
       "says": "Subsidiary list includes Praxair Surface Technologies Montreal L.P. and Linde Advanced Material Technologies Inc.",
@@ -5973,17 +5678,11 @@
      "market_cap_usd": null,
      "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "corrections": "Oerlikon Metco is a subsidiary of OC Oerlikon, shown in SEC filings (COSCIENS 20-F, 2026-03-25). No primary source read here that it sells YSZ/MCrAlY powders today; the Edison note is an analyst piece. Market cap is aggregator-only so it is hypothesis, not a stated primary figure; no FX rate given by source. Do not treat as a confirmed stated market cap.",
-     "product_evidence": {
-      "url": "https://www.edisongroup.com/spark/oerlikon-six-oerl-materials-strength-drives-fy26-guidance-upgrade/",
-      "says": "FY26 guidance upgrade driven by materials strength; aviation and power generation orders up (analyst)",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2026"
-     },
+     "corrections": "[note kept private]",
+     "product_evidence": null,
      "agreements": [],
      "class_corrections": [
-      "Market cap [withheld] is hypothesis (aggregator)."
+      "[note kept private]"
      ]
     },
     {
@@ -6068,7 +5767,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:USAR (not re-verified)",
      "market_cap_usd": null,
-     "corrections": "Q3 2026 earnings release (2026-11-09) states first yttrium oxide samples produced at Wheat Ridge in October 2026 and delivered to a major customer. This is sample/demo scale, not commercial supply, and not YSZ powder; relevance to TBC is as a yttria feedstock only. Market cap not found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm",
       "says": "In October 2026 delivered first commercial-grade yttrium oxide samples to a major customer from its demonstration plant at Wheat Ridge, CO",
@@ -6132,7 +5831,7 @@
     "market_cap_source": "not found in any source read",
     "market_cap_date": null,
     "open_questions": [
-     "Market capitalization unknown. It is a small-cap WSE name and probably inside the target size range, but that is not confirmed.",
+     "[note kept private]",
      "Turbine DS/SX share of the PLN 713.8M backlog and the order values are undisclosed.",
      "Which order customers are Western gas-turbine casters versus Chinese or aero buyers.",
      "Whether the backlog figure is accurate; it is snippet-only.",
@@ -6164,7 +5863,7 @@
      "Not an SEC filer, so no filing was read.",
      "DS/SX furnace share of Engineering revenue.",
      "Why the backlog declined y/y despite a 'very strong' quarter.",
-     "Market cap not found.",
+     "[note kept private]",
      "Whether AMG's lithium and vanadium businesses dominate earnings, which would make furnace news immaterial."
     ]
    },
@@ -6193,7 +5892,7 @@
     "open_questions": [
      "Core revenue and capacity.",
      "Whether Morgan has an offer pending or any change in status.",
-     "Market cap not found; probably small-cap.",
+     "[note kept private]",
      "Qualified core makers beyond Certech and the casters' captive core shops."
     ]
    },
@@ -6207,7 +5906,7 @@
      "vacuum-melting-casting-furnaces"
     ],
     "new_to_engine": false,
-    "why": "A listed vacuum furnace and crystal growing company named as a possible DS/SX furnace builder. It is worth a check only because it is a small-cap listed vacuum furnace maker. Earnings are driven mostly by semiconductor and crystal growing equipment, not turbine casting.",
+    "why": "[note kept private]",
     "evidence_strength": "weak",
     "constraint_evidence": "Verifier: keep_flagged. The cited evidence URL was SECO/WARWICK's homepage, unrelated to PVA TePla. DS/SX capability is unconfirmed. Low-priority watch item, not a validated candidate.",
     "primary_sources": [],
@@ -6216,7 +5915,7 @@
     "market_cap_date": null,
     "open_questions": [
      "Does PVA TePla build DS/SX or Bridgman furnaces for turbine casters at all?",
-     "Market cap and turbine share of orders."
+     "[note kept private]"
     ]
    },
    {
@@ -6230,7 +5929,7 @@
      "furnace-hot-zone-graphite-heaters"
     ],
     "new_to_engine": true,
-    "why": "A specialist isostatic graphite maker with sales of [withheld] in FY2025 (aggregator figure, hypothesis). Isostatic graphite is the material for hot-zone heaters and baffles in DS/SX furnaces, but this is a hot-zone input that follows the furnace installed base, not equipment. A Nasdaq/Benchmark piece describes graphite oversupply in 2025, and Toyo Tanso expects limited FY2026 recovery, so this node is probably not a hard bottleneck now. Watch-list name rather than a bottleneck play.",
+    "why": "[note kept private]",
     "evidence_strength": "weak",
     "constraint_evidence": "Verifier: keep_flagged, product unverified. Evidence is a trade-press summary (Toyo Tanso raising isostatic base-material capacity about 30% at its Kagawa plant in 2024) and an unopened profile page. No evidence of isostatic graphite allocation or price increases. The GrafTech electrode price rises are a different grade.",
     "primary_sources": [
@@ -6242,7 +5941,7 @@
     "market_cap_date": null,
     "open_questions": [
      "Share of sales going to casting and vacuum furnaces.",
-     "Market cap not found.",
+     "[note kept private]",
      "A Japanese securities report (yuho) would settle the product and segment facts."
     ]
    }
@@ -6278,7 +5977,7 @@
    },
    {
     "name": "Howmet Aerospace (HWM)",
-    "why": "Confirmed as a captive caster and coater, but a large cap and not a merchant supplier. It is the buyer whose statements show the constraint, so it is evidence rather than a candidate."
+    "why": "[note kept private]"
    },
    {
     "name": "Chemours (CC)",
@@ -6286,7 +5985,7 @@
    },
    {
     "name": "Saint-Gobain, Linde, Oerlikon, Tosoh, DKKK, Tocalo, Sulzer, Sandvik, Bodycote",
-    "why": "Large or diversified caps where the coating or powder product is immaterial. The verifier found the cited URL irrelevant for Tosoh, Sulzer, Tocalo and Sandvik. Saint-Gobain YSZ powder confirmed from a company page but immaterial to the group. Oerlikon market cap is aggregator-only."
+    "why": "[note kept private]"
    },
    {
     "name": "Vishay Precision Group, Park-Ohio, Wolfspeed, StarPower, Macmic, Infineon and other power-module and induction names",
@@ -6294,7 +5993,7 @@
    },
    {
     "name": "GrafTech, Phillips 66, Koppers",
-    "why": "Evidence is electrode-grade coke. Koppers isostatic binder use is unconfirmed and its [withheld] market cap was nulled by the verifier."
+    "why": "[note kept private]"
    },
    {
     "name": "Tronox, Iluka, Kenmare, Rio Tinto, 3M, Imerys",
@@ -6312,10 +6011,10 @@
   "chain_findings": [
    "The real bottleneck is single-crystal/DS casting capacity and the 2-year equipment lead time to add it (Howmet statement in the engine context), more than any one input. The only builder-side evidence is order flow: SECO/WARWICK vacuum sales +52% y/y, Centorr's record backlog (private), and the 18 Mar 2026 Retech turbine VIM order. No builder discloses lead times, prices or prepayments.",
    "Only 3 Western DS/SX furnace builders were identified: ALD (listed via AMG), Retech (listed via SECO/WARWICK) and Consarc (private). Only SECO/WARWICK is a near pure-play with a company release on turbine casting. Chinese casters reportedly import from ALD or Consarc, but that is Chinese industry research and hypothesis.",
-   "Sub-assembly nodes show no evidence of constraint: no shortage or price rise for induction power supplies, control software or load cells; none for core injection dies or presses; and graphite hot-zone supply looks oversupplied (Benchmark/Nasdaq piece; Toyo Tanso expects limited FY2026 recovery). GrafTech electrode price rises ([withheld] or more, Sept 2026) are a different grade and should not be read across.",
+   "[note kept private]",
    "Yttrium is a real input constraint (Reuters Feb 2026: US yttrium shipments down about 75% in 2026 versus 2025; two coating firms paused production, a third stopped selling yttrium oxide), but it is not confirmed at the part level. USA Rare Earth has only sample-scale yttrium oxide; the USAR-Dow offtake of April 2026 is the one verified contract term.",
    "Power modules (IGBT/SiC) are tight, with Infineon price notices in 2026 citing AI data center demand, but the driver is 8-inch wafer capacity in the broad market, not induction furnaces. They are multi-sourced and off the turbine bottleneck.",
-   "Evidence in this run is thin. Most claims stay hypothesis because the verifier could not open pages, and my SEC full-text searches for vacuum induction furnaces and DS/SX casting returned no useful filer hits. I did not use the web search budget. The list is therefore short on purpose: 5 names, one moderate and four weak. No market cap could be verified, so every market cap is null. Treat the list as a screen for follow-up, not a conclusion."
+   "[note kept private]"
   ],
   "private_watch": [
    {

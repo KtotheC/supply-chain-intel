@@ -1,0 +1,183 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "ndfeb-magnets": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical",
+     "label": "Shin-Etsu Chemical / Proterial / TDK",
+     "split_from": "Shin-Etsu Chemical / Proterial / TDK",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "4063",
+     "exchange": "TSE",
+     "listing_check": "TSE:4063 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Proterial",
+     "label": "Shin-Etsu Chemical / Proterial / TDK",
+     "split_from": "Shin-Etsu Chemical / Proterial / TDK",
+     "why": "[note kept private]",
+     "status": "private",
+     "country": "Japan"
+    },
+    {
+     "name": "TDK Corporation",
+     "label": "Shin-Etsu Chemical / Proterial / TDK",
+     "split_from": "Shin-Etsu Chemical / Proterial / TDK",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "6762",
+     "exchange": "TSE",
+     "listing_check": "TSE:6762 as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "ree-metallization-reduction": {
+   "makers": [
+    {
+     "name": "Shenghe Resources",
+     "label": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "split_from": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600392 (unverified)",
+     "exchange": "SSE",
+     "listing_check": "SSE:600392 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    },
+    {
+     "name": "Xiamen Tungsten (rare earth)",
+     "label": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "split_from": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600549 (unverified)",
+     "exchange": "SSE",
+     "listing_check": "SSE:600549 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    },
+    {
+     "name": "China Rare Earth Resources and Technology",
+     "label": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "split_from": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "000831 (unverified)",
+     "exchange": "SZSE",
+     "listing_check": "SZSE:000831 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    },
+    {
+     "name": "Other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "label": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "split_from": "Shenghe Resources, Xiamen Tungsten (rare earth), China Rare Earth Resources and Technology, other Chinese smelter-metallizers (Ganzhou/Jiangxi, Sichuan, Baotou)",
+     "why": "[note kept private]",
+     "status": "group",
+     "country": "China"
+    }
+   ]
+  },
+  "ree-solvent-extraction-separation": {
+   "makers": [
+    {
+     "name": "Solvay",
+     "label": "Solvay / Syensqo (La Rochelle)",
+     "split_from": "Solvay / Syensqo (La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SOLB",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Syensqo",
+     "label": "Solvay / Syensqo (La Rochelle)",
+     "split_from": "Solvay / Syensqo (La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SYENS",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SYENS as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "refrigerants": {
+   "makers": [
+    {
+     "name": "Zhejiang Juhua",
+     "label": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "split_from": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600160",
+     "exchange": "SSE",
+     "listing_check": "SSE:600160 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Dongyue Group",
+     "label": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "split_from": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "189",
+     "exchange": "HKEX",
+     "listing_check": "HKEX:189 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Sanmei",
+     "label": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "split_from": "Zhejiang Juhua / Dongyue Group / Sanmei (China)",
+     "why": "[note kept private]",
+     "status": "unknown",
+     "country": "China"
+    }
+   ]
+  },
+  "copper-tube": {
+   "makers": [
+    {
+     "name": "ElvalHalcor (Halcor copper tube)",
+     "label": "Elval Halcor / Cenergy Holdings (Halcor copper tube)",
+     "split_from": "Elval Halcor / Cenergy Holdings (Halcor copper tube)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Greece",
+     "ticker": "ELHA",
+     "exchange": "Athens"
+    },
+    {
+     "name": "Cenergy Holdings",
+     "label": "Elval Halcor / Cenergy Holdings (Halcor copper tube)",
+     "split_from": "Elval Halcor / Cenergy Holdings (Halcor copper tube)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Greece",
+     "ticker": "CENER",
+     "exchange": "Euronext Brussels, Athens",
+     "listing_check": "CENER on Euronext Brussels and Athens as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "chillers": {
+   "makers": [
+    {
+     "name": "Daikin Industries (Daikin Applied, McQuay, Airedale-rival; Smardt)",
+     "cik": "0001446519",
+     "cik_basis": "same issuer as another row: its research listing TSE:6367 is a home listing of CIK 1446519 named on another row of the issuer"
+    },
+    {
+     "name": "Hitachi (Johnson Controls-Hitachi Air Conditioning; Hitachi Global Air Solutions)",
+     "cik": "0000047710",
+     "cik_basis": "same issuer as another row: its research listing TSE:6501 is a home listing of CIK 47710 named on another row of the issuer"
+    }
+   ]
+  }
+ }
+}

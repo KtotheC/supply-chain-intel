@@ -9,7 +9,7 @@
    "https://www.aixtron.com/en/investors/publications (index; PDF links found)"
   ],
   "hosts_blocked": [
-   "live.deutsche-boerse.com (proxy 403; the same release was read on aixtron.com instead)"
+   "[note kept private]"
   ],
   "what_changed": [
    "Previous record missed the EUR450M convertible (April 2026): cash EUR944.8M (not EUR224.6M), convertible debt EUR450M nominal, so debt_usd was wrongly null",
@@ -18,7 +18,7 @@
    "Relevant revenue now calculated: optoelectronics >=61% of 9M equipment revenue = ~EUR165M = 46% of revenue; FY2025 was only 23% of systems revenue",
    "Backlog reclassified as aggregate; InP is the majority of backlog (verified quote); FY2026 guidance raised from EUR520M to EUR560M (April 2026)",
    "Lumentum release read: no value, quantity or terms disclosed",
-   "Scenario margins raised (net 10/20/[withheld]) to be consistent with Q3 [withheld] EBIT; base value roughly equals market cap (hypothesis price)",
+   "[note kept private]",
    "Q3 gross margin 48%, EBIT 31%, net profit EUR35.4M confirmed; tax expense Q3 EUR16.8M (deferred tax asset reduction) held net margin to 19%"
   ],
   "open_after": [
@@ -30,8 +30,8 @@
  },
  "azad-engineering": {
   "documents_read": [
-   "https://www.bseindia.com/stock-share-price/azad-engineering-ltd/azad/544061/ - HTTP 200, 16.6KB Angular shell, no company data in HTML",
-   "https://www.bseindia.com/corporates/ann?scrip=544061 - 200, same JS shell, no filing links"
+   "[note kept private]",
+   "[note kept private]"
   ],
   "hosts_blocked": [
    "api.bseindia.com (disallowed by brief; the only source of filing lists/PDF links, so no AttachLive PDF URL could be discovered)",
@@ -40,7 +40,7 @@
   ],
   "what_changed": [
    "No primary documents obtained; verified list stays empty.",
-   "Applied reviewer corrections that need no new data: commitments binding=null and class hypothesis; GE Steam Power USD value withheld; debt/cash rescaled to USD51.6M/20.8M (hypothesis); EV not stated as a single number; fx class hypothesis; relevant_revenue.share_pct null; base scenario margin 17% and class hypothesis (NI USD28.2M); bull revenue fixed to USD194M at 30% CAGR (NI USD48.5M)."
+   "[note kept private]"
   ],
   "open_after": [
    "Contract values (MHI x3, GE Vernova, Siemens Energy), consolidated PAT, share count, cash/debt remain unverified; need exact BSE AttachLive PDF URLs (GUID names) or NSE archive file names from a person/other session",
@@ -75,7 +75,7 @@
    "Guidance: >40% growth, mid-teens GBP M adjusted EBITDA verified from RNS body; 2027 base-case growth >=30%.",
    "Strategic review: verified concluded 27 Apr 2026 after bidder talks for whole group ended; no sale. Main Market move planned H1 2027.",
    "Dilution: new find, 153.9M existing-noteholder warrants plus 75.8M note shares (up to +17%); scenario share counts raised to 1.40/1.50/1.56B.",
-   "Market cap downgraded to hypothesis with an undated [withheld] website price (about [withheld]); company stated [withheld] at [withheld] Jun.",
+   "[note kept private]",
    "MACOM LTSA terms remain undisclosed; sales to MACOM GBP 2.165M in the first 33 days; MACOM holds IP escrow/step-in and secured note."
   ],
   "open_after": [
@@ -83,7 +83,7 @@
    "LTSA volumes and pricing",
    "outstanding warrant count and strike",
    "InP capacity figures",
-   "dated close for market cap"
+   "[note kept private]"
   ]
  },
  "jiangsu-nata": {
@@ -103,13 +103,13 @@
    "Cash CNY 563m + CNY 1.44bn wealth products vs borrowings CNY 77m (2026-09-30): net cash about CNY 1.9bn; added cash_usd and debt_usd",
    "TMIn revenue NOT disclosed and MO is not split from ALD/CVD precursors; precursor line CNY 713.8m (27.6%, +23.5%, GM 50.9%); H1 2026 CNY 403.5m (+18%, GM 60%)",
    "Customers: top-5 = 31.75%, largest 12.02%, all unnamed; no InP/optical customer identifiable",
-   "[withheld] 2026: revenue [withheld], profit [withheld] ([withheld]); trailing P/E recalculated to about [withheld] (hypothesis cap); incremental TMIn revenue cut to [withheld] (inconsistent TAM removed)",
+   "[note kept private]",
    "Annual report states MO source business faces LED price decline and profit decline, and has only just achieved bulk supply to semiconductor customers"
   ],
   "open_after": [
    "TMIn revenue/volume/customers (needs exchange investor Q&A or IR record; not in periodic reports)",
    "MO vs ALD precursor split",
-   "Exchange-sourced close and official FX for a primary market cap",
+   "[note kept private]",
    "Nature of CIP build-up (CNY 383m)"
   ]
  },
@@ -125,18 +125,18 @@
   ],
   "hosts_blocked": [
    "EDINET (api.edinet-fsa.go.jp, subscription key) - securities report/annual report not read",
-   "No exchange price source reachable: no current share price or market cap"
+   "[note kept private]"
   ],
   "what_changed": [
    "New record created (new_to_engine true, node inp-substrates)",
    "InP capex is up to JPY 120bn (deck, Jun 2026) / 150bn over four years (Oxide release), not about JPY 20bn: JPY 20bn was the Feb 2026 ~3x step",
    "Relevant revenue is thin: thin-film materials is 19% of guided revenue; InP alone is not disclosed and estimated at ~1.4% (hypothesis)",
    "Net debt, buyback (JPY 194.9bn) and CB funding verified; share count 894.0M net of treasury",
-   "Market cap is a proxy from the buyback price (hypothesis), about [withheld]"
+   "[note kept private]"
   ],
   "open_after": [
    "InP sales (securities report / investor Q&A)",
-   "Observed share price",
+   "[note kept private]",
    "CB size",
    "InP customers, supply terms, competitor capacity",
    "Reconcile JPY 120bn vs 150bn"
@@ -150,7 +150,7 @@
   ],
   "hosts_blocked": [
    "www.release.tdnet.info 2026-08-10 listing: 404 (outside window)",
-   "www.nippon-chem.co.jp: connect tunnel 403 / curl 000",
+   "[note kept private]",
    "EDINET: blocked per brief"
   ],
   "what_changed": [
@@ -182,7 +182,7 @@
    "Net-vs-gross conflict resolved (25M costs)",
    "Use of proceeds: 2,498M rotator capex + 225M quantum R&D; furnaces ~2x",
    "Share count verified: 11,629,367 (2026-11-09); 12,519,367 after (calculated)",
-   "Pre-announcement close [withheld] (not [withheld]); price had dropped from [withheld] in June; premium [withheld]",
+   "[note kept private]",
    "FY2/2026 net result was a LOSS of JPY 538M, correcting earlier profit-based multiples",
    "JPY 1,455M capex already paid by bridge loans",
    "Series 8 warrant history (only JPY 163.7M raised) found"
@@ -190,7 +190,7 @@
   "open_after": [
    "Tanshin segment revenue, cash, debt, guidance",
    "Rotator revenue/customers/competitors",
-   "FX rate and market-close-based market cap in USD"
+   "[note kept private]"
   ]
  },
  "pva-tepla": {
@@ -205,15 +205,15 @@
   "what_changed": [
    "Verified two InP tool-order disclosures (Q1 first systems, Q3 second customer) but no value",
    "Verified 9M segment order split MS 125.0 / Metrology 148.4",
-   "Verified cash EUR5.752m, financial debt EUR48.55m, net debt EUR42.8m (was Edison 38.3 at 30 Jun)",
+   "[note kept private]",
    "Verified shares 20,422,590 outstanding / 21,749,988 issued; treasury unchanged to Sep 2026; 25% authorized capital to 2027-06",
-   "Downgraded Edison-based market cap to null; evidence labels cleaned; dropped vacuum-melting node; bear scenario now break-even with dilution",
+   "[note kept private]",
    "Synthesis systems: reports say 'synthesis for compound semiconductor' in Q1 but no separate InP synthesis figure"
   ],
   "open_after": [
    "Order backlog total and Material Solutions backlog EUR (not in Q3/AR text; see FY2025 presentation PVA_TePla_Presentation_FY_2025_final.pdf, not opened)",
    "InP unit count, price, customer names (undisclosed; earnings-call Q&A)",
-   "Dated exchange close for market cap",
+   "[note kept private]",
    "Gross margin of InP projects; capex split"
   ]
  },

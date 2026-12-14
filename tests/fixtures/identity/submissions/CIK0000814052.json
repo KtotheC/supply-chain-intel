@@ -1,0 +1,66 @@
+{
+ "cik": "0000814052",
+ "name": "TELEFONICA S A",
+ "tickers": [
+  "TEFOF",
+  "TELFY"
+ ],
+ "exchanges": [
+  "OTC",
+  "OTC"
+ ],
+ "note": "Slice of https://data.sec.gov/submissions/CIK0000814052.json read 2026-12-12: listing-related filings and the latest periodic reports.",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0001193125-26-015973",
+    "0001193125-26-007168",
+    "0001193125-26-006936",
+    "0000814052-25-000036",
+    "0000814052-24-000034"
+   ],
+   "filingDate": [
+    "2026-01-20",
+    "2026-01-08",
+    "2026-01-08",
+    "2025-02-27",
+    "2024-02-23"
+   ],
+   "acceptanceDateTime": [
+    "2026-01-20T12:16:57.000Z",
+    "2026-01-08T15:41:40.000Z",
+    "2026-01-08T11:03:35.000Z",
+    "2025-02-27T19:02:27.000Z",
+    "2024-02-23T18:59:47.000Z"
+   ],
+   "form": [
+    "15F-12B",
+    "25",
+    "25",
+    "20-F",
+    "20-F"
+   ],
+   "items": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "primaryDocument": [
+    "d62076d15f12b.htm",
+    "d22004d25.htm",
+    "d75760d25.htm",
+    "tef-20241231.htm",
+    "tef-20231231.htm"
+   ],
+   "reportDate": [
+    "",
+    "",
+    "",
+    "2024-12-31",
+    "2023-12-31"
+   ]
+  }
+ }
+}

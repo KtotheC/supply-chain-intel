@@ -104,6 +104,117 @@ class TestCompute(unittest.TestCase):
         co = CN.compute([a, b, c, d])["companies"]
         self.assertEqual(sorted(len(x["chains"]) for x in co), [2, 2])
 
+    def test_same_symbol_other_exchange_not_grouped(self):
+        """D1 step 7: one symbol on two exchange families is two companies (XETRA MTX is MTU, NYSE MTX is Minerals
+        Technologies; TPEx 4971 is IntelliEPI, TSE 4971 is MEC), and placeholder symbols never group makers."""
+        mk = lambda n, nid, **k: dict(name=n, node_id=nid, **k)
+        pairs = [([mk("MTU Aero Engines", "n1", exchange="XETRA", ticker="MTX")],
+                  [mk("Minerals Technologies", "n2", exchange="NYSE", ticker="MTX", cik="0000891014")]),
+                 ([mk("IntelliEPI", "n1", ticker="4971.TWO")], [mk("MEC Company", "n2", exchange="TSE", ticker="4971")]),
+                 ([mk("Tateho Chemical", "n1", ticker="unverified")], [mk("Cobetter", "n2", ticker="unverified")]),
+                 ([mk("Vacuumschmelze", "n1", ticker="private; UUUU (buyer)")], [mk("Energy Fuels", "n2", exchange="NYSE", ticker="UUUU")])]
+        for x, y in pairs:
+            co = CN.compute([ch("a", [("n1", "One")], x), ch("b", [("n2", "Two")], y)])["companies"]
+            self.assertEqual(co, [], (x[0]["name"], y[0]["name"]))
+
+    def test_one_side_without_exchange_groups_by_same_company(self):
+        mk = lambda n, nid, **k: dict(name=n, node_id=nid, **k)
+        a = ch("a", [("n1", "One")], [mk("MTU Aero Engines", "n1", exchange="XETRA", ticker="MTX")])
+        b = ch("b", [("n2", "Two")], [mk("MTU Aero Engines AG", "n2", ticker="MTX")])
+        c = ch("c", [("n3", "Three")], [mk("Minerals Technologies", "n3", exchange="NYSE", ticker="MTX")])
+        d = ch("d", [("n4", "Four")], [mk("Minerals Technologies Inc", "n4", ticker="MTX (unverified)")])
+        for order in ([a, b, c, d], [d, c, b, a]):
+            co = CN.compute(order)["companies"]
+            self.assertEqual(sorted((x["name"], [c["chain"] for c in x["chains"]]) for x in co),
+                             [("MTU Aero Engines", ["a", "b"]), ("Minerals Technologies", ["c", "d"])])
+
+    def test_no_current_listing_text(self):
+        """D1, A2: a maker that is not an investable equity reads "not an investable equity (...)" with the equity listing and
+        the reporting status, each citing its filing (form, accession and date; R2-I F3), and its parent's listing, in the connections table and in chain reports (recursive.listing); a
+        composite row with no listing of its own names its companies."""
+        ls = dict(status="delisted", date="2025-01-23", form="25-NSE", accession="0001354457-25-000037")
+        mk = lambda n, nid, **k: dict(name=n, node_id=nid, status="subsidiary", listing_status=ls, parent_listing="Euronext Amsterdam:APAM", **k)
+        a = ch("a", [("n1", "One")], [mk("Universal Stainless & Alloy Products", "n1")]); b = ch("b", [("n2", "Two")], [mk("Universal Stainless & Alloy Products Inc", "n2")])
+        (co,) = CN.compute([a, b])["companies"]
+        self.assertEqual(co["listing"], "not an investable equity (equity delisted 2025-01-23, 25-NSE 0001354457-25-000037); parent Euronext Amsterdam:APAM")
+        self.assertEqual([x["chain"] for x in co["chains"]], ["a", "b"])
+        rs = dict(status="terminated", date="2025-02-03", form="15-12G", accession="0001193125-25-018936")
+        m = dict(status="subsidiary", listing_status=ls, reporting_status=rs, equity_reason="EQUITY_DELISTED", parent_listing="Euronext Amsterdam:APAM")
+        self.assertEqual(R.listing(m), "not an investable equity (equity delisted 2025-01-23, 25-NSE 0001354457-25-000037; "
+                                       "reporting terminated 2025-02-03, 15-12G 0001193125-25-018936); parent Euronext Amsterdam:APAM")
+        # rows written before A2 (D1 statuses) read the same way until they are rebuilt
+        self.assertEqual(R.listing(dict(status="acquired", listing_status=dict(status="deregistered", date="2026-02-26"))), "not an investable equity (reporting terminated 2026-02-26)")
+        self.assertEqual(R.listing(dict(status="public", listing_status=dict(status="withdrawn", date="2026-05-06"))), "not an investable equity (registration withdrawn 2026-05-06)")
+        self.assertEqual(R.listing(dict(status="public", listing_status=dict(status="unresolved"), equity_reason="EQUITY_UNRESOLVED")), "not an investable equity (equity security unresolved)")
+        self.assertEqual(R.listing(dict(status="composite", other_listings=[dict(listing="Nasdaq:CEPL"), dict(listing="NYSE:TGEN")])), "named companies Nasdaq:CEPL, NYSE:TGEN")
+        self.assertEqual(R.listing(dict(ticker="ICHR", exchange="Nasdaq", listing_status=dict(status="listed"))), "Nasdaq:ICHR")
+        self.assertEqual((CN._listing(dict(ticker="ICHR")), CN._listing(dict(status="private"))), ("ICHR", ""))
+
+    def test_cluster_label_is_the_sec_owner_of_its_us_ticker(self):
+        """Verifier finding on D1: a cluster whose most frequent maker name is a subsidiary is labelled with the company that
+        owns its US ticker in SEC's file (the BRK-B cluster is Berkshire Hathaway, not Special Metals); a non-US cluster keeps
+        its most frequent name."""
+        from engine.ingestion.sec import identity as ID
+        I = ID.Identity(rows=[[1067983, "BERKSHIRE HATHAWAY INC", "BRK-B", "NYSE"]], submissions={})
+        mk = lambda n, nid, **k: dict(name=n, node_id=nid, **k)
+        a = ch("a", [("n1", "One"), ("n3", "Three")], [mk("Special Metals / Cannon-Muskegon (PCC)", "n1", exchange="NYSE", ticker="BRK.B"),
+                                                      mk("Special Metals / Cannon-Muskegon (PCC)", "n3", exchange="NYSE", ticker="BRK.B")])
+        b = ch("b", [("n2", "Two")], [mk("Precision Castparts", "n2", exchange="NYSE", ticker="BRK.B")])
+        c = ch("c", [("n4", "Four")], [mk("Edwards Vacuum", "n4", exchange="Nasdaq Stockholm", ticker="ATCO A")])
+        d = ch("d", [("n5", "Five")], [mk("Atlas Copco", "n5", exchange="Nasdaq Stockholm", ticker="ATCO A")])
+        with mock.patch.object(ID, "default", return_value=I):
+            co = {x["listing"]: x["name"] for x in CN.compute([a, b, c, d])["companies"]}
+        # D1 finding 1: the research name stays as a label next to the SEC owner's name
+        self.assertEqual(co["NYSE:BRK-B"], "Special Metals / Cannon-Muskegon (PCC) (Berkshire Hathaway Inc)")
+        # R5 F3: a CIK-less row with a live listing outside the US reads with the SEC ticker file's coverage reason
+        atco = "Nasdaq Stockholm:ATCO A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json))"
+        self.assertIn(co[atco], ("Edwards Vacuum", "Atlas Copco"))
+
+    def test_ge_aerospace_named_with_its_sec_owner(self):
+        """D1 finding 1: a cluster of GE Aerospace rows (NYSE:GE) reads "GE Aerospace (General Electric Co)": the research name
+        as the label, SEC's owner of the ticker next to it."""
+        from engine.ingestion.sec import identity as ID
+        I = ID.Identity(rows=[[40545, "GENERAL ELECTRIC CO", "GE", "NYSE"]], submissions={}, covers={"40545": [("Common Stock", "GE", "NYSE")]})
+        mk = lambda n, nid: dict(name=n, node_id=nid, exchange="NYSE", ticker="GE", status="public")
+        a = ch("a", [("n1", "One")], [mk("GE Aerospace", "n1")]); b = ch("b", [("n2", "Two")], [mk("GE Aerospace", "n2")])
+        with mock.patch.object(ID, "default", return_value=I):
+            (co,) = CN.compute([a, b])["companies"]
+        self.assertEqual((co["name"], co["listing"]), ("GE Aerospace (General Electric Co)", "NYSE:GE"))
+
+    def test_listing_never_glues_venues_to_symbols(self):
+        """D1 findings 0 and 7: a two-venue two-ticker maker reads "TSX:CG / NYSE:CGAU" in the connections table, paired from
+        its research listings, never "TSX / NYSE:CG / CGAU"; with SEC's ticker file it reads its SEC-checked listings."""
+        from engine.ingestion.sec import identity as ID
+        I = ID.Identity(rows=[[1854640, "Centerra Gold Inc.", "CGAU", "NYSE"]], submissions={}, covers={"1854640": [("Common Shares, no par value", "CGAU", "NYSE")]})
+        mk = lambda nid: dict(name="Centerra Gold", node_id=nid, ticker="CG / CGAU", exchange="TSX / NYSE", cik="1854640", status="public")
+        a = ch("a", [("n1", "One")], [mk("n1")]); b = ch("b", [("n2", "Two")], [mk("n2")])
+        with mock.patch.object(ID, "default", return_value=I):
+            (co,) = CN.compute([a, b])["companies"]
+        self.assertEqual(co["listing"], "TSX:CG / NYSE:CGAU")
+        with mock.patch.object(ID, "default", side_effect=ID.IdentityUnavailable("no file")):
+            self.assertEqual(CN._listing(mk("n1")), "TSX:CG / NYSE:CGAU")
+
+    def test_split_rows_join_their_own_company(self):
+        """D1 finding 1: once "ABB / Mitsubishi Electric (vacuum interrupters)" is split, ABB's oltc row joins the ABB group."""
+        a = ch("a", [("oltc", "OLTC")], [dict(name="ABB", node_id="oltc", ticker="ABBN", exchange="SIX", split_from="ABB / Mitsubishi Electric (vacuum interrupters)"),
+                                         dict(name="Mitsubishi Electric", node_id="oltc", ticker="6503", exchange="TSE", split_from="ABB / Mitsubishi Electric (vacuum interrupters)")])
+        b = ch("b", [("sw", "Switchgear")], [dict(name="ABB Ltd", node_id="sw", ticker="ABBN", exchange="SIX Swiss Exchange")])
+        c = ch("c", [("vi", "Vacuum interrupters")], [dict(name="Mitsubishi Electric Corp", node_id="vi", ticker="6503.T", exchange="TSE")])
+        co = {x["name"]: x for x in CN.compute([a, b, c])["companies"]}
+        self.assertEqual(sorted(co), ["ABB", "Mitsubishi Electric"])
+        self.assertEqual([(x["chain"], x["node_ids"]) for x in co["ABB"]["chains"]], [("a", ["oltc"]), ("b", ["sw"])])
+        # R5 F3: no CIK, a live SIX listing: the SEC ticker file's coverage reason, which names SEC's ABB LTD as not verified
+        self.assertRegex(co["ABB"]["listing"], r"^SIX Swiss Exchange:ABBN \(SEC registration not checked \(SEC company_tickers_exchange\.json, "
+                                               r"read \d{4}-\d\d-\d\d, lists ABB LTD \(CIK 1091587\); not verified as this company\)\)$")
+
+    def test_candidate_matched_on_its_exchange(self):
+        """D1: a chain candidate is matched to a maker with its exchange, so a symbol is compared on one exchange family."""
+        c = dict(makers=[dict(name="Affiliated Managers Group", ticker="AMG", exchange="NYSE"), dict(name="AMG Critical Materials", ticker="AMG", exchange="Euronext Amsterdam")])
+        cand = dict(name="Advanced Metallurgical Group", ticker="AMG", exchange="Euronext Amsterdam")
+        self.assertEqual(R._cand_maker(c, cand)["exchange"], "Euronext Amsterdam")
+        self.assertIsNone(R._cand_maker(c, dict(cand, exchange="TSE")))
+        self.assertIsNone(R._cand_maker(c, None))
+
     def test_same_pair_keeps_stronger_class(self):
         a = ch("a", [("y", "Y")]); b = ch("b", [("z", "Z")])
         a["nodes"][0]["cross_links"] = [dict(chain="b", node_id="z", relation="shared_input", explanation="good", **{"class": "verified"})]

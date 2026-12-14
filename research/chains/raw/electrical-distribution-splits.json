@@ -1,0 +1,149 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "oltc": {
+   "makers": [
+    {
+     "name": "ABB",
+     "label": "ABB / Mitsubishi Electric (vacuum interrupters)",
+     "split_from": "ABB / Mitsubishi Electric (vacuum interrupters)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Switzerland",
+     "ticker": "ABBN",
+     "exchange": "SIX",
+     "listing_check": "SIX:ABBN as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Mitsubishi Electric",
+     "label": "ABB / Mitsubishi Electric (vacuum interrupters)",
+     "split_from": "ABB / Mitsubishi Electric (vacuum interrupters)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "6503",
+     "exchange": "TSE",
+     "listing_check": "TSE:6503 as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "high-purity-alumina-powder": {
+   "makers": [
+    {
+     "name": "Shaanxi Baoguang",
+     "label": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+     "split_from": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600379",
+     "exchange": "SSE",
+     "listing_check": "SSE:600379 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Chengdu Xuguang",
+     "label": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+     "split_from": "Shaanxi Baoguang (SSE:600379) and Chengdu Xuguang",
+     "why": "[note kept private]",
+     "status": "unknown",
+     "country": "China"
+    }
+   ]
+  },
+  "dist-xfmr": {
+   "makers": [
+    {
+     "name": "Iljin Electric",
+     "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "103590 (unverified)",
+     "exchange": "KRX",
+     "listing_check": "KRX:103590 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    },
+    {
+     "name": "Jeryong Electric",
+     "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "033100 (unverified)",
+     "exchange": "KRX",
+     "listing_check": "KRX:033100 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    },
+    {
+     "name": "Kwangmyung Electric",
+     "label": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "split_from": "Iljin Electric / Jeryong Electric / Kwangmyung Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "017040 (unverified)",
+     "exchange": "KRX",
+     "listing_check": "KRX:017040 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    }
+   ]
+  },
+  "hydrogen-atmosphere-and-refractories": {
+   "makers": [
+    {
+     "name": "Linde plc",
+     "label": "Linde plc / Air Liquide / Air Products",
+     "split_from": "Linde plc / Air Liquide / Air Products",
+     "why": "[note kept private]",
+     "status": "public",
+     "cik": "1707925",
+     "ticker": "LIN",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1707925 (LINDE PLC) Nasdaq:LIN [verified]"
+    },
+    {
+     "name": "Air Liquide",
+     "label": "Linde plc / Air Liquide / Air Products",
+     "split_from": "Linde plc / Air Liquide / Air Products",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "France",
+     "ticker": "AI",
+     "exchange": "Euronext Paris",
+     "listing_check": "Euronext Paris:AI as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Air Products and Chemicals",
+     "label": "Linde plc / Air Liquide / Air Products",
+     "split_from": "Linde plc / Air Liquide / Air Products",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "2969",
+     "ticker": "APD",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 2969 (Air Products & Chemicals, Inc.) NYSE:APD [verified]"
+    }
+   ]
+  },
+  "copper-bar": {
+   "makers": [
+    {
+     "name": "Prysmian (incl. Encore Wire)",
+     "cik": "0001437672",
+     "cik_basis": "same issuer as another row: its research listing Borsa Italiana:PRY is a home listing of CIK 1437672 named on another row of the issuer"
+    }
+   ]
+  },
+  "winding-wire": {
+   "makers": [
+    {
+     "name": "Prysmian (Essex/Encore)",
+     "cik": "0001437672",
+     "cik_basis": "same issuer as another row: its research listing Borsa Italiana:PRY is a home listing of CIK 1437672 named on another row of the issuer"
+    }
+   ]
+  }
+ }
+}

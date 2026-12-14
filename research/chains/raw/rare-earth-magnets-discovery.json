@@ -674,7 +674,7 @@
      "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm: Phase 1 capacity 8,000 to 10,000 t monazite, 4,000 to 6,000 t TREO, 850 to 1,000 t NdPr oxide",
      "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm: began further refining the SEG+ stream in Q3 2026",
      "https://www.miningweekly.com/article/eneabba-rare-earths-refinery-australia-update-2026-06-26 (Iluka, snippet)",
-     "https://finance.yahoo.com/sectors/energy/articles/arafura-announces-fid-nolans-project-112105177.html (Arafura, snippet; date unconfirmed)"
+     "[note kept private]"
     ],
     "cross_links": [
      {
@@ -1085,7 +1085,7 @@
     "cross_links": []
    }
   ],
-  "notes": "Used all 6 web searches (China controls, Lynas, Neo Narva, magnet demand, Niron, Iluka/Arafura). Only search-result snippets were seen, never opened, so every web-sourced number is hypothesis. SEC filings (MP 10-Q 2026-11-06 and 10-K, Energy Fuels 10-Q 2026-11-04, USAR 10-Q/8-K Nov 2026, ReAlloys, Compass Diversified, Tronox, Ramaco) were read via the quote tool, so statements from them are verified as filed statements. Market caps: none found as a stated market capitalization, all null (one company deck listed peer enterprise values, undated; not market caps, so the figures are left out). Not checked and still unknown: Section 232 actions on processed critical minerals, JOGMEC, EU CRMA, Shin-Etsu/TDK/Proterial/VAC/JL Mag/Yunsheng/San Huan capacity, Lynas Texas status, Solvay La Rochelle output, Iluka and Arafura details, Korean and Indian makers (Star Group, POSCO, IREL), Noveon and Vulcan Elements status, magnet lead-times and backlogs, and the Energy Fuels 'Combined Company' reference in its 10-Q (probably the ASM combination; not read). Several named makers are from my own knowledge and marked unverified. The known.txt grep showed no Niron or Noveon entries (new to engine); Aclara, Arafura, Ucore, Vulcan exist only as one grouped 'unknown' line. Several 'Combined Company' and 'Vulcan' quote lookups returned XBRL header noise, so the quote tool needs more specific phrases. The existing index uses the id samarium-oxide-metal and rare-earth-extractants-acids; I reused those as ids here, as they are in the cooling chain. Nodes ndpr-oxide (separate from rare-earth-separation) was folded into rare-earth-separation; the cross-link points to cooling ndpr-oxide."
+  "notes": "[note kept private]"
  },
  "targets": [
   {
@@ -1821,7 +1821,7 @@
      "sec_filer": true,
      "makes": "Sintered magnets from NdPr alloy (KMMI), bonded (NS World), oxides and metals (KCM)",
      "capacity": "not found",
-     "position": "Small cap; 10-K states non-affiliate public float about $7.05M at 30 Sep 2025 (not a market cap)",
+     "position": "[note kept private]",
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null,
@@ -1993,7 +1993,7 @@
    ],
    "not_checked": [
     "Capacity of Shin-Etsu, Proterial, TDK, VAC, Ningbo Yunsheng, Zhong Ke San Huan: no figures found",
-    "Market caps for all public makers (none found in sources)",
+    "[note kept private]",
     "Tickers for Zhenghai and Earth-Panda unverified",
     "2030 demand tonnage not found in a primary source",
     "MP 10X capacity and capex not read in filing text",
@@ -2040,7 +2040,7 @@
      ]
     },
     "capacity": {
-     "value": "China Northern Rare Earth alone about 100,000 t/yr magnetic alloy capacity in 2025, rising to about 150,000 t/yr with a 50,000 t strip-cast expansion at Baotou. Ex-China: Energy Fuels Korean Metals Plant 1,300 tpa installed alloy (3,600 tpa target); Less Common Metals about 1,500 t/yr metal; MP Independence capacity not found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Chinese and LCM figures are trade-press snippets; KMP installed figure is from a 10-Q; 3,600 tpa is a company target. Global total not found.",
      "sources": [
@@ -2050,20 +2050,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-04"
-      },
-      {
-       "url": "https://news.metal.com/en/newscontent/103867901-china-northern-rare-earth-major-product-production-hit-record-highs-net-profit-in-2025-up-12417-yoy",
-       "says": "Northern Rare Earth about 100,000 t/yr alloy capacity and a 50,000 t/yr strip-cast expansion at Baotou in trial production (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      },
-      {
-       "url": "https://investornews.com/critical-minerals-rare-earths/rare-earth-metal-and-alloy-capability-outside-of-china-in-september-2026/?print=pdf",
-       "says": "Sept 2026 review: LCM UK metal capacity 1,500 t/yr; Korea about 2,500 t/yr total metal/alloy (KSM Metals); Japan details undisclosed (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09"
       }
      ]
     },
@@ -2120,22 +2106,6 @@
       "status": "under_construction",
       "timing": "2026 onward",
       "class": "management_projection",
-      "capex": "unknown"
-     },
-     {
-      "company": "China Northern Rare Earth",
-      "what": "50,000 t/yr strip-cast alloy expansion at Baotou, in trial production",
-      "source": {
-       "url": "https://news.metal.com/en/newscontent/103867901-china-northern-rare-earth-major-product-production-hit-record-highs-net-profit-in-2025-up-12417-yoy",
-       "says": "Expansion to 150,000 t/yr total alloy capacity (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      },
-      "capacity_added": "+50,000 t/yr",
-      "status": "under_construction",
-      "timing": "2026",
-      "class": "hypothesis",
       "capex": "unknown"
      },
      {
@@ -2562,15 +2532,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "evidence": [
-      {
-       "url": "https://investornews.com/critical-minerals-rare-earths/rare-earth-metal-and-alloy-capability-outside-of-china-in-september-2026/?print=pdf",
-       "says": "Lists Santoku Kobe operations; process, capacity and opening date not disclosed (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -2717,7 +2679,7 @@
     }
    ],
    "not_checked": [
-    "Market caps (no source found)",
+    "[note kept private]",
     "Lynas metal/alloy plans",
     "Shenghe and Ganzhou producers output",
     "Identity of strip caster and electrolysis cell makers",
@@ -3749,7 +3711,7 @@
    "concentration": "Chinese separators handle nearly all Dy/Tb; Myanmar Kachin supplies about 70% of Chinese heavy feed. Outside China only Lynas produces separated Dy/Tb oxide at scale.",
    "qualified_count": "Not found.",
    "not_checked": [
-    "Market caps for all public makers (none stated by a source; Crown PropTech slide gives enterprise values only)",
+    "[note kept private]",
     "Iluka Eneabba and Lynas current Dy/Tb output, Lynas heavy feed sources",
     "Status of China export controls after the November 2026 expiry (search results conflicted)",
     "Chinese maker revenue shares and capacities; quotas",
@@ -4544,9 +4506,9 @@
     {
      "name": "Mkango Rare Earths (Maginito) / Crown PropTech SPAC",
      "status": "public",
-     "exchange": "NASDAQ (SPAC Crown PropTech Acquisitions, CPTKW) and pending Mkango listing",
-     "ticker": "CPTKW / MKAR (proposed)",
-     "cik": "0001827899",
+     "exchange": null,
+     "ticker": "MKAR",
+     "cik": "0002052373",
      "sec_filer": true,
      "country": "Malawi / Poland / UK",
      "makes": "Planned Pulawy NdPr and other oxides separation plant, Songwe Hill MREC; not constructed",
@@ -4874,7 +4836,7 @@
    "concentration": "Highly concentrated in China for all grades and nearly entirely for Dy and Tb. Ex-China NdPr separation is effectively Lynas plus MP Materials, with Neo Silmet, Solvay and small Energy Fuels volumes; ex-China heavy separation is Lynas alone at roughly 23 t per quarter of Dy plus Tb, with MP and Energy Fuels still commissioning or pilot.",
    "qualified_count": "At least 4 to 5 ex-China producers with product on the market (Lynas, MP, Neo Silmet, Solvay, Energy Fuels small); only 1 with commercial separated Dy and Tb",
    "not_checked": [
-    "Market caps for all public makers (none found with stated source)",
+    "[note kept private]",
     "China's share of separation capacity from a primary source",
     "Lynas Texas project status and US DoD contract",
     "Iluka Eneabba, Arafura Nolans, Aclara Vinton, Ucore Louisiana current status and capacities",
@@ -5047,22 +5009,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2026-05-21"
-      }
-     },
-     {
-      "company": "Iluka Resources (ASX:ILU)",
-      "what": "Eneabba refinery in Western Australia, processing monazite and other feeds into separated oxides; four-year 1,200 t magnet oxide supply deal June 2026",
-      "capex": "unknown here (A$1.7bn government loan from earlier public statements, from memory)",
-      "class": "hypothesis",
-      "status": "under_construction",
-      "timing": "unknown here",
-      "capacity_added": "about 5,500 t/yr NdPr (reported)",
-      "source": {
-       "url": "https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies",
-       "says": "Search snippet on ASX rare earth names; Iluka Eneabba refinery in development.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
       }
      },
      {
@@ -5281,15 +5227,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies",
-       "says": "Eneabba refinery in development; feedstocks include mineral sands, hard rock and ionic clay.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Energy Fuels Inc.",
@@ -5661,7 +5599,7 @@
    "concentration": "China holds roughly 60-70% of world mine output and the large majority of heavy rare earth (Dy, Tb) ionic clay supply (hypothesis, USGS-style figures from memory). Ex-China, two producers (MP Materials and Lynas) are the bulk of volume; heavy rare earths outside China are measured in tens of tonnes per quarter.",
    "qualified_count": "No customer qualification at mine level; separation plants need feed-specific flowsheets. Only about 2 ex-China mines produce at scale; about 3-4 more feeds in construction or early production.",
    "not_checked": [
-    "Market caps for all public makers (none found, left null)",
+    "[note kept private]",
     "Current Dec 2026 Dy/Tb/NdPr prices and the exact status of China's export control suspension",
     "China's 2026 mining quota and Myanmar supply",
     "USGS 2025/2026 world mine production figures (cited from memory only)",
@@ -5694,7 +5632,7 @@
      "SmCo5",
      "samarium-cobalt magnets"
     ],
-    "explain": "Samarium-cobalt (SmCo) magnets are permanent magnets made from an alloy of samarium (a rare earth) and cobalt, with small amounts of iron, copper and zirconium. They are weaker than neodymium magnets at room temperature but keep their strength at 250-350 C and resist corrosion and demagnetisation, so they are used where heat and reliability matter more than cost: missile fin actuators and guidance gyros, fighter-jet and engine torque motors and sensors, satellite and submarine motors, downhole oil tools, travelling-wave tubes, and some magnetic-bearing and high-speed motors. They are made by melting samarium metal and cobalt into an alloy in a vacuum, grinding it to a fine powder, pressing the powder in a magnetic field so the grains line up, sintering it in a furnace, heat-treating it for days, then grinding it to shape, coating or plating it and magnetising it. The market is small (roughly half a billion dollars a year by industry-report estimates) and is led by Chinese makers by volume, with Western defense-qualified supply from Arnold (US, Switzerland, Thailand), VAC (Germany, being bought by Energy Fuels), Electron Energy Corp (US), and Japanese firms (Shin-Etsu, TDK, Proterial, Daido). It is hard because the samarium comes almost entirely from Chinese separation plants, samarium is on China's export-control list, cobalt is about a third of the alloy by weight and is itself controlled by the DRC and refined mostly in China, and US defense rules are moving toward banning Chinese-origin SmCo from military procurement. Customers in defense and aerospace need long part qualifications, so there is little ability to switch suppliers quickly.",
+    "explain": "[note kept private]",
     "product": "Sintered samarium-cobalt permanent magnets, mainly Sm2Co17 (2:17, energy product about 24-33 MGOe, maximum use temperature 300-350 C; high-temperature variants to about 500 C) and SmCo5 (1:5, about 16-24 MGOe), delivered as machined, coated, magnetised blocks, rings, arcs and discs or as magnet assemblies; feed is samarium metal (99.5%+), cobalt metal and iron, copper and zirconium additions.",
     "demand_growth_2030": {
      "value": "Industry-report estimates of the SmCo market: about 4% a year to 2030 (USD 436m in 2023 to USD 575m in 2030); defense, drone and humanoid-robot demand is not captured and could grow faster.",
@@ -5741,7 +5679,7 @@
     "substitutes": [
      {
       "what": "Sintered NdFeB with dysprosium or terbium (up to about 200-220 C grades)",
-      "feasibility": "Partial. Works in many motors up to about 200 C but loses strength above that and needs the heavy rare earths China also controls; cannot replace SmCo in 250-350 C or high-reliability uses.",
+      "feasibility": "[note kept private]",
       "class": "hypothesis"
      },
      {
@@ -6043,23 +5981,12 @@
      "makes": "VACOMAX SmCo and VACODYM NdFeB sintered magnets and assemblies; Ulvila (Finland) makes both SmCo and NdFeB; also soft magnetic alloys. Shenyang China plant.",
      "position": "Largest European magnet maker; major non-Chinese SmCo source.",
      "capacity": "unknown",
-     "product_revenue_share": "unknown split between SmCo and NdFeB; for Energy Fuels the deal is about USD 1.9bn against a small existing revenue base",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "no",
      "new_to_engine": false,
      "confidence": "high",
-     "agreements": [
-      {
-       "counterparty": "Ara Partners",
-       "kind": "other",
-       "date": "2026-06",
-       "value": "about [withheld] ([withheld] cash plus [withheld] Energy Fuels shares at [withheld]); earn-out up to [withheld] preferred if share price below [withheld] at close",
-       "binding": "yes",
-       "class": "acquisition",
-       "terms": "Merger agreement; closing conditions pending; target early 2027 (press)",
-       "url": "https://www.barchart.com/story/news/2598432/energy-fuels-announces-definitive-agreement-to-acquire-vac-for-1-9-billion-equity-value"
-      }
-     ],
+     "agreements": [],
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm",
@@ -6276,7 +6203,7 @@
      "kind": "material",
      "relation": "input",
      "constrained": "yes",
-     "constraint_basis": "Samarium is on China's export-control list; non-Chinese samarium metal reported limited by USA Rare Earth (10-Q 2026-11-12) and Western prices far above Chinese. MP Materials got a USD 150m DoW loan to build samarium oxide production.",
+     "constraint_basis": "[note kept private]",
      "why": "Samarium is the rare-earth half of the alloy and almost all of it is separated and reduced to metal in China.",
      "known_makers": [
       "China Northern Rare Earth (SSE:600111)",
@@ -6379,7 +6306,7 @@
    "qualified_count": "At least 3 Western defense-qualified suppliers (Arnold, VAC, EEC); exact count unknown.",
    "not_checked": [
     "No tonnage capacity for any SmCo maker was found",
-    "Market caps of all makers were not retrieved (null), including Energy Fuels, Compass Diversified, MP and USA Rare Earth",
+    "[note kept private]",
     "Whether China's rare-earth export controls were reinstated after 10 Nov 2026 is unconfirmed",
     "Defense contract awards for SmCo magnets and Noveon, Niron or Chinese SmCo makers' filings were not checked",
     "Cobalt supply (DRC quota, price) not researched here",
@@ -6410,21 +6337,13 @@
     "explain": "A sintered neodymium magnet is made on a chain of machines, each doing one step. A strip caster pours molten neodymium-iron-boron alloy onto a cooled spinning wheel so it freezes into thin flakes with a fine, uniform internal structure. A hydrogen decrepitation vessel soaks the flakes in hydrogen gas, which makes them swell and crumble into coarse powder. A jet mill blasts that powder with fast nitrogen or argon so the grains hit each other and shrink to a few micrometres without picking up oxygen. A press packs the powder inside a strong electromagnetic field so the grains line up the same way, which sets the magnet's direction and strength. A vacuum furnace then sinters the block (heats it to just below melting so it fuses solid), and a further furnace pass can diffuse dysprosium or terbium into the grain edges so the magnet resists heat using less heavy rare earth. China makes roughly 90 percent of magnets and has built its own equipment industry around that; Japanese and European vendors mainly cover general vacuum furnaces and jet mills. It is hard because every step must keep oxygen out (fine rare-earth powder burns and oxidises), and the settings (particle size, field strength, temperature profile) are tuned know-how. China has barred export of magnet-making technology since December 2023 and, per press reports, extended this to equipment and process data in October 2025, so newcomers outside China face a long learning curve even after the equipment arrives.",
     "product": "Complete sintered NdFeB production line: strip-casting furnace (vacuum or argon induction melt, water-cooled copper wheel, flake 0.2-0.5 mm, hypothesis on spec), hydrogen decrepitation vessel, oxygen-free jet mill with classifier (D50 about 3-5 micrometres), inert-atmosphere field press (isostatic or die, 1.5-2 T aligning field), vacuum sintering furnaces (about 1,000-1,100 C, graphite or molybdenum hot zone) and post-sinter annealing and grain-boundary diffusion furnaces. Specifications are hypothesis from industry knowledge, not verified in a source I read.",
     "demand_growth_2030": {
-     "value": "Equipment demand follows magnet capacity: Chinese sintered NdFeB capacity about 380,000 t in 2025 rising toward 450,000 t by 2027 (analyst estimate); ex-China builds (MP Materials, USA Rare Earth, Noveon, Vulcan, eVAC, HyProMag, Neo Performance) add tens of thousands of tonnes by 2030. A 2030 equipment figure was not found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press snippet from a web search; not opened. IDTechEx cited in the same search says capacity will outstrip demand, utilisation falling to 59% by 2037, which means Chinese equipment orders may slow after the current build-out.",
-     "sources": [
-      {
-       "url": "https://www.skillings.net/rare-earths-supply-chain-2026-magnet-capacity-reaches-300000-tonnes/",
-       "says": "Search snippet: Chinese installed sintered NdFeB capacity estimated about 380,000 t in 2025, towards 450,000 t by 2027.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
-     "value": "Equipment-maker output not found. Magnet capacity it serves: China about 380,000 t (2025, estimate); ex-China small (eVAC about 2,000 t/yr nameplate, MP Independence and USAR Stillwater ramping).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Equipment vendor shipment data is not public; no vendor capacity or backlog found in SEC filings or search.",
      "sources": [
@@ -6834,7 +6753,7 @@
    "not_checked": [
     "Names of Chinese equipment makers and their listings",
     "Equipment lead times and prices",
-    "Market caps of ULVAC, AMG, Hosokawa Micron, SECO/WARWICK, Chugai Ro",
+    "[note kept private]",
     "MP Materials 10X capacity figure and customer investments",
     "Whether vendors actually supply magnet lines",
     "Current state of China October 2025 controls as of Dec 2026"
@@ -7175,10 +7094,10 @@
     },
     {
      "name": "Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions)",
-     "status": "private",
-     "exchange": "Nasdaq proposed via SPAC (F-4 effective Nov 4, 2026)",
-     "ticker": "MKAR proposed",
-     "cik": "0001827899",
+     "status": "public",
+     "exchange": null,
+     "ticker": "MKAR",
+     "cik": "0002052373",
      "sec_filer": true,
      "country": "United Kingdom",
      "makes": "HyProMag hydrogen magnet-to-magnet recycling in UK, Germany and Texas; Songwe Hill project",
@@ -7319,7 +7238,7 @@
      "sec_filer": true,
      "country": "United States",
      "makes": "ReElement chromatography separating rare earths from ore, recycled magnets and black mass",
-     "position": "Small cap with affiliate technology",
+     "position": "[note kept private]",
      "product_revenue_share": "unknown",
      "market_cap_usd": null,
      "new_to_engine": true,
@@ -7488,7 +7407,7 @@
    "not_checked": [
     "Noveon, Heraeus Remloy, Vacuumschmelze, Proterial, TDK, Shin-Etsu, JL Mag recycling capacity",
     "Chinese swarf recycling volumes and policy",
-    "Market caps of all public makers (none read from a source)",
+    "[note kept private]",
     "Niron customers and lender; SmCo recycling",
     "Whether recycled material commands a price premium",
     "Japan and Korea recycling (Hitachi, Mitsubishi Materials, Dowa)"
@@ -7901,7 +7820,7 @@
    "concentration": "Cells are in-house at nearly all producers; furnaces come from a handful of vacuum-furnace builders. Only ULVAC Korea orders confirmed (EMAT, 2026).",
    "not_checked": [
     "Equipment lead times and prices",
-    "Market caps of ULVAC, SECO/WARWICK, AMG",
+    "[note kept private]",
     "Chinese cell and furnace builders (names not verified)",
     "Whether LCM or KMP buy ULVAC units today (KMP-ULVAC is from the brief, not re-verified)",
     "Customer investments in equipment makers"
@@ -8400,7 +8319,7 @@
     "Chinese vendor names and prices",
     "Metso or Bateman rare earth contract awards",
     "Calcination kiln makers and lead times",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Whether Hatch holds any Aclara contract"
    ],
    "web_searches_used": 2,
@@ -8707,15 +8626,7 @@
      "mentions_ai": "unknown",
      "sec_filer": false,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/why-rare-earth-processing-remains-chinas-strongest-leverage-point",
-       "says": "Search result summary: China has deep domestic extractant manufacturing and process know-how. Page not opened.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -8773,8 +8684,8 @@
      "name": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
      "status": "public",
      "makes": "Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce.",
-     "ticker": "OLN / WLK / DOW",
-     "exchange": "NYSE",
+     "ticker": null,
+     "exchange": null,
      "country": "US",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -8792,7 +8703,24 @@
        "date": "2024-12-12"
       }
      ],
-     "agreements": []
+     "agreements": [],
+     "other_listings": [
+      {
+       "name": "Olin",
+       "listing": "NYSE:OLN",
+       "cik": "0000074303"
+      },
+      {
+       "name": "Westlake",
+       "listing": "NYSE:WLK",
+       "cik": "0001262823"
+      },
+      {
+       "name": "Dow",
+       "listing": "NYSE:DOW",
+       "cik": "0001751788"
+      }
+     ]
     }
    ],
    "children": [
@@ -8887,7 +8815,7 @@
     "Names, capacities and export licensing of Chinese P507, P204 and naphthenic acid makers",
     "Whether extractants are covered by the January 2027 suspension extension (the search summary was ambiguous)",
     "Extractant prices, allocations and prepayments",
-    "Market caps for all public makers (all set to null)",
+    "[note kept private]",
     "UBE oxalic acid attribution",
     "Phosphorus precursor supply chain",
     "Opened pages of the search results (only titles and snippets were seen)"
@@ -9238,7 +9166,7 @@
      "position": "Operating, Phase 1; sole scaled non-China ionic clay producer",
      "capacity": "Press: about 100 t/y oxides now, expansion to 6,400 t/y TREO (hypothesis)",
      "market_cap_usd": null,
-     "market_cap_source": "Not stated by a source; Nov 2026 deck gives enterprise value [withheld] (not market cap)",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "product_revenue_share": "unknown; Serra Verde acquired 3 Sept 2026, MREC sales began Nov 2026",
      "mentions_ai": "unknown",
@@ -9276,7 +9204,7 @@
      "position": "Largest ex-China separator; heavy rare earths early stage",
      "capacity": "Planned about 114 t/y Dy oxide and 25 t/y Tb oxide (press)",
      "market_cap_usd": null,
-     "market_cap_source": "Not stated; Nov 2026 deck shows EV [withheld] (not market cap)",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "evidence": [
@@ -9307,7 +9235,7 @@
      "position": "Pre-production; targets 2027",
      "capacity": "191 t/y Dy+Tb (Carina, press)",
      "market_cap_usd": null,
-     "market_cap_source": "Not stated; Nov 2026 deck shows EV [withheld] (not market cap)",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "evidence": [
@@ -9393,10 +9321,10 @@
      "cik": "0001801368",
      "sec_filer": true,
      "makes": "Heavy rare earth stream (SEG+) from Mountain Pass; expects separated Tb and Dy by end 2026; US$31.6m bill-and-hold mixed heavy REE sale",
-     "position": "Large cap; heavy REE very early",
+     "position": "[note kept private]",
      "capacity": "unknown",
      "market_cap_usd": null,
-     "market_cap_source": "Not stated; deck shows EV [withheld]",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "evidence": [
@@ -9440,8 +9368,8 @@
     {
      "name": "Atlas Critical Minerals Corp (Ipora, Brazil)",
      "status": "public",
-     "ticker": "ATCX / JUPGF",
-     "exchange": "unverified",
+     "ticker": "ATCX",
+     "exchange": "Nasdaq",
      "country": "Brazil",
      "cik": "0001684688",
      "sec_filer": true,
@@ -9461,7 +9389,10 @@
        "source_type": "sec_filing"
       }
      ],
-     "confidence": "medium"
+     "confidence": "medium",
+     "former_tickers": [
+      "JUPGF"
+     ]
     },
     {
      "name": "Chilwa Minerals Ltd (Malawi)",
@@ -9501,7 +9432,7 @@
      "position": "Development, heavy-rich hard rock",
      "capacity": "none",
      "market_cap_usd": null,
-     "market_cap_source": "deck EV [withheld] (not market cap)",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "evidence": [
@@ -9551,7 +9482,7 @@
      "position": "Development, being absorbed by Lynas",
      "capacity": "none",
      "market_cap_usd": null,
-     "market_cap_source": "deck EV [withheld] (not market cap)",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "evidence": [
@@ -9723,13 +9654,13 @@
    "qualified_count": "1 operating non-China ionic clay MREC producer (Serra Verde); Lynas Malaysia separating small Dy/Tb volumes",
    "web_searches_used": 3,
    "not_checked": [
-    "Market caps for all makers (only enterprise values from a Nov 2026 deck found)",
+    "[note kept private]",
     "Iluka Eneabba, Northern Minerals Browns Range, Arafura, Pensana, Mkango, Lindian, Texas Mineral Resources status and capacity",
     "Lynas-Meteoric deal terms and completion",
     "Serra Verde actual 2026 tonnage and Phase 2 capex (press only)",
     "Myanmar Kachin current volumes and China's current export licence status after the October 2025 suspension",
     "Dy/Tb 2030 demand figure",
-    "Chinese maker capacity and market caps",
+    "[note kept private]",
     "Revenue share of this product for each public maker",
     "Carester and Solvay heavy separation capacity"
    ],
@@ -9746,7 +9677,7 @@
     "demand_growth_2030": {
      "value": "Unknown in tonnes. SmCo is a niche (a few thousand tonnes of magnets per year, hypothesis), so Sm demand is of order low thousands of tonnes oxide; defense procurement rules (no China-origin SmCo for DoW) and humanoid/drone/aerospace actuators are the stated growth drivers. No sourced 2030 figure found.",
      "class": "unknown",
-     "basis": "No source found in this pass giving samarium tonnage or 2030 forecast; USAR 10-Q (2026-11-12) says future US restrictions are expected to prohibit DoW buying SmCo/NdFeB magnets mined, refined or produced in China, which creates non-Chinese demand but is not quantified.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm",
@@ -10342,7 +10273,7 @@
     "Samarium tonnage, global capacity and 2030 demand",
     "Current samarium oxide/metal price in China and ex-China",
     "Status of China's Oct 2025 controls suspension for samarium as of Dec 2026",
-    "Market caps for all listed makers",
+    "[note kept private]",
     "Neo Performance, Shenghe, China Northern Sm output and revenue share",
     "Japanese (Shin-Etsu, Santoku, Mitsubishi Chemical), Indian (IREL), Vietnamese and Kazakh Sm producers",
     "Lynas Sm capacity and MP Sm timeline",
@@ -10418,19 +10349,7 @@
       "class": "hypothesis"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Cobalt metal reached about $53,000 per tonne at end of 2025 after DRC export limits; analysts expected easing as quotas normalize; Nov 2026 headline says DRC suspended exports amid a price drop",
-      "source": {
-       "url": "https://www.nasdaq.com/articles/cobalt-market-2025-year-end-review",
-       "says": "Cobalt metal price rose to US$53,005 by end of December 2025 on DRC export supply concerns",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2025-12"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [
      {
       "claim": "DRC quotas cap exports at 96,600 t per year for 2026-2027, about half of 2024 exports; shipment delays reported in Q1 2026",
@@ -10766,7 +10685,7 @@
    "concentration": "Cobalt: DRC mines dominate mined supply and China dominates refining (hypothesis, not verified in a primary source here). Alloy-grade metal outside China comes from a handful of refiners.",
    "not_checked": [
     "Actual cobalt tonnage used in SmCo magnets",
-    "Market caps of all makers",
+    "[note kept private]",
     "Current December 2026 cobalt price and whether the Nov 2026 DRC suspension is in force",
     "Jervois status and Idaho cobalt refinery",
     "Exact cross-link node ids in other chains (grep found only chain-level cobalt makers)",
@@ -11113,15 +11032,7 @@
      "position": "BSE 874200 listing application stage; says foreign makers dominate high end",
      "new_to_engine": true,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H2_AN202512191803782134_1.pdf",
-       "says": "Prospectus lists rare-earth permanent magnet vacuum equipment (search summary)",
-       "class": "hypothesis",
-       "source_type": "exchange_filing",
-       "date": "2025-12"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     }
    ],
@@ -11186,7 +11097,7 @@
    "customer_investments": [],
    "concentration": "Few Western builders; ULVAC leads complete lines.",
    "not_checked": [
-    "Market caps",
+    "[note kept private]",
     "Furnace lead times and backlogs",
     "Chinese builders in depth",
     "SECO/WARWICK magnet orders"
@@ -11648,7 +11559,7 @@
     "Named Chinese strip caster, HD and press builders and their listings",
     "Status of Chinese equipment and technology controls after 10 November 2026",
     "Equipment capacity and prices",
-    "Market caps for public makers",
+    "[note kept private]",
     "Whether ULVAC, Hosokawa, SECO/WARWICK, PVA TePla actually supply NdFeB magnet equipment",
     "Equipment suppliers of MP Materials, Noveon, Vulcan Elements"
    ],
@@ -12213,7 +12124,7 @@
    "concentration": "Scrap is concentrated in China, where most swarf arises and recycling capacity sits (86% in three provinces, per Argus). Outside China, the few recyclers and magnet makers with captive swarf are well placed.",
    "qualified_count": "At least 4 non-China public groups (MP Materials, USA Rare Earth, Mkango/Maginito and CoTec) and 3 private (Cyclic, Noveon, Ionic) are building or have started recycling. Only MP and USAR are confirmed from primary sources.",
    "not_checked": [
-    "Market caps for every maker, and revenue share",
+    "[note kept private]",
     "Scrap volumes and prices, and the share of swarf in sintered output (the 20-30% figure is my own hypothesis)",
     "Noveon, Vulcan Elements, Heraeus, Ionic and Chinese recyclers' capacity (primary sources)",
     "Cyclic and VAC deal terms (title only seen)",
@@ -12705,7 +12616,7 @@
    "not_checked": [
     "Actual cell consumable consumption per tonne of NdPr metal",
     "Which Western firms (if any) supply W/Mo parts to non-Chinese rare-earth metal plants such as MP Materials, Neo, Energy Fuels, USA Rare Earth, Lynas, Iluka",
-    "Market caps for Elmet and all other makers",
+    "[note kept private]",
     "Capacity numbers for W/Mo crucibles and cathodes",
     "Chinese specialist makers of rare-earth electrolysis parts (not found)",
     "Qualification and lead times",
@@ -13218,7 +13129,7 @@
     "ALD Vacuum rare-earth orders",
     "Furnace prices and lead times",
     "Whether ULVAC Korea is the sole named supplier to Energy Fuels (not found in the filings read)",
-    "Market caps of ULVAC, AMG, SECO/WARWICK",
+    "[note kept private]",
     "Whether the ULVAC and Consarc pages were opened (only search snippets)",
     "Customer investments or prepayments to furnace makers",
     "MP Materials, USA Rare Earth and Vulcan Elements equipment suppliers (the SEC search did not name them)"
@@ -13617,7 +13528,7 @@
     "Daihachi Chemical's role, ownership and capacity (carried over from the cooling chain, not confirmed)",
     "Capacity, prices and shortage evidence for extractant precursors",
     "Non-US exchange filings (Lanxess, ICL, Syensqo, Hubei Xingfa) for phosphorus chloride volumes and revenue share",
-    "Stated market caps for ICL, Lanxess, Syensqo and Italmatch ownership",
+    "[note kept private]",
     "Indian and Korean phosphorus chemical makers"
    ],
    "web_searches_used": 3,
@@ -13667,15 +13578,7 @@
      "value": "Unknown. Qualitative: reportedly only dozens of people with deep hands-on large-scale separation experience across the US, Europe and Japan; only about three major separators ex-China (Lynas, Solvay, MP, with Neo Silmet smaller).",
      "class": "hypothesis",
      "basis": "Press statement in a search summary; no primary source read.",
-     "sources": [
-      {
-       "url": "https://investornews.com/critical-minerals-rare-earths/china-to-seal-its-rare-earth-brain-trust-as-the-west-scrambles-for-expertise/?print=print",
-       "says": "Search summary: only a small cohort of professionals across US, Europe, Japan have hands-on separation experience at scale (not opened).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Flowsheet must be proven on the actual feed (monazite, bastnasite, ionic-clay MREC, xenotime, recycled magnet oxide) in a continuous pilot or demonstration run before financing and final design; heavy-REE (Dy/Tb/Y/Sm) circuits need extra stages. Lenders and offtakers (DoD, automakers, magnet makers) require product-grade oxide samples.",
@@ -13975,15 +13878,7 @@
      "exchange": "Euronext Brussels",
      "country": "France",
      "makes": "La Rochelle separation plant know-how (press)",
-     "evidence": [
-      {
-       "url": "https://www.nasdaq.com/articles/why-rare-earth-processing-remains-chinas-strongest-leverage-point",
-       "says": "Search summary says Solvay operates rare earth separation at La Rochelle.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -14067,7 +13962,7 @@
    "concentration": "Few: SRC, Hatch, Orbital, in-house teams at Lynas, Solvay, Neo, MP. Qualitative only.",
    "qualified_count": "Unknown; about 3 to 4 operating ex-China separators plus a handful of engineering and pilot providers.",
    "not_checked": [
-    "Market caps of all listed makers",
+    "[note kept private]",
     "Revenue share of rare earth work at Hatch/Orbital",
     "Lynas, Solvay, Neo Silmet, Iluka commissioning status",
     "Other engineers (Wood, Worley, Fluor, Metso, Sedgman, Tetra Tech, ANSTO, Nagrom, Mintek)",
@@ -14434,7 +14329,7 @@
     "Japanese Sm metal makers (Santoku, Shin-Etsu, Daido) not verified",
     "Non-China Sm metal capacity and price not found",
     "LCM samarium processing step not confirmed",
-    "No market caps retrieved",
+    "[note kept private]",
     "Third web search returned only 2025 MP deal items",
     "Evidence for China Northern and Shenghe as Sm metal makers is domain knowledge"
    ],
@@ -15124,7 +15019,7 @@
      "cik": "0001567900",
      "sec_filer": true,
      "makes": "Planned heavy rare earth metallization and processing facility (Tooele Army Depot term sheet). Tests with SRC on recycled feed.",
-     "position": "Early-stage US small cap. About [withheld] cash at quarter-end.",
+     "position": "[note kept private]",
      "capacity": "about 50 t/yr Dy+Tb oxide planned, Q1 2028",
      "product_revenue_share": "unknown",
      "market_cap_usd": null,
@@ -15159,7 +15054,7 @@
      "exchange": "TSXV",
      "country": "Canada (plant: Louisiana)",
      "makes": "Planned RapidSX heavy and light rare earth separation in Louisiana. Not checked in this pass.",
-     "position": "Small-cap developer.",
+     "position": "[note kept private]",
      "capacity": "unknown",
      "product_revenue_share": "unknown",
      "market_cap_usd": null,
@@ -15308,7 +15203,7 @@
     "Neo Silmet tonnage",
     "Carester/Caremag actual status",
     "Energy Fuels heavy expansion capex and date",
-    "All market caps, which no source stated",
+    "[note kept private]",
     "Revenue shares of this product",
     "Japanese, Korean, Indian (IREL) and Vietnamese separators",
     "China separators (China Northern, China Rare Earth Group, Xiamen Tungsten, Shenghe) not listed here"
@@ -15396,18 +15291,6 @@
     "priority": "medium",
     "shortage_evidence": [
      {
-      "claim": "DRC replaced its export ban with annual export quotas on 16 Oct 2025, capped at 96,600 t for 2026 and 2027 (about half of 2024 exports); cobalt metal price reached about US$53,005/t by end of 2025 from near nine-year lows at the start of 2025. Later 2026 items describe weak downstream demand limiting upside, and quotas not used in H1 2026 forfeited into a strategic pool.",
-      "class": "hypothesis",
-      "date": "2026-07",
-      "source": {
-       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-trade-review-lackluster-demand-to-cap-asian-cobalt-prices-in-q3-despite-dr-congo-supply-risks",
-       "says": "Trade review: lackluster demand to cap Asian cobalt prices in Q3 despite DR Congo supply risks (snippet only; figures from search summary)",
-       "class": "hypothesis",
-       "date": "2026-07-14",
-       "source_type": "trade_press"
-      }
-     },
-     {
       "claim": "Cobalt shortages driven by Congo curbs seen lasting through 2030 (headline).",
       "class": "hypothesis",
       "date": "2026",
@@ -15420,20 +15303,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Cobalt metal price roughly quintupled-plus from 2025 low to about US$53,005/t by Dec 2025 after DRC curbs; non-Chinese metal refiners are by-product producers that benefit from price but do not control it.",
-      "class": "hypothesis",
-      "date": "2025-12-31",
-      "source": {
-       "url": "https://www.nasdaq.com/articles/cobalt-market-2025-year-end-review",
-       "says": "Cobalt Market 2025 Year-End Review (snippet only)",
-       "class": "hypothesis",
-       "date": "2025-12",
-       "source_type": "trade_press"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Electra Battery Materials (NASDAQ/TSX-V: ELBM)",
@@ -15759,7 +15629,7 @@
     "Sherritt, Umicore, Sumitomo Metal Mining, Glencore refined-metal volumes and alloy-grade status (no primary source read)",
     "Jervois current status",
     "US DLA stockpile cobalt purchases (no source found)",
-    "Market caps for all makers",
+    "[note kept private]",
     "Chinese cobalt refiners (Huayou, GEM, CMOC, Jinchuan) not researched",
     "Cobalt demand from SmCo in tonnes",
     "Whether any non-Chinese refiner sells explicitly SmCo-grade metal to Arnold, VAC or EEC",
@@ -15828,15 +15698,7 @@
      "requirements": "Feed must be identified by alloy (NdFeB vs SmCo vs ferrite), free of heavy contamination (coatings, adhesive, steel) and delivered at consistent volume. The downstream recycler (hydrogen, hydrometallurgical or Mountain Pass-type separation) qualifies the feed. Magnet makers and OEMs (for example Apple with MP Materials) require traceable recycled content. Hazard handling for demagnetising and fine powder, and Li-ion batteries in EV drives.",
      "lead_time": "Unknown; collection networks are described as taking years to build (S&P Global: logistics and feedstock networks are the current issue).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/4/rare-earths-fledgling-rare-earths-recycling-sector-offers-non-china-supply-100009207",
-       "says": "Fledgling recycling sector; key issue is establishing feedstock logistics (per search summary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-04"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -16078,7 +15940,7 @@
      ],
      "confidence": "high",
      "new_to_engine": false,
-     "position": "Large cap; recycling is a small side line to mining and oxide revenue",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "agreements": [
@@ -16342,7 +16204,7 @@
    "concentration": "Fragmented and mostly unproven: collection sits with e-scrap recyclers such as ERI, while processors (Cyclic, HyProMag, MP, USA Rare Earth) are new and small relative to demand.",
    "qualified_count": "unknown",
    "not_checked": [
-    "Market caps of all public makers (not found, set to null)",
+    "[note kept private]",
     "Proterial, Shin-Etsu, Japanese and Korean recycling and collection",
     "China's end-of-life magnet recovery (Ganzhou, JL Mag, Zhong Ke San Huan) and its scale",
     "HyProMag Germany and US plans and Mkango/CoTec figures",
@@ -16700,7 +16562,7 @@
    "not_checked": [
     "Named Chinese builders of strip casters, HD furnaces, jet mills, presses (second web search returned none)",
     "Official MOFCOM text and effective date of the machinery and technology export restriction (only Fastmarkets headline and a weak snippet seen)",
-    "Market caps for ULVAC, Hosokawa Micron",
+    "[note kept private]",
     "Which vendor supplied MP Materials, Energy Fuels KMP and USA Rare Earth lines",
     "Equipment lead times from Chinese vendors",
     "Third web search not used"
@@ -17151,7 +17013,7 @@
    "customer_investments": [],
    "not_checked": [
     "Capacity and lead times per builder",
-    "Market caps for ULVAC, Hosokawa Micron, SECO/WARWICK, PVA TePla, AMG",
+    "[note kept private]",
     "Revenue share of magnet equipment",
     "Whether SECO/WARWICK, PVA TePla, Ipsen, NETZSCH actually sell magnet lines (only trade-press snippets)",
     "Equipment vendors for USA Rare Earth, MP Materials, Vulcan Elements, Noveon",
@@ -17568,15 +17430,7 @@
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "product_revenue_share": "unknown",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H2_AN202512191803782133_1.pdf",
-       "says": "Beijing Stock Exchange inquiry-reply material (per search summary) says high-end vacuum equipment competition is still mainly foreign and domestic makers lag at equal specs; mentions rare-earth permanent-magnet applications. Possibly a BSE IPO applicant; listing status unconfirmed.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025-12-19"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     }
    ],
@@ -17668,7 +17522,7 @@
    "concentration": "Integrated strip-caster supply outside China appears concentrated in four or five builders (ULVAC, Consarc, ALD, SECO/WARWICK) with Chinese builders supplying domestic makers. Pumps are not concentrated in the same way: a global oligopoly of Atlas Copco, Busch/Pfeiffer, Ebara, ULVAC and Chinese makers, all interchangeable. Hypothesis.",
    "qualified_count": "Unknown for pumps; a handful (4-5) of non-Chinese strip-caster builders appear qualified by magnet makers (hypothesis).",
    "not_checked": [
-    "Market caps for all public makers (no stated figure found)",
+    "[note kept private]",
     "Pump vendor lead times and pricing",
     "Chinese strip-caster and pump suppliers beyond one snippet",
     "Whether Consarc/Vulcan caster commissioning date and details (snippet only)",
@@ -17736,7 +17590,7 @@
      "product": "unverified",
      "listing": "Unlisted JV. Parent China Northern Rare Earth (Group) High-Tech, SSE:600111, is consistent with the engine's known list; not re-verified here.",
      "market_cap_usd": null,
-     "market_cap_source": "none found; the JV has no market cap, and the parent's was not found",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://rareearthexchanges.com/?p=14300",
       "says": "Trade-press headline only: first trial batch of sintered NdFeB rolled out (Oct 2025). A trial batch is not commercial production.",
@@ -17931,7 +17785,7 @@
      "product": "confirmed",
      "listing": "NYSE:MP; its 10-Q for the quarter ended 2026-09-30 is filed with the SEC, so it is still listed and not taken private.",
      "market_cap_usd": null,
-     "market_cap_source": "none found; the 10-Q quarterly form has no cover-page market value",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
       "says": "'We also began trial production of automotive-grade, sintered NdFeB magnets at our new product introduction facility within the Independence Facility and recently commenced manufacturing NdFeB magnets on the industrial scale equipment.' It also says the Magnetics segment comprises the Independence Facility and the 10X Facility.",
@@ -18039,7 +17893,7 @@
      "class_corrections": [
       "The product evidence is verified only as 'NdPr metal sourced from SRE Vietnam'. That does not show SRE Vietnam makes the metal rather than reselling it. Treat as supply reported by a customer."
      ],
-     "corrections": "Keep flagged: it is a customer's statement, not the maker's own filing. SRE Vietnam may be a trader or tolling arrangement. No parent listing or market cap found. Chinese feed origin is plausible but unproven."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "refractory-metal-crucibles-cathodes",
@@ -18078,7 +17932,7 @@
      "class_corrections": [
       "Tungsten/molybdenum making is verified. The link to rare-earth electrolysis cell parts (cathodes, crucibles) has no evidence in the filing."
      ],
-     "corrections": "It is a genuine tungsten and molybdenum maker. Its relevance to rare-earth molten-salt cells is a hypothesis. Tungsten cathodes and molybdenum crucibles are the usual materials, but no source ties Elmet to them. Exchange unknown, no market cap."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ndpr-metal-alloy",
@@ -18098,7 +17952,7 @@
      "class_corrections": [
       "The 100,000 t/yr alloy capacity and the 150,000 target are press figures, so hypothesis. The target is a management_projection only if a company filing states it."
      ],
-     "corrections": "The company is widely known to make rare-earth metals and magnetic alloy, but I found no primary source. The SEC tools cannot reach SSE filings. Market cap is null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ndpr-metal-alloy",
@@ -18135,7 +17989,7 @@
       }
      ],
      "class_corrections": [],
-     "corrections": "Confirmed. The input says 'sells NdPr metal to GM'. The filing says 'magnetic precursor products', which is a broader term. Market cap not stated in what I read, so null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ndpr-metal-alloy",
@@ -18162,7 +18016,7 @@
      "class_corrections": [
       "The 1,300 tpa figure is installed nameplate capacity. The 3,600 tpa full capacity is a management_projection, not verified."
      ],
-     "corrections": "Confirmed. Market cap null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ndpr-metal-alloy",
@@ -18182,7 +18036,7 @@
      "class_corrections": [
       "The filing lists the processes. The ~1,500 t/yr metal figure was not found in my search, so treat it as hypothesis."
      ],
-     "corrections": "Confirmed. The only market figure in the 10-K is non-affiliate market value of $661.8M at 30 Jun 2025. That is not market capitalization and is out of date, so market cap stays null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ndpr-metal-alloy",
@@ -18423,7 +18277,7 @@
      },
      "agreements": [],
      "class_corrections": [
-      "The purchase and price are verified. Masan's product is tungsten and refractory products, not cell parts. The market cap is not stated."
+      "[note kept private]"
      ],
      "corrections": "Drop from this node: no cell-part evidence. Masan may belong on a tungsten node. 4.99% is an Elmet stake, not a supply link."
     },
@@ -18717,7 +18571,7 @@
      "product": "unverified",
      "listing": "Not verified; listings come from my own knowledge, and Mkango's Nasdaq listing is only proposed.",
      "market_cap_usd": null,
-     "corrections": "Bundled row of six companies sourced only to a SPAC investor presentation peer table (enterprise values, not market caps). No primary source per company for a Dy/Tb product. Split and re-research individually if wanted; do not carry as a maker. The EV figures are hypothesis from a promoter's slide deck.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm",
       "says": "SPAC investor presentation peer table with enterprise values; no product statement for these companies",
@@ -18737,7 +18591,7 @@
      "product": "unverified",
      "listing": "ASX:LYC (from knowledge; engine already holds it). Not rechecked against a primary source.",
      "market_cap_usd": null,
-     "corrections": "Evidence is a trade-press snippet (hypothesis); no primary source read. EV of [withheld] from the SPAC deck is not a market cap. Separated Dy oxide from May 2025 needs a Lynas ASX release to upgrade; I could not read one (no web search used, SEC tools do not cover ASX).",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.miningweekly.com/article/lynas-begins-first-heavy-rare-earth-output-outside-china-2025-05-16",
       "says": "Lynas begins first heavy rare earth output outside China (search snippet, unopened)",
@@ -18956,7 +18810,7 @@
      "product": "refuted",
      "listing": "Nasdaq:CRML confirmed in its Nov 11 2026 release.",
      "market_cap_usd": null,
-     "corrections": "Development stage, no production: DFS targeted Q4 2027 and first ore late 2028 to early 2029 (management_projection, subject to permitting and financing). The release confirms a Greenland-approved Mining Plan and Closure Plan, and 45.5m shares held by a subsidiary excluded from the voting count. The release is dated 2026-11-11. Market cap not stated; 194.2m shares and cash [withheld] were reported, but no price, so no market cap was calculated.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026120580/ea031222801ex99-1.htm",
       "says": "Binding 15-year offtake with REalloys for up to 15% of Tanbreez concentrate; DFS targeted Q4 2027; first ore late 2028 to early 2029 subject to permitting, financing and construction",
@@ -19008,7 +18862,7 @@
      "product": "confirmed",
      "listing": "NYSE:MP (consistent with the 10-Q; no delisting seen)",
      "market_cap_usd": null,
-     "market_cap_source": "No stated market-cap figure found; the 10-Q text search for aggregate market value returned nothing",
+     "market_cap_source": "[note kept private]",
      "corrections": "Confirmed: Mountain Pass is a 'fully integrated mining and refining facility producing refined rare earth oxides'. The DoW price-floor agreement (PPA) covers NdPr concentrate, oxide and metal and runs from 1 Oct 2025 to 31 Dec 2035. The heavy-rare-earth step is only an agreement to 'extend HREE refining capability' at Mountain Pass, and the 10-Q does not say Dy/Tb separation is commissioned. A $31.6M bill-and-hold sale was of a MIXED heavy product (Sm, Eu, Gd), not separated oxide. Treat 'Dy/Tb circuit commissioning in 2026' as management_projection.",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
@@ -19052,7 +18906,7 @@
       "date": "2026-11-24"
      },
      "class_corrections": [
-      "Business Combination Agreement dated 2 Jul 2025, amended 2 Sep 2026: verified; not a market-cap source"
+      "[note kept private]"
      ],
      "agreements": []
     },
@@ -19162,7 +19016,7 @@
      "product": "refuted",
      "listing": "NYSE:PRM (not re-verified)",
      "market_cap_usd": null,
-     "corrections": "Phosphorus Derivatives makes P2S5 for lubricant additives; the filing does not link it to rare-earth extractants. The [withheld] market cap comes from a third party's press-release exhibit ('about a [withheld] public company', Citro filing, 2026-09-14) and is not a stated market capitalization, so I set it to null.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1880319/000188031926000057/prm-20260930.htm",
       "says": "Specialty Products segment includes Phosphorus Derivatives, Inc., which produces P2S5-based lubricant additives",
@@ -19171,7 +19025,7 @@
       "date": "2026-11-05"
      },
      "class_corrections": [
-      "Market cap [withheld]: hypothesis (third-party description, not a stated market cap), so null"
+      "[note kept private]"
      ],
      "agreements": []
     },
@@ -19207,9 +19061,9 @@
      "name": "Energy Fuels Inc.",
      "verdict": "keep",
      "product": "confirmed",
-     "listing": "NYSE American and TSX: UUUU (cover and Neo/ASM text consistent; 264,828 thousand common shares outstanding at 30 Oct 2026)",
+     "listing": "[note kept private]",
      "market_cap_usd": null,
-     "market_cap_source": "Share count only ([withheld] shares, 10-Q cover, 2026-10-30); no share price source, so no market cap computed",
+     "market_cap_source": "[note kept private]",
      "corrections": "10-Q states the Mill 'has the separation capabilities to produce light and heavy separated REE oxides including separated NdPr at commercial scale as well as on-spec Dy oxide and Tb oxide at pilot scale'. FY2025 10-K says ASM's Korean Metals Plant produces NdPr, Dy and Tb metals and NdFeB and DyFe alloys, and that MREC was sold to Neo for separation at Silmet. The 10-Q's own Phase 2 timing and the 28 Aug 2026 ASM completion are in the cited filing; not re-read.",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
@@ -19559,7 +19413,7 @@
      "product": "unverified",
      "listing": "NYSE/TASE:ICL (not re-verified)",
      "market_cap_usd": null,
-     "corrections": "Only an aggregator page (MarketsandMarkets) lists it as a PCl3 supplier, and it does not show extractant precursors. Default unverified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp",
       "says": "Lists ICL among leading PCl3 suppliers",
@@ -19656,7 +19510,7 @@
      "product": "unverified",
      "listing": "Nasdaq:CRML (confirmed by SEC filer record and company release)",
      "market_cap_usd": null,
-     "corrections": "Pre-production: owns Tanbreez but no concentrate is made today, so it is a project, not a producer. The Nov 2026 release says shares outstanding are [withheld] and warns that data providers may show a higher market cap until feeds update. No market cap in dollars is stated by the source. The release says Ucore (about 10%), Romania (50%) and Saudi Arabia (25%) are at term sheet or LOI stage, so the Ucore concentrate intent is non-binding.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "Tanbreez ownership, cash and share count: verified (company release filed with the SEC). DFS Q4 2027: management_projection."
      ],
@@ -19728,7 +19582,7 @@
      "product": "unverified",
      "listing": "Nasdaq:IPX (SEC 6-K filer, CIK 1898601) and ASX:IPX; confirmed as a filer.",
      "market_cap_usd": null,
-     "corrections": "Peripheral and not producing monazite. The Oct 2026 6-K describes a 14-year staged Atlas-Titan plan for titanium, heavy rare earth and zircon. The 2024 20-F target of [withheld] t/y monazite is a projection. Atlas-Titan is the main business plan, so the node should state it is a plan.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "Monazite 4,600 t/y: management_projection (already correct). Oct 2026 study: management_projection."
      ],
@@ -20020,13 +19874,7 @@
      "class_corrections": [],
      "agreements": [],
      "market_cap_source": "none stated",
-     "product_evidence": {
-      "url": "https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies",
-      "says": "Eneabba refinery in development; feedstocks include mineral sands, hard rock and ionic clay.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "rare-earth-mining-concentrate",
@@ -20382,7 +20230,7 @@
      "class_corrections": [
       "Arnold blog claim of non-Chinese Sm/Co supply with SmCo made in Switzerland and Thailand: hypothesis (page not read); keep as hypothesis"
      ],
-     "corrections": "Parent listing NYSE:CODI is correct per the 10-K. The SmCo JV is not named, and the JV's location or partner is not stated in the text read. Market cap not found from a source.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null
     },
     {
@@ -20450,7 +20298,7 @@
       "date": "2026"
      },
      "class_corrections": [
-      "Aggregator page cannot support product claims; hypothesis"
+      "[note kept private]"
      ],
      "corrections": "The pairing of tickers to companies is unverified. Several may be NdFeB-centred, and 'China holds most of SmCo volume' is unsourced. Needs exchange annual reports.",
      "market_cap_usd": null
@@ -20675,7 +20523,7 @@
       "source_type": "sec_filing",
       "date": "2026-03-27"
      },
-     "corrections": "The parent listing is right. Whether the grade is SmCo-qualified is not stated. Market cap not found from a source.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null
     },
     {
@@ -21434,7 +21282,7 @@
      "product": "unverified",
      "listing": "ASX:IXR (supported by SEC filings of other companies naming 'Ionic Rare Earths Limited (ASX: IXR)')",
      "market_cap_usd": null,
-     "market_cap_source": "[withheld] appears in an undated mining.com.au web snippet; not used (undated, stale)",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://www.miningweekly.com/article/ionic-to-raise-8m-for-belfast-demo-and-commercial-rare-earths-recycling-2026-08-05",
       "says": "Ionic to raise A$8m for Belfast demo and commercial rare earths recycling (search-result title, Aug 2026); search summary also cites cash of A$5.07m at 30 Sep 2026 and a UK GBP12m grant offer in principle.",
@@ -21736,7 +21584,7 @@
      "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm"
     ],
     "open_questions": [
-     "Market cap not found. [withheld] shares outstanding at [withheld] Oct 2026 per the 10-Q cover, but no price or stated market cap was read.",
+     "[note kept private]",
      "How is the VAC acquisition financed, and what are the closing conditions and timing?",
      "Actual Dy and Tb output once the Phase 1 expansion runs, and the heavy feed source (Donald, Vara Mada, Bahia).",
      "Binding terms of any customer offtakes; the Vulcan Elements MOU is non-binding."
@@ -21767,7 +21615,7 @@
     ],
     "open_questions": [
      "Euclid actual output, product mix (NdPr metal vs other alloys) and customers.",
-     "Market cap and dilution: it moved from Blackboxstocks to Nasdaq in Feb 2026.",
+     "[note kept private]",
      "Will the SRC supply arrangement actually deliver oxide at volume, and when?",
      "Binding status of the Tooele lease and funding for the Q1 2028 plant."
     ]
@@ -21784,7 +21632,7 @@
     ],
     "new_to_engine": false,
     "parent": "",
-    "why": "EMAT owns a Korean sintered NdFeB maker (KMMI) and a bonded magnet maker (NS World). It signed binding supply contracts with ULVAC Korea for vacuum induction melting and sintering furnaces (8 contracts dated 13 May 2026; the release says 13 machines, delivery targeted Nov 2026; USD 3.8m commitment outstanding at 30 Sep 2026). It also buys NdPr metal from SRE Vietnam through a trader (Senri), with 36 t delivered. Earnings could change sharply if the new lines run and win ex-China customers, but scale, grades (no Dy/Tb diffusion shown) and revenue are unknown. A Yorkville convertible debenture financing was a subsequent event on 16 Nov 2026, which signals financing strain. It is a micro-cap, high-risk way to express ex-China magnet capacity.",
+    "why": "[note kept private]",
     "constraint_evidence": "Verified: ULVAC Korea furnace contracts and USD 3.8m outstanding (10-Q 30 Sep 2026); product description of KMMI sintered and NS World bonded magnets; NdPr metal from SRE Vietnam via Senri, 36 t. Delivery of the machines in Nov 2026 is a plan, not confirmed. Verifier: it does not do e-scrap collection or recycling.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
@@ -21853,7 +21701,7 @@
     "open_questions": [
      "Magnet furnaces as share of ULVAC revenue and order backlog.",
      "Whether ULVAC itself confirms the 3x order figure (ULVAC release not opened).",
-     "Market cap not found."
+     "[note kept private]"
     ]
    },
    {
@@ -21866,7 +21714,7 @@
     ],
     "new_to_engine": false,
     "parent": "",
-    "why": "The jet mill that grinds NdFeB flakes to a few microns is a distinct step. Search results show a Hosokawa Alpine rare-earths page and an AFG-R mill for NdFeB, and an IDTechEx line that Alpine supplies most of the world's NdFeB jet mills (analyst claim, not opened). Small-cap exposure to a niche step with a thin maker base. No SEC document names it, no capacity or order evidence was found, and it also appears in the gas-turbine and electrical chains.",
+    "why": "[note kept private]",
     "constraint_evidence": "All hypothesis: vendor page and analyst claim, none read. Jet mills have German and Japanese alternatives (Netzsch, private). No shortage found.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -21877,22 +21725,22 @@
     ],
     "open_questions": [
      "Share of revenue from magnet powder mills, order trends, and whether it supplies new Western plants (USAR Stillwater, MP, Neo).",
-     "Market cap not found."
+     "[note kept private]"
     ]
    }
   ],
   "rejected": [
    {
     "name": "MP Materials (NYSE:MP)",
-    "why": "Well known, large cap, already mapped in other chains. Facts are strong (DoW price floor [withheld]/kg NdPr to 2035, Apple, GM, 10X plant) but it is no discovery. Dy/Tb separation is only a forecast for end 2026. Not selected as a new small-cap candidate."
+    "why": "[note kept private]"
    },
    {
     "name": "USA Rare Earth (Nasdaq:USAR)",
-    "why": "Already in engine and mid or large cap. It does not own separation capacity (10-Q: relies on third parties until about early 2028). Stillwater is just starting (600 t/y nameplate). Serra Verde is the real asset, but it is not a newly discovered idea here; flagged as a key name to check next."
+    "why": "[note kept private]"
    },
    {
     "name": "Lynas Rare Earths (ASX:LYC)",
-    "why": "Large cap and already known. Only commercial ex-China Dy/Tb source, but evidence here is trade press and its own ASX filings were not read. Meteoric takeover is a binding scheme not yet completed."
+    "why": "[note kept private]"
    },
    {
     "name": "Neo Performance Materials (TSX:NEO)",
@@ -21908,11 +21756,11 @@
    },
    {
     "name": "Critical Metals Corp (CRML)",
-    "why": "Tanbreez has no production before late 2028, so it is not a maker. Market cap was not stated."
+    "why": "[note kept private]"
    },
    {
     "name": "Elmet Group (ELMT)",
-    "why": "A real tungsten and molybdenum maker, but no source ties it to rare-earth electrolysis cells. Exchange and market cap are unconfirmed; it is a tungsten story, not a magnet one."
+    "why": "[note kept private]"
    },
    {
     "name": "ALD/AMG, SECO/WARWICK, PVA TePla, Centorr/AMETEK, Atlas Copco, Ebara, Chugai Ro",
@@ -21920,7 +21768,7 @@
    },
    {
     "name": "Fluor, Tetra Tech, Metso, UBE, Perimeter Solutions, Almonty, Masan, Lifezone, Chilean Cobalt, Electra",
-    "why": "Verifier refuted or dropped them: contractors, commodity chemicals, miners or developers, not makers of the node products. Perimeter's [withheld] figure was not a stated market cap."
+    "why": "[note kept private]"
    },
    {
     "name": "Chinese makers (China Northern Rare Earth, JL Mag, Ningbo Yunsheng, Zhong Ke San Huan, Shenghe, Xiamen Tungsten, China Rare Earth Resources, Galaxy, Zhenghai)",
@@ -21944,7 +21792,7 @@
    "Not a bottleneck: ferro-boron and iron, commodity HCl and caustic, and cobalt for SmCo (DRC quota to 96,600 t/y in 2026-27 raises price but SmCo is a small share of cobalt demand). Recycling is below 1% of supply and feed is the limit: HyProMag's first revenue was 4.1 t of powder against 100 to 300 t/y plant ratings. Rare-earth-free alternatives (Niron, 1,500 t/y from 2027) are pre-commercial.",
    "Extractants (P507, P204, N235, C272) were reported in China's controls; Western circuits are qualified around Chinese-made reagents. Status after the suspension and Syensqo Cyanex and Daihachi PC88A capacity are unconfirmed, so this is a watch item, not proven.",
    "Cross-chain: the same heavy-rare-earth separation plants make yttrium for jet-engine and gas-turbine thermal-barrier coatings, and terbium for optical isolators. Samarium-cobalt competes with superalloy for cobalt. Strip casters and vacuum melt furnaces share builders with superalloy melting. The nodes record these as cross_links (mostly hypothesis class), with same_product links to the cooling chain.",
-   "Evidence gaps: no web search was used in this pass and no market caps were found. Most Dy/Tb prices, Lynas volumes and the ULVAC order trend are press or snippets, so they stay hypothesis. Next checks: the Lynas Sep 2026 quarterly ASX release, USAR 10-Q business section on Serra Verde, MP 10-Q on the Dec 2026 Dy/Tb start, and Chinese annual reports for JL Mag."
+   "[note kept private]"
   ],
   "private_watch": [
    {

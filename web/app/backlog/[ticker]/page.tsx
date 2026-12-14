@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getDeepDives, getChains, getMomentum, money, DDQuote, DDCorrection } from "@/lib/data";
+import { identityOf, identityText, notInvestable } from "@/lib/companies";
 import { MomentumDetail } from "@/components/Momentum";
 import { Badge, Callout, Card, Ext, L, PageHeader, Section, StatGrid, StatTile } from "@/components/ui";
 
@@ -55,17 +56,22 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
   const b = c.backlog, f = c.fundamentals, r = c.relevance, rv = c.review, v = c.valuation;
   const st = STATUS[rv.status] || STATUS.not_reviewed, rel = REL[r.relevance] || REL.unclear;
   const mo = getMomentum(), m = mo?.companies.find((x) => x.ticker === c.ticker) ?? null;
+  // SEC reporting and the equity listing, side by side, each with its filing ("reporting: terminated ...; equity: delisted ...")
+  const delisted = notInvestable(c) ? identityText(c) || "SEC identity" : "";
+  const ids = identityOf(c), filings = [ids.reporting, ids.listing].filter((x) => x && x.url && /^https:\/\//.test(x.url));
 
   return (
     <div>
-      <PageHeader title={`${c.name} (${c.ticker})`} crumbs={[{ label: "Growing backlogs", href: "/backlog" }, { label: c.ticker }]}
+      <PageHeader title={delisted ? `${c.name} (not an investable equity; formerly ${c.ticker})` : `${c.name} (${c.ticker})`} crumbs={[{ label: "Growing backlogs", href: "/backlog" }, { label: c.ticker }]}
         lede="A deep dive: the backlog re-checked in the filings, how much of the business is the mapped part, capacity evidence and the numbers, then an independent review that tried to find what is wrong.">
         <div className="mt-3 flex flex-wrap gap-2">
           <Badge title={st.help}>{st.t}</Badge><Badge title={rel.help}>Part relevance: {rel.t}</Badge>
+          {delisted && <Badge title="SEC shows the company not reporting, or its equity class delisted, pending, unresolved or not listed">Not an investable equity</Badge>}
           {c.screen && <Badge>Screen: {c.screen === "fail" ? "not passing" : c.screen}</Badge>}
           {v && <Badge title="After the independent review. Private copy only: built from third-party prices.">{VIEW[v.final_view] || "Cannot tell"}</Badge>}
           {m && <a href="#late-on-the-move" className="no-underline"><Badge title="Has the price already moved to reflect the backlog? Private copy only.">Late on the move? {({ early: "Early", mid: "Mid", late: "Late", priced_in: "Priced in", unclear: "Unclear" } as Record<string, string>)[m.call] || m.call}</Badge></a>}
         </div>
+        {delisted && <p className="prose-measure mt-3 text-base text-ink-2"><Badge tone="verified">verified</Badge> Not an investable equity: {delisted}{filings.map((x, i) => <span key={i}> <Ext href={x!.url}>{x!.form || "SEC filing"}</Ext></span>)}. {c.ticker} is not a verified equity ticker today; this deep dive is kept for the record and the company fails the screen.</p>}
       </PageHeader>
 
       {c.thesis && <Card className="mb-6"><p className="prose-measure text-lg leading-relaxed">{c.thesis}</p>
@@ -109,7 +115,9 @@ export default async function DeepDivePage({ params }: { params: Promise<{ ticke
               ["Cash", `${money(f.cash)}${f.balance_date ? ` (${f.balance_date})` : ""}`], ["Debt", money(f.total_debt)], ["Shares", `${f.shares != null ? f.shares.toLocaleString("en-US") : "n/a"}${f.shares_date ? ` (${f.shares_date})` : ""}`]] as const).map(([k, val]) => (
               <div key={k}><dt className="font-semibold text-ink">{k}</dt><dd className="text-ink-2">{val}</dd></div>))}
           </dl>
-          {(f.split_or_dilution_note || f.notes) && <p className="prose-measure mt-3 text-base text-ink-2">{f.split_or_dilution_note} {f.notes}</p>}
+          {c.shares_note && <p className="prose-measure mt-3 text-base text-ink-2"><span className="font-medium text-ink">Share change (calculated, the screen&apos;s figure): </span>{c.shares_note}</p>}
+          {f.split_or_dilution_note && <p className="prose-measure mt-3 text-base text-ink-2"><span className="font-medium text-ink">Researcher&apos;s note on shares{c.shares_note ? " (not the screen figure)" : ""}: </span>{f.split_or_dilution_note}</p>}
+          {f.notes && <p className="prose-measure mt-3 text-base text-ink-2">{f.notes}</p>}
         </Card>
       </Section>
 

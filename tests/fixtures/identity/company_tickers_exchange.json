@@ -1,0 +1,227 @@
+{
+ "note": "Slice of https://www.sec.gov/files/company_tickers_exchange.json read 2026-12-12 (rows in file order) for tests.",
+ "fields": [
+  "cik",
+  "name",
+  "ticker",
+  "exchange"
+ ],
+ "data": [
+  [
+   2155396,
+   "Brookfield Infrastructure Partners Inc.",
+   "BIP",
+   "NYSE"
+  ],
+  [
+   814052,
+   "TELEFONICA S A",
+   "TEFOF",
+   "OTC"
+  ],
+  [
+   1527166,
+   "Carlyle Group Inc.",
+   "CG",
+   "Nasdaq"
+  ],
+  [
+   1603923,
+   "Weatherford International Corp",
+   "WFRD",
+   "Nasdaq"
+  ],
+  [
+   1854640,
+   "Centerra Gold Inc.",
+   "CGAU",
+   "NYSE"
+  ],
+  [
+   1517302,
+   "Artisan Partners Asset Management Inc.",
+   "APAM",
+   "NYSE"
+  ],
+  [
+   1275014,
+   "Ultra Clean Holdings, Inc.",
+   "UCTT",
+   "Nasdaq"
+  ],
+  [
+   1345126,
+   "Compass Diversified Holdings",
+   "CODI",
+   "NYSE"
+  ],
+  [
+   1062231,
+   "Dauch Corp",
+   "DCH",
+   "NYSE"
+  ],
+  [
+   1652535,
+   "ICHOR HOLDINGS, LTD.",
+   "ICHR",
+   "Nasdaq"
+  ],
+  [
+   76267,
+   "PARK AEROSPACE CORP",
+   "PKE",
+   "NYSE"
+  ],
+  [
+   1317945,
+   "Omega Flex, Inc.",
+   "OFLX",
+   "Nasdaq"
+  ],
+  [
+   944075,
+   "SOCKET MOBILE, INC.",
+   "SCKT",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TCANF",
+   "OTC"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BRIPF",
+   "OTC"
+  ],
+  [
+   30554,
+   "EIDP, Inc.",
+   "CTA-PB",
+   "NYSE"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TRP",
+   "NYSE"
+  ],
+  [
+   30554,
+   "EIDP, Inc.",
+   "CTA-PA",
+   "NYSE"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TNCAF",
+   "OTC"
+  ],
+  [
+   1345126,
+   "Compass Diversified Holdings",
+   "CODI-PB",
+   "NYSE"
+  ],
+  [
+   814052,
+   "TELEFONICA S A",
+   "TELFY",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TCENF",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TCEYF",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TRPEF",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TRPPF",
+   "OTC"
+  ],
+  [
+   1232384,
+   "TC ENERGY CORP",
+   "TRPRF",
+   "OTC"
+  ],
+  [
+   1345126,
+   "Compass Diversified Holdings",
+   "CODI-PA",
+   "NYSE"
+  ],
+  [
+   1345126,
+   "Compass Diversified Holdings",
+   "CODI-PC",
+   "NYSE"
+  ],
+  [
+   1348952,
+   "ENTERGY LOUISIANA, LLC",
+   "ELC",
+   "NYSE"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BILPF",
+   "OTC"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BIPF-PA",
+   "NYSE"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BIPF-PB",
+   "NYSE"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BIPH",
+   "NYSE"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BIPI",
+   "NYSE"
+  ],
+  [
+   1406234,
+   "Brookfield Infrastructure Partners L.P.",
+   "BIPJ",
+   "NYSE"
+  ],
+  [
+   1527166,
+   "Carlyle Group Inc.",
+   "CGABL",
+   "Nasdaq"
+  ]
+ ]
+}

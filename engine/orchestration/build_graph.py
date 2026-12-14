@@ -10,6 +10,7 @@ Usage: python3 build_chain.py data/sec_edges.json data/relations.json data/disco
 import json, sys
 from engine import config
 from engine.ingestion.market_data import licensing as LIC
+from engine.ingestion.sec import identity as ID
 
 def money(f): return f and f.get("val")
 
@@ -21,11 +22,17 @@ def main(sector, edges_f, rel_f, disc_f, out_f):
         nodes[n["id"]] = dict(id=n["id"], name=n["name"], ticker=n.get("ticker"), cik=n.get("cik"), tier=n["tier"],
                               level=TIERS[n["tier"]][1], tierName=TIERS[n["tier"]][0])
     for c in Dc["companies"]:
+        # the node's ticker is the company's equity line only (identity.quote_ticker: its equity_ticker; None for a debt,
+        # preferred or unknown-type line, or a delisted, pending or unlisted equity), and so is its exchange; the share
+        # count belongs to the equity, so a company with no equity line carries none
+        tk = ID.quote_ticker(c)
+        ex = next((x for t, x in zip(c.get("tickers") or [], c.get("exchanges") or []) if t == tk), None) if tk else None
         nodes["cik:" + c["cik"]] = dict(id="cik:" + c["cik"], name=(c["name"] or "").title() if (c["name"] or "").isupper() else c["name"],
-            ticker=(c["tickers"] or [None])[0], cik=c["cik"], tier="disc", level=None, tierName="Discovered: " + (c.get("sicDesc") or "").capitalize(),
+            ticker=tk, cik=c["cik"], tier="disc", level=None, tierName="Discovered: " + (c.get("sicDesc") or "").capitalize(),
             disc=True, rev=money(c["revenue"]), revEnd=(c["revenue"] or {}).get("end"), ni=money(c["netIncome"]),
-            flt=money(c["float"]), fltEnd=(c["float"] or {}).get("end"), exch=(c.get("exchanges") or [None])[0])
+            flt=money(c["float"]), fltEnd=(c["float"] or {}).get("end"), exch=ex)
         m = c.get("metrics") or {}
+        if not tk: m = {k: v for k, v in m.items() if k != "shares"}
         # market cap, EV and liquidity need a price; they stay null rather than borrowing the float. pxDate dates them, so it
         # is written only next to one of them; the public copy (licensing.scrub in write_split) nulls the date with the values
         # it withholds, and the private twin keeps both

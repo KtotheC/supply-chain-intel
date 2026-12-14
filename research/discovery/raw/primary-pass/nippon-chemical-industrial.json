@@ -2,30 +2,24 @@
  "country": "Japan",
  "currency": "JPY",
  "parent": null,
- "listing_status": "Listed and trading, TSE Prime (verified: TDnet buyback notice 2026-11-06 header 'コード番号 4092 東証プライム市場')",
+ "listing_status": "[note kept private]",
  "what_it_makes": "6N high-purity red phosphorus at Fukushima plants, used as dopant material and as feed for InP compound semiconductors for optical devices. It is a raw-material feed, not phosphine or an epitaxy precursor. Source: trade press on the 2026-08-10 announcement (hypothesis); company TDnet release not opened.",
  "total_revenue_usd": null,
  "net_income_usd": null,
- "financial_period": "H1 FY2027-03 (2026-04-01 to 2026-09-30, unaudited, consolidated JGAAP); FY2026-03 comparatives",
+ "financial_period": "[note kept private]",
  "market": {
   "market_cap_usd": {
    "value": null,
    "class": "hypothesis",
-   "basis": "No exchange close read from a primary source and no filing FX rate, so no USD. Primary price datapoints are buyback averages: Oct 2026 [withheld]/27,[withheld] sh = [withheld]/sh; cumulative 2026-08-12..10-31 [withheld]/62,[withheld] = [withheld]/sh (calculated from the TDnet notice). At [withheld] x [withheld] shares the cap would be ~[withheld] in October; aggregator-reported [withheld] on 2026-11-20 ([withheld]) is unverified.",
-   "date": "2026-10-31",
+   "basis": "[note kept private]",
+   "date": null,
    "source": "https://www.release.tdnet.info/inbs/140120261106566768.pdf"
   },
-  "shares_outstanding": {
-   "value": 8651034,
-   "class": "calculated",
-   "basis": "Issued [withheld] less treasury [withheld] at 2026-09-30 (tanshin p.1 note (4)). Further buyback in Oct 2026 ([withheld] shares) means [withheld] at 2026-10-31 if no other movement (calculated, approximate). Issued-share count [withheld] verified; the Kabutan snippet figure is confirmed.",
-   "date": "2026-09-30",
-   "source": "https://www.release.tdnet.info/inbs/140120261112575304.pdf"
-  },
+  "shares_outstanding": null,
   "enterprise_value_usd": {
    "value": null,
    "class": "hypothesis",
-   "basis": "JPY net debt computable (see financing) but no market cap close or FX, so EV in USD not computed.",
+   "basis": "[note kept private]",
    "date": "",
    "source": ""
   },
@@ -64,10 +58,10 @@
  },
  "financing": {
   "class": "verified",
-  "needs": "Group capex is running ahead of cash generation: H1 FCF (operating CF - investing CF - dividends) JPY -1,236m (stated in tanshin p.3). Interest-bearing debt up in H1: short-term borrowings JPY 11,150m (+875m), long-term JPY 3,062m (-1,062m). Buyback authorised JPY 500m / 110,000 shares (2026-07-30 to 2027-03-31), JPY 330.3m done by 2026-10-31. Dividend raised: interim JPY 120 (vs 60), FY forecast JPY 240 (vs 120).",
+  "needs": "[note kept private]",
   "basis": "Cash and deposits JPY 6,169m (CCE JPY 5,847m); borrowings JPY 11,150m + 3,062m = JPY 14,212m (excl. lease obligations, current portion of long-term debt presumably within short-term line - not itemised); net debt ~JPY 8,043m vs deposits (calculated). Equity ratio 65.5%. No convertibles, warrants or issuance; company is buying back shares.",
   "instruments": [],
-  "dilution_risk": "low (net buyback; treasury shares rose [withheld] -> [withheld] in H1)"
+  "dilution_risk": "[note kept private]"
  },
  "scenarios": {
   "bear": {
@@ -79,7 +73,7 @@
    "shares_2030": 8700000
   },
   "base": {
-   "assumptions": "FY2027-03 guidance (management_projection, tanshin p.1): sales JPY 40,800m (+1.5%), operating profit 2,800m (+15.9%), ordinary 2,700m (+13.7%), net income 4,500m (+55.5%, EPS 518.63) - net income inflated by the JPY 1,498m one-off securities gain booked in H1. Underlying run-rate NI is ~JPY 3bn. Revenue ~JPY [withheld] by 2030 and ~7.5% net margin remain unsupported hypothesis; USD left null (no FX).",
+   "assumptions": "[note kept private]",
    "class": "hypothesis",
    "revenue_2030_usd": null,
    "net_income_2030_usd": null,
@@ -87,7 +81,7 @@
    "shares_2030": 8700000
   },
   "bull": {
-   "assumptions": "InP optical demand lifts red phosphorus pricing and volume; revenue ~JPY 52bn, net margin ~10%, about JPY 5bn. Hypothesis.",
+   "assumptions": "[note kept private]",
    "class": "hypothesis",
    "revenue_2030_usd": null,
    "net_income_2030_usd": null,
@@ -99,7 +93,7 @@
   "low": 8,
   "mid": 11,
   "high": 15,
-  "basis": "Hypothesis: small-cap specialty chemicals multiples. Do not use FY2027 guided NI ([withheld]) for P/E: it includes a one-off [withheld] securities gain; underlying ordinary profit [withheld].",
+  "basis": "[note kept private]",
   "mid_note": null
  },
  "constraint": {
@@ -116,14 +110,14 @@
    "Segments H1: Chemicals JPY 9,682m sales / 622m profit; Functional JPY 10,856m / 434m; Rental 473m / 305m - tanshin p.9",
    "Balance sheet 2026-09-30: cash and deposits JPY 6,169m; short-term borrowings 11,150m; long-term borrowings 3,062m; net assets 53,397m; equity ratio 65.5%; construction in progress 3,288m - tanshin pp.4-5",
    "Cash flow H1: operating CF +269m, PPE purchases -2,410m, investing CF -986m (incl. +1,560m securities sales), FCF -1,236m - tanshin pp.3, 8",
-   "Shares: issued 8,922,775; treasury 271,741 (2026-09-30); average H1 8,673,244 - tanshin p.1 (4)",
+   "[note kept private]",
    "FY2027-03 forecast unchanged from 2026-08-10 announcement; dividend forecast unchanged from 2026-07-30 - tanshin p.3",
-   "Buyback: board 2026-07-30, up to 110,000 sh / JPY 500m, 2026-08-12 to 2027-03-31; Oct 2026 27,400 sh for JPY 142,759,000; cumulative 62,200 sh / JPY 330,271,000 - TDnet notice 2026-11-06 https://www.release.tdnet.info/inbs/140120261106566768.pdf",
+   "[note kept private]",
    "The company's 2026-08-10 TDnet release is no longer retrievable: https://www.release.tdnet.info/inbs/I_list_001_20260810.html returns 404"
   ],
   "calculated": [
-   "Average buyback price Oct 2026 = 142,759,000/27,400 = JPY 5,210/sh; cumulative 330,271,000/62,200 = JPY 5,310/sh",
-   "Net shares at 2026-09-30 = 8,922,775 - 271,741 = 8,651,034",
+   "[note kept private]",
+   "[note kept private]",
    "Interest-bearing debt JPY 14,212m = 11,150 + 3,062; net of deposits JPY 8,043m (6,169)",
    "Chemicals segment share of H1 sales = 9,682/21,155 = 45.8%; Functional 10,856/21,155 = 51.3%",
    "H1 net income ex securities gain, rough: 2,029 - 1,498 = JPY 531m before tax effect (understates; tax effect not itemised)"
@@ -134,7 +128,7 @@
   ],
   "hypotheses": [
    "Expansion +60%, FY2027 completion, duopoly with Rasa Industries, Chinese broker 'bottleneck' comment - trade press / snippets, not opened",
-   "Aggregator prices: [withheld] (2026-09-25), [withheld] (2026-11-20), cap [withheld] - unverified",
+   "[note kept private]",
    "Red phosphorus share of sales unknown; assumed small"
   ]
  },
@@ -148,7 +142,7 @@
  ],
  "falsifiers": [
   "Red phosphorus under ~5% of sales (still unproven either way)",
-  "Capex immaterial against group capex of ~JPY 5bn/yr",
+  "[note kept private]",
   "Additional qualified non-Chinese makers",
   "Line margin below group (Chemicals segment margin is 6.4%)"
  ],
@@ -160,8 +154,8 @@
  ],
  "assessment": {
   "situation": "promising, needs research",
-  "summary": "H1 tanshin (primary) shows AI-server demand lifting high-purity electronic materials and catalysts, but phosphorus products were flat, group operating profit slipped 1.6%, and FY net income guidance ([withheld]) is lifted by a one-off [withheld] securities gain. Net debt ~JPY 8bn vs JPY 53bn equity; buyback running. Red phosphorus expansion capex/tonnes unverifiable. Thesis unconfirmed, not killed.",
-  "overlooked": "Partly. Trade press (EE Times Japan, Monoist, NewsSwitch) explicitly ties the expansion to AI/InP optical demand, and a Chinese brokerage mentions the bottleneck, but I found no sign of sell-side AI-themed coverage or a share price run-up; market cap fell from [withheld] (early Aug) to [withheld] (Sep) per inconsistent aggregators, so no evidence of a re-rating. Not checked: price chart, analyst coverage."
+  "summary": "[note kept private]",
+  "overlooked": "[note kept private]"
  },
  "id": "nippon-chemical-industrial",
  "name": "Nippon Chemical Industrial",
@@ -183,43 +177,19 @@
    "Relevant revenue share is unknown (null). Without it the thesis (does InP red phosphorus move earnings?) cannot be tested. Group is diversified inorganic chemicals. Not shown to matter to earnings.",
    "Capex, tonnage and base capacity unknown. The +60% figure is on an unknown base. The 2021 expansion was reportedly about JPY 3bn for 2x capacity (search result), not the JPY 0.8bn the evaluation cites for a quantum-dot line, so the 'probably modest' capex inference rests on a wrong or mismatched anchor. Press says no capex amount found in my search either.",
    "Constraint is plausible, not shown. Duopoly with Rasa Industries is trade press only; no qualification, customer, lead-time or pricing evidence. No customer commitments. Chinese red phosphorus makers not ruled out.",
-   "Market cap is stale and wrong. Evaluation uses [withheld] (Aug-Sep). Search of aggregator pages (kabutan, Google Finance; hypothesis, not opened) shows [withheld], market cap about [withheld]; [withheld] / [withheld]; [withheld] / [withheld]; [withheld] / [withheld]. The [withheld] P/E claim is therefore out of date: at ~[withheld] it is about [withheld] FY2026 net income ([withheld]/2.894), and the stock is about [withheld] book (equity [withheld]).",
-   "Shares: evaluation says ~8.7m (calculated from weighted EPS). Kabutan snippet states [withheld] issued shares (aggregator, hypothesis), consistent with 3,[withheld] [withheld] = [withheld]. Weighted average is not period-end count; treasury shares unchecked. No FX rate given, so no USD figures at all (EV, cash, debt, revenue all null); the evaluation is not usable in USD terms.",
-   "Net income JPY 2,894m exceeds ordinary profit JPY 2,375m (+13.1% NI vs -25.8% ordinary profit), implying large extraordinary gains or tax effects. The evaluation uses NI for P/E and scenario margins without examining this; earnings quality is unexamined and the [withheld]/[withheld] multiple is flattered by non-operating items.",
-   "Scenarios are not internally consistent and are almost entirely assumption. Base revenue JPY [withheld] x 7.5% net margin = 3.4-3.6bn (ok arithmetically), but bull 52bn x 10% = 5.2bn and bear is only 'roughly flat' with 6% margin on an unstated revenue; all USD fields null. Net margin of 7.5-10% exceeds FY2026 net margin (2.894/40.18 = 7.2% only because of the non-operating boost; operating margin 6.0%). Nothing links the red phosphorus expansion to the scenario uplift. Base case assumes growth the evidence does not support. Dilution is stated 'low' with no evidence beyond equity ratio.",
-   "Overlooked claim is unsupported and probably wrong. The stock moved from [withheld] (Apr) to [withheld] (Sep 25), [withheld], then fell to [withheld] (Nov 20, [withheld] in one day), roughly [withheld] from peak. That is a volatile AI/InP-themed small-cap move, with trade press and Chinese broker coverage tying it to AI optics; the evaluation's 'no sign of a run-up' and 'market cap fell from early Aug' missed this. The current post-spike drawdown may mean the theme is partly priced out rather than uncovered. Not checked: analyst coverage (kabuyoho has an analyst page).",
-   "Sources are cited for URLs the analyst did not open (Monoist, Logi-Today, NewsSwitch, Monex). Management projection label for the +60% expansion is relayed through trade press, so should be hypothesis until the company release is read."
+   "[note kept private]",
+   "[note kept private]",
+   "[note kept private]",
+   "[note kept private]",
+   "[note kept private]",
+   "[note kept private]"
   ],
   "corrections": [
-   {
-    "field": "market.market_cap_usd / market cap JPY",
-    "was": "[withheld] (Aug-Sep 2026)",
-    "should_be": "About [withheld] at [withheld] on 2026-11-20 (aggregator snippet, class hypothesis; calculated cross-check 3,[withheld] [withheld] = [withheld]). USD needs an FX source and date; none given.",
-    "source": "Search results: kabutan.jp/stock/?code=[withheld], kabuyoho.jp (snippets, not opened)"
-   },
-   {
-    "field": "shares_outstanding",
-    "was": "8,700,000 (weighted, calculated)",
-    "should_be": "[withheld] issued shares per Kabutan snippet (hypothesis); verify against securities report and treasury shares",
-    "source": "https://kabutan.jp/stock/?code=4092"
-   },
-   {
-    "field": "exit_pe.basis / implied P/E",
-    "was": "[withheld] on [withheld]; [withheld] book",
-    "should_be": "About [withheld] FY2026 net income and about [withheld] book at [withheld] (calculated from unverified market cap); about [withheld] at the [withheld] [withheld] level. P/E rests on net income inflated relative to ordinary profit.",
-    "source": "Calculation from [withheld]/2.894 and [withheld]/50.3"
-   },
    {
     "field": "financing.basis (2021 expansion capex)",
     "was": "2021 quantum-dot phosphorus expansion about JPY 0.8bn",
     "should_be": "A 2021 high-purity red phosphorus building at Fukushima No.2 was reported at about JPY 3bn for 2x capacity (search summary, unverified); the 0.8bn anchor is unsupported. Capex for 2026 still unknown.",
     "source": "WebSearch result summary, 2026-12-04"
-   },
-   {
-    "field": "assessment.overlooked",
-    "was": "Partly; no re-rating, no run-up",
-    "should_be": "Stock ran about [withheld] from [withheld] (2026-04-28) to [withheld] (2026-09-25), then fell to [withheld] (2026-11-20). Theme already traded; drawdown not a clean 'unnoticed' signal.",
-    "source": "Search snippets from Google Finance and Kabutan, hypothesis"
    },
    {
     "field": "evidence class of FY2026 financials",
@@ -230,7 +200,7 @@
   ],
   "evidence_strength": "weak",
   "situation": "promising, needs research",
-  "overlooked": "The evaluation missed several things. (1) The sharp price path since April ([withheld] to [withheld] to [withheld]) shows the market already trades this as an InP/AI optics theme, and the [withheld] one-day drop on 2026-11-20 is a fresh data point to explain. (2) JX Metals is investing about JPY 20bn more in InP substrates (Feb 2026), which confirms InP demand is real and gives the customer side to check (substrate makers are the likely buyers of 6N red phosphorus), but nothing shows Nippon Chemical is qualified at JX, Sumitomo Electric or AXT. (3) The 2021 capacity doubling for about JPY 3bn suggests this expansion may be small in absolute JPY, so even +60% may be immaterial against JPY 40bn sales. (4) NI above ordinary profit. (5) Web budget used was 2 of 3; the TDnet release and the securities report (segment sales, capex) remain the decisive unread documents. No SEC filings exist for this domestic issuer, so no SEC-based verification is possible; US customer filings naming the company were not found."
+  "overlooked": "[note kept private]"
  },
  "primary_pass": {
   "documents_read": [
@@ -244,11 +214,11 @@
    "EDINET: blocked per brief"
   ],
   "what_changed": [
-   "Shares verified: issued 8,922,775, treasury 271,741 -> 8,651,034",
+   "[note kept private]",
    "Cash/debt now verified (JPY)",
    "Product split: red phosphorus not broken out; phosphorus products flat in H1",
    "Net income flattered by JPY 1,498m securities gain; guidance NI 4,500m",
-   "Buyback prices give primary price datapoint ~JPY 5,210-5,310 (Aug-Oct)"
+   "[note kept private]"
   ],
   "open_after": [
    "Capex, tonnes, start date for the expansion",

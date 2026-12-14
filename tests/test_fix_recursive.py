@@ -338,6 +338,234 @@ class TestResolve(unittest.TestCase):
         self.assertEqual(R.resolve(dict(name="United Microelectronics (UMC)", ticker="UMC", exchange="TWSE / NYSE", country="Taiwan"))["cik"], "0001033767")
         self.assertEqual(R.resolve(dict(name="Berkshire Hathaway", ticker="BRK.B", exchange="NYSE"))["cik"], "0001067983")
 
+    def test_foreign_suffix_not_a_us_candidate(self):
+        """D1 step 6: "X.Y" -> "X-Y" only for a one-letter share class; an exchange suffix or a numeric symbol is no US
+        candidate, so SOI.PA can never become the SEC ticker SOI-PA and borrow a CIK."""
+        for t in ("SOI.PA", "2330.TW", "3081.TWO", "4063.T", "IQE.L", "ASM.AS", "ENR.DE", "6503", "TSE:6503", "XETRA:MTX",
+                  "n/a", "unverified", "6508 (unverified)", "", None):
+            self.assertEqual(R._ticker_candidates(t), [], t)
+        self.assertEqual(R._ticker_candidates("BRK.B"), ["BRK-B"])
+        self.assertEqual(R._ticker_candidates("MOG.A / MOG.B"), ["MOG-A", "MOG-B"])
+        self.assertEqual(R._ticker_candidates("NYSE:GLW"), ["GLW"])
+        self.assertEqual(R._ticker_candidates("ASX / 3711.TW"), ["ASX"])
+        # an exchange named in several words is still read as the token's exchange, not as a symbol
+        self.assertEqual(R._ticker_candidates("NYSE American:XYZ"), ["XYZ"])
+        self.assertEqual(R._ticker_candidates("Euronext Amsterdam:APAM"), [])
+        self.assertEqual(R._ticker_candidates("Nasdaq Stockholm:SAND / NYSE:ABC"), ["ABC"])
+        with mock.patch.object(R, "_TICKERS", ({"SOI-PA": ("0000000099", "SOITEC")}, {})):
+            self.assertIsNone(R.resolve(dict(name="Soitec", ticker="SOI.PA", exchange="NYSE")).get("cik"))
+
+
+class TestMakerIdentity(unittest.TestCase):
+    """Verifier findings on D1: the site's makers carry structured SEC identity, so pages never parse the listing text."""
+    def ident(self):
+        from engine.ingestion.sec import identity as ID
+        from tests.test_listing_identity import sec_rows, sec_submissions
+        return ID.Identity(rows=sec_rows() + [[891014, "MINERALS TECHNOLOGIES INC", "MTX", "NYSE"]], submissions=sec_submissions)
+
+    def test_subsidiary_has_parent_listing_and_no_ticker(self):
+        m = dict(name="Universal Stainless & Alloy Products (now Aperam)", cik="0000931584", status="subsidiary", ticker=None, exchange=None,
+                 parent="Aperam S.A.", parent_listing="Euronext Amsterdam:APAM")
+        x = R.maker_identity(m, self.ident())
+        self.assertEqual((x["cik"], x["tickers"], x["parent_listing"]), ("931584", [], "Euronext Amsterdam:APAM"))
+        self.assertEqual(x["listing_status"]["status"], "delisted"); self.assertNotIn("APAM", x["tickers"])
+
+    def test_foreign_listing_never_a_bare_ticker(self):
+        with mock.patch.object(R, "_TICKERS", ({"MTX": ("0000891014", "MINERALS TECHNOLOGIES INC")}, {})):
+            mtu = R.maker_identity(dict(name="MTU Aero Engines", ticker="MTX", exchange="XETRA", status="public"), self.ident())
+            mtx = R.maker_identity(dict(name="Minerals Technologies", ticker="MTX", exchange="NYSE", status="public"), self.ident())
+        self.assertEqual((mtu["cik"], mtu["tickers"], mtu["listings"]), (None, [], ["XETRA:MTX"]))
+        self.assertEqual((mtx["cik"], mtx["tickers"]), ("891014", ["MTX"]))
+
+    def test_composite_and_placeholder_rows_have_no_ticker(self):
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            x = R.maker_identity(dict(name="Chlor-alkali producers (Dow, Olin, Westlake)", ticker="DOW / OLN / WLK", exchange="NYSE", status="composite"), self.ident())
+        self.assertEqual(x["tickers"], [])
+
+    def test_listing_text_with_placeholder_exchange(self):
+        self.assertEqual(R.listing(dict(ticker="EROC", exchange="unknown (US)")), "EROC (exchange not confirmed)")
+        self.assertEqual(R.listing(dict(ticker="ACCV", exchange="unknown")), "ACCV (exchange not confirmed)")
+        self.assertEqual(R.listing(dict(ticker="n/a", exchange="n/a", status="state_owned")), "state_owned")
+        self.assertEqual(R.listing(dict(ticker="MLM")), "MLM")
+        self.assertEqual(R.listing(dict(ticker="PKE", exchange="NYSE")), "NYSE:PKE")
+
+    def test_one_letter_exchange_suffix_is_a_class_only_when_sec_lists_it(self):
+        with mock.patch.object(R, "_sec_lists", side_effect=lambda t: t == "MKC-V"):
+            self.assertEqual(R._ticker_candidates("MKC.V"), ["MKC-V"])      # McCormick's voting class, not TSX Venture
+            self.assertEqual(R._ticker_candidates("ABC.V"), [])
+            self.assertEqual(R._ticker_candidates("4063.T"), [])
+
+
+class TestVerifiedMatch(unittest.TestCase):
+    """D1 step 7: a verified record matches a maker by symbol only within one exchange family."""
+    def test_matches_requires_same_exchange_family(self):
+        v = dict(name="IntelliEPI", ticker="TPEx:4971 (4971.TWO)")
+        self.assertFalse(R._matches(dict(name="MEC Company", exchange="TSE", ticker="4971"), v))
+        self.assertTrue(R._matches(dict(name="Intelligent Epitaxy Technology", exchange="TPEx", ticker="4971"), v))
+        self.assertTrue(R._matches(dict(name="Intelligent Epitaxy Technology", ticker="4971.TWO"), v))
+        mtx = dict(name="MTU Aero Engines", ticker="XETRA:MTX")
+        self.assertFalse(R._matches(dict(name="Minerals Technologies", exchange="NYSE", ticker="MTX"), mtx))
+        self.assertTrue(R._matches(dict(name="MTU Aero Engines AG", exchange="XETRA", ticker="MTX"), mtx))
+
+    def test_no_exchange_falls_back_to_names(self):
+        v = dict(name="Corning Incorporated", ticker="GLW")
+        self.assertTrue(R._matches(dict(name="Corning", ticker="GLW"), v))
+        self.assertFalse(R._matches(dict(name="Globe Life Works", ticker="GLW"), v))
+        self.assertTrue(R._matches(dict(name="Corning Incorporated", exchange="NYSE", ticker="n/a"), v))
+
+    def test_composite_maker_matched_by_name_only(self):
+        v = dict(name="SECO/WARWICK", ticker="WSE:SWG")
+        m = dict(name="Furnace builders (ALD, SECO/WARWICK, Ipsen)", exchange="WSE", ticker="SWG / ALD / IPS")
+        self.assertFalse(R._matches(m, v))
+
+
+class TestListingLabels(unittest.TestCase):
+    """D1 findings 0 and 7: a listing label never glues a venue list to a symbol list; it pairs them by position."""
+    GLUED = r"[A-Za-z]\s*/\s*[A-Za-z][A-Za-z ]*:[^\s/]+\s*/\s*[^\s:/()]+(?=$|[\s/(;,])"
+
+    def ident(self):
+        from engine.ingestion.sec import identity as ID
+        return ID.Identity(rows=[[1854640, "Centerra Gold Inc.", "CGAU", "NYSE"], [1046179, "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD", "TSM", "NYSE"],
+                                 [1046179, "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD", "TSMWF", "OTC"], [1122411, "ASE Technology Holding Co., Ltd.", "ASX", "NYSE"],
+                                 [1033767, "UNITED MICROELECTRONICS CORP", "UMC", "NYSE"]], submissions={},
+                           # synthetic cover pages (A2: an equity line is the one a cover page types common, ordinary, ADS or LP units)
+                           covers={"1854640": [("Common Shares", "CGAU", "NYSE")], "1046179": [("American Depositary Shares", "TSM", "NYSE")],
+                                   "1122411": [("American Depositary Shares", "ASX", "NYSE")], "1033767": [("American Depositary Shares", "UMC", "NYSE")]})
+
+    def test_two_venue_two_ticker_maker(self):
+        import re
+        I = self.ident()
+        cases = [(dict(name="Centerra Gold", ticker="CG / CGAU", exchange="TSX / NYSE", cik="1854640"), "TSX:CG / NYSE:CGAU"),
+                 (dict(name="TSMC", ticker="2330.TW / TSM", exchange="TWSE / NYSE", cik="1046179"), "TWSE:2330 / NYSE:TSM"),
+                 (dict(name="ASE Technology Holding", ticker="ASX / 3711", exchange="NYSE/TWSE", cik="1122411"), "NYSE:ASX / TWSE:3711"),
+                 (dict(name="UMC", ticker="UMC / 2303", exchange="NYSE / TWSE", cik="1033767"), "NYSE:UMC / TWSE:2303")]
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            for m, want in cases:
+                idf = R.maker_identity(dict(m, status="public"), I)
+                self.assertEqual(R.listing(m, idf), want)                  # the site's label, from the SEC-checked listings
+                self.assertEqual(R.listing_label(m), want)                 # the research listings alone, paired by position
+                self.assertIsNone(re.search(self.GLUED, R.listing(m, idf)))
+
+    def test_unpaired_and_unconfirmed(self):
+        self.assertEqual(R.listing(dict(ticker="1133 / 600875 / 601727", exchange="HKEX/SSE")), "1133 / 600875 / 601727 (listings unpaired: HKEX / SSE)")
+        self.assertEqual(R.listing(dict(ticker="AZAD", exchange="NSE/BSE")), "AZAD (listings unpaired: NSE / BSE)")
+        self.assertEqual(R.listing_label(dict(ticker="X / Y / Z", exchange="NYSE / TSX"), ["X"]), "X (listings unpaired: NYSE / TSX)")   # SEC tickers when known
+        self.assertEqual(R.listing(dict(ticker="7769 (unverified)", exchange="TPEx")), "TPEx:7769 (unverified)")
+        self.assertEqual(R.listing(dict(ticker="TGEN", exchange="unknown (US)")), "TGEN (exchange not confirmed)")
+
+    def test_status_text_kept(self):
+        ls = dict(status="pending", proposed=["MKAR"])
+        self.assertEqual(R.listing(dict(ticker="MKAR", exchange="Nasdaq"), dict(cik="1", listing_status=ls, listings=[])),
+                         "MKAR (proposed; no exchange or periodic report on file)")
+        self.assertEqual(R.listing(dict(name="Pratt & Whitney", status="subsidiary", ticker="RTX", exchange="NYSE"),
+                                   dict(cik=None, listings=[], parent_listing="NYSE:RTX")), "parent NYSE:RTX")
+
+
+class TestAliasCik(unittest.TestCase):
+    """D1 findings 9 and 6(e): a maker with no resolved CIK whose US symbol SEC gives the same company or a known parent takes
+    that CIK; otherwise its conflict note says the CIK is not resolved, naming another company only when the names differ."""
+    def ident(self):
+        from engine.ingestion.sec import identity as ID
+        rows = [[40545, "GENERAL ELECTRIC CO", "GE", "NYSE"], [1652044, "Alphabet Inc.", "GOOGL", "Nasdaq"], [2107018, "DPC Holdings PLC", "DPC", "NYSE"],
+                [67347, "MODEXUS SOLUTIONS, INC.", "MOD", "NYSE"], [2079013, "Hall Chadwick Acquisition Corp", "HCAC", "Nasdaq"],
+                [1, "RAIN ENHANCEMENT TECHNOLOGIES HOLDCO, INC.", "RAIN", "Nasdaq"]]
+        subs = {67347: dict(formerNames=[dict(name="MODINE MANUFACTURING CO", **{"from": "1994-01-01", "to": "2026-06-01"})])}
+        return ID.Identity(rows=rows, submissions=lambda c: subs.get(int(c), {}))
+
+    def test_alias_sets_the_cik(self):
+        I = self.ident()
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            for name, tk, ex, cik in (("GE Aerospace", "GE", "NYSE", "40545"), ("Google (Alphabet)", "GOOGL", "NASDAQ", "1652044"),
+                                      ("Doncasters / DPC Holdings", "DPC", "NYSE", "2107018"), ("Doncasters (DPC Holdings)", "DPC", "NYSE", "2107018"),
+                                      ("Modine Manufacturing (Airedale by Modine)", "MOD", "NYSE", "67347")):
+                x = R.maker_identity(dict(name=name, ticker=tk, exchange=ex, status="public"), I, conflicts=True)
+                self.assertEqual((x["cik"], x["tickers"], x["ticker_conflicts"]), (cik, [tk], []), name)
+                self.assertIn("company_tickers_exchange.json", x["cik_basis"])
+
+    def test_no_alias_for_other_companies(self):
+        from engine.ingestion.sec import identity as ID
+        I = self.ident()
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            rain = R.maker_identity(dict(name="Rain Carbon", ticker="RAIN", exchange="Nasdaq", status="public"), I, conflicts=True)
+            spac = R.maker_identity(dict(name="REEcycle / Hall Chadwick Acquisition Corp", ticker="HCAC", exchange="Nasdaq", status="public"), I, conflicts=True)
+            sub = R.maker_identity(dict(name="Pratt & Whitney (RTX)", ticker="GE", exchange="NYSE", status="subsidiary"), I, conflicts=True)
+            none = R.maker_identity(dict(name="Azad Engineering", ticker="AZAD", status="public"), I, conflicts=True)
+        self.assertIsNone(rain["cik"]); self.assertIsNone(spac["cik"]); self.assertIsNone(sub["cik"])
+        # a shared first word is not proof either way: the note does not call the owner another company
+        self.assertEqual(rain["ticker_conflicts"][0]["note"],
+                         "SEC's ticker file lists RAIN for CIK 1 (RAIN ENHANCEMENT TECHNOLOGIES HOLDCO, INC.); CIK not resolved for this maker")
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            rr = R.maker_identity(dict(name="Rolls-Royce", ticker="RR", exchange="NYSE", status="public"),
+                                  ID.Identity(rows=[[2, "Richtech Robotics Inc.", "RR", "Nasdaq"]], submissions={}), conflicts=True)
+        self.assertEqual(rr["ticker_conflicts"][0]["note"],
+                         "SEC's ticker file gives RR to CIK 2 (Richtech Robotics Inc.), another company; CIK not resolved for this maker")
+        self.assertTrue(spac["ticker_conflicts"][0]["note"].endswith("; CIK not resolved for this maker"))
+        self.assertEqual(none["ticker_conflicts"][0]["note"], "AZAD is not in SEC's ticker file and no exchange is stated; CIK not resolved for this maker")
+
+    def test_related_owner_not_called_another_company(self):
+        from engine.ingestion.sec import identity as ID
+        I = ID.Identity(rows=[[5, "ACME HOLDINGS GROUP INC", "ACMG", "NYSE"], [5, "ACME HOLDINGS GROUP INC", "ACMH", "NYSE"]], submissions={})
+        with mock.patch.object(R, "_TICKERS", ({}, {})), mock.patch.object(R, "alias_cik", return_value=None):
+            x = R.maker_identity(dict(name="Acme Widgets", ticker="ACMG", exchange="NYSE", status="public"), I, conflicts=True)
+        self.assertEqual(x["ticker_conflicts"][0]["note"], "SEC's ticker file lists ACMG for CIK 5 (ACME HOLDINGS GROUP INC); CIK not resolved for this maker")
+
+
+class TestCompositeSplit(TempSector):
+    """D1 findings 1, 10 and 11: a composite maker row is split into one maker per company through the research import path;
+    each row keeps the composite's evidence and checks and the research display name as its label, and a later import that
+    brings the composite back splits it again."""
+    COMP = "Linde plc / Air Liquide / Air Products"
+
+    def composite(self):
+        return dict(name=self.COMP, ticker="LIN", exchange="Nasdaq", cik="1707925", status="public", verdict="keep_flagged",
+                    makes="Industrial hydrogen and nitrogen", evidence=[dict(url="https://example.com/gases", says="gas supply", **{"class": "hypothesis"})],
+                    corrections="Three separate companies lumped in one entry; split them.",
+                    other_listings=[dict(name="Air Liquide", listing="Euronext Paris:AI")], listing_check="composite listing note")
+
+    def split_file(self):
+        rows = [dict(name="Linde plc", label=self.COMP, split_from=self.COMP, ticker="LIN", exchange="Nasdaq", cik="1707925", status="public",
+                     listing_check="SEC company_tickers_exchange.json: CIK 1707925 Nasdaq:LIN"),
+                dict(name="Air Liquide", label=self.COMP, split_from=self.COMP, ticker="AI", exchange="Euronext Paris", status="public", country="France"),
+                dict(name="Air Products and Chemicals", label=self.COMP, split_from=self.COMP, ticker="APD", exchange="NYSE", cik="2969", status="public")]
+        return self.research_file(dict(nodes={"h2": dict(makers=rows)}))
+
+    def test_split_and_reimport(self):
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            R.import_research("t", "c", self.research_file(dict(nodes={"h2": dict(makers=[self.composite()])})))
+            c = R.import_research("t", "c", self.split_file())
+            rows = {m["name"]: m for m in c["makers"] if m["node_id"] == "h2"}
+            self.assertEqual(sorted(rows), ["Air Liquide", "Air Products and Chemicals", "Linde plc"])
+            for m in rows.values():
+                self.assertEqual((m["label"], m["split_from"], m["verdict"], m["makes"]), (self.COMP, self.COMP, "keep_flagged", "Industrial hydrogen and nitrogen"))
+                self.assertEqual([e["url"] for e in m["evidence"]], ["https://example.com/gases"])
+                self.assertNotIn("other_listings", m)
+            self.assertEqual((rows["Linde plc"]["cik"], rows["Air Products and Chemicals"]["cik"], rows["Air Liquide"].get("cik")), ("0001707925", "0000002969", None))
+            self.assertEqual(rows["Linde plc"]["listing_check"], "SEC company_tickers_exchange.json: CIK 1707925 Nasdaq:LIN")
+            self.assertEqual(c["splits"], [dict(node_id="h2", name=self.COMP, into=["Linde plc", "Air Liquide", "Air Products and Chemicals"])])
+            # a re-import of the research file that still holds the composite, and a verifier check on it, split again
+            c = R.import_research("t", "c", self.research_file(dict(nodes={"h2": dict(makers=[self.composite()])})))
+            self.assertEqual(sorted(m["name"] for m in c["makers"] if m["node_id"] == "h2"), ["Air Liquide", "Air Products and Chemicals", "Linde plc"])
+            W = []
+            R.apply_checks(c, [dict(node_id="h2", name=self.COMP, verdict="keep", corrections="checked again", listing="composite listing")], W)
+            rows = {m["name"]: m for m in c["makers"] if m["node_id"] == "h2"}
+            self.assertEqual({(m["verdict"], m["corrections"]) for m in rows.values()}, {("keep", "checked again")})
+            self.assertNotEqual(rows["Air Liquide"].get("listing_check"), "composite listing")
+            self.assertEqual(W, [])
+            site = self.site()
+        lab = {m["name"]: (m["label"], m["listing"]) for m in site["makers"]}
+        self.assertEqual(lab["Air Liquide"], (self.COMP, "Euronext Paris:AI"))
+
+    def test_same_file_imported_twice_on_one_day_is_one_run(self):
+        # a rebuild imports the split files again: the chain file must come out byte-identical, with no second run entry
+        with mock.patch.object(R, "_TICKERS", ({}, {})):
+            R.import_research("t", "c", self.research_file(dict(nodes={"h2": dict(makers=[self.composite()])})))
+            p = self.split_file()
+            R.import_research("t", "c", p)
+            before = open(R.chain_path("t", "c"), "rb").read()
+            c = R.import_research("t", "c", p)
+            self.assertEqual(sum(1 for x in c["runs"] if x.get("kind") == "research" and x.get("source") == R.repo_path(p)), 1)
+            self.assertEqual(open(R.chain_path("t", "c"), "rb").read(), before)
+
 
 if __name__ == "__main__":
     unittest.main()

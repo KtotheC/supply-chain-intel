@@ -5,12 +5,19 @@ For each anchor (tracked company in an industrial tier), EDGAR full-text search
 for filings (10-K/10-Q/20-F/40-F, last ~2.5 years) containing the anchor's name
 AND "customer" (or "supplier"); the entity aggregation lists who files them.
 Financial filers (SIC 6000-6799: lenders, BDCs, SPACs) are dropped.
+Tickers (D1): only the symbols SEC's company_tickers_exchange.json gives the CIK, the equity ticker first (identity: the
+exchange-listed, else OTC, line a cover page types common, ordinary, ADS or LP units), then file order; the other symbols in
+the submissions file are former_tickers (a pending CIK's proposed symbol is neither), and each profile carries the identity
+fields of engine.ingestion.sec.identity (listing_status of the equity class, reporting_status, securities, equity_ticker,
+equity_reason). Quotes only for the equity_ticker. A new discovery keeps only companies with an SEC ticker; a refresh keeps
+every company, so a delisted one stays with its status.
 Usage: python3 discover.py data/sec_edges.json data/discovered.json
 """
 import json, sys, datetime, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from engine import config
 from engine.ingestion.sec.http import fetch
+from engine.ingestion.sec import identity as ID
 from engine.ingestion.market_data import licensing as LIC
 
 START = (datetime.date.today() - datetime.timedelta(days=900)).isoformat()
@@ -38,9 +45,21 @@ def latest_fact(facts, ns, tags, unit="USD", annual=True):
                     best = dict(val=r["val"], end=r["end"], tag=t)
     return best
 
-def profile(cik):
+def sec_listing(cik, sub, ident=None):
+    """(tickers, exchanges, former_tickers, identity) of a CIK. Tickers and exchanges come only from SEC's
+    company_tickers_exchange.json for the CIK, the equity ticker first (identity.Identity.record); the ticker list in
+    submissions JSON can still show a ticker after delisting, so its other symbols are kept as former_tickers (not a pending
+    CIK's proposed symbol: it is in the status). identity: identity.compact_record ({listing_status, reporting_status,
+    securities, equity_ticker, equity_reason}, each status with the SEC form, accession, date and URL)."""
+    ident = ident or ID.default()
+    rec = ident.record(cik, sub=sub)
+    former = [t for t in (sub or {}).get("tickers") or [] if ID.sec_symbol(t) not in rec["tickers"] + rec["proposed"]]
+    return rec["tickers"], rec["exchanges"], former, ID.compact_record(rec)
+
+def profile(cik, ident=None):
     sub = json.loads(fetch(f"https://data.sec.gov/submissions/CIK{cik}.json"))
-    out = dict(cik=cik, name=sub.get("name"), tickers=sub.get("tickers", []), exchanges=sub.get("exchanges", []),
+    tickers, exchanges, former, x = sec_listing(cik, sub, ident)
+    out = dict(cik=cik, name=sub.get("name"), tickers=tickers, exchanges=exchanges, former_tickers=former, **x,
                sic=sub.get("sic"), sicDesc=sub.get("sicDescription"), state=sub.get("stateOfIncorporation"),
                category=sub.get("category"))
     try:
@@ -120,7 +139,8 @@ def refresh(out_f, quotes_provider="csv"):
     D = LIC.read_json(out_f)
     with ThreadPoolExecutor(4) as ex:
         profs = list(ex.map(lambda c: profile(c["cik"]), D["companies"]))
-    q = market_data.get(quotes_provider).quotes([t for p in profs for t in p.get("tickers", [])])
+    # a quote only for the equity ticker: a debt, preferred, warrant or unknown-type line is never priced
+    q = market_data.get(quotes_provider).quotes([p["equity_ticker"] for p in profs if p.get("equity_ticker")])
     # discovered.json is tracked in a public repo: prices from a licensed provider never go into it
     lic = [t for t, x in q.items() if x.get("licensed")]
     if lic:
@@ -128,7 +148,7 @@ def refresh(out_f, quotes_provider="csv"):
         q = {t: x for t, x in q.items() if not x.get("licensed")}
     for c, p in zip(D["companies"], profs):
         c.update(p)
-        c["metrics"] = metrics(c, next((q[t.upper()] for t in c.get("tickers", []) if t.upper() in q), None))
+        c["metrics"] = metrics(c, q.get(c["equity_ticker"].upper()) if c.get("equity_ticker") else None)
     LIC.write_split(out_f, D, indent=1)
     m = [c["metrics"] for c in D["companies"]]
     print(f"{len(m)} profiles: float {sum(x['public_float'] is not None for x in m)}, shares {sum(x['shares'] is not None for x in m)}, "

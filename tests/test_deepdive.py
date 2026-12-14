@@ -87,5 +87,40 @@ class TestDeepDive(unittest.TestCase):
         self.assertEqual([c["ticker"] for c in full["companies"]], ["ACM", "BBB"])
         self.assertTrue(all("valuation" in c for c in full["companies"]))
 
+    def test_screen_flags_and_share_change_come_from_backlog(self):
+        """The deep dive's screen, flags and share sentence are backlog.json's (backlog.share_change, one definition): a stale
+        dilution flag from the import is dropped, both cover-page counts are named with their dates and accessions."""
+        D.import_results([dict(ticker="ACM", dive=dive(), review=review()),
+                          dict(ticker="BBB", dive=dive(ticker="BBB", name="Bee", cik="200"), review=review(ticker="BBB"))],
+                         jobs=dict(ACM=dict(screen_entry=dict(screen="pass", flags=["cancellable", "dilution"])),
+                                   BBB=dict(screen_entry=dict(screen="pass", flags=["dilution"]))), date="2026-12-11")
+        bl = dict(companies=[
+            dict(cik="100", tickers=["ACM"], screen="pass", flags=["cancellable"], shares_yoy=0.02, split=dict(ratio=4.0, date="2031-02-03"),
+                 shares_basis="cover-page shares outstanding 1,000,000 (2030-05-01) to 4,080,000 (2031-05-01), adjusted for a 4-for-1 stock split on 2031-02-03",
+                 shares_from=1000000, shares_from_date="2030-05-01", shares_from_accn="0000000100-30-000001",
+                 shares_to=4080000, shares_to_date="2031-05-01", shares_to_accn="0000000100-31-000002"),
+            dict(cik="0000000200", tickers=["BBB"], screen="watch", flags=["dilution"], shares_yoy=0.25, split=None,
+                 shares_basis="cover-page shares outstanding 2,000,000 (2030-06-01) to 2,500,000 (2031-06-01)",
+                 shares_from=2000000, shares_from_date="2030-06-01", shares_from_accn="0000000200-30-000003",
+                 shares_to=2500000, shares_to_date="2031-06-01", shares_to_accn="0000000200-31-000004")])
+        d, missing = D.sync_backlog(D.load(), bl)
+        self.assertEqual(missing, [])
+        a, b = d["companies"]
+        self.assertEqual((a["screen"], a["screen_flags"]), ("pass", ["cancellable"]))      # the stale dilution flag is gone
+        self.assertEqual((b["screen"], b["screen_flags"]), ("watch", ["dilution"]))
+        self.assertEqual((a["shares_from_accn"], a["shares_to"], a["split"]["ratio"]), ("0000000100-30-000001", 4080000, 4.0))
+        self.assertIn("+2.0% in a year (calculated from SEC cover pages: 1,000,000 (2030-05-01, 0000000100-30-000001) to "
+                      "4,080,000 (2031-05-01, 0000000100-31-000002), adjusted for a 4-for-1 stock split on 2031-02-03)", a["shares_note"])
+        self.assertIn("the split is not dilution", a["shares_note"]); self.assertNotIn("flagged as dilution", a["shares_note"])
+        self.assertIn("+25.0% in a year", b["shares_note"]); self.assertIn("flagged as dilution", b["shares_note"])
+        D.write(d)
+        md = open(D.report_path()).read()
+        self.assertIn("**Shares** (calculated, the backlog screen's share change): Shares outstanding +25.0% in a year", md)
+        pub = json.load(open(D.path()))["companies"][1]
+        self.assertEqual((pub["shares_from"], pub["shares_to_accn"], pub["screen_flags"]), (2000000, "0000000200-31-000004", ["dilution"]))
+        unknown = D.sync_backlog(D.load(), dict(companies=[dict(cik="100", flags=[], screen="watch", shares_yoy=None,
+                                                                shares_basis="SHARES_STALE: the count is old")]))[0]["companies"][0]
+        self.assertEqual(unknown["shares_note"], "No share-change figure (SHARES_STALE: the count is old).")
+
 if __name__ == "__main__":
     unittest.main()

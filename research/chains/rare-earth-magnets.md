@@ -1,6 +1,6 @@
 # Rare-earth permanent magnets (sintered and bonded NdFeB, samarium-cobalt) from the finished magnet down to rare-earth metals and alloys, separated oxides, mining and concentrates, and their equipment, including recycling and rare-earth-free alternatives
 
-Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-11. Research output, not investment advice. Verdicts: keep = product confirmed by an adversarial check; keep_flagged = plausible, needs more evidence; sec_candidate = the company's own filing pairs the product with a maker verb, not yet reviewed; not_checked = found by research, large or private, not re-verified.
+[note kept private]
 
 ## Level 0: end demand
 
@@ -44,9 +44,9 @@ Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-1
           - **L4 Mining, grinding and flotation equipment and reagents** `mining-flotation-reagents-equipment` (medium, 0 makers)
           - **L4 Radioactive tailings handling and licensing (thorium/uranium in monazite)** `thorium-uranium-licensing` (medium, 7 makers)
             - **L6 Radiological permitting and waste management for thorium/uranium-bearing streams** `thorium-uranium-radiological-permitting` (medium, 0 makers) (seen above)
-        - **L3 Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)** `rare-earth-separation` (high, 9 makers)
+        - [note kept private]
           - **L3 Rare earth mining and concentrate (bastnasite, monazite from mineral sands, ionic clays, xenotime)** `rare-earth-mining-concentrate` (high, 12 makers) (seen above)
-          - **L4 Extractants (P507, PC88A, D2EHPA, Cyanex 572 and 801, naphthenic acid), hydrochloric acid, oxalic acid, caustic** `rare-earth-extractants-acids` (high, 4 makers)
+          - [note kept private]
             - **L5 Chlor-alkali products: hydrochloric acid and caustic soda** `chlor-alkali-hcl-caustic` (medium, 0 makers)
             - **L5 Low-aromatic SX diluent (D80/Exxsol-type kerosene)** `rare-earth-diluents-kerosene` (medium, 0 makers)
             - **L5 Mixer-settler banks and SX plant engineering** `sx-mixer-settler-equipment` (low, 3 makers)
@@ -182,7 +182,7 @@ Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-1
     - **L3 Ferro-boron and magnet-grade iron** `ferroboron-iron-boron` (low, 0 makers)
     - **L3 NdPr metal and NdFeB alloy (fluoride molten-salt electrolysis, strip-cast alloy flake)** `ndpr-metal-alloy` (high, 9 makers)
       - **L3 Ferro-boron and magnet-grade iron** `ferroboron-iron-boron` (low, 0 makers) (seen above)
-      - **L3 Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)** `rare-earth-separation` (high, 9 makers) (seen above)
+      - [note kept private]
       - **L4 Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces)** `magnet-manufacturing-equipment` (high, 8 makers)
         - **L5 Custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, ULVAC, Centorr)** `custom-furnace-builders` (high, 9 makers)
           - **L6 Graphite and molybdenum hot zones, insulation and heating elements** `furnace-hot-zones-graphite-moly` (medium, 7 makers)
@@ -240,7 +240,7 @@ Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-1
     - **L4 Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces)** `magnet-manufacturing-equipment` (high, 8 makers) (seen above)
     - **L4 Magnet recycling (swarf and end-of-life) and rare-earth-free alternatives (iron nitride, ferrite, reduced-dysprosium designs)** `magnet-recycling-alternatives` (medium, 14 makers) (seen above)
     - **L4 Policy layer: China export controls, US offtakes and price floors, allied funding** `rare-earth-policy-controls` (high, 6 makers) (seen above)
-- **L1 Defense and aerospace motors, actuators and guidance systems** `defense-aerospace-actuators` (high, 15 makers)
+- [note kept private]
   - **L2 Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt)** `smco-magnets` (high, 9 makers)
     - **L2 Magnet machining, coating, grain-boundary diffusion and magnetising** `magnet-finishing-coating-machining` (medium, 9 makers) (seen above)
     - **L3 Cobalt metal and samarium-cobalt alloy feed** `cobalt-for-smco` (medium, 8 makers)
@@ -256,7 +256,7 @@ Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-1
         - **L6 Large vacuum pumps, vessels and chill-wheel assemblies for strip casters** `vacuum-pumping-chambers-strip-caster` (medium, 8 makers) (seen above)
         - **L7 Medium-frequency induction power supplies and crucibles for rare-earth melting** `induction-power-supplies-melt` (medium, 5 makers) (seen above)
     - **L3 Samarium oxide and samarium metal** `samarium-oxide-metal` (high, 7 makers)
-      - **L3 Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides)** `rare-earth-separation` (high, 9 makers) (seen above)
+      - [note kept private]
       - **L4 Metallothermic reduction and vacuum distillation of Sm metal (lanthanum or calcium reductant, tantalum crucibles)** `samarium-reduction-distillation` (high, 3 makers)
         - **L5 Lanthanum or cerium misch metal chips and distilled calcium** `lanthanum-calcium-reductant` (medium, 0 makers)
         - **L5 Tantalum (crucibles, sheet)** `tantalum` (medium, 3 makers)
@@ -278,7 +278,7 @@ Chain file `sectors/materials/chains/rare-earth-magnets.json`, updated 2026-12-1
   - **L2 Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors** `sintered-ndfeb-magnets` (high, 18 makers) (seen above)
   - **L2 Stator hairpin winding and magnet-insertion assembly machinery** `motor-winding-machines` (medium, 0 makers)
   - **L3 Samarium oxide and samarium metal** `samarium-oxide-metal` (high, 7 makers) (seen above)
-- **L1 Direct-drive and medium-speed wind turbine generators** `wind-turbine-generators` (high, 10 makers)
+- [note kept private]
   - **L2 Copper winding wire/bar** `copper-bar` (medium, 0 makers)
   - **L2 Electrical steel laminations for stator** `generator-core-electrical-steel` (medium, 0 makers)
   - **L2 Large main bearings for direct-drive generators** `large-generator-bearings` (medium, 0 makers)
@@ -928,368 +928,375 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
   - the same product: Pump assembly and helium-leak test equipment in aero-engines (`pump-and-abatement-assembly-test-equipment`) [hypothesis, same_id]. Both chains have a node with the same node id (pump-and-abatement-assembly-test-equipment).
 
 
-## Public small and unknown-cap makers (under [withheld])
+## Public small and unknown-cap makers (under $2B)
 
-| Company | Listing | Market cap (date) | Node | Verdict | Makes | Evidence |
+| Company | Listing | [note kept private] | Node | Verdict | Makes | Evidence |
 |---|---|---|---|---|---|---|
-| JL Mag Rare-Earth Co., Ltd. | SZSE and HKEX:300748 / 6680 | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnet blanks and finished parts for EV, wind, industrial, robot and consumer; largest independent magnet | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
-| Ningbo Yunsheng Co., Ltd. | SSE:600366 | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnets with in-house alloy | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
-| Beijing Zhong Ke San Huan High-Tech Co. | SZSE:000970 | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnets (Sanhuan), major Chinese supplier | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
+| JL Mag Rare-Earth Co., Ltd. | SZSE:300748 / HKEX:6680 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnet blanks and finished parts for EV, wind, industrial, robot and consumer; largest independent magnet | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
+| Ningbo Yunsheng Co., Ltd. | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnets with in-house alloy | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
+| Beijing Zhong Ke San Huan High-Tech Co. | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB magnets (Sanhuan), major Chinese supplier | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB at Independence (trial and early commercial) plus metal and alloy; GM magnetic precursor sales; 10X plant | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
 | USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | sintered-ndfeb-magnets | keep | Sintered NdFeB at Stillwater, OK (first commercial sales Q3 2026); owns Less Common Metals (UK) metals and alloys | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | ndpr-metal-alloy | keep | NdPr metal and NdFeB alloy flake at Independence, Fort Worth; sells NdPr metal to GM; magnets since Dec 2025 | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
 | Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) | NYSE American:UUUU | unknown (-) | ndpr-metal-alloy | keep | NdPr, Dy and Tb metals and NdFeB alloy at KMP; 12 furnaces, 1 strip caster | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) | NASDAQ:USAR | unknown (-) | ndpr-metal-alloy | keep | Rare earth metals and cast and strip-cast alloys at LCM (about 1,500 t/yr metal per press); France plant planned | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm |
+| USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) | Nasdaq:USAR | unknown (-) | ndpr-metal-alloy | keep | Rare earth metals and cast and strip-cast alloys at LCM (about 1,500 t/yr metal per press); France plant planned | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | rare-earth-separation | keep | Separated NdPr oxide and metal at Mountain Pass, California; mixed heavy product (Sm, Eu, Gd) sold; heavy rare earth (Dy | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | rare-earth-separation | keep | Separated NdPr oxide at commercial scale, Dy and Tb oxide on-spec at pilot scale, Sm-plus concentrate; since 28 Aug 2026 | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | rare-earth-mining-concentrate | keep | Bastnasite concentrate at Mountain Pass, California; now mostly consumed in house for NdPr oxide (917 t in Q1 2026); hea | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | rare-earth-mining-concentrate | keep | Monazite sand mining/processing (Georgia, Florida, Kwale, Donald, Vara Mada, Bahia) and separation at White Mesa, up to  | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | Tronox Holdings plc | NYSE:TROX | unknown (-) | rare-earth-mining-concentrate | keep | Monazite as co-product of titanium mineral sands, supplied to customers worldwide. | https://www.sec.gov/Archives/edgar/data/1530804/000153080426000018/trox-20260930.htm |
 | Chemours Co | NYSE:CC | unknown (-) | rare-earth-mining-concentrate | keep | Monazite from Florida/Georgia titanium sands mining; states it is the only domestic monazite producer. | https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | magnet-manufacturing-equipment | keep | Vacuum furnaces and vacuum sintering furnaces (magnet sintering is a known application; not confirmed by a source I read | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-manufacturing-equipment | keep | Vacuum furnaces and vacuum sintering furnaces (magnet sintering is a known application; not confirmed by a source I read | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | magnet-recycling-alternatives | keep | Magnet recycling at Mountain Pass plus magnets at Independence (Fort Worth) from recycled feed for Apple | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| ULVAC, Inc. (ULVAC Korea) | TSE:6728 | unknown (-) | rare-earth-metal-electrolysis-furnaces | keep | Vacuum induction melting furnaces and continuous vacuum sintering furnaces; strip casters for magnet lines | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
+| ULVAC, Inc. (ULVAC Korea) | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-metal-electrolysis-furnaces | keep | Vacuum induction melting furnaces and continuous vacuum sintering furnaces; strip casters for magnet lines | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
 | USA Rare Earth, Inc. (Serra Verde Pela Ema mine) | Nasdaq:USAR | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep | Heavy and light MREC from ionic clay at Pela Ema, Goias; only scaled non-Asian producer of Nd, Pr, Dy and Tb per its own | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | Vale Base Metals (Vale S.A.) | NYSE:VALE | unknown (-) | cobalt-for-smco | keep | Refined cobalt metal (rounds) at Port Colborne and Long Harbour, Canada | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
-| ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) | TSE:6728 | unknown (-) | custom-furnace-builders | keep | Complete magnet lines: vacuum melting and strip-casting, hydrogen decrepitation, jet mill, vacuum sintering furnaces | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| ULVAC Inc | TSE:6728 | unknown (-) | magnet-field-presses-strip-casters | keep | Vacuum furnaces; believed to supply magnet sintering and melting furnaces (not verified for this node). | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| USA Rare Earth, Inc. | NASDAQ:USAR | unknown (-) | magnet-swarf-recycling-feed | keep | Swarf recycling at the Wheat Ridge hydromet demo plant, using swarf from its Stillwater, Oklahoma magnet plant, producin | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| ULVAC, Inc. | Tokyo:6728 | unknown (-) | magnet-furnace-makers-strip-caster | keep | Magcaster/FMI continuous vacuum melting and strip casting furnaces for NdFeB alloy, plus vacuum sintering furnaces. Buil | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
+| ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | custom-furnace-builders | keep | Complete magnet lines: vacuum melting and strip-casting, hydrogen decrepitation, jet mill, vacuum sintering furnaces | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| ULVAC Inc | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-field-presses-strip-casters | keep | Vacuum furnaces; believed to supply magnet sintering and melting furnaces (not verified for this node). | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | magnet-swarf-recycling-feed | keep | Swarf recycling at the Wheat Ridge hydromet demo plant, using swarf from its Stillwater, Oklahoma magnet plant, producin | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| ULVAC, Inc. | Tokyo:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-furnace-makers-strip-caster | keep | Magcaster/FMI continuous vacuum melting and strip casting furnaces for NdFeB alloy, plus vacuum sintering furnaces. Buil | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | heavy-rare-earth-separation-ex-china | keep | Commercial NdPr separation at White Mesa Mill, Utah. Dy and Tb oxide at pilot scale (about 30 kg high-purity Dy oxide).  | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | ndfeb-ex-china-equipment-builders | keep | Complete sintered NdFeB production lines: vacuum induction melting, strip casting, hydrogen decrepitation, jet milling,  | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
-| ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) | TSE:6728 | unknown (-) | vacuum-pumping-chambers-strip-caster | keep | Complete strip-casting/vacuum melting furnaces (vessel, pumping, wheel) plus vacuum sintering, hydrogen decrepitation an | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | ndfeb-equipment-non-chinese-vendors | keep | Full magnet line equipment: continuous vacuum melting furnaces, strip casting, hydrogen decrepitation, jet milling, cont | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-ex-china-equipment-builders | keep | Complete sintered NdFeB production lines: vacuum induction melting, strip casting, hydrogen decrepitation, jet milling,  | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
+| ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-chambers-strip-caster | keep | Complete strip-casting/vacuum melting furnaces (vessel, pumping, wheel) plus vacuum sintering, hydrogen decrepitation an | https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-equipment-non-chinese-vendors | keep | Full magnet line equipment: continuous vacuum melting furnaces, strip casting, hydrogen decrepitation, jet milling, cont | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
 | BorgWarner Inc. | NYSE:BWA | unknown (-) | ev-traction-motors | keep | eMotors, generators and integrated drive modules (inverter, eMotor, gear reducer) | https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm |
-| Tesla, Inc. | NASDAQ:TSLA | unknown (-) | ev-traction-motors | keep | In-house drive units at its Gigafactories (captive, not sold) | https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm |
-| Lucid Group | NASDAQ:LCID | unknown (-) | ev-traction-motors | keep | In-house integrated drive units (captive) | https://www.sec.gov/Archives/edgar/data/1811210/000162828026011053/lcid-20251231.htm |
-| Dauch Corp (formerly American Axle and Manufacturing) | NYSE:AXL | unknown (-) | ev-traction-motors | keep | Electric drive units and e-axles (3-in-1 for Xpeng awarded) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
-| ULVAC Inc. | TSE:6728 | unknown (-) | vacuum-pumping-systems-melt | keep | Dry, oil-sealed and cryogenic vacuum pumps, plus furnaces that use them | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) | NASDAQ:PKOH | unknown (-) | induction-power-supplies | keep | Induction heating and melting systems and power supplies, transformers and inverters. Ajax TOCCO is a subsidiary listed  | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Tesla, Inc. | Nasdaq:TSLA | unknown (-) | ev-traction-motors | keep | In-house drive units at its Gigafactories (captive, not sold) | https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm |
+| Lucid Group | Nasdaq:LCID | unknown (-) | ev-traction-motors | keep | In-house integrated drive units (captive) | https://www.sec.gov/Archives/edgar/data/1811210/000162828026011053/lcid-20251231.htm |
+| Dauch Corp (formerly American Axle and Manufacturing) | NYSE:DCH | unknown (-) | ev-traction-motors | keep | Electric drive units and e-axles (3-in-1 for Xpeng awarded) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
+| ULVAC Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-systems-melt | keep | Dry, oil-sealed and cryogenic vacuum pumps, plus furnaces that use them | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) | Nasdaq:PKOH | unknown (-) | induction-power-supplies | keep | Induction heating and melting systems and power supplies, transformers and inverters. Ajax TOCCO is a subsidiary listed  | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
 | inTEST Corp (Ambrell) | NYSE American:INTT | unknown (-) | induction-power-supplies | keep | Ambrell induction heating systems and power supplies, in the Process Technologies segment. Its induction products serve  | https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm |
-| ULVAC Inc. | Tokyo Stock Exchange:6728 | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep | Vacuum pumps and VIM/vacuum sintering furnaces (the furnace builder, with pumps in-house); ULVAC Korea contracted to sup | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| ULVAC Inc. | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep | Vacuum pumps and VIM/vacuum sintering furnaces (the furnace builder, with pumps in-house); ULVAC Korea contracted to sup | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
 | REalloys Inc. (PMTCM, Euclid, Ohio) | Nasdaq:ALOY | unknown (-) | reo-metallization-furnaces | keep | Rare earth metals, alloys and magnet materials at Euclid; Dy/Tb metallization is only at pilot-planning stage with SRC | https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm |
-| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) | NASDAQ:PKOH | unknown (-) | induction-power-supplies-melt | keep | Induction heating and melting systems, power supplies, transformers, inverters. Rare-earth use not confirmed. | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
-| Yantai Zhenghai Magnetic Material Co. | SZSE:300224 (unverified) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB, major supplier to auto and wind | https://szse.io/releases/300224-yantai-zhenghai-magnetic-material-co-ltd/1225060092-2025-annual-audit-report |
-| Chengdu Galaxy Magnets Co. | SZSE:300127 | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB and ferrite magnets | https://news.metal.com/newscontent/103696189-2025-ndfeb-market-cost-pressures-and-export-policy-shiftssmm-analysis |
-| Anhui Earth-Panda Advanced Magnetic Material Co. | public | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB | https://www.skillings.net/?p=101182 |
-| Shin-Etsu Chemical | TSE:4063 | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB magnets (rare earth division), automotive and industrial, with Dy/Tb diffusion | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| TDK Corporation | TSE:6762 | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB for HDD voice coil, auto and industrial | https://rareearthexchanges.com/news/neo-performance-materials-estonia-ndfeb-magnets/ |
-| Neo Performance Materials Inc. | TSX:NEO | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB at Narva; separated oxides at Silmet | https://news.metal.com/newscontent/103541038-neo-performance-opens-europe%E2%80%99s-first-rare-earth-magnet-plant |
+| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) | Nasdaq:PKOH | unknown (-) | induction-power-supplies-melt | keep | Induction heating and melting systems, power supplies, transformers, inverters. Rare-earth use not confirmed. | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Yantai Zhenghai Magnetic Material Co. | SZSE:300224 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB, major supplier to auto and wind | https://szse.io/releases/300224-yantai-zhenghai-magnetic-material-co-ltd/1225060092-2025-annual-audit-report |
+| Chengdu Galaxy Magnets Co. | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB and ferrite magnets | https://news.metal.com/newscontent/103696189-2025-ndfeb-market-cost-pressures-and-export-policy-shiftssmm-analysis |
+| Anhui Earth-Panda Advanced Magnetic Material Co. | listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB | https://www.skillings.net/?p=101182 |
+| Shin-Etsu Chemical | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB magnets (rare earth division), automotive and industrial, with Dy/Tb diffusion | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
+| TDK Corporation | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB for HDD voice coil, auto and industrial | https://rareearthexchanges.com/news/neo-performance-materials-estonia-ndfeb-magnets/ |
+| Neo Performance Materials Inc. | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered NdFeB at Narva; separated oxides at Silmet | https://news.metal.com/newscontent/103541038-neo-performance-opens-europe%E2%80%99s-first-rare-earth-magnet-plant |
 | Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | Nasdaq:EMAT | unknown (-) | sintered-ndfeb-magnets | keep_flagged | Sintered magnets from NdPr alloy (KMMI), bonded (NS World), oxides and metals (KCM) | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111 | unknown (-) | ndpr-metal-alloy | keep_flagged | NdPr metal and NdFeB magnetic alloy; about 100,000 t/yr alloy capacity going to 150,000 | https://news.metal.com/en/newscontent/103867901-china-northern-rare-earth-major-product-production-hit-record-highs-net-profit-in-2025-up-12417-yoy |
-| REalloys Inc. | NASDAQ:ALOY | unknown (-) | ndpr-metal-alloy | keep_flagged | Metals, alloys and magnet materials at Euclid, Ohio (PMTCM) for DLA; funds NdPr metallization units at Saskatchewan Rese | https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndpr-metal-alloy | keep_flagged | NdPr metal and NdFeB magnetic alloy; about 100,000 t/yr alloy capacity going to 150,000 | https://news.metal.com/en/newscontent/103867901-china-northern-rare-earth-major-product-production-hit-record-highs-net-profit-in-2025-up-12417-yoy |
+| REalloys Inc. | Nasdaq:ALOY | unknown (-) | ndpr-metal-alloy | keep_flagged | Metals, alloys and magnet materials at Euclid, Ohio (PMTCM) for DLA; funds NdPr metallization units at Saskatchewan Rese | https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm |
 | Other Chinese makers: Shenghe Resources, China Rare Earth Resources, Xiamen Tungsten, Ganzhou smelters, magnet makers with in-house alloy (JL Mag, Zhong Ke San Huan, Ningbo Yunsheng) | public | unknown (-) | ndpr-metal-alloy | keep_flagged | NdPr metal and alloy, much of it captive | https://news.metal.com/newscontent/103696189/2025-ndfeb-market-cost-pressures-and-export-policy-shiftssmm-analysis |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated Dy oxide (first May 2025) and Tb oxide at Lynas Malaysia (Kuantan); heavy feed from Mt Weld and third-party co | https://www.miningweekly.com/article/lynas-begins-first-heavy-rare-earth-output-outside-china-2025-05-16 |
-| Iluka Resources | ASX:ILU | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Eneabba rare earth refinery (Western Australia) planned to separate Dy and Tb from monazite and xenotime | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111 | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated rare earth oxides and metals, mostly light (Baotou); some heavy via purchases | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| China Rare Earth Resources and Technology (China Rare Earth Group) | SZSE:000831 | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Heavy rare earth separation from southern ionic clays (Jiangxi, Guangdong, Fujian) and imported Myanmar feed | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
-| Xiamen Tungsten (Jinlong Rare Earth) | SSE:600549 | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated Dy/Tb and rare earth oxides, metals and alloys (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
-| Shenghe Resources Holding | SSE:600392 | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Rare earth separation and trading; stakes in ex-China deposits (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Neo Performance Materials (Silmet, Estonia) | TSX:NEO | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated rare earth oxides including heavy at Silmet (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Rare Earths Americas, Inc. | REA | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Alpha Project ionic clay deposit (Bahia): inferred 202 Mt at 1,520 ppm TREO; no production | https://www.sec.gov/Archives/edgar/data/2095743/000119312526455611/rea-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated Dy oxide (first May 2025) and Tb oxide at Lynas Malaysia (Kuantan); heavy feed from Mt Weld and third-party co | https://www.miningweekly.com/article/lynas-begins-first-heavy-rare-earth-output-outside-china-2025-05-16 |
+| Iluka Resources | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Eneabba rare earth refinery (Western Australia) planned to separate Dy and Tb from monazite and xenotime | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated rare earth oxides and metals, mostly light (Baotou); some heavy via purchases | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
+| China Rare Earth Resources and Technology (China Rare Earth Group) | SZSE:000831 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Heavy rare earth separation from southern ionic clays (Jiangxi, Guangdong, Fujian) and imported Myanmar feed | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
+| Xiamen Tungsten (Jinlong Rare Earth) | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated Dy/Tb and rare earth oxides, metals and alloys (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm |
+| Shenghe Resources Holding | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Rare earth separation and trading; stakes in ex-China deposits (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
+| Neo Performance Materials (Silmet, Estonia) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Separated rare earth oxides including heavy at Silmet (my knowledge) | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
+| Rare Earths Americas, Inc. | NYSE American:REA | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Alpha Project ionic clay deposit (Bahia): inferred 202 Mt at 1,520 ppm TREO; no production | https://www.sec.gov/Archives/edgar/data/2095743/000119312526455611/rea-20260930.htm |
 | Critical Metals Corp. (Tanbreez, Greenland) | Nasdaq:CRML | unknown (-) | heavy-rare-earths-dy-tb | keep_flagged | Tanbreez heavy-rare-earth-rich concentrate (development; definitive feasibility study targeted Q4 2027) | https://www.sec.gov/Archives/edgar/data/1951089/000121390026120580/ea031222801ex99-1.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | rare-earth-separation | keep_flagged | Separated NdPr oxide (about 2,082 t in Sep-2026 quarter), Dy and Tb oxide (23 t combined Sep-2026 quarter), SEG-plus and | https://announcements.asx.com.au/asxpdf/20261029/pdf/075xzndxqk7000.pdf |
-| Neo Performance Materials (Silmet, Estonia) | TSX:NEO | unknown (-) | rare-earth-separation | keep_flagged | Separated light and heavy rare earth oxides from Silmet, Sillamae; takes MREC from Energy Fuels and others | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others) | SSE / SZSE:600111 / 600392 / 600549 | unknown (-) | rare-earth-separation | keep_flagged | Majority of world separated rare earth oxides including all large-scale Dy and Tb | https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027 |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111 | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Bayan Obo bastnasite/monazite concentrate (mixed light rare earth) and downstream; world's largest light rare earth mine | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Mount Weld (Western Australia) monazite-type high-grade concentrate; processed in Kuantan Malaysia and Kalgoorlie; first | https://news.metal.com/newscontent/104021087-lynas-reports-8-increase-in-rare-earth-production-despite-pr-nd-decline-sales-revenue-up-70-yoy |
-| Iluka Resources | ASX:ILU | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Monazite-bearing mineral sands concentrate stockpile feeding the Eneabba refinery. | https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies |
-| IperionX Ltd | Nasdaq / ASX:IPX | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Titan project (Tennessee) heavy mineral sands with monazite by-product; main business is titanium metal, so monazite is  | https://www.sec.gov/Archives/edgar/data/1898601/000114036126041117/ef20084556_ex99-1.htm |
-| Arafura Rare Earths | ASX:ARU | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Nolans (NT) apatite-hosted rare earth project; FID May 2026; first production mid-2029. | https://www.kitco.com/news/off-the-wire/2026-05-21/arafura-approves-16-billion-rare-earth-project |
-| Shin-Etsu Chemical | TSE:4063 | unknown (-) | smco-magnets | keep_flagged | Rare-earth magnets including SmCo as well as NdFeB (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| TDK Corporation | TSE:6762 | unknown (-) | smco-magnets | keep_flagged | SmCo and NdFeB magnets (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Daido Steel (Daido Electronics) | TSE:5471 | unknown (-) | smco-magnets | keep_flagged | Hot-deformed NdFeB and some SmCo (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-separation | keep_flagged | Separated NdPr oxide (about 2,082 t in Sep-2026 quarter), Dy and Tb oxide (23 t combined Sep-2026 quarter), SEG-plus and | https://announcements.asx.com.au/asxpdf/20261029/pdf/075xzndxqk7000.pdf |
+| Neo Performance Materials (Silmet, Estonia) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-separation | keep_flagged | Separated light and heavy rare earth oxides from Silmet, Sillamae; takes MREC from Energy Fuels and others | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Bayan Obo bastnasite/monazite concentrate (mixed light rare earth) and downstream; world's largest light rare earth mine | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Mount Weld (Western Australia) monazite-type high-grade concentrate; processed in Kuantan Malaysia and Kalgoorlie; first | https://news.metal.com/newscontent/104021087-lynas-reports-8-increase-in-rare-earth-production-despite-pr-nd-decline-sales-revenue-up-70-yoy |
+| Iluka Resources | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Monazite-bearing mineral sands concentrate stockpile feeding the Eneabba refinery. |  |
+| IperionX Ltd | Nasdaq:IPX; also listed on ASX (symbol there not recorded) | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Titan project (Tennessee) heavy mineral sands with monazite by-product; main business is titanium metal, so monazite is  | https://www.sec.gov/Archives/edgar/data/1898601/000114036126041117/ef20084556_ex99-1.htm |
+| Arafura Rare Earths | ASX:ARU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-mining-concentrate | keep_flagged | Nolans (NT) apatite-hosted rare earth project; FID May 2026; first production mid-2029. | https://www.kitco.com/news/off-the-wire/2026-05-21/arafura-approves-16-billion-rare-earth-project |
+| Shin-Etsu Chemical | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown (-) | smco-magnets | keep_flagged | Rare-earth magnets including SmCo as well as NdFeB (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| TDK Corporation | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | smco-magnets | keep_flagged | SmCo and NdFeB magnets (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Daido Steel (Daido Electronics) | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | smco-magnets | keep_flagged | Hot-deformed NdFeB and some SmCo (own knowledge). | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | Chinese SmCo makers (Zhong Ke San Huan SZSE:000970, Ningbo Yunsheng SSE:600366, Yantai Zhenghai SZSE:300224, Chengdu Galaxy SZSE:300127, Hunan Hengchuang and others) | public | unknown (-) | smco-magnets | not_checked | Sintered SmCo magnets; China holds most of world SmCo volume (own knowledge). | https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Samarium-Cobalt-Magnet-Research-41808431 |
-| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277 | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Jet mills and classifiers for fine powders including magnet powder (hypothesis) | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
-| SECO/WARWICK S.A. | Warsaw:SWG | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Vacuum heat-treatment and sintering furnaces (magnet use unconfirmed) | https://www.secowarwick.com/en/?p=193583 |
-| Chugai Ro Co. | TSE:1964 | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Industrial and vacuum furnaces (magnet use unconfirmed) | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm |
+| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Jet mills and classifiers for fine powders including magnet powder (hypothesis) | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
+| SECO/WARWICK S.A. | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Vacuum heat-treatment and sintering furnaces (magnet use unconfirmed) | https://www.secowarwick.com/en/?p=193583 |
+| Chugai Ro Co. | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-manufacturing-equipment | keep_flagged | Industrial and vacuum furnaces (magnet use unconfirmed) | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm |
+| Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions) | MKAR (proposed; no exchange or periodic report on file) | unknown (-) | magnet-recycling-alternatives | not_checked | HyProMag hydrogen magnet-to-magnet recycling in UK, Germany and Texas; Songwe Hill project | https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm |
 | USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | magnet-recycling-alternatives | keep_flagged | Magnets (Stillwater OK), LCM metals and alloys; about 13.6% stake in Carester | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | REalloys Inc. | Nasdaq:ALOY | unknown (-) | magnet-recycling-alternatives | keep_flagged | NdPr, Dy, Tb metallization with SRC; feed may include recycled magnets | https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm |
 | American Resources Corp (ReElement Technologies) | Nasdaq:AREC | unknown (-) | magnet-recycling-alternatives | keep_flagged | ReElement chromatography separating rare earths from ore, recycled magnets and black mass | https://www.sec.gov/Archives/edgar/data/1590715/000147793225008433/arec_434b3.htm |
-| Daido Steel (Daido Electronics) | TSE:5471 | unknown (-) | magnet-recycling-alternatives | keep_flagged | Heavy-rare-earth-free hot-deformed NdFeB magnets for hybrid traction motors | https://www.mext.go.jp/elements-strategy/en/digest/p25 |
+| Daido Steel (Daido Electronics) | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-recycling-alternatives | keep_flagged | Heavy-rare-earth-free hot-deformed NdFeB magnets for hybrid traction motors | https://www.mext.go.jp/elements-strategy/en/digest/p25 |
 | In-house builders: Less Common Metals (USA Rare Earth), Korean Metals Plant (Energy Fuels), MP Materials Independence, Chinese metal makers (Baotou, Ganzhou) | public | unknown (-) | rare-earth-metal-electrolysis-furnaces | keep_flagged | Own-design electrolysis cells and metallization units; USAR says LCM operates molten-salt electrolysis cells, metallothe | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm |
-| Ucore Rare Metals (RapidSX) | TSXV (also OTCQX: UURAF):UCU | unknown (-) | rare-earth-solvent-extraction-reagents | keep_flagged | RapidSX compact solvent extraction technology and machines; also building its own Louisiana separation plant | https://www.sec.gov/Archives/edgar/data/1071236/000107123626000062/rrbi2q26investorpresenta.htm |
-| Neo Performance Materials | TSX:NEO | unknown (-) | rare-earth-solvent-extraction-reagents | keep_flagged | Operates SX in Estonia; to provide technical support and design input for Rainbow Rare Earths' Phalaborwa SX circuit | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Syensqo (Cyanex phosphinic and phosphonic extractants) | Euronext Brussels:SYENS | unknown (-) | rare-earth-extractants-acids | keep_flagged | Cyanex 572 and 801, and other Cyanex organophosphorus extractants used in Western rare-earth SX circuits. The ownership  | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
-| Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic) | NYSE:OLN / WLK / DOW | unknown (-) | rare-earth-extractants-acids | keep_flagged | Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce. | https://www.sec.gov/Archives/edgar/data/74303/000007430324000205/exhibit992-investorprese.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Separated Dy and Tb oxide from Mt Weld concentrate at Gebeng; small volumes (8 t Dy+Tb in one quarter); heavy plant phas | https://www.miningweekly.com/article/lynas-posts-67-higher-rare-earth-oxide-output-in-q3-2026-04-21 |
-| Aclara Resources Inc. | TSX:ARA | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Planned ionic clay heavy REE concentrate (Carina, Goias) and Louisiana separation (Project Dynamo); pre-production | https://www.mining.com/?p=1160517 |
+| Ucore Rare Metals (RapidSX) | [note kept private] | unknown (-) | rare-earth-solvent-extraction-reagents | keep_flagged | RapidSX compact solvent extraction technology and machines; also building its own Louisiana separation plant | https://www.sec.gov/Archives/edgar/data/1071236/000107123626000062/rrbi2q26investorpresenta.htm |
+| Neo Performance Materials | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-solvent-extraction-reagents | keep_flagged | Operates SX in Estonia; to provide technical support and design input for Rainbow Rare Earths' Phalaborwa SX circuit | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Syensqo (Cyanex phosphinic and phosphonic extractants) | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown (-) | rare-earth-extractants-acids | keep_flagged | Cyanex 572 and 801, and other Cyanex organophosphorus extractants used in Western rare-earth SX circuits. The ownership  | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Separated Dy and Tb oxide from Mt Weld concentrate at Gebeng; small volumes (8 t Dy+Tb in one quarter); heavy plant phas | https://www.miningweekly.com/article/lynas-posts-67-higher-rare-earth-oxide-output-in-q3-2026-04-21 |
+| Aclara Resources Inc. | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Planned ionic clay heavy REE concentrate (Carina, Goias) and Louisiana separation (Project Dynamo); pre-production | https://www.mining.com/?p=1160517 |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Monazite (and xenotime) concentrate processed at White Mesa Mill; heavy REE oxide expansion; Donald, Vara Mada, Bahia fe | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Heavy rare earth stream (SEG+) from Mountain Pass; expects separated Tb and Dy by end 2026; US$31.6m bill-and-hold mixed | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Ramaco Resources (Brook Mine, Wyoming) | Nasdaq:METC | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Prospective coal-hosted REE with monazite and xenotime (Brook Mine) | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
-| Meteoric Resources (Caldeira, Brazil) | ASX:MEI | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Caldeira ionic clay project, Pocos de Caldas; agreed to be acquired by Lynas (press) | https://www.miningweekly.com/article/australias-lynas-rare-earths-to-buy-meteoric-resources-for-672m-2026-10-01 |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111 | unknown (-) | samarium-oxide-metal | keep_flagged | Separated rare-earth oxides including samarium oxide and rare-earth metals from Bayan Obo bastnasite/monazite; state-con | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Shenghe Resources Holding | SSE:600392 | unknown (-) | samarium-oxide-metal | keep_flagged | Rare-earth concentrates and oxides including medium/heavy; owns stakes outside China (e.g. Peak Rare Earths, Vital Metal | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | samarium-oxide-metal | keep_flagged | First commercial non-Chinese samarium oxide (March 2026) at Kuantan, Malaysia, alongside Dy and Tb. | https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19 |
+| Ramaco Resources (Brook Mine, Wyoming) | Nasdaq:METC / Nasdaq:METCB | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Prospective coal-hosted REE with monazite and xenotime (Brook Mine) | https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231xex96d5.htm |
+| Meteoric Resources (Caldeira, Brazil) | ASX:MEI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ionic-clay-heavy-rare-earth-feed | keep_flagged | Caldeira ionic clay project, Pocos de Caldas; agreed to be acquired by Lynas (press) | https://www.miningweekly.com/article/australias-lynas-rare-earths-to-buy-meteoric-resources-for-672m-2026-10-01 |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-oxide-metal | keep_flagged | Separated rare-earth oxides including samarium oxide and rare-earth metals from Bayan Obo bastnasite/monazite; state-con | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Shenghe Resources Holding | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-oxide-metal | keep_flagged | Rare-earth concentrates and oxides including medium/heavy; owns stakes outside China (e.g. Peak Rare Earths, Vital Metal | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-oxide-metal | keep_flagged | First commercial non-Chinese samarium oxide (March 2026) at Kuantan, Malaysia, alongside Dy and Tb. | https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19 |
 | USA Rare Earth (incl. Less Common Metals Ltd, UK) | Nasdaq:USAR | unknown (-) | samarium-oxide-metal | keep_flagged | Less Common Metals produces rare-earth metals and alloys including samarium metal; Sm metal feed is limited per 10-Q. | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Neo Performance Materials | TSX:NEO | unknown (-) | samarium-oxide-metal | keep_flagged | Rare-earth separation at Silmet (Estonia), metals and magnet powders; listed as known maker in engine, Sm output not ver | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Glencore | LSE:GLEN | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt metal; holds DLA stockpile cobalt contract up to $900M | https://www.argusmedia.com/en/news-and-insights/latest-market-news/2903231-us-aims-to-grow-mineral-stockpile |
-| CMOC Group | HKEX/SSE:3993.HK | unknown (-) | cobalt-for-smco | keep_flagged | Largest DRC cobalt miner and refiner (known to engine) | https://www.spglobal.com/energy/en/news-research/latest-news/metals/123125-congos-export-quotas-squeeze-cobalt-supply-as-indonesias-ramps-up |
-| Umicore | Euronext Brussels:UMI | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt refining and recycling (known to engine) |  |
-| Sumitomo Metal Mining | TSE:5713 | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt refining (known to engine) |  |
-| Zhejiang Huayou Cobalt | SSE:603799 | unknown (-) | cobalt-for-smco | keep_flagged | Refined cobalt (known to engine) |  |
-| Sherritt International | TSX:S | unknown (-) | cobalt-for-smco | keep_flagged | Refined cobalt metal in Fort Saskatchewan from Cuban mixed sulfides (hypothesis) |  |
-| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG | unknown (-) | custom-furnace-builders | keep_flagged | Vacuum furnaces, including Retech melting systems | https://www.heattreattoday.com/?p=68831 |
-| Hosokawa Micron Corp | TSE:6277 | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Jet mills and powder processing (Hosokawa Alpine in Germany); believed to supply NdFeB jet mills. | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
-| SECO/WARWICK S.A. | WSE:SWG | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Vacuum furnaces; magnet role unverified. | https://www.secowarwick.com/en/?p=193583 |
-| PVA TePla AG | XETRA:TPE | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Vacuum and high-temperature furnaces; magnet role unverified. | https://rareearthexchanges.com/?p=178593 |
+| Neo Performance Materials | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-oxide-metal | keep_flagged | Rare-earth separation at Silmet (Estonia), metals and magnet powders; listed as known maker in engine, Sm output not ver | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Glencore | LSE:GLEN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt metal; holds DLA stockpile cobalt contract up to $900M | https://www.argusmedia.com/en/news-and-insights/latest-market-news/2903231-us-aims-to-grow-mineral-stockpile |
+| CMOC Group | HKEX:3993 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-for-smco | keep_flagged | Largest DRC cobalt miner and refiner (known to engine) | https://www.spglobal.com/energy/en/news-research/latest-news/metals/123125-congos-export-quotas-squeeze-cobalt-supply-as-indonesias-ramps-up |
+| Umicore | Euronext Brussels:UMI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt refining and recycling (known to engine) |  |
+| Sumitomo Metal Mining | TSE:5713 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-for-smco | keep_flagged | Cobalt refining (known to engine) |  |
+| Zhejiang Huayou Cobalt | SSE:603799 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-for-smco | keep_flagged | Refined cobalt (known to engine) |  |
+| Sherritt International | TSX:S (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-for-smco | keep_flagged | Refined cobalt metal in Fort Saskatchewan from Cuban mixed sulfides (hypothesis) |  |
+| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | custom-furnace-builders | keep_flagged | Vacuum furnaces, including Retech melting systems | https://www.heattreattoday.com/?p=68831 |
+| Hosokawa Micron Corp | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Jet mills and powder processing (Hosokawa Alpine in Germany); believed to supply NdFeB jet mills. | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
+| SECO/WARWICK S.A. | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Vacuum furnaces; magnet role unverified. | https://www.secowarwick.com/en/?p=193583 |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-field-presses-strip-casters | keep_flagged | Vacuum and high-temperature furnaces; magnet role unverified. | https://rareearthexchanges.com/?p=178593 |
 | MP Materials Corp. | NYSE:MP | unknown (-) | magnet-swarf-recycling-feed | keep_flagged | Processes post-industrial and end-of-life magnet scrap into NdPr and heavy rare-earth oxide at Mountain Pass, and makes  | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm |
-| Mkango Magnetic Materials (HyProMag, Maginito, Remloy) | AIM and TSX-V:MKA | unknown (-) | magnet-swarf-recycling-feed | keep_flagged | Short-loop (hydrogen) recycling of sintered magnet scrap in the UK and Germany, medium-loop NdFeB alloy powder at Bitter | https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm |
-| Ionic Rare Earths | ASX:IXR | unknown (-) | magnet-swarf-recycling-feed | keep_flagged | Magnet recycling and refining (Belfast demo). Ticker and exchange are from my knowledge, not verified | https://www.miningweekly.com/article/ionic-to-raise-8m-for-belfast-demo-and-commercial-rare-earths-recycling-2026-08-05 |
-| Elmet Group Co. | US exchange (SEC filer, exchange not confirmed):ELMT | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Tungsten and molybdenum powder, wire, rod and components; says it is the only US-owned vertically integrated tungsten an | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| Xiamen Tungsten Co. | SSE:600549 | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Tungsten and molybdenum powders and products; also a rare-earth maker, so it is both supplier and user. | https://www.sec.gov |
+| Mkango Magnetic Materials (HyProMag, Maginito, Remloy) | MKA (listings unpaired: AIM / TSX-V); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | magnet-swarf-recycling-feed | keep_flagged | Short-loop (hydrogen) recycling of sintered magnet scrap in the UK and Germany, medium-loop NdFeB alloy powder at Bitter | https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm |
+| Ionic Rare Earths | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-swarf-recycling-feed | keep_flagged | Magnet recycling and refining (Belfast demo). Ticker and exchange are from my knowledge, not verified | https://www.miningweekly.com/article/ionic-to-raise-8m-for-belfast-demo-and-commercial-rare-earths-recycling-2026-08-05 |
+| Elmet Group Co. | Nasdaq:ELMT | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Tungsten and molybdenum powder, wire, rod and components; says it is the only US-owned vertically integrated tungsten an | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
+| Xiamen Tungsten Co. | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Tungsten and molybdenum powders and products; also a rare-earth maker, so it is both supplier and user. | https://www.sec.gov |
 | China Tungsten and Hightech Materials / Chongyi Zhangyuan Tungsten | SZSE:002378 | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Tungsten products; supplier to Chinese cell users (not confirmed). | https://www.sec.gov |
-| Jinduicheng Molybdenum Group | SSE:601958 | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Molybdenum products including metal and plate; cell-crucible supply unconfirmed. | https://www.sec.gov |
-| Mersen S.A. | Euronext Paris:MRN | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | High-purity graphite parts; candidate for anodes and linings outside China. | https://www.sec.gov |
-| SECO/WARWICK S.A. (Retech division) | Warsaw Stock Exchange:SWG | unknown (-) | magnet-furnace-makers-strip-caster | keep_flagged | Vacuum furnaces; Retech has supplied strip casting equipment for rare-earth magnetic materials. | https://www.heattreattoday.com/?p=68831 |
-| ICL Group | NYSE/TASE:ICL | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Phosphorus trichloride and phosphorus derivatives (market-report listing of PCl3 supplier, plants in Europe, US, China,  | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
-| LANXESS | XETRA:LXS | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Phosphorus chemicals including PCl3 and POCl3 (German export figures show Germany as top PCl3 and POCl3 exporter; attrib | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
-| Syensqo (Cyanex extractants; former Cytec/Solvay) | Euronext Brussels:SYENS | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Finished Cyanex phosphinic/phosphonic extractants (272, 572, 801); own sourcing of phosphine and precursors not verified | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
-| Ucore Rare Metals | TSXV:UCU | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Its own RapidSX solvent-extraction process and the Louisiana separation plant design; also technology developer | https://www.nasdaq.com/press-release/ucore-engineering-report-drives-optimized-commercial-deployment-plan-louisiana |
-| Aclara Resources | TSX:ARA | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | In-house SX flowsheet and demo plant at Virginia Tech; Project Dynamo | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
-| Neo Performance Materials | TSX:NEO | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Owns separation technology and runs Silmet separation plant | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Operating know-how from Kalgoorlie and Gebeng; heavy RE separation expanding, first samarium oxide reported | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Jinduicheng Molybdenum Group | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | Molybdenum products including metal and plate; cell-crucible supply unconfirmed. | https://www.sec.gov |
+| Mersen S.A. | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | refractory-metal-crucibles-cathodes | keep_flagged | High-purity graphite parts; candidate for anodes and linings outside China. | https://www.sec.gov |
+| SECO/WARWICK S.A. (Retech division) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-furnace-makers-strip-caster | keep_flagged | Vacuum furnaces; Retech has supplied strip casting equipment for rare-earth magnetic materials. | https://www.heattreattoday.com/?p=68831 |
+| ICL Group | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Phosphorus trichloride and phosphorus derivatives (market-report listing of PCl3 supplier, plants in Europe, US, China,  | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
+| LANXESS | XETRA:LXS (not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Phosphorus chemicals including PCl3 and POCl3 (German export figures show Germany as top PCl3 and POCl3 exporter; attrib | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
+| Syensqo (Cyanex extractants; former Cytec/Solvay) | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown (-) | organophosphorus-extractant-precursors | keep_flagged | Finished Cyanex phosphinic/phosphonic extractants (272, 572, 801); own sourcing of phosphine and precursors not verified | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
+| Ucore Rare Metals | [note kept private] | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Its own RapidSX solvent-extraction process and the Louisiana separation plant design; also technology developer | https://www.nasdaq.com/press-release/ucore-engineering-report-drives-optimized-commercial-deployment-plan-louisiana |
+| Aclara Resources | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | In-house SX flowsheet and demo plant at Virginia Tech; Project Dynamo | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
+| Neo Performance Materials | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Owns separation technology and runs Silmet separation plant | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Operating know-how from Kalgoorlie and Gebeng; heavy RE separation expanding, first samarium oxide reported | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | MP Materials | NYSE:MP | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | Operating separation know-how at Mountain Pass | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | La Rochelle separation plant know-how (press) | https://www.nasdaq.com/articles/why-rare-earth-processing-remains-chinas-strongest-leverage-point |
+| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown (-) | sx-process-design-pilot-know-how | keep_flagged | La Rochelle separation plant know-how (press) |  |
 | Chinese rare-earth metal makers (for example China Northern Rare Earth, Shenghe Resources, Ganzhou and Baotou metal smelters) | public | unknown (-) | samarium-reduction-distillation | not_checked | Sm oxide and Sm metal; China is the dominant source (domain knowledge; the engine's samarium-oxide-metal node lists thes | https://www.sec.gov/Archives/edgar/data/1419806/000141980626000004/reemf-20251231x10k.htm |
 | Japanese niche metal makers (for example Santoku, Shin-Etsu Chemical, Daido Steel group) | public | unknown (-) | samarium-reduction-distillation | not_checked | Rare-earth metals and SmCo alloy/magnet for in-house use. Specifics unverified. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | heavy-rare-earth-separation-ex-china | keep_flagged | Separated Dy and Tb oxide at the Malaysia plant (first output May and June 2025). Also samarium (from March 2026) and Nd | https://www.miningweekly.com/article/lynas-begins-first-heavy-rare-earth-output-outside-china-2025-05-16 |
-| Neo Performance Materials (Silmet) | TSX:NEO | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Small separation line producing separated Dy and Tb oxides from MREC, plus other light and heavy separated oxides. | https://www.mining.com/?p=1203504 |
-| Solvay (La Rochelle) | Euronext Brussels:SOLB | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Rare earth separation at La Rochelle, mainly Ce, La and light and mixed products. Heavy rare earth output not verified. | https://www.bloomberg.com/graphics/2026-us-china-heavy-rare-earth-magnets-defense/ |
-| Iluka Resources | ASX:ILU | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Eneabba refinery under construction (monazite and xenotime to separated oxides including heavy). Not yet producing. | https://www.australianmining.com.au/top-five-rare-earths-projects-to-watch-in-2026/ |
-| Aclara Resources | TSX:ARA | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Planned Louisiana heavy rare earth separation plant for ionic clay MREC. Pilot plant in Virginia. | https://www.spglobal.com/energy/en/news-research/latest-news/metals/102826-interview-aclara-bets-on-ionic-clay-feed-ai-to-accelerate-rare-earth-supply-chain |
-| Ucore Rare Metals (Louisiana SMC) | TSXV:UCU | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Planned RapidSX heavy and light rare earth separation in Louisiana. Not checked in this pass. | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earth-separation-ex-china | keep_flagged | Separated Dy and Tb oxide at the Malaysia plant (first output May and June 2025). Also samarium (from March 2026) and Nd | https://www.miningweekly.com/article/lynas-begins-first-heavy-rare-earth-output-outside-china-2025-05-16 |
+| Neo Performance Materials (Silmet) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Small separation line producing separated Dy and Tb oxides from MREC, plus other light and heavy separated oxides. | https://www.mining.com/?p=1203504 |
+| Solvay (La Rochelle) | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Rare earth separation at La Rochelle, mainly Ce, La and light and mixed products. Heavy rare earth output not verified. | https://www.bloomberg.com/graphics/2026-us-china-heavy-rare-earth-magnets-defense/ |
+| Iluka Resources | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Eneabba refinery under construction (monazite and xenotime to separated oxides including heavy). Not yet producing. | https://www.australianmining.com.au/top-five-rare-earths-projects-to-watch-in-2026/ |
+| Aclara Resources | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Planned Louisiana heavy rare earth separation plant for ionic clay MREC. Pilot plant in Virginia. | https://www.spglobal.com/energy/en/news-research/latest-news/metals/102826-interview-aclara-bets-on-ionic-clay-feed-ai-to-accelerate-rare-earth-supply-chain |
+| Ucore Rare Metals (Louisiana SMC) | [note kept private] | unknown (-) | heavy-rare-earth-separation-ex-china | not_checked | Planned RapidSX heavy and light rare earth separation in Louisiana. Not checked in this pass. | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | Vale Base Metals (Vale S.A.) | NYSE:VALE | unknown (-) | alloy-grade-cobalt-refining | not_checked | Refined cobalt metal as cobalt rounds at Port Colborne (Ontario) and Long Harbour (Newfoundland), as nickel by-product;  | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
-| Sherritt International | TSX:S | unknown (-) | alloy-grade-cobalt-refining | not_checked | Refined cobalt metal (briquettes/rounds) from Moa nickel-cobalt mixed sulfides refined at Fort Saskatchewan. Not verifie | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
-| Umicore | Euronext Brussels:UMI | unknown (-) | alloy-grade-cobalt-refining | not_checked | Cobalt refining/specialty cobalt products (mainly battery and chemical; metal status not verified). | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
-| Sumitomo Metal Mining | TSE:5713 | unknown (-) | alloy-grade-cobalt-refining | not_checked | Electrolytic cobalt from nickel refining (Niihama); also 12.8% owner of Vale Base Metals. Not verified this run. | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
-| Glencore (Nikkelverk Norway; Kokkola Finland) | LSE:GLEN | unknown (-) | alloy-grade-cobalt-refining | not_checked | Refined cobalt metal; also main hydroxide feed to Electra through 2031. Not verified from a primary source. | https://www.engineeringnews.co.za/article/electra-battery-materials-secures-glencore-feedstock-for-new-canadian-cobalt-refinery-2026-08-21 |
-| Electra Battery Materials | NASDAQ / TSX-V:ELBM | unknown (-) | alloy-grade-cobalt-refining | not_checked | Not yet producing; will make cobalt sulfate (battery grade), not alloy metal, from Q4 2027. | https://www.sec.gov/Archives/edgar/data/1907184/000117184326007252/exh_993.htm |
+| Sherritt International | TSX:S (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | alloy-grade-cobalt-refining | not_checked | Refined cobalt metal (briquettes/rounds) from Moa nickel-cobalt mixed sulfides refined at Fort Saskatchewan. Not verifie | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
+| Umicore | Euronext Brussels:UMI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | alloy-grade-cobalt-refining | not_checked | Cobalt refining/specialty cobalt products (mainly battery and chemical; metal status not verified). | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
+| Sumitomo Metal Mining | TSE:5713 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | alloy-grade-cobalt-refining | not_checked | Electrolytic cobalt from nickel refining (Niihama); also 12.8% owner of Vale Base Metals. Not verified this run. | https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm |
+| Glencore (Nikkelverk Norway; Kokkola Finland) | LSE:GLEN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) | unknown (-) | alloy-grade-cobalt-refining | not_checked | Refined cobalt metal; also main hydroxide feed to Electra through 2031. Not verified from a primary source. | https://www.engineeringnews.co.za/article/electra-battery-materials-secures-glencore-feedstock-for-new-canadian-cobalt-refinery-2026-08-21 |
+| Electra Battery Materials | Nasdaq:ELBM; also listed on TSX-V (symbol there not recorded) | unknown (-) | alloy-grade-cobalt-refining | not_checked | Not yet producing; will make cobalt sulfate (battery grade), not alloy metal, from Q4 2027. | https://www.sec.gov/Archives/edgar/data/1907184/000117184326007252/exh_993.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | end-of-life-magnet-collection-dismantling | keep_flagged | Magnet recycling capability at Independence and planned scaled recycling at Mountain Pass for Apple (post-industrial and | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Hosokawa Micron (Hosokawa Alpine jet mills) | TSE:6277 | unknown (-) | ndfeb-equipment-chinese-builders | keep_flagged | Jet mills (Alpine) and classifiers; Hosokawa Micron has a rare-earth magnet powder application page. | https://hosokawamicron.co.jp/en/applications/1017 |
-| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | TSE:6277 | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Jet mills, classifiers and powder processing for NdFeB (Alpine). | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
-| SECO/WARWICK S.A. (Retech division) | WSE (Warsaw):SWG | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Vacuum furnaces; Retech reportedly supplies strip casting equipment for a US rare-earth magnet project. | https://www.heattreattoday.com/?p=68831 |
-| PVA TePla AG | XETRA:TPE | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Vacuum furnaces; magnet use not verified. | https://rareearthexchanges.com/?p=178593 |
-| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Dry, oil-sealed and Roots pump trains used on melting and casting furnaces | https://www.ulvac.co.jp/en/news/20260507a/ |
-| Ebara Corporation | TSE:6361 | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Dry vacuum pumps (also via Osaka Vacuum) | https://www.ulvac.co.jp/en/news/20260507a/ |
-| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Vacuum induction melting furnaces (possible strip casters) | https://www.ulvac.co.jp/en/news/20260507a/ |
+| Hosokawa Micron (Hosokawa Alpine jet mills) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-equipment-chinese-builders | keep_flagged | Jet mills (Alpine) and classifiers; Hosokawa Micron has a rare-earth magnet powder application page. | https://hosokawamicron.co.jp/en/applications/1017 |
+| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Jet mills, classifiers and powder processing for NdFeB (Alpine). | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
+| SECO/WARWICK S.A. (Retech division) | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Vacuum furnaces; Retech reportedly supplies strip casting equipment for a US rare-earth magnet project. | https://www.heattreattoday.com/?p=68831 |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-ex-china-equipment-builders | keep_flagged | Vacuum furnaces; magnet use not verified. | https://rareearthexchanges.com/?p=178593 |
+| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Dry, oil-sealed and Roots pump trains used on melting and casting furnaces | https://www.ulvac.co.jp/en/news/20260507a/ |
+| Ebara Corporation | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Dry vacuum pumps (also via Osaka Vacuum) | https://www.ulvac.co.jp/en/news/20260507a/ |
+| SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-chambers-strip-caster | keep_flagged | Vacuum induction melting furnaces (possible strip casters) | https://www.ulvac.co.jp/en/news/20260507a/ |
 | USA Rare Earth, Inc. (incl. Serra Verde, Less Common Metals, Carester stake) | Nasdaq:USAR | unknown (-) | ionic-clay-heavy-rare-earth-feed | not_checked | Heavy mixed rare earth carbonate (MREC) from Serra Verde ionic clay; separate metallization via LCM (unconfirmed for Dy/ | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Hosokawa Micron Corp | TSE:6277 | unknown (-) | jet-mill-classifier-systems | not_checked | NdFeB jet mills (AFG-R fluidized-bed counter jet mill) | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
-| PVA TePla AG | XETRA:TPE | unknown (-) | custom-furnace-builders | not_checked | Vacuum and high-temperature furnaces (general) | https://www.pvatepla.com/ |
-| CoTec Holdings Corp. | TSX-V:CTH | unknown (-) | magnet-recycling-alternatives | not_checked | Equity interest in magnet recycling (HPMS) businesses, which consume scrap | https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm |
-| Ionic Rare Earths | ASX:IXR | unknown (-) | magnet-recycling-alternatives | not_checked | Recycled and refined rare earth oxides from magnet scrap (demo scale) | https://fastmarkets.com/?p=49190 |
-| China Northern Rare Earth (Group) High-Tech | SSE:600111 | unknown (-) | rare-earth-separation | not_checked | Separation and smelting of purchased Bayan Obo concentrate into oxides, metals and materials | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Iluka Resources | ASX:ILU | unknown (-) | heavy-ree-xenotime-sands-concentrate | not_checked | Mineral sands mining; stockpiled monazite/xenotime heavy mineral concentrate for a refinery under development | https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies |
-| IperionX Ltd | Nasdaq / ASX:IPX | unknown (-) | mineral-sands-titanium-zircon-mining | not_checked | Titanium metal/powder; planned heavy mineral sands by-products incl. monazite | https://www.sec.gov/Archives/edgar/data/1898601/000114036124008601/ef20021564_20fa.htm |
+| Hosokawa Micron Corp | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | jet-mill-classifier-systems | not_checked | NdFeB jet mills (AFG-R fluidized-bed counter jet mill) | https://hosokawa-alpine.com/powder-particle-processing/industries/minerals-metals/rare-earths |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | custom-furnace-builders | not_checked | Vacuum and high-temperature furnaces (general) | https://www.pvatepla.com/ |
+| CoTec Holdings Corp. | TSX-V:CTH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-recycling-alternatives | not_checked | Equity interest in magnet recycling (HPMS) businesses, which consume scrap | https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm |
+| Ionic Rare Earths | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-recycling-alternatives | not_checked | Recycled and refined rare earth oxides from magnet scrap (demo scale) | https://fastmarkets.com/?p=49190 |
+| China Northern Rare Earth (Group) High-Tech | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-separation | not_checked | Separation and smelting of purchased Bayan Obo concentrate into oxides, metals and materials | https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027 |
+| Iluka Resources | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-ree-xenotime-sands-concentrate | not_checked | Mineral sands mining; stockpiled monazite/xenotime heavy mineral concentrate for a refinery under development |  |
+| IperionX Ltd | Nasdaq:IPX; also listed on ASX (symbol there not recorded) | unknown (-) | mineral-sands-titanium-zircon-mining | not_checked | Titanium metal/powder; planned heavy mineral sands by-products incl. monazite | https://www.sec.gov/Archives/edgar/data/1898601/000114036124008601/ef20021564_20fa.htm |
 | USA Rare Earth (Stillwater magnet plant, Less Common Metals) | Nasdaq:USAR | unknown (-) | samarium-oxide-metal | not_checked | Rare-earth metals and alloys (LCM, uses samarium metal) and NdFeB magnets (Stillwater, ramping); no SmCo magnet producti | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Aclara Resources | TSX:ARA | unknown (-) | pilot-demo-plants-sx | keep_flagged | Own demonstration/pilot SX plant and in-house flowsheet for its Project Dynamo | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
-| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB | unknown (-) | rare-earth-separation | not_checked | Operating rare earth separation and refining at La Rochelle | https://www.nasdaq.com/articles/why-rare-earth-processing-remains-chinas-strongest-leverage-point |
-| Ucore Rare Metals | TSXV:UCU | unknown (-) | pilot-demo-plants-sx | keep_flagged | Proprietary RapidSX technology, demonstration plant, and a planned Louisiana separation plant (not yet in production) | https://www.nasdaq.com/press-release/ucore-engineering-report-drives-optimized-commercial-deployment-plan-louisiana |
+| Aclara Resources | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | pilot-demo-plants-sx | keep_flagged | Own demonstration/pilot SX plant and in-house flowsheet for its Project Dynamo | https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07 |
+| Solvay (Syensqo rare earth unit) | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown (-) | rare-earth-separation | not_checked | Operating rare earth separation and refining at La Rochelle |  |
+| Ucore Rare Metals | [note kept private] | unknown (-) | pilot-demo-plants-sx | keep_flagged | Proprietary RapidSX technology, demonstration plant, and a planned Louisiana separation plant (not yet in production) | https://www.nasdaq.com/press-release/ucore-engineering-report-drives-optimized-commercial-deployment-plan-louisiana |
 | MP Materials Corp. | NYSE:MP | unknown (-) | fluoride-salts-neodymium-fluoride | keep_flagged | Sold rare earth fluoride from stockpile (2022: $8.5M); 10-K lists rare earth fluoride within other revenue. Current prod | https://www.sec.gov/Archives/edgar/data/1801368/000180136825000009/mp-20241231.htm |
 | Chinese integrated separators and metal makers (China Northern Rare Earth SSE:600111; Shenghe SSE:600392; China Rare Earth Resources SZSE:000831) | public | unknown (-) | fluoride-salts-neodymium-fluoride | not_checked | Fluoride made in-house for metal electrolysis is plausible but not confirmed by any source I read | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
-| Technip Energies (Krebs mixer-settlers) | Euronext Paris:TE | unknown (-) | mixer-settler-fabrication | keep_flagged | Krebs mixer-settlers for solvent extraction; the vendor flysheet says they are used in SX plants globally for 40 years,  | https://www.technipenergies.com/sites/energies/files/2024-03/Krebs_Mixer_Settlers_Flysheet.pdf |
-| Metso (VSF X solvent extraction plant) | Nasdaq Helsinki:METSO | unknown (-) | mixer-settler-fabrication | keep_flagged | VSF X solvent extraction plant units (mixer-settlers) for hydrometallurgy. Metso is listed as known maker in the engine; | https://www.metso.com/portfolio/vsf-x-solvent-extraction-plant/ |
-| Elmet Group Co. | US (listing venue not confirmed in filing quotes):ELMT | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | Tungsten and molybdenum powder, sintered components; currently plans 5x powder expansion. APT production only planned vi | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| Xiamen Tungsten Co. | SSE:600549 | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | APT, tungsten powder, carbide; engine record, not verified here | https://www.fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone |
-| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) | SZSE:000657 (parent) / 002378 (Zhangyuan) | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | APT and powder; unverified | https://www.fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone |
-| Masan High-Tech Materials (H.C. Starck Solutions) | HOSE/UPCoM Vietnam:MSR | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | Tungsten chemicals/blue oxide, concentrate (Nui Phao); Elmet bought [withheld] for [withheld] at VND [withheld]/share, i | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| ICL Group Ltd | NYSE and TASE:ICL | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Industrial Products segment uses elemental phosphorus to produce phosphorus compounds (mainly flame retardants). Own PCl | https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm |
-| Hubei Xingfa Chemicals Group | SSE:600141 | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Integrated mine to yellow phosphorus, phosphorus chemicals, glyphosate; believed to make PCl3/POCl3 (not confirmed by a  | https://www.chinabaogao.com/market/202607/805338.html |
-| Yunnan Yuntianhua Co | SSE:600096 | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Phosphate chemicals and yellow phosphorus (believed; unconfirmed); named as beneficiary in a research report. | https://www.chinabaogao.com/market/202607/805338.html |
-| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | SZSE:002895 | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Phosphate chemicals; yellow phosphorus unconfirmed | https://www.chinabaogao.com/market/202607/805338.html |
-| Zhejiang Xin'an Chemical Industrial Group | SSE:600596 | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Described as a PCl3 and POCl3 producer in a market-report search result; ticker is from my knowledge (hypothesis). | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
-| LANXESS | XETRA:LXS | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Previously listed by the map as a PCl3/POCl3 maker (Germany); not confirmed in this pass. | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
+| Technip Energies (Krebs mixer-settlers) | Euronext Paris:TE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mixer-settler-fabrication | keep_flagged | Krebs mixer-settlers for solvent extraction; the vendor flysheet says they are used in SX plants globally for 40 years,  | https://www.technipenergies.com/sites/energies/files/2024-03/Krebs_Mixer_Settlers_Flysheet.pdf |
+| Metso (VSF X solvent extraction plant) | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mixer-settler-fabrication | keep_flagged | VSF X solvent extraction plant units (mixer-settlers) for hydrometallurgy. Metso is listed as known maker in the engine; | https://www.metso.com/portfolio/vsf-x-solvent-extraction-plant/ |
+| Elmet Group Co. | Nasdaq:ELMT | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | Tungsten and molybdenum powder, sintered components; currently plans 5x powder expansion. APT production only planned vi | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
+| Xiamen Tungsten Co. | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | APT, tungsten powder, carbide; engine record, not verified here | https://www.fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone |
+| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) | SZSE:000657 / SZSE:002378 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | APT and powder; unverified | https://www.fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone |
+| Masan High-Tech Materials (H.C. Starck Solutions) | HOSE:MSR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | tungsten-apt-powder-rare-earth | keep_flagged | [note kept private] | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
+| ICL Group Ltd | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Industrial Products segment uses elemental phosphorus to produce phosphorus compounds (mainly flame retardants). Own PCl | https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm |
+| Hubei Xingfa Chemicals Group | SSE:600141 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Integrated mine to yellow phosphorus, phosphorus chemicals, glyphosate; believed to make PCl3/POCl3 (not confirmed by a  | https://www.chinabaogao.com/market/202607/805338.html |
+| Yunnan Yuntianhua Co | SSE:600096 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Phosphate chemicals and yellow phosphorus (believed; unconfirmed); named as beneficiary in a research report. | https://www.chinabaogao.com/market/202607/805338.html |
+| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | SZSE:002895 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Phosphate chemicals; yellow phosphorus unconfirmed | https://www.chinabaogao.com/market/202607/805338.html |
+| Zhejiang Xin'an Chemical Industrial Group | SSE:600596 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Described as a PCl3 and POCl3 producer in a market-report search result; ticker is from my knowledge (hypothesis). | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
+| LANXESS | XETRA:LXS (not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) | unknown (-) | yellow-phosphorus-chlorides | keep_flagged | Previously listed by the map as a PCl3/POCl3 maker (Germany); not confirmed in this pass. | https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | pilot-demo-plants-sx | keep_flagged | Pilot-scale Tb and Dy oxide and Gd oxide runs at its White Mesa Mill, alongside commercial-scale NdPr | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | pilot-demo-plants-sx | keep_flagged | Hydrometallurgical demonstration facility with multi-stage SX in Wheat Ridge, Colorado; Oklahoma pilot plant expected | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | Rare Element Resources Ltd | OTC:REEMF | unknown (-) | pilot-demo-plants-sx | keep_flagged | DoE-consortium Demonstration Plant for Bear Lodge ore (Wyoming); operating status in 2026 not confirmed | https://www.sec.gov/Archives/edgar/data/1419806/000141980626000004/reemf-20251231x10k.htm |
-| Neo Performance Materials Inc. | TSX:NEO | unknown (-) | pilot-demo-plants-sx | keep_flagged | New SX line at Silmet, Estonia producing Tb and Dy oxides (commercial plant, not a pilot; listed for context) | https://www.miningweekly.com/article/neo-successfully-produces-first-heavy-rare-earths-in-estonia-2026-04-10 |
-| Rainbow Rare Earths Ltd | LSE (AIM):RBW | unknown (-) | pilot-demo-plants-sx | keep_flagged | Phalaborwa pilot plant, South Africa (final phase launched Jan 2026); SX testwork off-site | https://www.miningweekly.com/article/rainbow-rare-earths-launches-final-phase-pilot-plant-at-phalaborwa-2026-01-13 |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | rare-earth-metal-vacuum-reduction-furnaces | keep_flagged | Vacuum induction melting, strip-casting and continuous vacuum sintering furnaces for rare earth metal and magnet product | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| SECO/WARWICK S.A. (incl. Retech Systems) | Warsaw Stock Exchange:SWG | unknown (2026-11-07) | rare-earth-metal-vacuum-reduction-furnaces | keep_flagged | Vacuum furnaces and Retech melting/casting systems; rare-earth Sm distillation furnace unconfirmed. | https://quartr.com/events/seco-warwick-sa-swg-q3-2026_FViRJwfl |
-| Syensqo (Cyanex extractants, ex Cytec/Solvay) | Euronext Brussels:SYENS | unknown (-) | ree-solvent-extraction-equipment-extractants | keep_flagged | Cyanex phosphinic/phosphonic extractants (272, 572, 801) used in REE and cobalt SX. Not confirmed as a current product l | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
+| Neo Performance Materials Inc. | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | pilot-demo-plants-sx | keep_flagged | New SX line at Silmet, Estonia producing Tb and Dy oxides (commercial plant, not a pilot; listed for context) | https://www.miningweekly.com/article/neo-successfully-produces-first-heavy-rare-earths-in-estonia-2026-04-10 |
+| Rainbow Rare Earths Ltd | LSE:RBW (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | pilot-demo-plants-sx | keep_flagged | Phalaborwa pilot plant, South Africa (final phase launched Jan 2026); SX testwork off-site | https://www.miningweekly.com/article/rainbow-rare-earths-launches-final-phase-pilot-plant-at-phalaborwa-2026-01-13 |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-metal-vacuum-reduction-furnaces | keep_flagged | Vacuum induction melting, strip-casting and continuous vacuum sintering furnaces for rare earth metal and magnet product | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| SECO/WARWICK S.A. (incl. Retech Systems) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-metal-vacuum-reduction-furnaces | keep_flagged | Vacuum furnaces and Retech melting/casting systems; rare-earth Sm distillation furnace unconfirmed. |  |
+| Syensqo (Cyanex extractants, ex Cytec/Solvay) | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown (-) | ree-solvent-extraction-equipment-extractants | keep_flagged | Cyanex phosphinic/phosphonic extractants (272, 572, 801) used in REE and cobalt SX. Not confirmed as a current product l | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
 | Iron Mountain Inc (Asset Lifecycle Management) | NYSE:IRM | unknown (-) | ewaste-hdd-shredding-presorting | not_checked | ITAD / data destruction and recycling of IT assets; magnet recovery not confirmed. | https://www.sec.gov/Archives/edgar/data/1020569/000102056926000013/irm-20251231.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | eol-motor-wind-ev-takeback | keep_flagged | Magnet recycling capability at Mountain Pass, planned scaled line for post-industrial and end-of-life magnets (Apple dea | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm |
-| Mkango Resources Ltd (HyProMag) | AIM/TSXV (hypothesis):MKA | unknown (-) | eol-motor-wind-ev-takeback | keep_flagged | Hydrogen-based recycling of end-of-life and scrap magnets via HyProMag UK (Tyseley), HyProMag GmbH (Pforzheim) and HyPro | https://www.accessnewswire.com/newsroom/en/metals-and-mining/hypromag-usa-to-establish-early-magnet-finishing-capability-as-part-of-phased-tex-1196596 |
+| Mkango Resources Ltd (HyProMag) | MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | eol-motor-wind-ev-takeback | keep_flagged | Hydrogen-based recycling of end-of-life and scrap magnets via HyProMag UK (Tyseley), HyProMag GmbH (Pforzheim) and HyPro | https://www.accessnewswire.com/newsroom/en/metals-and-mining/hypromag-usa-to-establish-early-magnet-finishing-capability-as-part-of-phased-tex-1196596 |
 | American Resources Corp (ReElement Technologies) | Nasdaq:AREC | unknown (-) | eol-motor-wind-ev-takeback | keep_flagged | Rare-earth refining that includes recycled feed; end-of-life collection not confirmed. | https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_10ka.htm |
-| SECO/WARWICK S.A. | WSE:SWG | unknown (-) | ndfeb-equipment-non-chinese-vendors | keep_flagged | Vacuum furnaces; reported strip-casting system for rare earth magnets in the US (not confirmed by a primary document) | https://quartr.com/events/seco-warwick-sa-swg-investor-presentation_FViRvhGB |
-| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite and machined graphite parts, including furnace parts and heaters (confirmed for graphite generally; m | https://www2.jpx.co.jp/disc/53100/140120260807514273.pdf |
-| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite and fine carbon parts for furnaces (from engine map; not confirmed for magnet hot zones). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
-| SGL Carbon SE | XETRA:SGL | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite, graphite felt and C/C composites for furnaces. | https://www.sglcarbon.com/en/newsroom/news/press-report/expected-lower-sales-but-ebitda-margin-improved-forecast-confirmed/ |
-| Mersen S.A. (includes Calcarb felt) | Euronext Paris:MRN | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Graphite furnace parts and Calcarb insulation (from engine map; unconfirmed). | https://www.sglcarbon.com/company/investor-relations/Hauptversammlung/SGL_Carbon_Annual_Report_2025_EN_s.pdf |
-| Entegris, Inc. (POCO Graphite) | NASDAQ:ENTG | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | POCO fine-grain graphite and machined parts. | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-12312025xex211.htm |
-| Ibiden Co., Ltd. | TSE:4062 | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isotropic graphite (engine map; unconfirmed). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
-| Fangda Carbon New Material Co. | SSE:600516 | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite (engine map; unconfirmed for furnace parts). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | strip-caster-furnace-builders-capacity | keep_flagged | Magcaster/FMI vacuum melting and strip-casting furnaces for rare-earth magnet alloy, plus continuous sintering and other | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm |
-| SECO/WARWICK S.A. (Retech unit) | Warsaw (WSE):SWG | unknown (-) | strip-caster-furnace-builders-capacity | keep_flagged | Vacuum furnaces; a strip casting system for rare-earth magnets in the US is named as a major contract in an investor pre | https://quartr.com/events/seco-warwick-sa-swg-investor-presentation_FViRvhGB |
-| Magna International (Magna Powertrain eDrive) | NYSE/TSX:MGA | unknown (-) | ev-traction-motors | keep_flagged | E-drive systems and e-motors (could not read the quote; SEC search hit on 'e-motor' in the 40-F exhibit) | https://www.sec.gov/Archives/edgar/data/749098/000119312526128771/d20215dex9911.pdf |
-| Allient Inc. | NASDAQ:ALNT | unknown (-) | ev-traction-motors | keep_flagged | Permanent-magnet motors for vehicle, industrial, medical and A&D markets; traction-class volume not confirmed | https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm |
-| Sona BLW Precision Forgings (Sona Comstar) | NSE:SONACOMS | unknown (-) | ev-traction-motors | keep_flagged | Traction motors and motor controllers for electric two-, three-wheelers and light commercial vehicles, using light rare  | https://www.autocarpro.in/news/sona-comstar-pivots-deeper-into-evs-with-%e2%82%b9237-billion-orderbook-132338 |
-| BYD Company (FinDreams Powertrain) | SZSE/HKEX:002594 / 1211 | unknown (-) | ev-traction-motors | keep_flagged | Largest China drive-motor maker, 25.6% of China passenger installs in 2025 (captive) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Shenzhen Inovance Technology (Inovance Automotive) | SZSE:300124 | unknown (-) | ev-traction-motors | keep_flagged | Independent EV drive motors and controllers, about 7-8% of China installs in 2026 periods | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Nidec Corporation | TSE:6594 | unknown (-) | ev-traction-motors | keep_flagged | E-Axle traction motor and inverter units (Trac-Motor) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Hyundai Mobis | KRX:012330 | unknown (-) | ev-traction-motors | keep_flagged | Drive motors and integrated e-axle for Hyundai/Kia (E-GMP) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
-| Hyundai Wia | KRX:011210 | unknown (-) | ev-traction-motors | keep_flagged | Traction motors and e-axle (from knowledge) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
-| Aisin Corporation | TSE:7259 | unknown (-) | ev-traction-motors | keep_flagged | Electric drive units and hybrid motors (from knowledge) | https://www.sec.gov/Archives/edgar/data/715153/000119312525142316/d877523d20f.htm |
-| Denso Corporation | TSE:6902 | unknown (-) | ev-traction-motors | keep_flagged | Hybrid and EV motors, inverters (from knowledge) | https://www.sec.gov/Archives/edgar/data/715153/000119312525142316/d877523d20f.htm |
-| Schaeffler AG (incl. Vitesco) | XETRA:SHA | unknown (-) | ev-traction-motors | keep_flagged | E-axles and e-motors (from knowledge) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Valeo SE | Euronext Paris:FR | unknown (-) | ev-traction-motors | keep_flagged | Electric motors and e-powertrain (from knowledge) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Jing-Jin Electric Technologies | SSE STAR:688280 | unknown (-) | ev-traction-motors | keep_flagged | EV drive motors and controllers (from knowledge, listing unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Zhongshan Broad-Ocean Motor | SZSE:002249 | unknown (-) | ev-traction-motors | keep_flagged | EV drive motors (from knowledge, unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Meidensha Corporation | TSE:6508 | unknown (-) | ev-traction-motors | keep_flagged | EV motors and dynamometers (from knowledge, unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
-| Goldwind (Xinjiang Goldwind Science & Technology) | SZSE / HKEX:002202 / HKEX:2208 | unknown (-) | wind-turbine-generators | keep_flagged | Direct-drive PM turbines with in-house PMSG generators (company known as the direct-drive leader) | https://finance.eastmoney.com/a/202602133650612823.html |
-| Mingyang Smart Energy | SSE:601615 | unknown (-) | wind-turbine-generators | keep_flagged | Medium-speed PM turbines, offshore semi-direct-drive generators (in-house) | https://finance.eastmoney.com/a/202602133650612823.html |
-| Windey Energy (Zhejiang Windey / Yunda) | SZSE:300772 | unknown (-) | wind-turbine-generators | keep_flagged | PM wind turbines incl. in-house generators (hypothesis); known maker of PM semi-direct-drive | https://finance.ifeng.com/c/8rRchNsuDI4 |
-| Sany Renewable Energy | SSE STAR:688349 | unknown (-) | wind-turbine-generators | keep_flagged | Wind turbines; generator in-house vs bought unconfirmed | https://finance.ifeng.com/c/8rRchNsuDI4 |
-| Shanghai Electric Wind Power (Dianqi Fengdian) | SSE STAR:688660 | unknown (-) | wind-turbine-generators | keep_flagged | Turbines; Siemens-licensed history, PM generators unconfirmed | https://stock.10jqka.com.cn/20260311/c675225187.shtml |
-| Vestas Wind Systems | Nasdaq Copenhagen:VWS | unknown (-) | wind-turbine-generators | keep_flagged | Medium-speed turbines (offshore V236 uses PM generator, from knowledge); generator production in-house/at suppliers unco | https://www.rttnews.com/3712919/vestas-wind-systems-q3-profit-rises-orders-down-narrows-fy26-outlook.aspx |
+| SECO/WARWICK S.A. | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-equipment-non-chinese-vendors | keep_flagged | Vacuum furnaces; reported strip-casting system for rare earth magnets in the US (not confirmed by a primary document) |  |
+| Toyo Tanso Co., Ltd. | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite and machined graphite parts, including furnace parts and heaters (confirmed for graphite generally; m | https://www2.jpx.co.jp/disc/53100/140120260807514273.pdf |
+| Tokai Carbon Co., Ltd. | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite and fine carbon parts for furnaces (from engine map; not confirmed for magnet hot zones). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
+| SGL Carbon SE | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite, graphite felt and C/C composites for furnaces. | https://www.sglcarbon.com/en/newsroom/news/press-report/expected-lower-sales-but-ebitda-margin-improved-forecast-confirmed/ |
+| Mersen S.A. (includes Calcarb felt) | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Graphite furnace parts and Calcarb insulation (from engine map; unconfirmed). | https://www.sglcarbon.com/company/investor-relations/Hauptversammlung/SGL_Carbon_Annual_Report_2025_EN_s.pdf |
+| Entegris, Inc. (POCO Graphite) | Nasdaq:ENTG | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | POCO fine-grain graphite and machined parts. | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-12312025xex211.htm |
+| Ibiden Co., Ltd. | TSE:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isotropic graphite (engine map; unconfirmed). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
+| Fangda Carbon New Material Co. | SSE:600516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-moly-hot-zones-magnet-furnaces | keep_flagged | Isostatic graphite (engine map; unconfirmed for furnace parts). | https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | strip-caster-furnace-builders-capacity | keep_flagged | Magcaster/FMI vacuum melting and strip-casting furnaces for rare-earth magnet alloy, plus continuous sintering and other | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm |
+| SECO/WARWICK S.A. (Retech unit) | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | strip-caster-furnace-builders-capacity | keep_flagged | Vacuum furnaces; a strip casting system for rare-earth magnets in the US is named as a major contract in an investor pre | https://quartr.com/events/seco-warwick-sa-swg-investor-presentation_FViRvhGB |
+| Magna International (Magna Powertrain eDrive) | NYSE:MGA; also listed on TSX (symbol there not recorded) | unknown (-) | ev-traction-motors | keep_flagged | E-drive systems and e-motors (could not read the quote; SEC search hit on 'e-motor' in the 40-F exhibit) | https://www.sec.gov/Archives/edgar/data/749098/000119312526128771/d20215dex9911.pdf |
+| Allient Inc. | Nasdaq:ALNT | unknown (-) | ev-traction-motors | keep_flagged | Permanent-magnet motors for vehicle, industrial, medical and A&D markets; traction-class volume not confirmed | https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm |
+| Sona BLW Precision Forgings (Sona Comstar) | NSE:SONACOMS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Traction motors and motor controllers for electric two-, three-wheelers and light commercial vehicles, using light rare  | https://www.autocarpro.in/news/sona-comstar-pivots-deeper-into-evs-with-%e2%82%b9237-billion-orderbook-132338 |
+| BYD Company (FinDreams Powertrain) | SZSE:002594 / HKEX:1211 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BYD CO LTD (CIK 1445162); not verified as this company)) | unknown (-) | ev-traction-motors | keep_flagged | Largest China drive-motor maker, 25.6% of China passenger installs in 2025 (captive) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Shenzhen Inovance Technology (Inovance Automotive) | SZSE:300124 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Independent EV drive motors and controllers, about 7-8% of China installs in 2026 periods | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Nidec Corporation | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | E-Axle traction motor and inverter units (Trac-Motor) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Hyundai Mobis | KRX:012330 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Drive motors and integrated e-axle for Hyundai/Kia (E-GMP) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
+| Hyundai Wia | KRX:011210 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Traction motors and e-axle (from knowledge) | https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm |
+| Aisin Corporation | TSE:7259 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Electric drive units and hybrid motors (from knowledge) | https://www.sec.gov/Archives/edgar/data/715153/000119312525142316/d877523d20f.htm |
+| Denso Corporation | TSE:6902 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Hybrid and EV motors, inverters (from knowledge) | https://www.sec.gov/Archives/edgar/data/715153/000119312525142316/d877523d20f.htm |
+| Schaeffler AG (incl. Vitesco) | XETRA:SHA (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)) | unknown (-) | ev-traction-motors | keep_flagged | E-axles and e-motors (from knowledge) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Valeo SE | Euronext Paris:FR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | Electric motors and e-powertrain (from knowledge) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Jing-Jin Electric Technologies | SSE STAR:688280 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | EV drive motors and controllers (from knowledge, listing unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Zhongshan Broad-Ocean Motor | SZSE:002249 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | EV drive motors (from knowledge, unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Meidensha Corporation | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ev-traction-motors | keep_flagged | EV motors and dynamometers (from knowledge, unconfirmed) | https://autonews.gasgoo.com/articles/market-industry/2057335012096139265 |
+| Goldwind (Xinjiang Goldwind Science & Technology) | SZSE:002202 / HKEX:2208 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | keep_flagged | Direct-drive PM turbines with in-house PMSG generators (company known as the direct-drive leader) |  |
+| Mingyang Smart Energy | SSE:601615 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | keep_flagged | Medium-speed PM turbines, offshore semi-direct-drive generators (in-house) |  |
+| Windey Energy (Zhejiang Windey / Yunda) | SZSE:300772 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | keep_flagged | PM wind turbines incl. in-house generators (hypothesis); known maker of PM semi-direct-drive |  |
+| Sany Renewable Energy | SSE STAR:688349 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | keep_flagged | Wind turbines; generator in-house vs bought unconfirmed |  |
+| Shanghai Electric Wind Power (Dianqi Fengdian) | SSE STAR:688660 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | keep_flagged | Turbines; Siemens-licensed history, PM generators unconfirmed |  |
+| Vestas Wind Systems | Nasdaq Copenhagen:VWS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)) | unknown (-) | wind-turbine-generators | keep_flagged | Medium-speed turbines (offshore V236 uses PM generator, from knowledge); generator production in-house/at suppliers unco | https://www.rttnews.com/3712919/vestas-wind-systems-q3-profit-rises-orders-down-narrows-fy26-outlook.aspx |
 | GE Vernova (wind segment) | NYSE:GEV | unknown (-) | wind-turbine-generators | not_checked | Onshore (geared) and offshore Haliade-X (direct-drive PM) turbines; sec filing states wind segment includes onshore and  | https://www.sec.gov/Archives/edgar/data/1996810/000199681025000011/gev-20241231.htm |
-| Dongfang Electric / Harbin Electric / XEMC | 600875 / HKEX:1072 / HKEX:1133 | unknown (-) | wind-turbine-generators | not_checked | Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass | https://www.sec.gov/Archives/edgar/data/1978867/000197886726000077/a6-kxcadelerxtakesdeliveryo.htm |
-| Yaskawa Electric | TSE:6506 | unknown (-) | industrial-servo-robot-motors | not_checked | AC servo motors (Sigma series), robot motors | https://www.sec.gov/ |
-| Fanuc | TSE:6954 | unknown (-) | industrial-servo-robot-motors | not_checked | Servo motors (alpha/beta i series) for CNC and robots | https://www.sec.gov/ |
-| Nidec Corporation | TSE:6594 | unknown (-) | industrial-servo-robot-motors | not_checked | Servo/robot motors among broad motor lines | https://www.sec.gov/ |
+| Yaskawa Electric | TSE:6506 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | AC servo motors (Sigma series), robot motors | https://www.sec.gov/ |
+| Fanuc | TSE:6954 (not registered for SEC periodic reports (F-6EF 0001104659-26-117241 2026-10-20); no verified US equity line) | unknown (-) | industrial-servo-robot-motors | not_checked | Servo motors (alpha/beta i series) for CNC and robots | https://www.sec.gov/ |
+| Nidec Corporation | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | Servo/robot motors among broad motor lines | https://www.sec.gov/ |
 | Regal Rexnord (Kollmorgen and Altra brands) | NYSE:RRX | unknown (-) | industrial-servo-robot-motors | not_checked | Servo and frameless torque motors (Kollmorgen) plus industrial motors; key magnet-dependent products | https://www.sec.gov/ |
 | Allient Inc | Nasdaq:ALNT | unknown (-) | industrial-servo-robot-motors | not_checked | Brushless servo, frameless and precision motors and drives (Allied Motion heritage); revenue share of servo/motors not e | https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm |
-| Harmonic Drive Systems | TSE:6324 | unknown (-) | industrial-servo-robot-motors | keep_flagged | Strain-wave reducers and integrated actuators (motor + reducer + encoder) for robots; not a bare servo motor maker. Incl | https://finimize.com/content/harmonic-drives-latest-earnings-offer-justification-to-the-faithful |
-| Mitsubishi Electric | TSE:6503 | unknown (-) | industrial-servo-robot-motors | not_checked | MELSERVO AC servo motors | https://www.sec.gov/ |
-| Panasonic Holdings (Industry/Motor) | TSE:6752 | unknown (-) | industrial-servo-robot-motors | keep_flagged | MINAS servo motors | https://www.sec.gov/ |
-| Sanyo Denki | TSE:6516 | unknown (-) | industrial-servo-robot-motors | keep_flagged | SANMOTION servo motors | https://www.sec.gov/ |
-| Omron (servo motors) | TSE:6645 | unknown (-) | industrial-servo-robot-motors | keep_flagged | Servo motors and drives (OEM-sourced in part) | https://www.sec.gov/ |
-| MinebeaMitsumi | TSE:6479 | unknown (-) | industrial-servo-robot-motors | not_checked | Precision and actuator motors | https://www.sec.gov/ |
-| Shenzhen Inovance Technology | SZSE:300124 | unknown (-) | industrial-servo-robot-motors | keep_flagged | Servo motors and drives, largest Chinese servo supplier | https://www.sec.gov/ |
-| Estun Automation | SZSE:002747 | unknown (-) | industrial-servo-robot-motors | not_checked | Servo motors, drives and industrial robots | https://www.sec.gov/ |
-| Shenzhen Leadshine Technology | SZSE:002979 | unknown (-) | industrial-servo-robot-motors | keep_flagged | Stepper and servo motors and drives | https://www.sec.gov/ |
-| Hiwin Technologies | TWSE:2049 | unknown (-) | industrial-servo-robot-motors | not_checked | Servo and linear/torque motors, linear guides | https://www.sec.gov/ |
-| Delta Electronics | TWSE:2308 | unknown (-) | industrial-servo-robot-motors | not_checked | ASDA servo motors and drives | https://www.sec.gov/ |
+| Harmonic Drive Systems | TSE:6324 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | Strain-wave reducers and integrated actuators (motor + reducer + encoder) for robots; not a bare servo motor maker. Incl | https://finimize.com/content/harmonic-drives-latest-earnings-offer-justification-to-the-faithful |
+| Mitsubishi Electric | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | MELSERVO AC servo motors | https://www.sec.gov/ |
+| Panasonic Holdings (Industry/Motor) | TSE:6752 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | MINAS servo motors | https://www.sec.gov/ |
+| Sanyo Denki | TSE:6516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | SANMOTION servo motors | https://www.sec.gov/ |
+| Omron (servo motors) | TSE:6645 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | Servo motors and drives (OEM-sourced in part) | https://www.sec.gov/ |
+| MinebeaMitsumi | TSE:6479 (no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line) | unknown (-) | industrial-servo-robot-motors | not_checked | Precision and actuator motors | https://www.sec.gov/ |
+| Shenzhen Inovance Technology | SZSE:300124 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | Servo motors and drives, largest Chinese servo supplier | https://www.sec.gov/ |
+| Estun Automation | SZSE:002747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | Servo motors, drives and industrial robots | https://www.sec.gov/ |
+| Shenzhen Leadshine Technology | SZSE:002979 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | keep_flagged | Stepper and servo motors and drives | https://www.sec.gov/ |
+| Hiwin Technologies | TWSE:2049 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | Servo and linear/torque motors, linear guides | https://www.sec.gov/ |
+| Delta Electronics | TWSE:2308 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | industrial-servo-robot-motors | not_checked | ASDA servo motors and drives | https://www.sec.gov/ |
 | Siemens, Bosch Rexroth, Rockwell, Schneider, ABB, Parker Hannifin, Moog | public | unknown (-) | industrial-servo-robot-motors | not_checked | Servo motors in premium or niche ranges (Parker NYSE:PH and Moog NYSE:MOG.A are in the engine; others not checked) | https://www.sec.gov/ |
-| Moog Inc. | NYSE:MOG-A / MOG-B | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace and defense actuators, servo-controls and motion systems (missile and flight-control actuation); product line  | https://www.sec.gov/Archives/edgar/data/67887/000162828026075202/mog-20261003.htm |
+| Moog Inc. | NYSE:MOG-A / NYSE:MOG-B | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace and defense actuators, servo-controls and motion systems (missile and flight-control actuation); product line  | https://www.sec.gov/Archives/edgar/data/67887/000162828026075202/mog-20261003.htm |
 | Allient Inc (formerly Allied Motion) | Nasdaq:ALNT | unknown (-) | defense-aerospace-actuators | not_checked | Brushless, torque and frameless motors and motion systems incl. aerospace and defense; buys rare earth magnets | https://www.sec.gov/Archives/edgar/data/46129/000110465926024123/alnt-20251231x10k.htm |
 | Curtiss-Wright Corp | NYSE:CW | unknown (-) | defense-aerospace-actuators | not_checked | Actuation products (aerospace and defense, ground defense), motors and controls | https://www.sec.gov/Archives/edgar/data/26324/000162828026070951/cw-20260930.htm |
-| Woodward, Inc. | NYSE/Nasdaq:WWD | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace actuation and fuel and engine controls incl. THSA (trimmable horizontal stabilizer actuator, acquired from Saf | https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm |
+| Woodward, Inc. | Nasdaq:WWD | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace actuation and fuel and engine controls incl. THSA (trimmable horizontal stabilizer actuator, acquired from Saf | https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm |
 | Parker-Hannifin Corp | NYSE:PH | unknown (-) | defense-aerospace-actuators | not_checked | Electromechanical actuators, hydraulic actuators and valves, electric power (Aerospace Systems) | https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm |
 | TransDigm Group | NYSE:TDG | unknown (-) | defense-aerospace-actuators | not_checked | Mechanical/electromechanical actuators and controls; specialised AC/DC motors and generators | https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm |
 | Eaton Corp plc | NYSE:ETN | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace electromechanical actuators, flap and slat systems, nose wheel steering | https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm |
 | Regal Rexnord Corp (Kollmorgen frameless and servo motors) | NYSE:RRX | unknown (-) | defense-aerospace-actuators | not_checked | Servo motors and motion products; filing says its products contain rare earth magnets. Defense and gimbal use (Kollmorge | https://www.sec.gov/Archives/edgar/data/82811/ |
 | Astronics Corp | Nasdaq:ATRO | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace power, lighting and electronics; matched on 'actuators' in SEC search, but I could not confirm it makes actuat | https://www.sec.gov/Archives/edgar/data/8063/000162828026073081/atro-20261003.htm |
 | Ducommun Inc | NYSE:DCO | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace and defense structures and electronics; not confirmed as a motor or actuator maker | https://www.sec.gov/Archives/edgar/data/30305/000162828026070487/dco-20261003.htm |
-| Nabtesco Corp | TSE:6268 | unknown (-) | defense-aerospace-actuators | keep_flagged | Aircraft flight-control actuators (Aerospace and Defense within TRS segment); from my knowledge, only the backlog is in  | https://quartr.com/events/nabtesco-corporation-6268-q3-2026_F9b29nF2 |
-| Minebea Mitsumi Inc | TSE:6479 | unknown (-) | defense-aerospace-actuators | keep_flagged | Precision motors and aircraft bearings; defense actuator output not confirmed | https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/summary04/ |
-| Honeywell, RTX (Collins), Safran | NASDAQ/NYSE/Euronext Paris:HON / RTX / SAF | unknown (-) | defense-aerospace-actuators | not_checked | Aerospace actuators, motors and guidance systems (map record names them); large caps, one line, not verified this pass | https://github.com/ |
-| Nidec Corporation | TSE:6594 | unknown (-) | hdd-motors | keep_flagged | Spindle motors for hard disk drives (historically dominant world supplier; current share not confirmed) | https://www.sec.gov/Archives/edgar/data/1137789/000113778925000157/stx-20250627.htm |
-| TDK Corporation | TSE:6762 | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets (historically HDD VCM magnets); HDD supply today unconfirmed | https://www.globalsources.com/knowledge/alternatives-sought-as-china-doubles-down-on-ndfeb/ |
-| Shin-Etsu Chemical | TSE:4063 | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets (map lists it; HDD supply unconfirmed) | internal:map-record |
-| Ningbo Yunsheng | SSE:600366 | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets, a large Chinese producer; HDD voice-coil business unconfirmed | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm |
-| Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery (TWSE:8478), Magnetic Valley Technology (SSE STAR:688448), Delta Electronics (TWSE:2308), Nidec (TSE:6594), Sanyo Denki (TSE:6516), Regal Rexnord (NYSE:RRX), Franklin Electric (NASDAQ:FELE), Xylem (NYSE:XYL), SKF | public | unknown (-) | datacenter-cooling-motors-fans | not_checked | Listed candidates in chillers, magnetic-bearing compressors/motors, EC fans, or pump motors, as named in the engine's co | https://www.sec.gov/Archives/edgar/data/82811/000008281126000238/rbc-20260930.htm |
-| Neo Performance Materials (Magnequench) | TSX:NEO | unknown (-) | bonded-hot-deformed-ndfeb | keep_flagged | Melt-spun NdFeB powder (MQP) and bonded magnets; the largest powder source. Confirmed only by the Q3 2026 news snippet ( | https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/ |
+| Nabtesco Corp | TSE:6268 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | defense-aerospace-actuators | keep_flagged | Aircraft flight-control actuators (Aerospace and Defense within TRS segment); from my knowledge, only the backlog is in  | https://quartr.com/events/nabtesco-corporation-6268-q3-2026_F9b29nF2 |
+| Minebea Mitsumi Inc | TSE:6479 (no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line) | unknown (-) | defense-aerospace-actuators | keep_flagged | Precision motors and aircraft bearings; defense actuator output not confirmed | https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/summary04/ |
+| Nidec Corporation | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hdd-motors | keep_flagged | Spindle motors for hard disk drives (historically dominant world supplier; current share not confirmed) | https://www.sec.gov/Archives/edgar/data/1137789/000113778925000157/stx-20250627.htm |
+| TDK Corporation | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets (historically HDD VCM magnets); HDD supply today unconfirmed | https://www.globalsources.com/knowledge/alternatives-sought-as-china-doubles-down-on-ndfeb/ |
+| Shin-Etsu Chemical | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets (map lists it; HDD supply unconfirmed) | internal:map-record |
+| Ningbo Yunsheng | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | hdd-motors | keep_flagged | Sintered NdFeB magnets, a large Chinese producer; HDD voice-coil business unconfirmed | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm |
+| Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery (TWSE:8478), Magnetic Valley Technology (SSE STAR:688448), Delta Electronics (TWSE:2308), Nidec (TSE:6594), Sanyo Denki (TSE:6516), Regal Rexnord (NYSE:RRX), Franklin Electric (NASDAQ:FELE), Xylem (NYSE:XYL), SKF | public | unknown (-) | datacenter-cooling-motors-fans | not_checked | [note kept private] | https://www.sec.gov/Archives/edgar/data/82811/000008281126000238/rbc-20260930.htm |
+| Neo Performance Materials (Magnequench) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | bonded-hot-deformed-ndfeb | keep_flagged | Melt-spun NdFeB powder (MQP) and bonded magnets; the largest powder source. Confirmed only by the Q3 2026 news snippet ( |  |
 | Daido Steel / Daido Electronics | TSE:5471 | unknown (-) | bonded-hot-deformed-ndfeb | keep_flagged | Hot-deformed NdFeB magnets (with Honda) and bonded magnets. Not confirmed this pass; taken from the map record. | internal:map-record |
 | Evolution Metals & Technologies Corp. (Korean operating companies) | Nasdaq:EMAT | unknown (-) | bonded-hot-deformed-ndfeb | keep_flagged | Bonded NdFeB magnets (since 2007) and sintered magnets (since 2025) in Pohang, Korea; alloy and powder at Gunsan | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm |
-| JL Mag Rare-Earth Co., Ltd. | SZSE / HKEX:300748 / 6680 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB magnets finished in-house, including grain-boundary diffusion, coating and machining; described by third  | https://news.metal.com/newscontent/103884658-JL-MAG-Rare-Earth-Q1-2026-Revenue-Up-161-YoY-Net-Profit-Surges-201-Cash-Flow-Doubles |
-| Shin-Etsu Chemical | TSE:4063 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB magnets with GBD, finished in-house (per map record). Large cap. | internal:map-record |
-| TDK Corporation | TSE:6762 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB magnets finished in-house (map record). Large cap. | internal:map-record |
-| Ningbo Yunsheng Co. | SSE:600366 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB and SmCo magnets, finished in-house (map record and engine known list). | internal:known.txt |
-| Beijing Zhong Ke San Huan High-Tech | SZSE:000970 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB and SmCo magnets finished in-house. | internal:known.txt |
-| Chengdu Galaxy Magnets | SZSE:300127 | unknown (-) | magnet-finishing-coating-machining | keep_flagged | SmCo and NdFeB magnets, in-house finishing presumed. | internal:known.txt |
+| JL Mag Rare-Earth Co., Ltd. | SZSE:300748 / HKEX:6680 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB magnets finished in-house, including grain-boundary diffusion, coating and machining; described by third  | https://news.metal.com/newscontent/103884658-JL-MAG-Rare-Earth-Q1-2026-Revenue-Up-161-YoY-Net-Profit-Surges-201-Cash-Flow-Doubles |
+| Shin-Etsu Chemical | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | [note kept private] | internal:map-record |
+| TDK Corporation | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | [note kept private] | internal:map-record |
+| Ningbo Yunsheng Co. | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB and SmCo magnets, finished in-house (map record and engine known list). | internal:known.txt |
+| Beijing Zhong Ke San Huan High-Tech | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Sintered NdFeB and SmCo magnets finished in-house. | internal:known.txt |
+| Chengdu Galaxy Magnets | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-finishing-coating-machining | keep_flagged | SmCo and NdFeB magnets, in-house finishing presumed. | internal:known.txt |
 | USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | magnet-finishing-coating-machining | keep_flagged | Finishing line at Stillwater OK (per map record); GBD still in development, so GBD is not confirmed as producing. | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | heavy-ree-feedstock-ionic-clay-monazite | keep_flagged | Separated light REE oxides (NdPr) from monazite at White Mesa today; consumes monazite feed. Its own heavy-feed projects | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | MP Materials | NYSE:MP | unknown (-) | heavy-ree-feedstock-ionic-clay-monazite | keep_flagged | Mixed heavy rare earth product (Sm, Eu, Gd and others) as a by-product stream from Mountain Pass bastnasite; $31.6M sale | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | heavy-ree-feedstock-ionic-clay-monazite | keep_flagged | Mt Weld monazite-type concentrate feeding its own Malaysian separation, including heavy rare earths. Per the chain map,  | https://github.com/ |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | heavy-ree-feedstock-ionic-clay-monazite | keep_flagged | Mt Weld monazite-type concentrate feeding its own Malaysian separation, including heavy rare earths. Per the chain map,  | https://github.com/ |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | rare-earth-radioactive-residue-management | keep_flagged | Licensed White Mesa Mill, Utah: processes monazite for REE and uranium, and accepts alternate feed and byproduct disposa | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | rare-earth-radioactive-residue-management | keep_flagged | Operates separation at Gebeng, Malaysia, which processes monazite-type feed and must hold Malaysian radioactive residue  | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-radioactive-residue-management | keep_flagged | Operates separation at Gebeng, Malaysia, which processes monazite-type feed and must hold Malaysian radioactive residue  | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | Energy Fuels Inc. | NYSE American:UUUU | unknown (-) | thorium-uranium-licensing | keep_flagged | Holds the Utah radioactive materials licence at White Mesa Mill and processes monazite-derived REE feed, including thori | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | Tronox Holdings plc | NYSE:TROX | unknown (-) | thorium-uranium-licensing | keep_flagged | Co-produces and supplies monazite concentrate from titanium mineral sands mining; says it removes uranium and thorium be | https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm |
-| Lynas Rare Earths | ASX:LYC | unknown (-) | thorium-uranium-licensing | keep_flagged | Understood to hold the Malaysian licence for cracking and leaching of thorium-bearing concentrate at its Kuantan/LAMP pl | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Iluka Resources | ASX:ILU | unknown (-) | thorium-uranium-licensing | keep_flagged | Monazite-bearing mineral-sands stockpile and the Eneabba refinery project (under construction, not producing). Could not | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Kenmare Resources plc | LSE / Euronext Dublin:KMR | unknown (-) | thorium-uranium-licensing | keep_flagged | Mineral sands miner with monazite in its streams, from engine records. Could not confirm thorium licensing or a monazite | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Elmet Group Co. (Elmet Technologies) | US exchange (listing venue not confirmed in the filing text I read):ELMT | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Molybdenum and tungsten components (including TZM, HCT and lanthanated molybdenum), with its filing naming heat treatmen | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| Toyo Tanso Co., Ltd. | Tokyo Stock Exchange:5310 | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite and graphite furnace parts (heaters, insulation) per the engine's aero-engine chain record; magnet-fu | engine:aero-engines/high-purity-graphite-hot-zones |
-| Tokai Carbon Co., Ltd. | Tokyo Stock Exchange:5301 | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite and fine carbon products; hot-zone parts per engine records, unverified for magnet furnaces. | engine:aero-engines/high-purity-graphite-hot-zones |
-| SGL Carbon SE | XETRA:SGL | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Graphite and carbon-fibre felt furnace insulation and graphite parts; unverified for magnet furnaces. | engine:aero-engines/high-purity-graphite-hot-zones |
-| Mersen S.A. | Euronext Paris:MRN | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Graphite parts and rigid/soft graphite felt insulation (Calcarb); unverified for magnet furnaces. | engine:gas-turbines/mersen-calcarb |
-| Ibiden Co., Ltd. | Tokyo Stock Exchange:4062 | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite (engine record); magnet use not verified. | engine:aero-engines/graphite-hot-zones-cvi |
-| ULVAC, Inc. | Tokyo Stock Exchange:6728 | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum sintering furnaces and vacuum pumps, per the data-center-cooling chain's magnet-furnaces node; hot-zone supply in | engine:cooling/magnet-furnaces-strip-caster |
-| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum furnaces (ALD); hot-zone content unverified. | engine:cooling/magnet-furnaces-strip-caster |
-| SECO/WARWICK S.A. (Retech) | Warsaw Stock Exchange:SWG | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum furnaces; hot-zone content unverified. | engine:cooling/magnet-furnaces-strip-caster |
-| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | TSE:6277 | unknown (-) | jet-mill-classifier-systems | keep_flagged | Alpine-brand jet mills and classifiers (e.g. fluidized-bed opposed jet mills); the Alpine AFG fluidized-bed jet mill was | https://www.sec.gov/Archives/edgar/data/1966983/000119312525002534/d909276dex961.htm |
-| Morgan Advanced Materials | LSE:MGAM | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Advanced ceramic and carbon crucibles including VIM-grade; rare-earth magnet use unconfirmed | https://www.sec.gov/ |
-| Vesuvius plc | LSE:VSVS | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Refractory and crucible products for foundry and steel; rare-earth melting use unconfirmed | https://www.sec.gov/ |
-| Krosaki Harima Corp. | TSE:5352 | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Refractories; fine-ceramic crucibles unconfirmed | https://www.sec.gov/ |
-| Nippon Crucible Co. | TSE:5355 | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Graphite and ceramic crucibles; rare-earth use unconfirmed | https://www.sec.gov/ |
+| Lynas Rare Earths | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | thorium-uranium-licensing | keep_flagged | Understood to hold the Malaysian licence for cracking and leaching of thorium-bearing concentrate at its Kuantan/LAMP pl | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Iluka Resources | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | thorium-uranium-licensing | keep_flagged | Monazite-bearing mineral-sands stockpile and the Eneabba refinery project (under construction, not producing). Could not | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Kenmare Resources plc | KMR (listings unpaired: LSE / Euronext Dublin); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown (-) | thorium-uranium-licensing | keep_flagged | Mineral sands miner with monazite in its streams, from engine records. Could not confirm thorium licensing or a monazite | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
+| Elmet Group Co. (Elmet Technologies) | Nasdaq:ELMT | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Molybdenum and tungsten components (including TZM, HCT and lanthanated molybdenum), with its filing naming heat treatmen | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
+| Toyo Tanso Co., Ltd. | Tokyo Stock Exchange:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite and graphite furnace parts (heaters, insulation) per the engine's aero-engine chain record; magnet-fu | engine:aero-engines/high-purity-graphite-hot-zones |
+| Tokai Carbon Co., Ltd. | Tokyo Stock Exchange:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite and fine carbon products; hot-zone parts per engine records, unverified for magnet furnaces. | engine:aero-engines/high-purity-graphite-hot-zones |
+| SGL Carbon SE | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Graphite and carbon-fibre felt furnace insulation and graphite parts; unverified for magnet furnaces. | engine:aero-engines/high-purity-graphite-hot-zones |
+| Mersen S.A. | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Graphite parts and rigid/soft graphite felt insulation (Calcarb); unverified for magnet furnaces. | engine:gas-turbines/mersen-calcarb |
+| Ibiden Co., Ltd. | Tokyo Stock Exchange:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Isostatic graphite (engine record); magnet use not verified. | engine:aero-engines/graphite-hot-zones-cvi |
+| ULVAC, Inc. | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum sintering furnaces and vacuum pumps, per the data-center-cooling chain's magnet-furnaces node; hot-zone supply in | engine:cooling/magnet-furnaces-strip-caster |
+| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum furnaces (ALD); hot-zone content unverified. | engine:cooling/magnet-furnaces-strip-caster |
+| SECO/WARWICK S.A. (Retech) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-furnace-hot-zones | keep_flagged | Vacuum furnaces; hot-zone content unverified. | engine:cooling/magnet-furnaces-strip-caster |
+| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | jet-mill-classifier-systems | keep_flagged | Alpine-brand jet mills and classifiers (e.g. fluidized-bed opposed jet mills); the Alpine AFG fluidized-bed jet mill was | https://www.sec.gov/Archives/edgar/data/1966983/000119312525002534/d909276dex961.htm |
+| Morgan Advanced Materials | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Advanced ceramic and carbon crucibles including VIM-grade; rare-earth magnet use unconfirmed | https://www.sec.gov/ |
+| Vesuvius plc | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Refractory and crucible products for foundry and steel; rare-earth melting use unconfirmed | https://www.sec.gov/ |
+| Krosaki Harima Corp. | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Refractories; fine-ceramic crucibles unconfirmed | https://www.sec.gov/ |
+| Nippon Crucible Co. | TSE:5355 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vim-crucibles-refractories-input | keep_flagged | Graphite and ceramic crucibles; rare-earth use unconfirmed | https://www.sec.gov/ |
 | Park-Ohio Holdings (Ajax TOCCO Magnethermic, Ajax Tocco de Mexico) | Nasdaq:PKOH | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Induction heating and melting systems with their power supplies (Ajax TOCCO Magnethermic), mainly forging and melting, n | https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm |
-| Fuji Electric | TSE:6504 | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Industrial rectifiers and power electronics (hypothesis; electrolysis rectifier use not confirmed). | none |
-| Daihen Corp | TSE:6622 | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Power supplies and high-frequency power sources (hypothesis for furnace use). | none |
-| Neturen Co., Ltd. | TSE:5976 | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Induction heating equipment and power supplies (hypothesis; unconfirmed for rare-earth melting). | none |
-| Metso (Outotec) | Nasdaq Helsinki:METSO | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Rotary kilns, thermal processing and Larox filter presses for mineral and chemical plants; not confirmed for rare-earth  | https://www.sec.gov/Archives/edgar/data/1001838/000110465726000053/scco-20251231x10k.htm |
-| FLSmidth | Nasdaq Copenhagen:FLS | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Kilns, calciners and filtration equipment for minerals; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
-| Andritz | Vienna:ANDR | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Filter presses, centrifuges and thermal processing equipment; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
-| Alfa Laval | Nasdaq Stockholm:ALFA | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Industrial decanter centrifuges for solid-liquid separation; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
-| Metso Corporation (Metso Outotec) | Nasdaq Helsinki:METSO | unknown (-) | sx-mixer-settler-equipment | keep_flagged | Hydrometallurgy and SX plant engineering and equipment (Outotec heritage). Rare-earth mixer-settler supply specifically  | https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm |
-| Metso Corporation (Metso Outotec) | Nasdaq Helsinki:METSO | unknown (-) | mining-hydrometallurgy-equipment-clay | keep_flagged | Crushers, grinding mills, thickeners, filters, hydrometallurgy and precipitation plants. Metso:Outotec is named for proc | https://www.sec.gov/Archives/edgar/data/1468642/000117184326002147/exh_964.htm |
-| FLSmidth & Co | Nasdaq Copenhagen:FLS | unknown (-) | mining-hydrometallurgy-equipment-clay | keep_flagged | Thickeners, filters, grinding and processing plant (hypothesis, from my knowledge). No filing quote opened. | https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm |
-| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG | unknown (-) | vacuum-distillation-furnaces | keep_flagged | Vacuum induction and melting furnaces (ALD); not confirmed to supply Sm distillation furnaces. | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm |
-| SECO/WARWICK (incl. Retech) | Warsaw Stock Exchange:SWG | unknown (-) | vacuum-induction-melting-furnaces | keep_flagged | Vacuum furnaces and Retech melting systems. Magnet-alloy VIM supply is not confirmed. No backlog figure was found in thi | internal:known.txt |
-| ULVAC, Inc. (and ULVAC Korea) | Tokyo Stock Exchange:6728 | unknown (-) | vacuum-induction-melting-furnaces | keep_flagged | Complete vacuum furnace lines for magnet making. ULVAC Korea has supplied equipment to Evolution Metals. SmCo VIM specif | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
-| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic graphite blocks and machined graphite parts including furnace heaters and insulation (hypothesis from knowledg | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
-| Mersen SA | Euronext Paris:MRN | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Graphite parts and graphite felt insulation for furnaces (hypothesis; its Entegris competitor mention is for other graph | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
-| SGL Carbon SE | XETRA:SGL | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic and extruded graphite and furnace graphite parts (hypothesis). | https://www.sec.gov/Archives/edgar/data/1315257/000095017024052678/kop-20240331.htm |
-| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic graphite and graphite products (hypothesis); furnace hot-zone supply not confirmed. | https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm |
-| Entegris, Inc. (POCO Graphite) | NASDAQ:ENTG | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | POCO premium graphite for EDM electrodes, glass forming and aerospace/optical uses; hot-zone supply for magnet furnaces  | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
-| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Dry and oil-sealed rough pumps, turbomolecular and other high-vacuum pumps, Roots boosters; Edwards and Leybold brands | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
+| Fuji Electric | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Industrial rectifiers and power electronics (hypothesis; electrolysis rectifier use not confirmed). | none |
+| Daihen Corp | TSE:6622 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Power supplies and high-frequency power sources (hypothesis for furnace use). | none |
+| Neturen Co., Ltd. | TSE:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dc-rectifiers-furnace-power | keep_flagged | Induction heating equipment and power supplies (hypothesis; unconfirmed for rare-earth melting). | none |
+| Metso (Outotec) | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Rotary kilns, thermal processing and Larox filter presses for mineral and chemical plants; not confirmed for rare-earth  | https://www.sec.gov/Archives/edgar/data/1001838/000110465726000053/scco-20251231x10k.htm |
+| FLSmidth | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Kilns, calciners and filtration equipment for minerals; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
+| Andritz | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Filter presses, centrifuges and thermal processing equipment; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
+| Alfa Laval | Nasdaq Stockholm:ALFA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | calcination-kilns-oxalate-precip | keep_flagged | Industrial decanter centrifuges for solid-liquid separation; rare-earth use unconfirmed | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm |
+| Metso Corporation (Metso Outotec) | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | sx-mixer-settler-equipment | keep_flagged | Hydrometallurgy and SX plant engineering and equipment (Outotec heritage). Rare-earth mixer-settler supply specifically  | https://www.sec.gov/Archives/edgar/data/1670061/000149315226011503/ex99-1.htm |
+| Metso Corporation (Metso Outotec) | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mining-hydrometallurgy-equipment-clay | keep_flagged | Crushers, grinding mills, thickeners, filters, hydrometallurgy and precipitation plants. Metso:Outotec is named for proc | https://www.sec.gov/Archives/edgar/data/1468642/000117184326002147/exh_964.htm |
+| FLSmidth & Co | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown (-) | mining-hydrometallurgy-equipment-clay | keep_flagged | Thickeners, filters, grinding and processing plant (hypothesis, from my knowledge). No filing quote opened. | https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm |
+| AMG Critical Materials (ALD Vacuum Technologies) | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-distillation-furnaces | keep_flagged | Vacuum induction and melting furnaces (ALD); not confirmed to supply Sm distillation furnaces. | https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm |
+| SECO/WARWICK (incl. Retech) | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-induction-melting-furnaces | keep_flagged | Vacuum furnaces and Retech melting systems. Magnet-alloy VIM supply is not confirmed. No backlog figure was found in thi | internal:known.txt |
+| ULVAC, Inc. (and ULVAC Korea) | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-induction-melting-furnaces | keep_flagged | Complete vacuum furnace lines for magnet making. ULVAC Korea has supplied equipment to Evolution Metals. SmCo VIM specif | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| Toyo Tanso Co., Ltd. | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic graphite blocks and machined graphite parts including furnace heaters and insulation (hypothesis from knowledg | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Mersen SA | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Graphite parts and graphite felt insulation for furnaces (hypothesis; its Entegris competitor mention is for other graph | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| SGL Carbon SE | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic and extruded graphite and furnace graphite parts (hypothesis). | https://www.sec.gov/Archives/edgar/data/1315257/000095017024052678/kop-20240331.htm |
+| Tokai Carbon Co., Ltd. | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | Isostatic graphite and graphite products (hypothesis); furnace hot-zone supply not confirmed. | https://www.sec.gov/Archives/edgar/data/931148/000093114826000017/gti-20251231.htm |
+| Entegris, Inc. (POCO Graphite) | Nasdaq:ENTG | unknown (-) | furnace-hot-zones-graphite-moly | keep_flagged | POCO premium graphite for EDM electrodes, glass forming and aerospace/optical uses; hot-zone supply for magnet furnaces  | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Dry and oil-sealed rough pumps, turbomolecular and other high-vacuum pumps, Roots boosters; Edwards and Leybold brands | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
 | Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) | NYSE:IR | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Vacuum pumps (liquid ring, claw, screw, turbo, rotary vane) for industrial use | https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm |
 | Agilent Technologies (Varian vacuum) | NYSE:A | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Diffusion, turbomolecular and ion getter high-vacuum pumps, plus rotary vane and dry scroll primary pumps | https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/a-20251031.htm |
-| Ebara Corporation (incl. Osaka Vacuum) | TSE:6361 | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Dry vacuum pumps (semiconductor-focused), turbomolecular pumps via Osaka Vacuum | https://www.ebara.com/en/ |
-| Shimadzu Corporation | TSE:7701 | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Turbomolecular pumps | https://www.shimadzu.com/ |
-| Neturen Co., Ltd. | Tokyo Stock Exchange:5976 | unknown (-) | induction-power-supplies | keep_flagged | Induction heating equipment, Japan. It is in the engine's list, but I could not confirm that it makes magnet-melting pow | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
-| Electrotherm (India) Ltd | NSE:ELECTHERM | unknown (-) | induction-power-supplies | keep_flagged | Induction furnaces for foundries and steel in India, my knowledge. It is not confirmed as a maker for rare-earth melting | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
-| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Dry and Roots vacuum pumps (Edwards, Leybold) used on furnaces | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
+| Ebara Corporation (incl. Osaka Vacuum) | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Dry vacuum pumps (semiconductor-focused), turbomolecular pumps via Osaka Vacuum | https://www.ebara.com/en/ |
+| Shimadzu Corporation | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown (-) | vacuum-pumping-systems-melt | keep_flagged | Turbomolecular pumps | https://www.shimadzu.com/ |
+| Neturen Co., Ltd. | Tokyo Stock Exchange:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | induction-power-supplies | keep_flagged | Induction heating equipment, Japan. It is in the engine's list, but I could not confirm that it makes magnet-melting pow | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Electrotherm (India) Ltd | NSE:ELECTHERM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | induction-power-supplies | keep_flagged | Induction furnaces for foundries and steel in India, my knowledge. It is not confirmed as a maker for rare-earth melting | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Atlas Copco (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Dry and Roots vacuum pumps (Edwards, Leybold) used on furnaces | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
 | Ingersoll Rand Inc. | NYSE:IR | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Vacuum pumps and compressors (Gardner Denver and Nash lines), general industrial; use in rare-earth furnaces not confirm | https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm |
-| Park-Ohio Holdings (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic) | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
-| Ebara Corporation | Tokyo Stock Exchange:6361 | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Dry vacuum pumps (mainly semiconductor) | https://www.ebara.com/en/ |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) | Nasdaq:PKOH | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic) | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Ebara Corporation | Tokyo Stock Exchange:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | ndfeb-furnace-vacuum-pumps-copper-wheels | keep_flagged | Dry vacuum pumps (mainly semiconductor) | https://www.ebara.com/en/ |
 | MP Materials Corp. | NYSE:MP | unknown (-) | recycling-hydromet-reagents-equipment | keep_flagged | Operates primary rare-earth separation at Mountain Pass; states its operations incorporate magnet recycling capabilities | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
-| Ionic Rare Earths | ASX:IXR | unknown (-) | recycling-hydromet-reagents-equipment | keep_flagged | Magnet recycling (Belfast, via Ionic Technologies); output and status not verified in this pass. | https://www.sec.gov/Archives/edgar/data/1472326/000119312526119937/gro-20251231.htm |
-| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic fine-grain graphite blocks and machined parts (largest Japanese isostatic maker by common industry account) | https://www.toyotanso.com |
-| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and fine-grain graphite (plus electrodes, carbon black) | https://www.tokai-carbon.com |
-| Ibiden Co., Ltd. | TSE:4062 | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Fine-grain isostatic graphite (a minor business within a larger electronics/ceramics group) | https://www.ibiden.com |
-| Mersen S.A. | Euronext Paris:MRN | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and extruded graphite grades and machined graphite | https://www.mersen.com |
-| SGL Carbon SE | XETRA:SGL | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and extruded specialty graphite | https://www.sglcarbon.com |
-| Entegris, Inc. (POCO Graphite) | NASDAQ:ENTG | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | POCO fine-grain graphite, aimed at semiconductor and EDM | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
-| Fangda Carbon New Material Co., Ltd. | SSE:600516 | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Graphite electrodes and isostatic/specialty graphite; most likely local supplier type for Chinese rare-earth cells | engine known.txt |
-| Elmet Group Co. | US (SEC filer; exchange not confirmed):ELMT | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum powder products and precision components in its CMC division (stated as manufacturer in 10-Q). Whether it red | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
-| Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit) | TSX/NYSE (per its 40-F, exchange not independently checked):CGAU | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum oxide, pure molybdenum trioxide powder, ferromolybdenum and rhenium at Langeloth, PA. This is oxide only, not | https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_ex99-1.htm |
-| Jinduicheng Molybdenum Group | SSE:601958 | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | China's large primary moly producer (mine, oxide, powder); on the map as a known maker. Not confirmed from a source in t | engine map |
-| Molymet (Molibdenos y Metales) | Santiago:MOLYMET | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | World's largest independent moly roaster (technical oxide, ammonium molybdate); from knowledge, not confirmed this pass. | engine known list |
-| CMOC Group | HKEX/SSE:3993.HK / 603993.SS | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum oxide from its mining operations; unconfirmed this pass. | engine known list |
-| Freeport-McMoRan | NYSE:FCX | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | By-product molybdenum concentrate and oxide from copper mines (large cap; oxide, not powder). Reported as molybdenum min | https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm |
-| Toyo Tanso Co., Ltd. | TSE:5310 | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Isostatic graphite and machined graphite furnace parts (heaters, crucibles) - not confirmed for rare-earth magnet furnac | engine known.txt |
-| Tokai Carbon Co., Ltd. | TSE:5301 | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Fine-grain graphite for industrial furnaces/semiconductor; not confirmed for magnet furnaces | engine known.txt |
-| SGL Carbon SE | XETRA:SGL | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Isostatic graphite and carbon-carbon furnace parts; not confirmed for magnets | engine known.txt |
-| Mersen S.A. | Euronext Paris:MRN | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Graphite furnace hot zones and felt (Calcarb); not confirmed for magnets | engine known.txt |
-| Syensqo (Cyanex extractants, ex-Cytec/Solvay) | Euronext Brussels:SYENS | unknown (-) | phosphine-alkylation-intermediates | keep_flagged | Cyanex phosphinic-acid extractants, which requires phosphine/olefin intermediates. Whether it makes the intermediate in- | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
-| Ningxia Orient Tantalum Industry | SZSE:000962 | unknown (-) | tantalum | keep_flagged | Tantalum and niobium products including sheet. Not confirmed from a primary source here. | https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm |
+| Ionic Rare Earths | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | recycling-hydromet-reagents-equipment | keep_flagged | Magnet recycling (Belfast, via Ionic Technologies); output and status not verified in this pass. | https://www.sec.gov/Archives/edgar/data/1472326/000119312526119937/gro-20251231.htm |
+| Toyo Tanso Co., Ltd. | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic fine-grain graphite blocks and machined parts (largest Japanese isostatic maker by common industry account) | https://www.toyotanso.com |
+| Tokai Carbon Co., Ltd. | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and fine-grain graphite (plus electrodes, carbon black) | https://www.tokai-carbon.com |
+| Ibiden Co., Ltd. | TSE:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Fine-grain isostatic graphite (a minor business within a larger electronics/ceramics group) | https://www.ibiden.com |
+| Mersen S.A. | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and extruded graphite grades and machined graphite | https://www.mersen.com |
+| SGL Carbon SE | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Isostatic and extruded specialty graphite | https://www.sglcarbon.com |
+| Entegris, Inc. (POCO Graphite) | Nasdaq:ENTG | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | POCO fine-grain graphite, aimed at semiconductor and EDM | https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm |
+| Fangda Carbon New Material Co., Ltd. | SSE:600516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | isostatic-graphite-anodes-cell-lining | keep_flagged | Graphite electrodes and isostatic/specialty graphite; most likely local supplier type for Chinese rare-earth cells | engine known.txt |
+| Elmet Group Co. | Nasdaq:ELMT | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum powder products and precision components in its CMC division (stated as manufacturer in 10-Q). Whether it red | https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm |
+| Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit) | TSX:CG / NYSE:CGAU | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum oxide, pure molybdenum trioxide powder, ferromolybdenum and rhenium at Langeloth, PA. This is oxide only, not | https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_ex99-1.htm |
+| Jinduicheng Molybdenum Group | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | China's large primary moly producer (mine, oxide, powder); on the map as a known maker. Not confirmed from a source in t | engine map |
+| Molymet (Molibdenos y Metales) | Santiago:MOLYMET (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | World's largest independent moly roaster (technical oxide, ammonium molybdate); from knowledge, not confirmed this pass. | engine known list |
+| CMOC Group | HKEX:3993 / SSE:603993 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | Molybdenum oxide from its mining operations; unconfirmed this pass. | engine known list |
+| Freeport-McMoRan | NYSE:FCX | unknown (-) | molybdenum-oxide-powder-rare-earth | keep_flagged | [note kept private] | https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm |
+| Toyo Tanso Co., Ltd. | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Isostatic graphite and machined graphite furnace parts (heaters, crucibles) - not confirmed for rare-earth magnet furnac | engine known.txt |
+| Tokai Carbon Co., Ltd. | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Fine-grain graphite for industrial furnaces/semiconductor; not confirmed for magnet furnaces | engine known.txt |
+| SGL Carbon SE | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Isostatic graphite and carbon-carbon furnace parts; not confirmed for magnets | engine known.txt |
+| Mersen S.A. | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | high-purity-graphite-furnace-hot-zones-magnet | keep_flagged | Graphite furnace hot zones and felt (Calcarb); not confirmed for magnets | engine known.txt |
+| Syensqo (Cyanex extractants, ex-Cytec/Solvay) | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown (-) | phosphine-alkylation-intermediates | keep_flagged | Cyanex phosphinic-acid extractants, which requires phosphine/olefin intermediates. Whether it makes the intermediate in- | https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm |
+| Ningxia Orient Tantalum Industry | SZSE:000962 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | tantalum | keep_flagged | Tantalum and niobium products including sheet. Not confirmed from a primary source here. | https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm |
 | USA Rare Earth, Inc. | Nasdaq:USAR | unknown (-) | magnet-swarf-and-end-of-life-recycled-feed | keep_flagged | Dy oxide and NdPr oxide from recycled magnet swarf at Wheat Ridge, Colorado; samples only so far (July 2026), plus yttri | https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm |
 | MP Materials Corp. | NYSE:MP | unknown (-) | magnet-swarf-and-end-of-life-recycled-feed | keep_flagged | Says its operations incorporate magnet recycling capabilities; scaled recycling line at Mountain Pass is planned (Apple  | https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm |
 | Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) | NYSE American:UUUU | unknown (-) | reo-metallization-furnaces | not_checked | NdPr, Dy and Tb metals and NdFeB alloy at the Korean Metals Plant | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
 | Chinese metal smelters (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549, China Rare Earth Resources SZSE:000831, Ganzhou and Baotou smelters) | public | unknown (-) | reo-metallization-furnaces | keep_flagged | Dy/Tb metals and alloys; not verified from a primary source in this pass | https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm |
-| Beijing Zhong Ke San Huan High-Tech | SZSE:000970 | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Sintered NdFeB and SmCo magnets; likely in-house alloy (hypothesis; not confirmed this pass). | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
-| Ningbo Yunsheng | SSE:600366 | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets including SmCo; alloy melting unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
-| Yantai Zhenghai Magnetic Material | SZSE:300224 | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets including SmCo; unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
-| Chengdu Galaxy Magnets | SZSE:300127 | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets incl. SmCo (map record); unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
-| Metso (Metso Outotec) | Helsinki:METSO | unknown (-) | cobalt-solvent-extraction-electrowinning-equipment | keep_flagged | Designed and manufactures the solvent extraction plant for Electra's cobalt refinery (contract awarded Oct 2021). | https://www.sec.gov/Archives/edgar/data/1907184/000117184325002468/elbm20241231_20f.htm |
-| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | mf-induction-power-supplies | keep_flagged | Induction heating and melting systems, power supplies, transformers and inverters (Ajax Tocco Magnethermic, Engineered P | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Beijing Zhong Ke San Huan High-Tech | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Sintered NdFeB and SmCo magnets; likely in-house alloy (hypothesis; not confirmed this pass). | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
+| Ningbo Yunsheng | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets including SmCo; alloy melting unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
+| Yantai Zhenghai Magnetic Material | SZSE:300224 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets including SmCo; unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
+| Chengdu Galaxy Magnets | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | samarium-cobalt-alloy-melting | keep_flagged | Magnets incl. SmCo (map record); unconfirmed. | https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm |
+| Metso (Metso Outotec) | Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | cobalt-solvent-extraction-electrowinning-equipment | keep_flagged | Designed and manufactures the solvent extraction plant for Electra's cobalt refinery (contract awarded Oct 2021). | https://www.sec.gov/Archives/edgar/data/1907184/000117184325002468/elbm20241231_20f.htm |
+| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | Nasdaq:PKOH | unknown (-) | mf-induction-power-supplies | keep_flagged | Induction heating and melting systems, power supplies, transformers and inverters (Ajax Tocco Magnethermic, Engineered P | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
 | inTEST Corporation (Ambrell precision induction heating) | NYSE American:INTT | unknown (-) | mf-induction-power-supplies | keep_flagged | Ambrell EKOHEAT and EASYHEAT induction heating systems (solid-state power supplies, typically lower power than caster me | https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm |
-| Neturen Co., Ltd. | Tokyo:5976 | unknown (-) | mf-induction-power-supplies | keep_flagged | Induction heating equipment (Japanese induction specialist); supply for rare-earth casters not confirmed. | https://www.sec.gov/ |
-| ULVAC Inc | TSE:6728 | unknown (-) | vacuum-pumps-magnet-furnaces | keep_flagged | Dry and oil-sealed vacuum pumps and vacuum furnaces; named on the map as maker | https://www.sec.gov/ |
-| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A | unknown (-) | vacuum-pumps-magnet-furnaces | keep_flagged | Dry and oil-sealed vacuum pumps, Roots blowers, diffusion pumps | https://www.sec.gov/ |
+| Neturen Co., Ltd. | Tokyo:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | mf-induction-power-supplies | keep_flagged | Induction heating equipment (Japanese induction specialist); supply for rare-earth casters not confirmed. | https://www.sec.gov/ |
+| ULVAC Inc | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumps-magnet-furnaces | keep_flagged | Dry and oil-sealed vacuum pumps and vacuum furnaces; named on the map as maker | https://www.sec.gov/ |
+| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | vacuum-pumps-magnet-furnaces | keep_flagged | Dry and oil-sealed vacuum pumps, Roots blowers, diffusion pumps | https://www.sec.gov/ |
 | inTEST Corp (Ambrell induction heating division) | NYSE American:INTT | unknown (-) | furnace-controls-power-supplies | keep_flagged | Ambrell EKOHEAT and EASYHEAT precision induction heating systems, which include the power supplies. Their application is | https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm |
-| Park-Ohio Holdings (Ajax Tocco Magnethermic) | NASDAQ:PKOH | unknown (-) | furnace-controls-power-supplies | keep_flagged | Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic). Supply to magnet-making line | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
-| Neturen Co., Ltd. | TSE:5976 | unknown (-) | furnace-controls-power-supplies | keep_flagged | Induction heating equipment and power supplies (from my knowledge, not verified in this pass) | https://www.sec.gov/ |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Vacuum furnaces and full magnet lines (melting, strip casting, hydrogen decrepitation, jet milling, sintering), per the  | internal: map record |
-| SECO/WARWICK S.A. (incl. Retech) | WSE (Warsaw):SWG | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Vacuum melting and strip-casting furnaces (Retech) and vacuum heat-treatment and sintering furnaces. | internal: map record |
-| PVA TePla AG | XETRA:TPE | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Industrial vacuum furnaces, plus crystal growing and plasma systems. Magnet use unconfirmed. | internal: map record |
-| ULVAC Inc | TSE:6728 | unknown (-) | water-cooled-copper-chill-wheels | keep_flagged | Builds vacuum furnaces and strip casters. Whether it makes its own chill wheels is NOT confirmed. | internal:rare-earth-magnets.json vacuum-pumping-chambers-strip-caster |
-| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry, oil-sealed and Roots vacuum pumps (Edwards, Leybold brands) | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
-| Ebara Corporation | TSE:6361 | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry vacuum pumps (semiconductor), Roots-type; magnet-furnace use not confirmed | https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm |
-| ULVAC Inc | TSE:6728 | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry, oil rotary and Roots pumps; also builds vacuum furnaces for magnets | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) | Nasdaq:PKOH | unknown (-) | furnace-controls-power-supplies | keep_flagged | Induction heating and melting equipment and power supplies (Ajax Tocco, Ajax Magnethermic). Supply to magnet-making line | https://www.sec.gov/Archives/edgar/data/76282/000007628226000035/pkoh-20260930.htm |
+| Neturen Co., Ltd. | TSE:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | furnace-controls-power-supplies | keep_flagged | Induction heating equipment and power supplies (from my knowledge, not verified in this pass) | https://www.sec.gov/ |
+| ULVAC, Inc. | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Vacuum furnaces and full magnet lines (melting, strip casting, hydrogen decrepitation, jet milling, sintering), per the  | internal: map record |
+| SECO/WARWICK S.A. (incl. Retech) | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Vacuum melting and strip-casting furnaces (Retech) and vacuum heat-treatment and sintering furnaces. | internal: map record |
+| PVA TePla AG | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | magnet-line-fabrication-capacity | keep_flagged | Industrial vacuum furnaces, plus crystal growing and plasma systems. Magnet use unconfirmed. | internal: map record |
+| ULVAC Inc | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | water-cooled-copper-chill-wheels | keep_flagged | Builds vacuum furnaces and strip casters. Whether it makes its own chill wheels is NOT confirmed. | internal:rare-earth-magnets.json vacuum-pumping-chambers-strip-caster |
+| Atlas Copco AB (Edwards Vacuum, Leybold) | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry, oil-sealed and Roots vacuum pumps (Edwards, Leybold brands) | https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/azta-20260930.htm |
+| Ebara Corporation | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry vacuum pumps (semiconductor), Roots-type; magnet-furnace use not confirmed | https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm |
+| ULVAC Inc | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Dry, oil rotary and Roots pumps; also builds vacuum furnaces for magnets | https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm |
 | Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) | NYSE:IR | unknown (-) | dry-roots-vacuum-pump-trains | keep_flagged | Vacuum pumps and compressors for industrial uses (rotary vane, liquid ring, claw, Roots-type blowers); magnet-furnace se | https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm |
 | inTEST Corp (Ambrell) | NYSE American:INTT | unknown (-) | induction-power-supplies-melt | keep_flagged | Precision induction heating systems (EKOHEAT, EASYHEAT); small-scale, wafer-sector focus. Not confirmed for rare-earth m | https://www.sec.gov/Archives/edgar/data/1036262/000103626226000067/intt-20260930.htm |
+| Olin | NYSE:OLN | unknown (-) | rare-earth-extractants-acids | keep_flagged | Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce. | https://www.sec.gov/Archives/edgar/data/74303/000007430324000205/exhibit992-investorprese.htm |
+| Westlake | NYSE:WLK | unknown (-) | rare-earth-extractants-acids | keep_flagged | Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce. | https://www.sec.gov/Archives/edgar/data/74303/000007430324000205/exhibit992-investorprese.htm |
+| Dow | NYSE:DOW | unknown (-) | rare-earth-extractants-acids | keep_flagged | Bulk hydrochloric acid and caustic soda. Commodity supply, not scarce. | https://www.sec.gov/Archives/edgar/data/74303/000007430324000205/exhibit992-investorprese.htm |
+| Dongfang Electric | SSE:600875 / HKEX:1072 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | not_checked | Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass | https://www.sec.gov/Archives/edgar/data/1978867/000197886726000077/a6-kxcadelerxtakesdeliveryo.htm |
+| Harbin Electric | HKEX:1133 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | wind-turbine-generators | not_checked | Chinese state-linked turbine and generator makers; PM wind generators unverified in this pass | https://www.sec.gov/Archives/edgar/data/1978867/000197886726000077/a6-kxcadelerxtakesdeliveryo.htm |
+| Honeywell | Nasdaq:HON | unknown (-) | defense-aerospace-actuators | not_checked | [note kept private] | https://github.com/ |
+| RTX (Collins Aerospace) | NYSE:RTX | unknown (-) | defense-aerospace-actuators | not_checked | [note kept private] | https://github.com/ |
+| Safran | Euronext Paris:SAF (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | defense-aerospace-actuators | not_checked | [note kept private] | https://github.com/ |
+| Shenghe Resources | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-separation | keep_flagged | Majority of world separated rare earth oxides including all large-scale Dy and Tb | https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027 |
+| Xiamen Tungsten | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown (-) | rare-earth-separation | keep_flagged | Majority of world separated rare earth oxides including all large-scale Dy and Tb | https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027 |
 
 ## Makers by node
 
@@ -1299,15 +1306,15 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Competes with EV and wind for the same high-grade magnets as AI data center builds scale.
 - Substitution: Induction motors with conventional bearings (less efficient, more maintenance).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Danfoss Turbocor (Danfoss A/S) |  | private | unknown | not_checked |  |  |
 | ebm-papst; Ziehl-Abegg; Greenheck; Rosenberg; Grundfos; Wilo |  | private | unknown | not_checked |  |  |
 | Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery (TWSE:8478), Magnetic Valley Technology (SSE STAR:688448), Delta Electronics (TWSE:2308), Nidec (TSE:6594), Sanyo Denki (TSE:6516), Regal Rexnord (NYSE:RRX), Franklin Electric (NASDAQ:FELE), Xylem (NYSE:XYL), SKF |  | public | unknown | not_checked |  |  |
 | Garrett Motion Inc. |  | Nasdaq:GTX | unknown | drop | Entrant; revenue today is turbochargers, so cooling motors are immaterial to rev |  |
-| Trane Technologies plc (Trane, Thermo King) |  | NYSE:TT | unknown | drop |  | order backlog customers 2026-10-29 |
+| Trane Technologies plc (Trane, Thermo King) |  | NYSE:TT | unknown | drop |  |  |
 | Modine Manufacturing Co (Airedale by Modine) |  | NYSE:MOD | unknown | drop | Chiller builder, motor/magnet content bought in |  |
-| Tecogen Inc. |  | OTC:TGEN | unknown | drop |  | marketing and sales partnership (data center chillers) Vertiv Holdings 2025-02-28 |
+| Tecogen Inc. |  | NYSE American:TGEN | unknown | drop |  | marketing and sales partnership (data center chillers) Vertiv Holdings 2025-02-28 |
 
 ### L1 Defense and aerospace motors, actuators and guidance systems (`defense-aerospace-actuators`)
 
@@ -1317,23 +1324,25 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown; at least 5 confirmed listed makers in SEC filings (Moog, Curtiss-Wright, Woodward, Parker, TransDigm, Eaton, Allient).
 - Concentration: Not quantified. Actuator and motor supply is spread across a handful of diversified controls groups; magnet input is concentrated (Arnold, VAC, EEC outside China).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Moog Inc. |  | NYSE:MOG-A / MOG-B | unknown | not_checked | large mid-cap aerospace controls leader |  |
-| Allient Inc (formerly Allied Motion) |  | Nasdaq:ALNT | unknown | not_checked | small-cap specialist motor maker (best watch-list candidate: small, magnet-depen |  |
-| Curtiss-Wright Corp |  | NYSE:CW | unknown | not_checked | mid/large-cap defense systems |  |
-| Woodward, Inc. |  | NYSE/Nasdaq:WWD | unknown | not_checked | mid-cap aerospace controls |  |
-| Parker-Hannifin Corp |  | NYSE:PH | unknown | not_checked | large cap |  |
-| TransDigm Group |  | NYSE:TDG | unknown | not_checked | large cap; one line |  |
-| Eaton Corp plc |  | NYSE:ETN | unknown | not_checked | large cap; one line |  |
-| Regal Rexnord Corp (Kollmorgen frameless and servo motors) |  | NYSE:RRX | unknown | not_checked | large/mid cap; defense share of revenue small |  |
-| Astronics Corp |  | Nasdaq:ATRO | unknown | not_checked | small/mid cap; maker status NOT confirmed (included for its backlog only) |  |
-| Ducommun Inc |  | NYSE:DCO | unknown | not_checked | small-cap; maker status NOT confirmed |  |
-| Servotronics Inc |  | SVT | unknown | not_checked | micro-cap; status unknown |  |
-| Nabtesco Corp | Japan | TSE:6268 | unknown | keep_flagged | mid/large-cap Japan |  |
-| Minebea Mitsumi Inc | Japan | TSE:6479 | unknown | keep_flagged | large Japan component maker; not primarily a defense actuator maker |  |
-| Honeywell, RTX (Collins), Safran |  | NASDAQ/NYSE/Euronext Paris:HON / RTX / SAF | unknown | not_checked | large cap |  |
+| Moog Inc. |  | NYSE:MOG-A / NYSE:MOG-B | unknown | not_checked | [note kept private] |  |
+| Allient Inc (formerly Allied Motion) |  | Nasdaq:ALNT | unknown | not_checked | [note kept private] |  |
+| Curtiss-Wright Corp |  | NYSE:CW | unknown | not_checked | [note kept private] |  |
+| Woodward, Inc. |  | Nasdaq:WWD | unknown | not_checked | [note kept private] |  |
+| Parker-Hannifin Corp |  | NYSE:PH | unknown | not_checked | [note kept private] |  |
+| TransDigm Group |  | NYSE:TDG | unknown | not_checked | [note kept private] |  |
+| Eaton Corp plc |  | NYSE:ETN | unknown | not_checked | [note kept private] |  |
+| Regal Rexnord Corp (Kollmorgen frameless and servo motors) |  | NYSE:RRX | unknown | not_checked | [note kept private] |  |
+| Astronics Corp |  | Nasdaq:ATRO | unknown | not_checked | [note kept private] |  |
+| Ducommun Inc |  | NYSE:DCO | unknown | not_checked | [note kept private] |  |
+| Servotronics Inc |  | not an investable equity (equity delisted 2025-07-01, 25-NSE 0001143313-25-000040; reporting terminated 2025-07-11, 15-12G 0001193125-25-157860); parent NYSE:TDG | unknown | not_checked | [note kept private] |  |
+| Nabtesco Corp | Japan | TSE:6268 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
+| Minebea Mitsumi Inc | Japan | TSE:6479 (no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line) | unknown | keep_flagged | large Japan component maker; not primarily a defense actuator maker |  |
 | Electron Energy Corporation |  | private | unknown | not_checked | magnet supplier, listed as child not maker |  |
+| Honeywell | US | Nasdaq:HON | unknown | not_checked | [note kept private] |  |
+| RTX (Collins Aerospace) | US | NYSE:RTX | unknown | not_checked | [note kept private] |  |
+| Safran | France | Euronext Paris:SAF (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | [note kept private] |  |
 
 ### L1 EV and hybrid traction motors (permanent-magnet synchronous) (`ev-traction-motors`)
 
@@ -1343,30 +1352,30 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Not quantified globally. In China, FinDreams (BYD) alone was 25.6% of 2025 passenger installs (web snippet), automaker in-house motors are most of the top ranks, and independent public suppliers such as Inovance hold single digits.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | BorgWarner Inc. |  | NYSE:BWA | unknown | keep | Tier-1 supplier |  |
-| Tesla, Inc. |  | NASDAQ:TSLA | unknown | keep |  |  |
-| Lucid Group |  | NASDAQ:LCID | unknown | keep |  |  |
-| Dauch Corp (formerly American Axle and Manufacturing) |  | NYSE:AXL | unknown | keep |  |  |
-| Magna International (Magna Powertrain eDrive) |  | NYSE/TSX:MGA | unknown | keep_flagged |  |  |
-| Allient Inc. |  | NASDAQ:ALNT | unknown | keep_flagged |  |  |
-| Sona BLW Precision Forgings (Sona Comstar) |  | NSE:SONACOMS | unknown | keep_flagged |  | order book / contract EV OEMs (two-wheeler programmes, unnamed) 2026-09 Rs 1,250 crore traction motor contract; Rs 380 crore motor controller order (Oct 2026 re |
-| BYD Company (FinDreams Powertrain) |  | SZSE/HKEX:002594 / 1211 | unknown | keep_flagged |  |  |
-| Shenzhen Inovance Technology (Inovance Automotive) |  | SZSE:300124 | unknown | keep_flagged |  |  |
-| Nidec Corporation |  | TSE:6594 | unknown | keep_flagged |  |  |
-| Hyundai Mobis |  | KRX:012330 | unknown | keep_flagged |  |  |
-| Hyundai Wia |  | KRX:011210 | unknown | keep_flagged |  |  |
-| Aisin Corporation |  | TSE:7259 | unknown | keep_flagged |  |  |
-| Denso Corporation |  | TSE:6902 | unknown | keep_flagged |  |  |
-| Schaeffler AG (incl. Vitesco) |  | XETRA:SHA | unknown | keep_flagged |  |  |
-| Valeo SE |  | Euronext Paris:FR | unknown | keep_flagged |  |  |
-| Jing-Jin Electric Technologies |  | SSE STAR:688280 | unknown | keep_flagged |  |  |
-| Zhongshan Broad-Ocean Motor |  | SZSE:002249 | unknown | keep_flagged |  |  |
-| Meidensha Corporation |  | TSE:6508 | unknown | keep_flagged |  |  |
+| Tesla, Inc. |  | Nasdaq:TSLA | unknown | keep |  |  |
+| Lucid Group |  | Nasdaq:LCID | unknown | keep |  |  |
+| Dauch Corp (formerly American Axle and Manufacturing) |  | NYSE:DCH | unknown | keep |  |  |
+| Magna International (Magna Powertrain eDrive) |  | NYSE:MGA; also listed on TSX (symbol there not recorded) | unknown | keep_flagged |  |  |
+| Allient Inc. |  | Nasdaq:ALNT | unknown | keep_flagged |  |  |
+| Sona BLW Precision Forgings (Sona Comstar) |  | NSE:SONACOMS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  | order book / contract EV OEMs (two-wheeler programmes, unnamed) 2026-09 Rs 1,250 crore traction motor contract; Rs 380 crore motor controller order (Oct 2026 re |
+| BYD Company (FinDreams Powertrain) |  | SZSE:002594 / HKEX:1211 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists BYD CO LTD (CIK 1445162); not verified as this company)) | unknown | keep_flagged |  |  |
+| Shenzhen Inovance Technology (Inovance Automotive) |  | SZSE:300124 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nidec Corporation |  | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Hyundai Mobis |  | KRX:012330 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Hyundai Wia |  | KRX:011210 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Aisin Corporation |  | TSE:7259 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Denso Corporation |  | TSE:6902 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Schaeffler AG (incl. Vitesco) |  | XETRA:SHA (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Schaeffler AG/ADR (CIK 1713675); not verified as this company)) | unknown | keep_flagged |  |  |
+| Valeo SE |  | Euronext Paris:FR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Jing-Jin Electric Technologies |  | SSE STAR:688280 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Zhongshan Broad-Ocean Motor |  | SZSE:002249 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Meidensha Corporation |  | TSE:6508 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Robert Bosch GmbH; ZF Friedrichshafen |  | private | unknown | not_checked |  |  |
-| Garrett Motion Inc. |  | NASDAQ:GTX | unknown | drop |  |  |
-| Nexteer Automotive |  | HKEX:1316 | unknown | drop |  |  |
+| Garrett Motion Inc. |  | Nasdaq:GTX | unknown | drop |  |  |
+| Nexteer Automotive |  | HKEX:1316 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L1 Hard-disk drive voice-coil and spindle motors (`hdd-motors`)
 
@@ -1374,13 +1383,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Tiny per unit but very high volume; drive makers depend on a few Japanese and Chinese magnet suppliers and on thin-coated, tight-tolerance parts.
 - Substitution: SSD flash replaces some HDDs but costs more per terabyte for bulk storage.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Nidec Corporation | Japan | TSE:6594 | unknown | keep_flagged |  |  |
+| Nidec Corporation | Japan | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Proterial, Ltd. (ex-Hitachi Metals) | Japan | private | unknown | not_checked |  |  |
-| TDK Corporation | Japan | TSE:6762 | unknown | keep_flagged |  |  |
-| Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged |  |  |
-| Ningbo Yunsheng | China | SSE:600366 | unknown | keep_flagged |  |  |
+| TDK Corporation | Japan | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shin-Etsu Chemical | Japan | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown | keep_flagged |  |  |
+| Ningbo Yunsheng | China | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 
 ### L1 Industrial servo, robot and humanoid actuator motors (`industrial-servo-robot-motors`)
 
@@ -1388,24 +1397,24 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Needs high-grade magnets with precise tolerances; maker base (Japan, China) is concentrated. Regal Rexnord says 'Many of the products we produce contain key materials such as ... rare earth magnets' and that China placed export controls on certain magnets.
 - Substitution: Ferrite or induction motors for low-end drives; no good substitute for compact high-torque joints.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Yaskawa Electric |  | TSE:6506 | unknown | not_checked |  |  |
-| Fanuc |  | TSE:6954 | unknown | not_checked |  |  |
-| Nidec Corporation |  | TSE:6594 | unknown | not_checked |  |  |
+| Yaskawa Electric |  | TSE:6506 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Fanuc |  | TSE:6954 (not registered for SEC periodic reports (F-6EF 0001104659-26-117241 2026-10-20); no verified US equity line) | unknown | not_checked |  |  |
+| Nidec Corporation |  | TSE:6594 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 | Regal Rexnord (Kollmorgen and Altra brands) |  | NYSE:RRX | unknown | not_checked |  |  |
 | Allient Inc |  | Nasdaq:ALNT | unknown | not_checked |  | backlog customer order book 2026-09-30 $351.5M backlog, +52% vs $231.0M comparative; bookings YTD $577.4M, +42% |
-| Harmonic Drive Systems |  | TSE:6324 | unknown | keep_flagged |  | backlog order book 2026-06-30 about JPY 29.46B, +45.6% (secondary source, conflicting) |
-| Mitsubishi Electric |  | TSE:6503 | unknown | not_checked |  |  |
-| Panasonic Holdings (Industry/Motor) |  | TSE:6752 | unknown | keep_flagged |  |  |
-| Sanyo Denki |  | TSE:6516 | unknown | keep_flagged |  |  |
-| Omron (servo motors) |  | TSE:6645 | unknown | keep_flagged |  |  |
-| MinebeaMitsumi |  | TSE:6479 | unknown | not_checked |  |  |
-| Shenzhen Inovance Technology |  | SZSE:300124 | unknown | keep_flagged |  |  |
-| Estun Automation |  | SZSE:002747 | unknown | not_checked |  |  |
-| Shenzhen Leadshine Technology |  | SZSE:002979 | unknown | keep_flagged |  |  |
-| Hiwin Technologies |  | TWSE:2049 | unknown | not_checked |  |  |
-| Delta Electronics |  | TWSE:2308 | unknown | not_checked |  |  |
+| Harmonic Drive Systems |  | TSE:6324 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  | backlog order book 2026-06-30 about JPY 29.46B, +45.6% (secondary source, conflicting) |
+| Mitsubishi Electric |  | TSE:6503 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Panasonic Holdings (Industry/Motor) |  | TSE:6752 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sanyo Denki |  | TSE:6516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Omron (servo motors) |  | TSE:6645 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| MinebeaMitsumi |  | TSE:6479 (no current SEC reports (SEC reporting terminated 2017-12-28, 15F-15D 0000947871-17-001035); no verified US equity line) | unknown | not_checked |  |  |
+| Shenzhen Inovance Technology |  | SZSE:300124 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Estun Automation |  | SZSE:002747 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Shenzhen Leadshine Technology |  | SZSE:002979 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Hiwin Technologies |  | TWSE:2049 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Delta Electronics |  | TWSE:2308 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 | Siemens, Bosch Rexroth, Rockwell, Schneider, ABB, Parker Hannifin, Moog |  | public | unknown | not_checked |  |  |
 | Unitree, UBTech (HK:9880), Tesla Optimus |  | unknown | unknown | not_checked |  |  |
 
@@ -1415,19 +1424,21 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Large magnet blocks need steady supply of NdPr and Dy; offshore projects commit magnets years ahead. Europe is projected to produce about half of global magnet scrap from wind by 2030 (IEA via snippet), which makes it a future recycling feedstock.
 - Substitution: Geared turbines with induction or doubly-fed generators use almost no rare earths; superconducting generators are still developmental.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Goldwind (Xinjiang Goldwind Science & Technology) | China | SZSE / HKEX:002202 / HKEX:2208 | unknown | keep_flagged |  |  |
-| Mingyang Smart Energy | China | SSE:601615 | unknown | keep_flagged |  |  |
-| Windey Energy (Zhejiang Windey / Yunda) | China | SZSE:300772 | unknown | keep_flagged |  |  |
-| Sany Renewable Energy | China | SSE STAR:688349 | unknown | keep_flagged |  |  |
-| Shanghai Electric Wind Power (Dianqi Fengdian) | China | SSE STAR:688660 | unknown | keep_flagged |  |  |
-| Siemens Gamesa Renewable Energy | Spain/Germany/Denmark | subsidiary | unknown | keep_flagged |  |  |
-| Vestas Wind Systems | Denmark | Nasdaq Copenhagen:VWS | unknown | keep_flagged |  |  |
+| Goldwind (Xinjiang Goldwind Science & Technology) | China | SZSE:002202 / HKEX:2208 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mingyang Smart Energy | China | SSE:601615 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Windey Energy (Zhejiang Windey / Yunda) | China | SZSE:300772 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sany Renewable Energy | China | SSE STAR:688349 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Shanghai Electric Wind Power (Dianqi Fengdian) | China | SSE STAR:688660 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Siemens Gamesa Renewable Energy | Spain/Germany/Denmark | parent XETRA:ENR | unknown | keep_flagged |  |  |
+| Vestas Wind Systems | Denmark | Nasdaq Copenhagen:VWS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists VESTAS WIND SYSTEMS A/S (CIK 1330306); not verified as this company)) | unknown | keep_flagged |  |  |
 | GE Vernova (wind segment) | US | NYSE:GEV | unknown | not_checked |  |  |
 | Envision Energy |  | private | unknown | not_checked |  |  |
-| Dongfang Electric / Harbin Electric / XEMC |  | 600875 / HKEX:1072 / HKEX:1133 | unknown | not_checked |  |  |
-| Nordex | Germany | XETRA:NDX1 | unknown | drop |  |  |
+| Dongfang Electric | China | SSE:600875 / HKEX:1072 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Harbin Electric | China | HKEX:1133 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| XEMC | China | unknown | unknown | not_checked |  |  |
+| Nordex | Germany | XETRA:NDX1 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L2 Bonded NdFeB (rapidly quenched powder) and hot-deformed NdFeB magnets (`bonded-hot-deformed-ndfeb`)
 
@@ -1436,12 +1447,12 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Substitution: Ferrite bonded magnets; sintered NdFeB where space allows.
 - Concentration: Powder supply concentrated in Neo (Magnequench) and Daido; fuller picture unconfirmed.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Neo Performance Materials (Magnequench) |  | TSX:NEO | unknown | keep_flagged |  |  |
+| Neo Performance Materials (Magnequench) |  | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Daido Steel / Daido Electronics |  | TSE:5471 | unknown | keep_flagged |  |  |
 | Evolution Metals & Technologies Corp. (Korean operating companies) |  | Nasdaq:EMAT | unknown | keep_flagged |  |  |
-| Arnold Magnetic Technologies |  | subsidiary | unknown | keep |  |  |
+| Arnold Magnetic Technologies |  | parent NYSE:CODI | unknown | keep |  |  |
 | Aichi Steel, Minebea Mitsumi, Chinese bonded makers (for example Zhong Ke San Huan, Ningbo Yunsheng) |  | unknown | unknown | not_checked |  |  |
 
 ### L2 Magnet machining, coating, grain-boundary diffusion and magnetising (`magnet-finishing-coating-machining`)
@@ -1450,17 +1461,17 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: USAR has installed its first finishing line at Stillwater and expects a second by end of 2026; diffusion know-how is mainly Japanese (Shin-Etsu, TDK, Proterial) and Chinese.
 - Substitution: None; magnets without coating corrode.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| JL Mag Rare-Earth Co., Ltd. | China | SZSE / HKEX:300748 / 6680 | unknown | keep_flagged | integrated, finishing in-house |  |
-| Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged |  |  |
-| TDK Corporation | Japan | TSE:6762 | unknown | keep_flagged |  |  |
+| JL Mag Rare-Earth Co., Ltd. | China | SZSE:300748 / HKEX:6680 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | integrated, finishing in-house |  |
+| Shin-Etsu Chemical | Japan | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown | keep_flagged |  |  |
+| TDK Corporation | Japan | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Proterial (ex-Hitachi Metals) | Japan | private | unknown | not_checked |  |  |
-| Ningbo Yunsheng Co. | China | SSE:600366 | unknown | keep_flagged |  |  |
-| Beijing Zhong Ke San Huan High-Tech | China | SZSE:000970 | unknown | keep_flagged |  |  |
-| Chengdu Galaxy Magnets | China | SZSE:300127 | unknown | keep_flagged |  |  |
+| Ningbo Yunsheng Co. | China | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Beijing Zhong Ke San Huan High-Tech | China | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Chengdu Galaxy Magnets | China | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | USA Rare Earth, Inc. | US | Nasdaq:USAR | unknown | keep_flagged |  |  |
-| Arnold Magnetic Technologies (Compass Diversified) | US | subsidiary | unknown | keep_flagged |  |  |
+| Arnold Magnetic Technologies (Compass Diversified) | US | parent NYSE:CODI | unknown | keep_flagged |  |  |
 | MP Materials | US | NYSE:MP | unknown | drop |  |  |
 
 ### L2 Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-boundary diffusion, for EV, wind, industrial, robot and defense motors (`sintered-ndfeb-magnets`)
@@ -1469,27 +1480,27 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: China makes the large majority of the world's sintered NdFeB (about 250 kt demand in 2024, snippet). Outside China, only small plants exist: MP Independence (began Dec 2025), USA Rare Earth Stillwater (600 t/y nameplate, first sales Sept 2026), Neo Narva (2,000 t/y, Sept 2026), VAC/eVAC, Japanese makers. Ramp-up risk is high: USAR says its Stillwater plant has 'limited operating history'. China's licences cover magnets themselves.
 - Substitution: Hot-deformed or bonded NdFeB (weaker), SmCo (costlier, heat-resistant), ferrite (much weaker, cheap), iron nitride (Niron, planned 2027). Reduced-Dy designs via grain-boundary diffusion.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| JL Mag Rare-Earth Co., Ltd. | China | SZSE and HKEX:300748 / 6680 | unknown | keep | Largest listed independent Chinese magnet maker |  |
-| Ningbo Yunsheng Co., Ltd. | China | SSE:600366 | unknown | keep |  |  |
-| Beijing Zhong Ke San Huan High-Tech Co. | China | SZSE:000970 | unknown | keep |  |  |
-| Yantai Zhenghai Magnetic Material Co. | China | SZSE:300224 (unverified) | unknown | keep_flagged |  |  |
-| Chengdu Galaxy Magnets Co. | China | SZSE:300127 | unknown | keep_flagged |  |  |
-| Anhui Earth-Panda Advanced Magnetic Material Co. | China | public | unknown | keep_flagged |  |  |
+| JL Mag Rare-Earth Co., Ltd. | China | SZSE:300748 / HKEX:6680 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Largest listed independent Chinese magnet maker |  |
+| Ningbo Yunsheng Co., Ltd. | China | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep |  |  |
+| Beijing Zhong Ke San Huan High-Tech Co. | China | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep |  |  |
+| Yantai Zhenghai Magnetic Material Co. | China | SZSE:300224 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Chengdu Galaxy Magnets Co. | China | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Anhui Earth-Panda Advanced Magnetic Material Co. | China | listing not verified (research names SZSE); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
 | Northern Zhaobao Magnetic (China Northern Rare Earth JV) | China | subsidiary | unknown | keep_flagged |  |  |
-| Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged |  |  |
+| Shin-Etsu Chemical | Japan | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown | keep_flagged |  |  |
 | Proterial, Ltd. (ex-Hitachi Metals) | Japan | private | unknown | not_checked |  |  |
-| TDK Corporation | Japan | TSE:6762 | unknown | keep_flagged |  |  |
+| TDK Corporation | Japan | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Vacuumschmelze (VAC), incl. eVAC Sumter SC | Germany | private | unknown | not_checked |  |  |
-| Neo Performance Materials Inc. | Estonia (Narva) and Canada | TSX:NEO | unknown | keep_flagged |  |  |
+| Neo Performance Materials Inc. | Estonia (Narva) and Canada | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | MP Materials Corp. | USA | NYSE:MP | unknown | keep |  | supply_agreement US Department of War 2025-07; supply_agreement General Motors |
 | USA Rare Earth, Inc. | USA | Nasdaq:USAR | unknown | keep |  | award US Department of Commerce 2026-06-03 |
-| Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | South Korea operations, US holding | Nasdaq:EMAT | unknown | keep_flagged | Small cap; 10-K states non-affiliate public float about $7.05M at 30 Sep 2025 (n |  |
+| Evolution Metals & Technologies Corp. (KMMI sintered, NS World bonded) | South Korea operations, US holding | Nasdaq:EMAT | unknown | keep_flagged | [note kept private] |  |
 | Vulcan Elements | USA | private | unknown | not_checked |  |  |
 | Noveon Magnetics | USA | private | unknown | not_checked |  |  |
 | Star Group Industrial | South Korea | unknown | unknown | not_checked |  |  |
-| Daido Steel (Daido Electronics) | Japan | TSE:5471 | unknown | drop |  |  |
+| Daido Steel (Daido Electronics) | Japan | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L2 Samarium-cobalt magnets for defense, aerospace and high-temperature motors (samarium metal, cobalt) (`smco-magnets`)
 
@@ -1499,15 +1510,15 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: At least 3 Western defense-qualified suppliers (Arnold, VAC, EEC); exact count unknown.
 - Concentration: High. Samarium and cobalt are Chinese-controlled, and most SmCo volume is Chinese. Western qualified supply rests on Arnold, VAC (Energy Fuels pending), Electron Energy Corp and Japanese firms.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Arnold Magnetic Technologies (RECOMA SmCo) | United States (also Switzerland, Thailand, China JV) | NYSE:CODI | unknown | keep | Leading Western SmCo supplier to aerospace and defense. |  |
-| Vacuumschmelze (VAC), owned by Ara Partners, being acquired by Energy Fuels | Germany (plants also Finland, Slovakia, US, China) | NYSE American / TSX:UUUU (buyer) | unknown | not_checked | Largest European magnet maker; major non-Chinese SmCo source. | other Ara Partners 2026-06 about [withheld] ([withheld] cash plus [withheld] Energy Fuels shares at [withheld]); earn-out up to [withheld] preferred if share pr |
+| Arnold Magnetic Technologies (RECOMA SmCo) | United States (also Switzerland, Thailand, China JV) | parent NYSE:CODI | unknown | keep | Leading Western SmCo supplier to aerospace and defense. |  |
+| Vacuumschmelze (VAC), owned by Ara Partners, being acquired by Energy Fuels | Germany (plants also Finland, Slovakia, US, China) | private (being acquired by Energy Fuels, NYSE American:UUUU) | unknown | not_checked | Largest European magnet maker; major non-Chinese SmCo source. |  |
 | Electron Energy Corporation (EEC) | United States | private | unknown | not_checked | One of few US-origin SmCo producers; part of Western defense supply. |  |
-| Shin-Etsu Chemical | Japan | TSE:4063 | unknown | keep_flagged | Large Japanese magnet maker with its own separated rare earths; SmCo is a small  |  |
-| TDK Corporation | Japan | TSE:6762 | unknown | keep_flagged | Large diversified; SmCo minor. |  |
+| Shin-Etsu Chemical | Japan | TSE:4063 (not registered for SEC periodic reports (F-6EF 0001193805-26-000568 2026-05-05); no verified US equity line) | unknown | keep_flagged | Large Japanese magnet maker with its own separated rare earths; SmCo is a small  |  |
+| TDK Corporation | Japan | TSE:6762 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Large diversified; SmCo minor. |  |
 | Proterial (ex-Hitachi Metals) | Japan | private | unknown | not_checked | Large Japanese magnet maker. |  |
-| Daido Steel (Daido Electronics) | Japan | TSE:5471 | unknown | keep_flagged | Niche; SmCo small. |  |
+| Daido Steel (Daido Electronics) | Japan | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Niche; SmCo small. |  |
 | Chinese SmCo makers (Zhong Ke San Huan SZSE:000970, Ningbo Yunsheng SSE:600366, Yantai Zhenghai SZSE:300224, Chengdu Galaxy SZSE:300127, Hunan Hengchuang and others) | China | public | unknown | not_checked | Dominant by volume; affected by Western procurement bans. |  |
 | Mulberry Industries (US) | United States | private | unknown | not_checked | Emerging US supplier. | mou Ramaco Resources (METC) 2025-12-23 |
 | USA Rare Earth (Stillwater magnet plant, Less Common Metals) | United States / UK | Nasdaq:USAR | unknown | drop | Developing; samarium metal supply limited. |  |
@@ -1520,19 +1531,19 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Cobalt: DRC mines dominate mined supply and China dominates refining (hypothesis, not verified in a primary source here). Alloy-grade metal outside China comes from a handful of refiners.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Vale Base Metals (Vale S.A.) | Brazil/Canada | NYSE:VALE | unknown | keep |  |  |
-| Glencore |  | LSE:GLEN | unknown | keep_flagged |  | supply_agreement US Defense Logistics Agency 2026-05 up to $900M |
-| CMOC Group |  | HKEX/SSE:3993.HK | unknown | keep_flagged |  |  |
-| Umicore |  | Euronext Brussels:UMI | unknown | keep_flagged |  |  |
-| Sumitomo Metal Mining |  | TSE:5713 | unknown | keep_flagged |  |  |
-| Zhejiang Huayou Cobalt |  | SSE:603799 | unknown | keep_flagged |  |  |
-| Sherritt International |  | TSX:S | unknown | keep_flagged |  |  |
+| Glencore |  | LSE:GLEN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) | unknown | keep_flagged |  | supply_agreement US Defense Logistics Agency 2026-05 up to $900M |
+| CMOC Group |  | HKEX:3993 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Umicore |  | Euronext Brussels:UMI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sumitomo Metal Mining |  | TSE:5713 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Zhejiang Huayou Cobalt |  | SSE:603799 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sherritt International |  | TSX:S (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Jervois Global |  | private | unknown | not_checked |  |  |
-| Electra Battery Materials Corp | Canada | NASDAQ/TSX:ELBM | unknown | drop |  |  |
+| Electra Battery Materials Corp | Canada | Nasdaq:ELBM; also listed on TSX (symbol there not recorded) | unknown | drop |  |  |
 | Lifezone Metals | Tanzania/Isle of Man | NYSE:LZM | unknown | drop |  |  |
-| Chilean Cobalt Corp | US/Chile | COBA | unknown | drop |  |  |
+| Chilean Cobalt Corp | US/Chile | OTC:COBA | unknown | drop |  |  |
 
 ### L3 Ferro-boron and magnet-grade iron (`ferroboron-iron-boron`)
 
@@ -1548,26 +1559,26 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Not found.
 - Concentration: Chinese separators handle nearly all Dy/Tb; Myanmar Kachin supplies about 70% of Chinese heavy feed. Outside China only Lynas produces separated Dy/Tb oxide at scale.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Lynas Rare Earths | Australia / Malaysia | ASX:LYC | unknown | keep_flagged | Only non-China producer of separated Dy/Tb oxide at meaningful scale; expansion  |  |
-| Iluka Resources | Australia | ASX:ILU | unknown | keep_flagged | Government-backed non-China refinery under construction (not verified in this ru |  |
-| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 | unknown | keep_flagged | Largest Chinese rare earth group |  |
-| China Rare Earth Resources and Technology (China Rare Earth Group) | China | SZSE:000831 | unknown | keep_flagged | Main state heavy rare earth platform (my knowledge) |  |
-| Xiamen Tungsten (Jinlong Rare Earth) | China | SSE:600549 | unknown | keep_flagged | Chinese heavy separator |  |
-| Shenghe Resources Holding | China | SSE:600392 | unknown | keep_flagged | Chinese integrated separator and international feed buyer |  |
-| Neo Performance Materials (Silmet, Estonia) | Estonia / Canada | TSX:NEO | unknown | keep_flagged | Europe's only large legacy separator |  |
+| Lynas Rare Earths | Australia / Malaysia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Only non-China producer of separated Dy/Tb oxide at meaningful scale; expansion  |  |
+| Iluka Resources | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Government-backed non-China refinery under construction (not verified in this ru |  |
+| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest Chinese rare earth group |  |
+| China Rare Earth Resources and Technology (China Rare Earth Group) | China | SZSE:000831 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Main state heavy rare earth platform (my knowledge) |  |
+| Xiamen Tungsten (Jinlong Rare Earth) | China | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Chinese heavy separator |  |
+| Shenghe Resources Holding | China | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Chinese integrated separator and international feed buyer |  |
+| Neo Performance Materials (Silmet, Estonia) | Estonia / Canada | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Europe's only large legacy separator |  |
 | Solvay (La Rochelle) and Carester (Caremag, Lacq) |  | unknown | unknown | not_checked | European Dy/Tb start-ups |  |
-| Rare Earths Americas, Inc. | Brazil | REA | unknown | keep_flagged | Early-stage feed |  |
+| Rare Earths Americas, Inc. | Brazil | NYSE American:REA | unknown | keep_flagged | Early-stage feed |  |
 | Critical Metals Corp. (Tanbreez, Greenland) | Greenland | Nasdaq:CRML | unknown | keep_flagged | Feed developer |  |
 | Myanmar Kachin ionic clay miners (Kachin Independence Army-controlled and local operators) | Myanmar | private | unknown | not_checked | Dominant feed source for China; supply disrupted by conflict |  |
 | Energy Fuels Inc. | US (Utah) with Australia, Madagascar, Brazil projects | NYSE American:UUUU | unknown | drop | Leading US candidate for Dy/Tb oxide; build approved Q3 2026 | customer_investment US Department of War Office of Strategic Capital 2026-11-04 USD 725m |
 | MP Materials Corp. | US | NYSE:MP | unknown | drop | Planned non-China Dy/Tb source; feedstock limited to Mountain Pass heavy fractio |  |
 | USA Rare Earth, Inc. (incl. Serra Verde, Less Common Metals, Carester stake) | US / Brazil / UK / France | Nasdaq:USAR | unknown | drop | Integrating ionic clay mine with metals and magnets; Dy/Tb oxide separation capa |  |
 | REalloys Inc. | US / Canada | Nasdaq:ALOY | unknown | drop | Early stage; commissioning Q1 2028 targeted | supply_agreement Critical Metals Corp. 2026-11-16; other US Department of the Army 2026-11 |
-| IMC Rare Earths Ltd | Brazil | Nasdaq/ASX (listing unconfirmed):IMC | unknown | drop | Early-stage Dy/Tb feed source |  |
-| Ramaco Resources, Inc. | US | Nasdaq:METC | unknown | drop | Feed developer; mainly a coal company today |  |
-| IperionX Ltd | US | Nasdaq/ASX:IPX | unknown | drop | Prospective feed |  |
+| IMC Rare Earths Ltd | Brazil | not an investable equity (equity security unresolved; SEC reports not current (no periodic report on file; registered: 2026-07-28, 8-A12B 0001493152-26-034960)) | unknown | drop | Early-stage Dy/Tb feed source |  |
+| Ramaco Resources, Inc. | US | Nasdaq:METC / Nasdaq:METCB | unknown | drop | Feed developer; mainly a coal company today |  |
+| IperionX Ltd | US | Nasdaq:IPX; also listed on ASX (symbol there not recorded) | unknown | drop | Prospective feed |  |
 | Aclara Resources / Ucore Rare Metals / Arafura / Meteoric / Lindian / Mkango (via Crown PropTech SPAC) |  | public | unknown | drop | Development stage; no Dy/Tb output |  |
 
 ### L3 NdPr metal and NdFeB alloy (fluoride molten-salt electrolysis, strip-cast alloy flake) (`ndpr-metal-alloy`)
@@ -1576,20 +1587,20 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Outside China only a few metal plants exist: MP Independence (metal, alloy and magnets in one plant; strip casting added 2025), Less Common Metals UK (owned by USA Rare Earth, with a 3,750 t/y plant planned in France), Energy Fuels via the former ASM Korean Metals Plant (per existing index entry), Neo, Vulcan Elements, ReAlloys (Ohio, Euclid facility). Chinese makers (China Northern Rare Earth, JL Mag in-house) dominate.
 - Substitution: None for NdFeB; recycled swarf can be turned into alloy directly (Noveon and others).
 - Qualified makers: Few; ex-China merchant sources are roughly 4-6 plants.
-- Concentration: China holds the great majority of metal and alloy output; Northern Rare Earth alone about 100,000 t/yr. Ex-China, a handful of plants (LCM, KMP, MP, Japanese in-house) hold a few thousand tonnes each at most.
+- [note kept private]
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 | unknown | keep_flagged | Largest single maker |  |
+| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest single maker |  |
 | MP Materials Corp. | US | NYSE:MP | unknown | keep |  | supply_agreement US Department of War; supply_agreement General Motors; prepayment Apple |
 | Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) | South Korea (plant); US (parent) | NYSE American:UUUU | unknown | keep |  | mou Vulcan Elements |
-| USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) | UK / US | NASDAQ:USAR | unknown | keep |  |  |
-| REalloys Inc. | US / Canada | NASDAQ:ALOY | unknown | keep_flagged |  |  |
+| USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) | UK / US | Nasdaq:USAR | unknown | keep |  |  |
+| REalloys Inc. | US / Canada | Nasdaq:ALOY | unknown | keep_flagged |  |  |
 | SRE Vietnam (subsidiary of Tokai Trading Co., Ltd.) | Vietnam | subsidiary | unknown | keep_flagged |  |  |
 | Vulcan Elements (with ReElement Technologies, a subsidiary of American Resources Corp NASDAQ:AREC) | US | private | unknown | not_checked |  |  |
 | Shin-Etsu Chemical, Proterial, Santoku, Neo Performance Materials |  | unknown | unknown | not_checked |  |  |
 | Other Chinese makers: Shenghe Resources, China Rare Earth Resources, Xiamen Tungsten, Ganzhou smelters, magnet makers with in-house alloy (JL Mag, Zhong Ke San Huan, Ningbo Yunsheng) |  | public | unknown | keep_flagged |  |  |
-| Evolution Metals & Technologies Corp. | US | NASDAQ:EMAT | unknown | drop |  |  |
+| Evolution Metals & Technologies Corp. | US | Nasdaq:EMAT | unknown | drop |  |  |
 
 ### L3 Rare earth mining and concentrate (bastnasite, monazite from mineral sands, ionic clays, xenotime) (`rare-earth-mining-concentrate`)
 
@@ -1599,25 +1610,25 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: No customer qualification at mine level; separation plants need feed-specific flowsheets. Only about 2 ex-China mines produce at scale; about 3-4 more feeds in construction or early production.
 - Concentration: China holds roughly 60-70% of world mine output and the large majority of heavy rare earth (Dy, Tb) ionic clay supply (hypothesis, USGS-style figures from memory). Ex-China, two producers (MP Materials and Lynas) are the bulk of volume; heavy rare earths outside China are measured in tens of tonnes per quarter.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 | unknown | keep_flagged | Dominant light rare earth source in China |  |
+| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Dominant light rare earth source in China |  |
 | China Rare Earth Group / China Rare Earth Resources and Technology | China | SZSE:000831 | unknown | not_checked |  |  |
 | MP Materials Corp. | US | NYSE:MP | unknown | keep | Largest Western hemisphere producer | customer_investment US Department of War (DoW) 2025-07 |
-| Lynas Rare Earths | Australia | ASX:LYC | unknown | keep_flagged | Largest producer outside China | supply_agreement JARE (Japan) 2026-03 |
-| Iluka Resources | Australia | ASX:ILU | unknown | keep_flagged |  |  |
+| Lynas Rare Earths | Australia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest producer outside China | supply_agreement JARE (Japan) 2026-03 |
+| Iluka Resources | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Energy Fuels Inc. | US | NYSE American:UUUU | unknown | keep |  |  |
 | Tronox Holdings plc | UK/US/South Africa | NYSE:TROX | unknown | keep |  |  |
 | Chemours Co | US | NYSE:CC | unknown | keep |  |  |
-| IperionX Ltd | US/Australia | Nasdaq / ASX:IPX | unknown | keep_flagged |  |  |
-| Arafura Rare Earths | Australia | ASX:ARU | unknown | keep_flagged |  |  |
-| Mkango Rare Earths (via Crown PropTech SPAC, pending) | Malawi/UK | private | unknown | not_checked |  |  |
+| IperionX Ltd | US/Australia | Nasdaq:IPX; also listed on ASX (symbol there not recorded) | unknown | keep_flagged |  |  |
+| Arafura Rare Earths | Australia | ASX:ARU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mkango Rare Earths (via Crown PropTech SPAC, pending) | Malawi/UK | MKAR (proposed; no exchange or periodic report on file) | unknown | not_checked |  |  |
 | Myanmar ionic clay producers (Kachin, informal) | Myanmar | unknown | unknown | not_checked |  |  |
 | Critical Metals Corp. | Greenland (Tanbreez) | Nasdaq:CRML | unknown | drop |  |  |
 | USA Rare Earth, Inc. | US | Nasdaq:USAR | unknown | drop |  |  |
-| Ramaco Resources, Inc. | US | Nasdaq:METC | unknown | drop |  |  |
-| IMC Rare Earths Ltd | Brazil | unknown:IMC | unknown | drop |  |  |
-| Idaho Strategic Resources, Inc. | US | NYSE American:IDR | unknown | drop |  |  |
+| Ramaco Resources, Inc. | US | Nasdaq:METC / Nasdaq:METCB | unknown | drop |  |  |
+| IMC Rare Earths Ltd | Brazil | not an investable equity (equity security unresolved; SEC reports not current (no periodic report on file; registered: 2026-07-28, 8-A12B 0001493152-26-034960)) | unknown | drop |  |  |
+| Idaho Strategic Resources, Inc. | US | NYSE:IDR | unknown | drop |  |  |
 
 ### L3 Rare earth separation and refining outside China (solvent extraction to separated NdPr, Dy, Tb and Sm oxides) (`rare-earth-separation`)
 
@@ -1627,26 +1638,29 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: At least 4 to 5 ex-China producers with product on the market (Lynas, MP, Neo Silmet, Solvay, Energy Fuels small); only 1 with commercial separated Dy and Tb
 - Concentration: Highly concentrated in China for all grades and nearly entirely for Dy and Tb. Ex-China NdPr separation is effectively Lynas plus MP Materials, with Neo Silmet, Solvay and small Energy Fuels volumes; ex-China heavy separation is Lynas alone at roughly 23 t per quarter of Dy plus Tb, with MP and Energy Fuels still commissioning or pilot.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Lynas Rare Earths | Australia (separation in Malaysia) | ASX:LYC | unknown | keep_flagged | Largest ex-China separator; only ex-China producer of separated Dy and Tb at com | supply_agreement Japanese partner (unnamed in summary) 2026-04-21 |
+| Lynas Rare Earths | Australia (separation in Malaysia) | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest ex-China separator; only ex-China producer of separated Dy and Tb at com | supply_agreement Japanese partner (unnamed in summary) 2026-04-21 |
 | MP Materials Corp. | United States | NYSE:MP | unknown | keep | Largest ex-China rare earth miner; second ex-China NdPr separator | supply_agreement US Department of War (Defense) 2025-07; supply_agreement Apple 2025-07 |
 | Energy Fuels Inc. | United States (White Mesa Mill, Utah; Korean Metals Plant via ASM) | NYSE American:UUUU | unknown | keep | Small-scale ex-China separator integrating toward metal; monazite feed from Dona | supply_agreement Neo Performance Materials 2026-02-26 |
-| Neo Performance Materials (Silmet, Estonia) | Canada (plant in Estonia) | TSX:NEO | unknown | keep_flagged | Only European commercial separator at scale; also runs a Chinese magnet and sepa |  |
+| Neo Performance Materials (Silmet, Estonia) | Canada (plant in Estonia) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Only European commercial separator at scale; also runs a Chinese magnet and sepa |  |
 | Solvay rare earths, La Rochelle | France | subsidiary | unknown | keep_flagged | European legacy separator; expanded to NdPr and heavy lines per company statemen |  |
-| Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others) | China | SSE / SZSE:600111 / 600392 / 600549 | unknown | keep_flagged | Dominant globally; share not quantified from a primary source in this pass |  |
-| IREL (India) and Vietnam / Japan separators (Shin-Etsu Chemical, Santoku) | India / Japan | n/a:n/a | unknown | not_checked | Niche |  |
-| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 | unknown | not_checked |  |  |
-| Solvay (Syensqo rare earth unit) | France | Euronext Brussels:SOLB | unknown | not_checked |  |  |
-| USA Rare Earth, Inc. (with Less Common Metals, UK) | United States / UK | NASDAQ:USAR | unknown | drop | Developing integrator; relies on third-party separation until 2028 | supply_agreement Pela Ema mine (Serra Verde, Brazil) via US SIIE 2026-11-12 |
-| Iluka Resources (Eneabba refinery) | Australia | ASX:ILU | unknown | drop | Government-funded ex-China separator project; Australian government loan of A$1. |  |
-| Arafura Rare Earths | Australia | ASX:ARU | unknown | drop | Developer |  |
-| Aclara Resources | Canada / Chile / Brazil / US | TSX:ARA | unknown | drop | Developer |  |
-| Ucore Rapid Metals (Louisiana SMC) | Canada / US | TSXV:UCU | unknown | drop | Developer; US DoD-funded (hypothesis) |  |
-| Mkango Rare Earths (Maginito) / Crown PropTech SPAC | Malawi / Poland / UK | NASDAQ (SPAC Crown PropTech Acquisitions, CPTKW) and pending Mkango listing:CPTKW / MKAR (proposed) | unknown | drop | Development-stage; combination amended 2 Sep 2026 |  |
-| REalloys Inc. (ALOY, formerly Blackboxstocks) | United States / Canada | NASDAQ:ALOY | unknown | drop | Aggregator; no own separation | supply_agreement Saskatchewan Research Council 2026-11-13 |
-| Rare Element Resources | United States | OTC (and TSX peers); US filer:REEMF | unknown | drop | Pilot only |  |
-| NioCorp Developments | United States | NASDAQ:NB | unknown | drop | Developer |  |
+| IREL (India) and Vietnam / Japan separators (Shin-Etsu Chemical, Santoku) | India / Japan | state_owned | unknown | not_checked | Niche |  |
+| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Dominant globally; share not quantified from a primary source in this pass |  |
+| Solvay (Syensqo rare earth unit) | France | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown | not_checked |  |  |
+| Shenghe Resources | China | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Dominant globally; share not quantified from a primary source in this pass |  |
+| China Rare Earth Group | China | state_owned | unknown | keep_flagged | Dominant globally; share not quantified from a primary source in this pass |  |
+| Xiamen Tungsten | China | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Dominant globally; share not quantified from a primary source in this pass |  |
+| Guangsheng and other Chinese separators | China | group | unknown | keep_flagged | Dominant globally; share not quantified from a primary source in this pass |  |
+| USA Rare Earth, Inc. (with Less Common Metals, UK) | United States / UK | Nasdaq:USAR | unknown | drop | Developing integrator; relies on third-party separation until 2028 | supply_agreement Pela Ema mine (Serra Verde, Brazil) via US SIIE 2026-11-12 |
+| Iluka Resources (Eneabba refinery) | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Government-funded ex-China separator project; Australian government loan of A$1. |  |
+| Arafura Rare Earths | Australia | ASX:ARU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Developer |  |
+| Aclara Resources | Canada / Chile / Brazil / US | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Developer |  |
+| Ucore Rapid Metals (Louisiana SMC) | Canada / US | TSXV:UCU (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, another row names TSXV:UCU with Ucore Rare Metals Inc. (CIK 1495651); not verified as this company)) | unknown | drop | Developer; US DoD-funded (hypothesis) |  |
+| Mkango Rare Earths (Maginito) / Crown PropTech SPAC | Malawi / Poland / UK | MKAR (proposed; no exchange or periodic report on file) | unknown | drop | Development-stage; combination amended 2 Sep 2026 |  |
+| REalloys Inc. (ALOY, formerly Blackboxstocks) | United States / Canada | Nasdaq:ALOY | unknown | drop | Aggregator; no own separation | supply_agreement Saskatchewan Research Council 2026-11-13 |
+| Rare Element Resources | United States | OTC:REEMF | unknown | drop | Pilot only |  |
+| NioCorp Developments | United States | Nasdaq:NB | unknown | drop | Developer |  |
 
 ### L3 Samarium oxide and samarium metal (`samarium-oxide-metal`)
 
@@ -1654,20 +1668,20 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: China licenses Sm exports; Lynas first produced samarium oxide in March 2026 (snippet); MP and Energy Fuels make mixed Sm-bearing products ('heavy samarium-plus RE concentrate').
 - Substitution: None for SmCo.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 | unknown | keep_flagged | Dominant global separator of light and medium rare earths (hypothesis). |  |
-| Shenghe Resources Holding | China | SSE:600392 | unknown | keep_flagged |  |  |
-| Lynas Rare Earths | Australia/Malaysia | ASX:LYC | unknown | keep_flagged | Only commercial heavy rare earth separator outside China (per trade press). |  |
+| China Northern Rare Earth (Group) High-Tech | China | SSE:600111 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Dominant global separator of light and medium rare earths (hypothesis). |  |
+| Shenghe Resources Holding | China | SSE:600392 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Lynas Rare Earths | Australia/Malaysia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Only commercial heavy rare earth separator outside China (per trade press). |  |
 | USA Rare Earth (incl. Less Common Metals Ltd, UK) | US/UK | Nasdaq:USAR | unknown | keep_flagged |  |  |
-| Neo Performance Materials | Canada/Estonia/China | TSX:NEO | unknown | keep_flagged |  |  |
+| Neo Performance Materials | Canada/Estonia/China | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | ReElement Technologies | US | private | unknown | not_checked |  |  |
 | USA Rare Earth (Stillwater magnet plant, Less Common Metals) | United States / UK | Nasdaq:USAR | unknown | not_checked |  |  |
 | MP Materials | US | NYSE:MP | unknown | drop |  | customer_investment US Department of War 2025-08 USD 150.0m |
 | Energy Fuels Inc. | US | NYSE American:UUUU | unknown | drop |  |  |
 | REalloys Inc. | US/Canada | Nasdaq:ALOY | unknown | drop |  |  |
-| Ramaco Resources (Brook Mine) | US | Nasdaq:METC | unknown | drop |  |  |
-| NioCorp Developments | US | Nasdaq/TSX:NB | unknown | drop |  |  |
+| Ramaco Resources (Brook Mine) | US | Nasdaq:METC / Nasdaq:METCB | unknown | drop |  |  |
+| NioCorp Developments | US | Nasdaq:NB; also listed on TSX (symbol there not recorded) | unknown | drop |  |  |
 
 ### L4 Alloy-grade cobalt refining outside China (`alloy-grade-cobalt-refining`)
 
@@ -1676,14 +1690,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Non-Chinese refined cobalt metal is a small, by-product-driven set of refiners; Vale alone is about 3.2 kt in 2025. Totals for others not found.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Vale Base Metals (Vale S.A.) | Canada / Brazil | NYSE:VALE | unknown | not_checked | Largest evidenced non-Chinese cobalt metal producer in the sources read |  |
-| Sherritt International | Canada (Cuba feed) | TSX:S | unknown | not_checked |  |  |
-| Umicore | Belgium | Euronext Brussels:UMI | unknown | not_checked |  |  |
-| Sumitomo Metal Mining | Japan | TSE:5713 | unknown | not_checked |  |  |
-| Glencore (Nikkelverk Norway; Kokkola Finland) | Norway / Finland | LSE:GLEN | unknown | not_checked |  |  |
-| Electra Battery Materials | Canada | NASDAQ / TSX-V:ELBM | unknown | not_checked |  | supply_agreement Glencore 2026-08-21; supply_agreement LG Energy Solution |
+| Sherritt International | Canada (Cuba feed) | TSX:S (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Umicore | Belgium | Euronext Brussels:UMI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Sumitomo Metal Mining | Japan | TSE:5713 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Glencore (Nikkelverk Norway; Kokkola Finland) | Norway / Finland | LSE:GLEN (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Glencore plc/ADR (CIK 1524684); not verified as this company)) | unknown | not_checked |  |  |
+| Electra Battery Materials | Canada | Nasdaq:ELBM; also listed on TSX-V (symbol there not recorded) | unknown | not_checked |  | supply_agreement Glencore 2026-08-21; supply_agreement LG Energy Solution |
 | Jervois Global | US (Idaho) / Finland (Kokkola) / Brazil | private | unknown | not_checked |  |  |
 
 ### L4 Rare earth fluorides and LiF-NdF3 electrolyte salts, graphite anodes, W/Mo cathodes (`fluoride-salts-neodymium-fluoride`)
@@ -1693,26 +1707,26 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown; no non-Chinese qualified NdF3 supplier identified
 - Concentration: China overwhelmingly dominant; ex-China fluorination capacity described as very limited by USA Rare Earth
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | MP Materials Corp. |  | NYSE:MP | unknown | keep_flagged | Historic stockpile seller; not confirmed as current NdF3 maker for electrolysis |  |
 | Sichuan Wonaixi New Materials (Leshan Wonaixi Electronic Materials) | China | private | unknown | not_checked |  |  |
 | Chinese integrated separators and metal makers (China Northern Rare Earth SSE:600111; Shenghe SSE:600392; China Rare Earth Resources SZSE:000831) |  | public | unknown | not_checked |  |  |
-| REalloys Inc. |  | NASDAQ:ALOY | unknown | drop |  |  |
+| REalloys Inc. |  | Nasdaq:ALOY | unknown | drop |  |  |
 
 ### L4 Heavy-REE-bearing feedstock (ionic clay MREC, xenotime, monazite) (`heavy-ree-feedstock-ionic-clay-monazite`)
 
 - Constraint: Dy and Tb exist at tiny concentration in a few deposits; China controls access in Myanmar and Laos and exports Dy and Tb are controlled.
 - Substitution: Recycled magnet and swarf feed, which gives heavy REE without mining (Small volume today; MP Materials and REalloys describe recycling feedstock plans (verified only as plans)); Reduced-heavy-REE magnets through grain-boundary diffusion, or Dy and Tb-free magnet designs (Cuts Dy and Tb use per magnet but does not remove it for high-temperature grades); Other sources: hard-rock heavy REE deposits (Round Top, Tanbreez, Tennessee heavy concentrate) and Africa clays (All development stage in the filings found, none producing)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Serra Verde Group (Pela Ema, Goias, Brazil) |  | Nasdaq:USAR | unknown | keep_flagged |  | offtake with price floors NdPr 110, Dy 575, Tb 2,050 US$/kg, 15 years Offtake counterparty (US-backed, per Apr 2026 report) 2026-04 |
+| Serra Verde Group (Pela Ema, Goias, Brazil) |  | parent Nasdaq:USAR | unknown | keep_flagged |  | offtake with price floors NdPr 110, Dy 575, Tb 2,050 US$/kg, 15 years Offtake counterparty (US-backed, per Apr 2026 report) 2026-04 |
 | Energy Fuels Inc. |  | NYSE American:UUUU | unknown | keep_flagged |  | Donald Project JV (development stage) Astron Limited 2026-11-04 |
 | MP Materials |  | NYSE:MP | unknown | keep_flagged |  |  |
-| Lynas Rare Earths |  | ASX:LYC | unknown | keep_flagged |  |  |
+| Lynas Rare Earths |  | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | China Rare Earth Group and China Northern Rare Earth (SSE:600111), China Rare Earth Resources and Technology (SZSE:000831), Shenghe Resources (SSE:600392) |  | state_owned | unknown | not_checked |  |  |
-| Iluka Resources |  | ASX:ILU | unknown | drop |  |  |
+| Iluka Resources |  | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L4 Heavy rare earth feed (ionic clay mixed carbonate, xenotime) outside China (`ionic-clay-heavy-rare-earth-feed`)
 
@@ -1722,22 +1736,22 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 1 operating non-China ionic clay MREC producer (Serra Verde); Lynas Malaysia separating small Dy/Tb volumes
 - Concentration: Outside China one operating ionic clay producer (Serra Verde / USA Rare Earth); everything else is resource or construction stage. Globally China plus Myanmar clays dominate Dy/Tb feed.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | USA Rare Earth, Inc. (Serra Verde Pela Ema mine) | US / Brazil | Nasdaq:USAR | unknown | keep | Operating, Phase 1; sole scaled non-China ionic clay producer | supply_agreement US SIIE, LLC (US government-backed) 2026-04 (floors); sales began 2026-11 Press: US$750m DoD MREC offtake |
-| Lynas Rare Earths | Australia / Malaysia | ASX:LYC | unknown | keep_flagged | Largest ex-China separator; heavy rare earths early stage |  |
-| Aclara Resources Inc. | Canada / Brazil / Chile / US | TSX:ARA | unknown | keep_flagged | Pre-production; targets 2027 |  |
+| Lynas Rare Earths | Australia / Malaysia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest ex-China separator; heavy rare earths early stage |  |
+| Aclara Resources Inc. | Canada / Brazil / Chile / US | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Pre-production; targets 2027 |  |
 | Energy Fuels Inc. | US | NYSE American:UUUU | unknown | keep_flagged | Early producer; heavy REE circuit under construction | customer_investment US Office of Strategic Capital  US$725m |
-| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | Large cap; heavy REE very early |  |
-| Ramaco Resources (Brook Mine, Wyoming) | US | Nasdaq:METC | unknown | keep_flagged | Development, small |  |
-| Meteoric Resources (Caldeira, Brazil) | Australia / Brazil | ASX:MEI | unknown | keep_flagged | Development, being absorbed by Lynas |  |
+| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | [note kept private] |  |
+| Ramaco Resources (Brook Mine, Wyoming) | US | Nasdaq:METC / Nasdaq:METCB | unknown | keep_flagged | Development, small |  |
+| Meteoric Resources (Caldeira, Brazil) | Australia / Brazil | ASX:MEI (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Development, being absorbed by Lynas |  |
 | China Rare Earth Group / China Northern Rare Earth (southern ionic clay and Myanmar-sourced feed) | China | state_owned | unknown | not_checked | Incumbent; controls export licences |  |
 | Unverified leads: Iluka Resources (ASX:ILU, Eneabba), Northern Minerals (ASX:NTU, Browns Range xenotime), Arafura, Mkango, Lindian, Pensana, REalloys (ALOY), Texas Mineral Resources (TMRC), USAR Round Top |  | unknown | unknown | not_checked |  |  |
 | USA Rare Earth, Inc. (incl. Serra Verde, Less Common Metals, Carester stake) | US / Brazil / UK / France | Nasdaq:USAR | unknown | not_checked |  |  |
-| IMC Rare Earths Ltd | Brazil | NYSE American:IMC | unknown | drop | Resource stage; large resource but low Dy/Tb ppm |  |
+| IMC Rare Earths Ltd | Brazil | not an investable equity (equity security unresolved; SEC reports not current (no periodic report on file; registered: 2026-07-28, 8-A12B 0001493152-26-034960)) | unknown | drop | Resource stage; large resource but low Dy/Tb ppm |  |
 | IperionX Ltd (Atlas-Titan, Tennessee) | US / Australia | Nasdaq:IPX | unknown | drop | Study stage |  |
-| Atlas Critical Minerals Corp (Ipora, Brazil) | Brazil | unverified:ATCX / JUPGF | unknown | drop | Exploration |  |
-| Chilwa Minerals Ltd (Malawi) | Malawi / Australia | ASX / Nasdaq:CHW / CHWM | unknown | drop | Exploration |  |
+| Atlas Critical Minerals Corp (Ipora, Brazil) | Brazil | Nasdaq:ATCX | unknown | drop | Exploration |  |
+| Chilwa Minerals Ltd (Malawi) | Malawi / Australia | [note kept private] | unknown | drop | Exploration |  |
 | Critical Metals Corp. (Tanbreez, Greenland) | Greenland / Australia | Nasdaq:CRML | unknown | drop | Development, heavy-rich hard rock |  |
 
 ### L4 Magnet manufacturing equipment (strip casters, hydrogen decrepitation, jet mills, field presses, vacuum sintering and grain-boundary diffusion furnaces) (`magnet-manufacturing-equipment`)
@@ -1748,13 +1762,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Believed concentrated in Chinese vendors for strip casters, HD and field presses; furnaces and jet mills have Japanese and European alternatives. Unverified.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | TSE:6728 | unknown | keep | Established vacuum furnace maker; magnet-furnace share unknown |  |
-| ALD Vacuum Technologies GmbH (owned by AMG Critical Materials) | Germany | Euronext Amsterdam:AMG | unknown | keep_flagged | Western vacuum melting and furnace specialist |  |
-| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | Japan | TSE:6277 | unknown | keep_flagged | Leading non-Chinese jet-mill maker |  |
-| SECO/WARWICK S.A. | Poland | Warsaw:SWG | unknown | keep_flagged |  |  |
-| Chugai Ro Co. | Japan | TSE:1964 | unknown | keep_flagged |  |  |
+| ULVAC, Inc. | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Established vacuum furnace maker; magnet-furnace share unknown |  |
+| ALD Vacuum Technologies GmbH (owned by AMG Critical Materials) | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged | Western vacuum melting and furnace specialist |  |
+| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Leading non-Chinese jet-mill maker |  |
+| SECO/WARWICK S.A. | Poland | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Chugai Ro Co. | Japan | TSE:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Fuji Dempa Kogyo | Japan | private | unknown | not_checked |  |  |
 | Ipsen; Netzsch; Nabertherm; Centorr Vacuum | Europe/US | private | unknown | not_checked |  |  |
 | Chinese magnet-equipment makers (strip casters, HD vessels, jet mills, field presses, sintering furnaces; names not verified) | China | unknown | unknown | not_checked | Believed dominant by volume (hypothesis) |  |
@@ -1767,30 +1781,30 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown; Apple/MP is the only recycled-content customer agreement found.
 - Concentration: Recycling and rare-earth-free supply are tiny and mostly pre-commercial; all capacities are company design figures. Western capacity is held by a few private startups plus MP Materials; Chinese magnet makers handle swarf in-house.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | MP Materials Corp. | United States | NYSE:MP | unknown | keep | Largest US integrated rare earth producer; recycling is an add-on | supply_agreement Apple 2025-07-15 $500 million partnership |
-| Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions) | United Kingdom | Nasdaq proposed via SPAC (F-4 effective Nov 4, 2026):MKAR proposed | unknown | not_checked | Leading Western magnet-to-magnet recycler by announced plants |  |
-| REEcycle Holdings, Inc. (via Hall Chadwick Acquisition Corp, Nasdaq:HCAC) | United States | Nasdaq (merger approved Dec 10, 2026):HCAC | unknown | not_checked | Early-stage, pre-revenue |  |
+| Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions) | United Kingdom | MKAR (proposed; no exchange or periodic report on file) | unknown | not_checked | Leading Western magnet-to-magnet recycler by announced plants |  |
+| REEcycle Holdings, Inc. (via Hall Chadwick Acquisition Corp, Nasdaq:HCAC) | United States | private (via Hall Chadwick Acquisition Corp, Nasdaq:HCAC (SPAC; type unknown)) | unknown | not_checked | Early-stage, pre-revenue |  |
 | USA Rare Earth, Inc. | United States | Nasdaq:USAR | unknown | keep_flagged | Emerging US magnet maker | customer_investment Carester SAS 2026-07-23 |
 | Carester SAS (Caremag) | France | private | unknown | not_checked | Integrated European recycler/heavy separator |  |
 | REalloys Inc. | United States / Canada | Nasdaq:ALOY | unknown | keep_flagged | Small, pre-scale; feed not yet secured per own filing |  |
-| American Resources Corp (ReElement Technologies) | United States | Nasdaq:AREC | unknown | keep_flagged | Small cap with affiliate technology |  |
+| American Resources Corp (ReElement Technologies) | United States | Nasdaq:AREC | unknown | keep_flagged | [note kept private] |  |
 | Cyclic Materials | Canada / United States / Germany | private | unknown | not_checked | Leading chemical recycler by announced scale |  |
 | Niron Magnetics | United States | private | unknown | not_checked | Only identified iron nitride maker |  |
-| Daido Steel (Daido Electronics) | Japan | TSE:5471 | unknown | keep_flagged | Established reduced-Dy producer |  |
+| Daido Steel (Daido Electronics) | Japan | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Established reduced-Dy producer |  |
 | Noveon, Heraeus Remloy, Vacuumschmelze, JL Mag and other Chinese magnet makers |  | unknown | unknown | not_checked | Not researched (search budget used) |  |
-| CoTec Holdings Corp. | Canada | TSX-V:CTH | unknown | not_checked |  |  |
+| CoTec Holdings Corp. | Canada | TSX-V:CTH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 | Heraeus Remloy (owned by Mkango's German subsidiary) | Germany | subsidiary | unknown | not_checked |  |  |
-| Ionic Rare Earths | UK, Belgium, Australia | ASX:IXR | unknown | not_checked |  |  |
+| Ionic Rare Earths | UK, Belgium, Australia | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 
 ### L4 Heavy mineral sands mining (source of by-product monazite) (`mineral-sands-titanium-zircon-mining`)
 
 - Constraint: Supply plentiful in aggregate but monazite recovery needs separate circuits and licences.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| IperionX Ltd | US/Australia | Nasdaq / ASX:IPX | unknown | not_checked |  |  |
+| IperionX Ltd | US/Australia | Nasdaq:IPX; also listed on ASX (symbol there not recorded) | unknown | not_checked |  |  |
 
 ### L4 Extractants (P507, PC88A, D2EHPA, Cyanex 572 and 801, naphthenic acid), hydrochloric acid, oxalic acid, caustic (`rare-earth-extractants-acids`)
 
@@ -1799,14 +1813,17 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown. At least NioCorp's Elk Creek design specifies Cyanex 572 and 801.
 - Concentration: Chinese producers dominate extractants. Ex-China supply is thin: Syensqo (Cyanex) and Daihachi (PC88A) are probable. Bulk acids and caustic are unconcentrated.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Syensqo (Cyanex phosphinic and phosphonic extractants) | Belgium / France | Euronext Brussels:SYENS | unknown | keep_flagged | Main non-Chinese supplier of rare-earth extractants, specified in NioCorp's Elk  |  |
+| Syensqo (Cyanex phosphinic and phosphonic extractants) | Belgium / France | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown | keep_flagged | Main non-Chinese supplier of rare-earth extractants, specified in NioCorp's Elk  |  |
 | Daihachi Chemical Industry (PC88A) | Japan | private | unknown | not_checked | Non-Chinese alternative to P507. |  |
 | Chinese P507, P204 and N235 extractant producers (names unverified) | China | unknown | unknown | not_checked | Dominant. China is said to consume over 80% of extractants. Extractants were rep |  |
-| Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic) | US | NYSE:OLN / WLK / DOW | unknown | keep_flagged | Commodity, plentiful. |  |
+| Olin | US | NYSE:OLN | unknown | keep_flagged | Commodity, plentiful. |  |
+| OxyChem | US | subsidiary | unknown | keep_flagged | Commodity, plentiful. |  |
+| Westlake | US | NYSE:WLK | unknown | keep_flagged | Commodity, plentiful. |  |
+| Dow | US | NYSE:DOW | unknown | keep_flagged | Commodity, plentiful. |  |
 | MP Materials (in-house chlor-alkali, HCl and NaOH) | US | NYSE:MP | unknown | drop | Only ex-China separator integrating backward into acids and caustic. |  |
-| UBE Corporation (oxalic acid) | Japan | TSE:4208 | unknown | drop | Non-Chinese oxalic acid source. Chinese makers dominate the volume. |  |
+| UBE Corporation (oxalic acid) | Japan | TSE:4208 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Non-Chinese oxalic acid source. Chinese makers dominate the volume. |  |
 
 ### L4 Molten-salt electrolysis cells and metal-reduction furnaces (`rare-earth-metal-electrolysis-furnaces`)
 
@@ -1815,14 +1832,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Substitution: None.
 - Concentration: Cells are in-house at nearly all producers; furnaces come from a handful of vacuum-furnace builders. Only ULVAC Korea orders confirmed (EMAT, 2026).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. (ULVAC Korea) | Japan | TSE:6728 | unknown | keep | Named supplier of VIM furnaces to EMAT and previously to the Korean Metals Plant | purchase_order Evolution Metals & Technologies 2026-05-13 |
+| ULVAC, Inc. (ULVAC Korea) | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Named supplier of VIM furnaces to EMAT and previously to the Korean Metals Plant | purchase_order Evolution Metals & Technologies 2026-05-13 |
 | Consarc (Inductotherm Group) |  | private | unknown | not_checked |  |  |
 | Shenyang Guangtai Vacuum Technology | China | private | unknown | not_checked |  |  |
 | In-house builders: Less Common Metals (USA Rare Earth), Korean Metals Plant (Energy Fuels), MP Materials Independence, Chinese metal makers (Baotou, Ganzhou) |  | public | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) |  | subsidiary | unknown | drop | Western VIM builder, also serves superalloys |  |
-| SECO/WARWICK S.A. (Retech) | Poland | Warsaw:SWG | unknown | drop |  |  |
+| SECO/WARWICK S.A. (Retech) | Poland | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L4 Policy layer: China export controls, US offtakes and price floors, allied funding (`rare-earth-policy-controls`)
 
@@ -1831,13 +1848,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Substitution: None; policy is the lever.
 - Concentration: Policy-backed deals are concentrated in few names: MP Materials has the only confirmed price floor and magnet offtake with a stated backlog-like figure (RPO USD 179.5M at 30 Sep 2026); USAR and Vulcan/ReElement hold funding but no floor.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | China Ministry of Commerce (MOFCOM) and General Administration of Customs | China | state_owned | unknown | not_checked |  |  |
-| US Department of War (formerly Defense) | United States | state_owned | unknown | not_checked |  | price floor plus magnet offtake plus preferred equity MP Materials (NYSE:MP) 2025-07-09 |
+| US Department of War (formerly Defense) | United States | state_owned | unknown | not_checked |  |  |
 | US Department of Commerce (CHIPS program) | United States | state_owned | unknown | not_checked |  | CHIPS grant and loan guarantee for shares and warrants USA Rare Earth (Nasdaq:USAR) 2026-06-03 |
 | US Office of Strategic Capital (DoW) | United States | state_owned | unknown | not_checked |  | government loan Vulcan Elements (private) and ReElement (subsidiary of American Resources, Nasdaq:AREC) |
-| Australian Government (Critical Minerals Strategic Reserve, A$1.2B; Export Finance Australia) | Australia | state_owned | unknown | not_checked |  |  |
+| [note kept private] | Australia | state_owned | unknown | not_checked |  |  |
 | JOGMEC (Japan) and Canadian export credit / Canada Growth Fund | Japan; Canada | state_owned | unknown | not_checked |  |  |
 
 ### L4 Thorium and uranium residue handling and radioactive waste permits for monazite processing (`rare-earth-radioactive-residue-management`)
@@ -1847,11 +1864,11 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 1 confirmed (Energy Fuels White Mesa); Lynas medium, Iluka planned only
 - Concentration: Very concentrated: one confirmed US licensed site outside the producers' own plants
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Energy Fuels Inc. |  | NYSE American:UUUU | unknown | keep_flagged | Only confirmed US licensed monazite processor with residue route; REE segment is | monazite offtake (open-market arrangement) Chemours 2026-11-04; conditional loan US Office of Strategic Capital 2026-06-18 up to $725 million, 20-year; long-ter |
-| Lynas Rare Earths |  | ASX:LYC | unknown | keep_flagged |  |  |
-| Iluka Resources |  | ASX:ILU | unknown | drop |  |  |
+| Lynas Rare Earths |  | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Iluka Resources |  | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L4 Solvent extraction equipment, extractants and acids for rare earth separation (`rare-earth-solvent-extraction-reagents`)
 
@@ -1861,15 +1878,15 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown.
 - Concentration: Know-how is held by Chinese institutes and a few ex-China operators; no equipment vendor holds a visible market share.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Ucore Rare Metals (RapidSX) | Canada | TSXV (also OTCQX: UURAF):UCU | unknown | keep_flagged |  | award US Department of Defense  $18.4M additional (snippet); supply_agreement ABx Group, Meteoric Resources, Cyclic Materials |
+| Ucore Rare Metals (RapidSX) | Canada | [note kept private] | unknown | keep_flagged |  | award US Department of Defense  $18.4M additional (snippet); supply_agreement ABx Group, Meteoric Resources, Cyclic Materials |
 | Saskatchewan Research Council (Rare Earth Processing Facility, Saskatoon) | Canada | state_owned | unknown | not_checked |  |  |
 | Hatch | Canada | private | unknown | not_checked |  |  |
 | Orbital Engineering | US | private | unknown | not_checked |  |  |
-| Neo Performance Materials | Canada (Silmet, Estonia) | TSX:NEO | unknown | keep_flagged |  |  |
+| Neo Performance Materials | Canada (Silmet, Estonia) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Baotou Research Institute of Rare Earths and GRINM (China) | China | state_owned | unknown | not_checked |  |  |
-| Metso (Metso Outotec) | Finland | Nasdaq Helsinki:METSO | unknown | drop |  |  |
+| Metso (Metso Outotec) | Finland | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 | Fluor Corporation | US | NYSE:FLR | unknown | drop |  |  |
 | Tetra Tech (Tetra Tech Coffey) | Australia/US | Nasdaq:TTEK | unknown | drop |  |  |
 
@@ -1880,9 +1897,9 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: China dominates Sm oxide and metal. Outside China, supply is a handful of small plants and unverified.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Less Common Metals Ltd | UK | Nasdaq:USAR | unknown | keep_flagged | One of very few non-China metal and alloy makers |  |
+| Less Common Metals Ltd | UK | parent Nasdaq:USAR | unknown | keep_flagged | One of very few non-China metal and alloy makers |  |
 | Chinese rare-earth metal makers (for example China Northern Rare Earth, Shenghe Resources, Ganzhou and Baotou metal smelters) | China | public | unknown | not_checked |  |  |
 | Japanese niche metal makers (for example Santoku, Shin-Etsu Chemical, Daido Steel group) | Japan | public | unknown | not_checked |  |  |
 | Energy Fuels Inc. (Korean Metals Plant via ASM, pending) | US / South Korea | NYSE American:UUUU | unknown | drop |  |  |
@@ -1894,13 +1911,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: At least 1 confirmed licensed processor (Energy Fuels, White Mesa). Others unconfirmed.
 - Concentration: Outside China, concentrated in very few licensed sites. Energy Fuels is the only one confirmed here.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Energy Fuels Inc. | US | NYSE American:UUUU | unknown | keep_flagged | Only confirmed licensed US monazite processor found | monazite offtake (current arrangement) Chemours (NYSE:CC) |
 | Tronox Holdings plc | UK/US | NYSE:TROX | unknown | keep_flagged | Monazite co-product supplier |  |
-| Lynas Rare Earths | Australia/Malaysia | ASX:LYC | unknown | keep_flagged |  |  |
-| Iluka Resources | Australia | ASX:ILU | unknown | keep_flagged |  |  |
-| Kenmare Resources plc | Ireland/Mozambique | LSE / Euronext Dublin:KMR | unknown | keep_flagged |  |  |
+| Lynas Rare Earths | Australia/Malaysia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Iluka Resources | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Kenmare Resources plc | Ireland/Mozambique | KMR (listings unpaired: LSE / Euronext Dublin); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
 | IREL (India) Ltd | India | state_owned | unknown | not_checked |  |  |
 | China Northern Rare Earth and China Rare Earth Group (Bayan Obo, Sichuan, Guangdong) | China | state_owned | unknown | not_checked |  |  |
 | Chemours Co | US | NYSE:CC | unknown | drop | Minor monazite supplier |  |
@@ -1910,9 +1927,9 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Hypothesis from process knowledge; no maker or lead time found.
 - Substitution: Metallothermic reduction followed by vacuum distillation in molybdenum or tungsten vessels instead of tantalum (Plausible for some vessels, but tantalum is the preferred liner; hypothesis only); Reduction-diffusion (calcium) routes making SmCo powder directly without Sm metal (Used industrially for some SmCo5 powders (hypothesis), so partly avoids the distillation furnace)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| AMG Critical Materials (ALD Vacuum Technologies) |  | Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
+| AMG Critical Materials (ALD Vacuum Technologies) |  | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Chinese vacuum-metallurgy furnace builders (names not verified) | China | unknown | unknown | not_checked |  |  |
 | Materion Corp |  | NYSE:MTRN | unknown | drop |  |  |
 
@@ -1921,12 +1938,12 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Not researched; makers not identified.
 - Substitution: Induction skull or arc melting, or vacuum induction with static mould casting instead of strip casting (Works for SmCo today, since SmCo ingot is often cast and then crushed. Strip casting mainly helps NdFeB. Hypothesis from process knowledge.); Used or refurbished furnaces, or Chinese-built furnaces (Chinese builders are cheaper, but Western defense customers may be unable to buy them. Hypothesis.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ALD Vacuum Technologies GmbH | Germany | Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
+| ALD Vacuum Technologies GmbH | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
 | Consarc Corporation (Inductotherm Group) | US | private | unknown | not_checked |  |  |
-| SECO/WARWICK (incl. Retech) | Poland | Warsaw Stock Exchange:SWG | unknown | keep_flagged |  |  |
-| ULVAC, Inc. (and ULVAC Korea) | Japan | Tokyo Stock Exchange:6728 | unknown | keep_flagged |  | equipment supply contracts (eight) Evolution Metals & Technologies Corp. (customer) 2026-05-13 $3.8M still committed at 2026-09-30 |
+| SECO/WARWICK (incl. Retech) | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| ULVAC, Inc. (and ULVAC Korea) | Japan | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  | equipment supply contracts (eight) Evolution Metals & Technologies Corp. (customer) 2026-05-13 $3.8M still committed at 2026-09-30 |
 | Shenyang and Xi'an vacuum metallurgy furnace builders (e.g. Shenyang Guangtai) | China | unknown | unknown | not_checked |  |  |
 
 ### L5 Calcination kilns and oxalate precipitation and filtration units (`calcination-kilns-oxalate-precip`)
@@ -1936,21 +1953,21 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 0 confirmed equipment suppliers
 - Concentration: Not concentrated: generic kiln and filter vendors; no single dominant maker identified
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Metso (Outotec) |  | Nasdaq Helsinki:METSO | unknown | keep_flagged |  |  |
-| FLSmidth |  | Nasdaq Copenhagen:FLS | unknown | keep_flagged |  |  |
-| Andritz |  | Vienna:ANDR | unknown | keep_flagged |  |  |
-| Alfa Laval |  | Nasdaq Stockholm:ALFA | unknown | keep_flagged |  |  |
+| Metso (Outotec) |  | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| FLSmidth |  | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown | keep_flagged |  |  |
+| Andritz |  | Vienna:ANDR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Alfa Laval |  | Nasdaq Stockholm:ALFA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 
 ### L5 Solvent extraction, electrowinning and hydrogen reduction plant equipment (`cobalt-solvent-extraction-electrowinning-equipment`)
 
 - Constraint: Not researched.
 - Substitution: Ion exchange instead of SX for purification (Used at smaller scale. Hypothesis: it does not replace SX for large refineries.); Hydrogen reduction instead of electrowinning for the metal step (A different equipment type for the same stage, so a design choice and not a true substitute.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Metso (Metso Outotec) |  | Helsinki:METSO | unknown | keep_flagged |  |  |
+| Metso (Metso Outotec) |  | Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Hatch |  | private | unknown | not_checked |  |  |
 
 ### L5 Custom vacuum and hydrogen furnace builders (ALD, SECO/WARWICK, Ipsen, ULVAC, Centorr) (`custom-furnace-builders`)
@@ -1959,17 +1976,17 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Few Western builders; ULVAC leads complete lines.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) | Japan | TSE:6728 | unknown | keep | Leading supplier of turnkey magnet furnace lines; builds in Korea, China and now | supply_agreement Evolution Metals & Technologies Corp. (EMAT) 2026-05-13 |
-| ALD Vacuum Technologies GmbH | Germany | subsidiary | unknown | keep_flagged | Western builder with a 2026 rare-earth processing brochure |  |
-| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG | unknown | keep_flagged | Western builder; magnet-specific orders not found |  |
+| ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Leading supplier of turnkey magnet furnace lines; builds in Korea, China and now | supply_agreement Evolution Metals & Technologies Corp. (EMAT) 2026-05-13 |
+| ALD Vacuum Technologies GmbH | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged | Western builder with a 2026 rare-earth processing brochure |  |
+| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Western builder; magnet-specific orders not found |  |
 | Consarc (Inductotherm Group) | United States | private | unknown | not_checked | Supplier listing says commissioned at Vulcan Elements, Durham NC |  |
 | Centorr Vacuum Industries | United States | private | unknown | keep_flagged | Named as magnet-furnace competitor |  |
 | Ipsen International | Germany/US | private | unknown | not_checked | Listed in node; no magnet order found |  |
 | TAV Vacuum Furnaces | Italy | private | unknown | not_checked | Named as niche magnet-furnace competitor |  |
 | Shenyang Guangtai Vacuum Technology | China | private | unknown | not_checked | BSE 874200 listing application stage; says foreign makers dominate high end |  |
-| PVA TePla AG | Germany | XETRA:TPE | unknown | not_checked |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 
 ### L5 High-current DC rectifiers and induction power supplies (`dc-rectifiers-furnace-power`)
 
@@ -1977,13 +1994,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Fragmented, broad global supplier base; no evidence of concentration or scarcity.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Park-Ohio Holdings (Ajax TOCCO Magnethermic, Ajax Tocco de Mexico) |  | Nasdaq:PKOH | unknown | keep_flagged | Furnace-plus-power-supply integrator |  |
 | Consarc / Inductotherm Group (incl. Pillar, Inductoheat) |  | private | unknown | not_checked |  |  |
-| Fuji Electric |  | TSE:6504 | unknown | keep_flagged |  |  |
-| Daihen Corp |  | TSE:6622 | unknown | keep_flagged |  |  |
-| Neturen Co., Ltd. |  | TSE:5976 | unknown | keep_flagged |  |  |
+| Fuji Electric |  | TSE:6504 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Daihen Corp |  | TSE:6622 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Neturen Co., Ltd. |  | TSE:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | SMS group (SMS elotherm) |  | private | unknown | not_checked |  |  |
 | American Superconductor Corp (AMSC) |  | Nasdaq:AMSC | unknown | drop | Peripheral, unproven for this application |  |
 | ABB / Hitachi Energy |  | SIX:ABBN | unknown | drop |  |  |
@@ -1995,36 +2012,36 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: One commercial source (Lynas). Neo Silmet is ramping. No other non-Chinese source is qualified for magnet makers at scale.
 - Concentration: Outside China only Lynas operates commercially (about 8 t of Dy+Tb per quarter, unverified), so there is effectively one source. Energy Fuels, Neo Silmet and USAR's recycling plant hold pilot or small lines. Everything else is a 2027-2028 project.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Lynas Rare Earths | Australia (plant: Kuantan, Malaysia) | ASX:LYC | unknown | keep_flagged | Only confirmed commercial Dy/Tb separator outside China. |  |
+| Lynas Rare Earths | Australia (plant: Kuantan, Malaysia) | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Only confirmed commercial Dy/Tb separator outside China. |  |
 | Energy Fuels Inc. | USA | NYSE American:UUUU | unknown | keep | Leading US heavy separation project. It has feed from Donald and the Base Resour | customer_investment US Office of Strategic Capital 2026-11-04 up to $725M |
 | Carester SAS (Caremag) | France (Lacq) | private | unknown | not_checked | The largest planned ex-China Dy/Tb capacity on paper, with a 13.6% stake held by |  |
-| Neo Performance Materials (Silmet) | Canada (plant: Sillamae, Estonia) | TSX:NEO | unknown | not_checked | Only European operating Dy/Tb separation line, small. |  |
-| Solvay (La Rochelle) | France | Euronext Brussels:SOLB | unknown | not_checked | Established European separator with no confirmed heavy rare earth tonnage. |  |
-| Iluka Resources | Australia | ASX:ILU | unknown | not_checked | A planned large non-Chinese integrated separator. |  |
-| Aclara Resources | Canada (projects in Brazil, Chile, Louisiana) | TSX:ARA | unknown | not_checked | Developer, no commercial output yet. |  |
-| Ucore Rare Metals (Louisiana SMC) | Canada (plant: Louisiana) | TSXV:UCU | unknown | not_checked | Small-cap developer. |  |
+| Neo Performance Materials (Silmet) | Canada (plant: Sillamae, Estonia) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Only European operating Dy/Tb separation line, small. |  |
+| Solvay (La Rochelle) | France | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown | not_checked | Established European separator with no confirmed heavy rare earth tonnage. |  |
+| Iluka Resources | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | A planned large non-Chinese integrated separator. |  |
+| Aclara Resources | Canada (projects in Brazil, Chile, Louisiana) | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked | Developer, no commercial output yet. |  |
+| Ucore Rare Metals (Louisiana SMC) | Canada (plant: Louisiana) | [note kept private] | unknown | not_checked | [note kept private] |  |
 | MP Materials Corp. | USA | NYSE:MP | unknown | drop | Largest US separator, with a Department of War equity, price-floor and offtake p | customer_investment US Department of War 2026-11-06; supply_agreement Apple 2026-11-06 |
-| USA Rare Earth, Inc. | USA | NASDAQ:USAR | unknown | drop | Integrating feed (Serra Verde), separation (planned and via Carester), metal and | supply_agreement US SIIE, LLC (US-backed buyer) 2026-04-20; other Carester SAS 2026-07-23 EUR 40M (~$45.3M) |
-| REalloys Inc. | USA | NASDAQ:ALOY | unknown | drop | Early-stage US small cap. About [withheld] cash at quarter-end. | mou US Department of the Army 2026-11-13 |
+| USA Rare Earth, Inc. | USA | Nasdaq:USAR | unknown | drop | Integrating feed (Serra Verde), separation (planned and via Carester), metal and | supply_agreement US SIIE, LLC (US-backed buyer) 2026-04-20; other Carester SAS 2026-07-23 EUR 40M (~$45.3M) |
+| REalloys Inc. | USA | Nasdaq:ALOY | unknown | drop | [note kept private] | mou US Department of the Army 2026-11-13 |
 
 ### L5 Xenotime and monazite heavy mineral concentrate from mineral sands and hard rock (`heavy-ree-xenotime-sands-concentrate`)
 
 - Constraint: Few producers; Iluka Eneabba, Northern Minerals Browns Range, Energy Fuels Donald/Toliara/Bahia not yet at scale (Donald planned 9,000 tpa concentrate).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Iluka Resources | Australia | ASX:ILU | unknown | not_checked |  |  |
+| Iluka Resources | Australia | ASX:ILU (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
 
 ### L5 Oxygen-free jet mills and classifiers (`jet-mill-classifier-systems`)
 
 - Substitution: Ball or attritor milling in solvent (wet milling), used for some grades and bonded or SmCo powders (Lower throughput and more oxygen/contamination for sintered NdFeB; niche (hypothesis)); Hydrogen-based processes that skip fine milling (HPMS, hot-deformed routes) (Not mainstream; limited (hypothesis))
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Hosokawa Micron Corp | Japan | TSE:6277 | unknown | not_checked |  |  |
-| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) |  | TSE:6277 | unknown | keep_flagged |  |  |
+| Hosokawa Micron Corp | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | not_checked |  |  |
+| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) |  | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Netzsch (Netzsch-Feinmahltechnik) |  | private | unknown | not_checked |  |  |
 | Nippon Pneumatic Mfg. (NPK) |  | private | unknown | not_checked |  |  |
 | Nisshin Engineering Inc |  | private | unknown | not_checked |  |  |
@@ -2036,16 +2053,16 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown.
 - Concentration: Believed concentrated in Chinese builders; unverified.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | NETZSCH (Netzsch-Feinmahltechnik) | Germany | private | unknown | not_checked |  |  |
 | Suzhou Torin Drive | China | private | unknown | not_checked |  |  |
-| ULVAC Inc | Japan | TSE:6728 | unknown | keep |  |  |
-| Hosokawa Micron Corp | Japan | TSE:6277 | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. | Poland | WSE:SWG | unknown | keep_flagged |  |  |
-| PVA TePla AG | Germany | XETRA:TPE | unknown | keep_flagged |  |  |
-| USA Rare Earth, Inc. |  | NASDAQ:USAR | unknown | drop | Buyer, not a maker |  |
-| Evolution Metals & Technologies Corp. |  | EMAT | unknown | drop | Buyer |  |
+| ULVAC Inc | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep |  |  |
+| Hosokawa Micron Corp | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. | Poland | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| USA Rare Earth, Inc. |  | Nasdaq:USAR | unknown | drop | Buyer, not a maker |  |
+| Evolution Metals & Technologies Corp. |  | Nasdaq:EMAT | unknown | drop | Buyer |  |
 
 ### L5 Vacuum furnace and strip caster builders (`magnet-furnace-makers-strip-caster`)
 
@@ -2054,12 +2071,12 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Few ex-China builders (ULVAC, Consarc, ALD, SECO/WARWICK-Retech, plus niche TAV and Centorr). Chinese builders are unnamed. Share data not found.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | Tokyo:6728 | unknown | keep | Named supplier in the search and the only builder with a stated 2026 order surge | purchase_order Energy Fuels (Korean Metals Plant) 2026-11-04 |
+| ULVAC, Inc. | Japan | Tokyo:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Named supplier in the search and the only builder with a stated 2026 order surge | purchase_order Energy Fuels (Korean Metals Plant) 2026-11-04 |
 | Consarc Engineering (Inductotherm Group) | United States | private | unknown | not_checked | US builder; a VIM-SC unit was commissioned at Vulcan Elements' NC facility (trad | purchase_order Vulcan Elements 2025 |
-| ALD Vacuum Technologies GmbH | Germany | Euronext Amsterdam:AMG | unknown | keep_flagged | Named by the May 2026 industry analysis as a competitor. |  |
-| SECO/WARWICK S.A. (Retech division) | Poland | Warsaw Stock Exchange:SWG | unknown | keep_flagged | Small listed vacuum-furnace maker with a rare-earth link, flagged as relevant fo |  |
+| ALD Vacuum Technologies GmbH | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged | Named by the May 2026 industry analysis as a competitor. |  |
+| SECO/WARWICK S.A. (Retech division) | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Small listed vacuum-furnace maker with a rare-earth link, flagged as relevant fo |  |
 | TAV Vacuum Furnaces | Italy | private | unknown | not_checked | Niche; likely sintering furnaces rather than strip casters. |  |
 | Chinese VIM-SC builders (names not verified) | China | unknown | unknown | not_checked | Probably the largest volume, since China makes about 94% of magnets (IEA figure  |  |
 | Centorr Vacuum Industries | United States | private | unknown | drop | Niche. |  |
@@ -2071,28 +2088,28 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: At least 4 non-China public groups (MP Materials, USA Rare Earth, Mkango/Maginito and CoTec) and 3 private (Cyclic, Noveon, Ionic) are building or have started recycling. Only MP and USAR are confirmed from primary sources.
 - Concentration: Scrap is concentrated in China, where most swarf arises and recycling capacity sits (86% in three provinces, per Argus). Outside China, the few recyclers and magnet makers with captive swarf are well placed.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | Integrated miner, refiner and magnet maker, with its own scrap stream and a $500 | customer_investment Apple 2025-07-15 $500 million |
-| USA Rare Earth, Inc. | US (also UK via Less Common Metals) | NASDAQ:USAR | unknown | keep | Magnet maker with captive swarf |  |
-| Mkango Magnetic Materials (HyProMag, Maginito, Remloy) | UK, Germany, Canada | AIM and TSX-V:MKA | unknown | keep_flagged |  |  |
+| USA Rare Earth, Inc. | US (also UK via Less Common Metals) | Nasdaq:USAR | unknown | keep | Magnet maker with captive swarf |  |
+| Mkango Magnetic Materials (HyProMag, Maginito, Remloy) | UK, Germany, Canada | MKA (listings unpaired: AIM / TSX-V); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
 | Cyclic Materials | Canada, US | private | unknown | not_checked |  | supply_agreement Vacuumschmelze (VAC) |
 | Noveon Magnetics | US (Texas) | private | unknown | not_checked |  |  |
 | Chinese recyclers (Jiangxi, Jiangsu, Shandong) and magnet makers' recycling subsidiaries | China | unknown | unknown | not_checked |  |  |
-| Ionic Rare Earths | UK, Belgium, Australia | ASX:IXR | unknown | keep_flagged |  |  |
-| CoTec Holdings Corp. | Canada | TSX-V:CTH | unknown | drop |  |  |
-| Heraeus Remloy (owned by Mkango's German subsidiary) | Germany | subsidiary | unknown | drop |  |  |
+| Ionic Rare Earths | UK, Belgium, Australia | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| CoTec Holdings Corp. | Canada | TSX-V:CTH (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Heraeus Remloy (owned by Mkango's German subsidiary) | Germany | parent MKA (listings unpaired: AIM / TSXV) | unknown | drop |  |  |
 
 ### L5 Mining fleet, leach pads, thickeners, filter presses and precipitation plant (`mining-hydrometallurgy-equipment-clay`)
 
 - Constraint: Standard mineral processing equipment; permitting more limiting than equipment.
 - Substitution: In-situ leaching (injecting solution into the clay without digging) cuts the need for trucks and heaps (Used for ionic clay in some places. Depends on the deposit geology and permits.); Alternative solid-liquid separation (centrifuges, belt filters) in place of filter presses (Feasible and widely used. Gives some flexibility between vendors.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Metso Corporation (Metso Outotec) | Finland | Nasdaq Helsinki:METSO | unknown | keep_flagged |  |  |
-| FLSmidth & Co | Denmark | Nasdaq Copenhagen:FLS | unknown | keep_flagged |  |  |
-| Caterpillar Inc. | US | NYSE:CAT | unknown | drop | Large cap, one line only. |  |
+| Metso Corporation (Metso Outotec) | Finland | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| FLSmidth & Co | Denmark | Nasdaq Copenhagen:FLS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists FLSMIDTH & CO. A/S (CIK 1433087); not verified as this company)) | unknown | keep_flagged |  |  |
+| Caterpillar Inc. | US | NYSE:CAT | unknown | drop | [note kept private] |  |
 | Kadant Inc. | US | NYSE:KAI | unknown | drop |  |  |
 | Weir Group, Sandvik, Epiroc, Komatsu, Andritz |  | public | unknown | drop |  |  |
 
@@ -2101,10 +2118,10 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Generic hydromet fabrication exists but specialist shops serving rare earth are not identified.
 - Substitution: Pulsed-column or centrifugal contactors in place of mixer-settlers (Possible. Cameco piloted pulsed-column SX contactors as a mixer-settler replacement for uranium and kept mixer-settlers (6-K 2026-11-04). Ucore's RapidSX uses column-style stages. Both still need corrosion-resistant fabrication, so they replace the equipment type, not the fabrication skill.); Ion-exchange or chromatographic separation (e.g. membrane or resin) (Not proven at commercial rare-earth scale in sources reviewed.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Technip Energies (Krebs mixer-settlers) |  | Euronext Paris:TE | unknown | keep_flagged | Technology vendor. Not confirmed as a maker for a specific rare-earth plant. |  |
-| Metso (VSF X solvent extraction plant) |  | Nasdaq Helsinki:METSO | unknown | keep_flagged | Large cap, one line. |  |
+| Technip Energies (Krebs mixer-settlers) |  | Euronext Paris:TE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Technology vendor. Not confirmed as a maker for a specific rare-earth plant. |  |
+| Metso (VSF X solvent extraction plant) |  | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
 | De Dietrich Process Systems |  | private | unknown | not_checked |  |  |
 | Chinese SX turnkey and equipment vendors (unnamed) | China | unknown | unknown | not_checked |  |  |
 | Small Indian fabricators (e.g. Plastochem Fabrication India Pvt Ltd, Mumbai) | India | private | unknown | not_checked |  |  |
@@ -2117,11 +2134,11 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Finished extractants are concentrated in China (P507/D2EHPA; Rare Earth Exchanges estimates 50-90%, class hypothesis) with Syensqo (Cyanex) and Daihachi (PC88A) as the non-Chinese options. The upstream phosphorus chlorides and 2-ethylhexanol are broadly produced in Germany, the US, India, Japan, Israel as well as China, so the true chokepoint is the finished extractant, not these precursors.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ICL Group | Israel | NYSE/TASE:ICL | unknown | keep_flagged |  |  |
-| LANXESS | Germany | XETRA:LXS | unknown | keep_flagged |  |  |
-| Syensqo (Cyanex extractants; former Cytec/Solvay) | Belgium | Euronext Brussels:SYENS | unknown | keep_flagged |  |  |
+| ICL Group | Israel | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown | keep_flagged |  |  |
+| LANXESS | Germany | XETRA:LXS (not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) | unknown | keep_flagged |  |  |
+| Syensqo (Cyanex extractants; former Cytec/Solvay) | Belgium | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown | keep_flagged |  |  |
 | Italmatch Chemicals | Italy | private | unknown | not_checked |  |  |
 | Chinese phosphorus chemical makers (Jiangsu Tianyuan Chemical, Henan Qingshuiwuan Technology, others) | China | unknown | unknown | not_checked |  |  |
 | Daihachi Chemical Industry | Japan | unknown | unknown | not_checked |  |  |
@@ -2134,14 +2151,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Few builders (ULVAC, ALD/AMG, SECO/WARWICK Retech, Consarc, PVA TePla, Chinese builders); share unknown.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. |  | TSE:6728 | unknown | keep_flagged | Leading Japanese vacuum builder; Sm distillation specifically unconfirmed. |  |
-| ALD Vacuum Technologies (AMG Engineering segment) |  | Euronext Amsterdam:AMG | unknown | keep_flagged |  | order backlog customers (unnamed) 2026-11 |
-| SECO/WARWICK S.A. (incl. Retech Systems) |  | Warsaw Stock Exchange:SWG | unknown | keep_flagged |  | order backlog customers (unnamed) 2026-11 |
+| ULVAC, Inc. |  | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Leading Japanese vacuum builder; Sm distillation specifically unconfirmed. |  |
+| ALD Vacuum Technologies (AMG Engineering segment) |  | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. (incl. Retech Systems) |  | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Consarc Corporation (Inductotherm Group) |  | private | unknown | not_checked |  |  |
 | Shenyang Guangtai Vacuum Technology and other Chinese builders |  | unknown | unknown | not_checked |  |  |
-| PVA TePla AG |  | Xetra:TPE | unknown | drop |  |  |
+| PVA TePla AG |  | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L5 Tungsten and molybdenum crucibles and cathodes; graphite cell linings and anodes (`refractory-metal-crucibles-cathodes`)
 
@@ -2150,16 +2167,16 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown; no formal qualification regime found.
 - Concentration: China dominates tungsten ore and powder and the cells themselves; Western W/Mo part makers are few (Plansee/GTP, Elmet). Graphite is more diversified.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Elmet Group Co. | US | US exchange (SEC filer, exchange not confirmed):ELMT | unknown | keep_flagged | Main Western US-owned W/Mo powder-to-part maker; capacity expanding five-fold in | customer_investment US Department of War (DoW) 2026-11-09; supply_agreement Defense Logistics Agency 2026-11-09; other Masan High-Tech Materials 2026-09-23 |
+| Elmet Group Co. | US | Nasdaq:ELMT | unknown | keep_flagged | Main Western US-owned W/Mo powder-to-part maker; capacity expanding five-fold in | customer_investment US Department of War (DoW) 2026-11-09; supply_agreement Defense Logistics Agency 2026-11-09; other Masan High-Tech Materials 2026-09-23 |
 | Plansee Group (Plansee SE; includes Global Tungsten & Powders, Towanda PA) | Austria / US | private | unknown | not_checked |  |  |
-| Xiamen Tungsten Co. | China | SSE:600549 | unknown | keep_flagged |  |  |
+| Xiamen Tungsten Co. | China | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | China Tungsten and Hightech Materials / Chongyi Zhangyuan Tungsten | China | SZSE:002378 | unknown | keep_flagged |  |  |
-| Jinduicheng Molybdenum Group | China | SSE:601958 | unknown | keep_flagged |  |  |
-| Mersen S.A. | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
-| Masan High-Tech Materials (H.C. Starck Solutions) | Vietnam | public | unknown | drop |  |  |
-| Almonty Industries | Canada/Korea/Spain | NASDAQ:ALM | unknown | drop |  |  |
+| Jinduicheng Molybdenum Group | China | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mersen S.A. | France | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Masan High-Tech Materials (H.C. Starck Solutions) | Vietnam | [note kept private] | unknown | drop |  |  |
+| Almonty Industries | Canada/Korea/Spain | Nasdaq:ALM | unknown | drop |  |  |
 
 ### L5 SmCo vacuum induction melting and alloy making (`samarium-cobalt-alloy-melting`)
 
@@ -2168,16 +2185,16 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown. One maker (Arnold) confirmed making SmCo magnets, none confirmed for in-house alloy melting.
 - Concentration: Probably China-dominated on volume (hypothesis); outside China only a handful of makers (Arnold, VAC, EEC).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Arnold Magnetic Technologies (RECOMA SmCo) | US | NYSE:CODI | unknown | keep_flagged | Confirmed SmCo magnet maker; in-house alloy melting NOT confirmed. |  |
+| Arnold Magnetic Technologies (RECOMA SmCo) | US | parent NYSE:CODI | unknown | keep_flagged | Confirmed SmCo magnet maker; in-house alloy melting NOT confirmed. |  |
 | Vacuumschmelze (VAC) | Germany | private | unknown | not_checked |  |  |
 | Electron Energy Corporation | US | private | unknown | not_checked |  |  |
-| Beijing Zhong Ke San Huan High-Tech | China | SZSE:000970 | unknown | keep_flagged |  |  |
-| Ningbo Yunsheng | China | SSE:600366 | unknown | keep_flagged |  |  |
-| Yantai Zhenghai Magnetic Material | China | SZSE:300224 | unknown | keep_flagged |  |  |
-| Chengdu Galaxy Magnets | China | SZSE:300127 | unknown | keep_flagged |  |  |
-| Daido Steel (Daido Electronics) | Japan | TSE:5471 | unknown | drop |  |  |
+| Beijing Zhong Ke San Huan High-Tech | China | SZSE:000970 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ningbo Yunsheng | China | SSE:600366 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Yantai Zhenghai Magnetic Material | China | SZSE:300224 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Chengdu Galaxy Magnets | China | SZSE:300127 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Daido Steel (Daido Electronics) | Japan | TSE:5471 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L5 Mixer-settler banks and SX plant engineering (`sx-mixer-settler-equipment`)
 
@@ -2185,9 +2202,9 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Substitution: Ion-exchange or chromatography separation (e.g. Ucore RapidSX uses column-style SX, SRC and others pilot variants) (Partial. Reduces footprint but is still SX/IX engineering; not proven at large heavy-rare-earth scale.); Reuse or conversion of existing copper/uranium SX plants (Energy Fuels reworked its existing uranium-mill SX circuits for NdPr) (Feasible where a mill exists; Energy Fuels states it commissioned modifications to existing SX circuits in 2024.)
 - Qualified makers: Unknown
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Metso Corporation (Metso Outotec) |  | Nasdaq Helsinki:METSO | unknown | keep_flagged |  |  |
+| Metso Corporation (Metso Outotec) |  | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Hatch Ltd |  | private | unknown | not_checked |  |  |
 | Chinese SX engineering firms and institutes (Baotou Research Institute of Rare Earths, GRINM, turnkey vendors; names unverified) |  | unknown | unknown | not_checked |  |  |
 
@@ -2198,28 +2215,28 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown; about 3 to 4 operating ex-China separators plus a handful of engineering and pilot providers.
 - Concentration: Few: SRC, Hatch, Orbital, in-house teams at Lynas, Solvay, Neo, MP. Qualitative only.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Saskatchewan Research Council (SRC) | Canada | state_owned | unknown | not_checked | Leading non-Chinese pilot and process-development lab; capacity unknown | other REalloys Inc. |
 | Hatch Ltd | Canada | private | unknown | not_checked | Global employee-owned engineering firm; rare earths a small part of its work (no | other Ramaco Resources (NASDAQ:METC) |
 | Orbital Engineering | United States | private | unknown | not_checked |  |  |
-| Ucore Rare Metals | Canada | TSXV:UCU | unknown | keep_flagged | Developer, not a vendor of design services at scale |  |
-| Aclara Resources | Canada | TSX:ARA | unknown | keep_flagged | Developer (in-house know-how) |  |
-| Neo Performance Materials | Canada / Estonia (Silmet) | TSX:NEO | unknown | keep_flagged |  |  |
-| Lynas Rare Earths | Australia / Malaysia | ASX:LYC | unknown | keep_flagged |  |  |
+| Ucore Rare Metals | Canada | [note kept private] | unknown | keep_flagged | Developer, not a vendor of design services at scale |  |
+| Aclara Resources | Canada | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Developer (in-house know-how) |  |
+| Neo Performance Materials | Canada / Estonia (Silmet) | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Lynas Rare Earths | Australia / Malaysia | ASX:LYC (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | MP Materials | United States | NYSE:MP | unknown | keep_flagged |  |  |
-| Solvay (Syensqo rare earth unit) | France | Euronext Brussels:SOLB | unknown | keep_flagged |  |  |
+| Solvay (Syensqo rare earth unit) | France | Euronext Brussels:SOLB (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists SOLVAY S A /ADR/ (CIK 930826); not verified as this company)) | unknown | keep_flagged |  |  |
 
 ### L5 Tantalum (crucibles, sheet) (`tantalum`)
 
 - Constraint: Tantalum is already mapped as constrained in the jet-engine and gas-turbine chains; crucibles are consumables.
 - Substitution: Tungsten, molybdenum or graphite/ceramic-lined crucibles (Partial. Graphite or oxide ceramics can contaminate rare-earth melts, and tungsten and molybdenum are harder to fabricate. Unconfirmed; this is from my knowledge only.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Global Advanced Metals (GAM) |  | private | unknown | not_checked |  |  |
-| Taniobis GmbH (JX Advanced Metals) |  | TSE:5016 | unknown | keep_flagged |  |  |
-| Ningxia Orient Tantalum Industry |  | SZSE:000962 | unknown | keep_flagged |  |  |
+| Taniobis GmbH (JX Advanced Metals) |  | parent TSE:5016 | unknown | keep_flagged |  |  |
+| Ningxia Orient Tantalum Industry |  | SZSE:000962 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 
 ### L5 Vacuum furnace hot zones, pumps and graphite or molybdenum heating elements (`vacuum-furnace-hot-zones`)
 
@@ -2227,17 +2244,17 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Unknown; hot-zone parts are made by a few specialist graphite and refractory-metal firms (Japan, Germany, France, US, Austria), with furnace builders in Japan, Germany, Poland, the US and China. Unconfirmed.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Elmet Group Co. (Elmet Technologies) |  | US exchange (listing venue not confirmed in the filing text I read):ELMT | unknown | keep_flagged | US-owned refractory-metal fabricator; supplier of molybdenum parts, not a furnac | offtake (tungsten) US Defense Logistics Agency 2026 2.0 billion USD |
-| Toyo Tanso Co., Ltd. |  | Tokyo Stock Exchange:5310 | unknown | keep_flagged | Large isostatic graphite maker |  |
-| Tokai Carbon Co., Ltd. |  | Tokyo Stock Exchange:5301 | unknown | keep_flagged |  |  |
-| SGL Carbon SE |  | XETRA:SGL | unknown | keep_flagged |  |  |
-| Mersen S.A. |  | Euronext Paris:MRN | unknown | keep_flagged |  |  |
-| Ibiden Co., Ltd. |  | Tokyo Stock Exchange:4062 | unknown | keep_flagged |  |  |
-| ULVAC, Inc. |  | Tokyo Stock Exchange:6728 | unknown | keep_flagged |  |  |
-| AMG Critical Materials (ALD Vacuum Technologies) |  | Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. (Retech) |  | Warsaw Stock Exchange:SWG | unknown | keep_flagged |  |  |
+| Elmet Group Co. (Elmet Technologies) |  | Nasdaq:ELMT | unknown | keep_flagged | US-owned refractory-metal fabricator; supplier of molybdenum parts, not a furnac | offtake (tungsten) US Defense Logistics Agency 2026 2.0 billion USD |
+| Toyo Tanso Co., Ltd. |  | Tokyo Stock Exchange:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Large isostatic graphite maker |  |
+| Tokai Carbon Co., Ltd. |  | Tokyo Stock Exchange:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SGL Carbon SE |  | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mersen S.A. |  | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ibiden Co., Ltd. |  | Tokyo Stock Exchange:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown | keep_flagged |  |  |
+| ULVAC, Inc. |  | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| AMG Critical Materials (ALD Vacuum Technologies) |  | Euronext Amsterdam:AMG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. (Retech) |  | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Plansee Group |  | private | unknown | not_checked |  |  |
 | Schunk Carbon Technology / Schunk Xycarb |  | private | unknown | not_checked |  |  |
 
@@ -2245,15 +2262,15 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 
 - Substitution: Different oxide (magnesia, spinel, zirconia, yttria-coated) or graphite/refractory-metal liners (Already how the market works; choice is set by alloy chemistry, so there is no wholesale substitute.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Morgan Advanced Materials |  | LSE:MGAM | unknown | keep_flagged |  |  |
-| Vesuvius plc |  | LSE:VSVS | unknown | keep_flagged |  |  |
-| Krosaki Harima Corp. |  | TSE:5352 | unknown | keep_flagged |  |  |
-| Nippon Crucible Co. |  | TSE:5355 | unknown | keep_flagged |  |  |
+| Morgan Advanced Materials |  | LSE:MGAM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Vesuvius plc |  | LSE:VSVS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Krosaki Harima Corp. |  | TSE:5352 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Nippon Crucible Co. |  | TSE:5355 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Almath Crucibles |  | private | unknown | not_checked |  |  |
 | Minerals Technologies |  | NYSE:MTX | unknown | drop |  |  |
-| AXT Inc (pBN crucibles) |  | NASDAQ:AXTI | unknown | drop |  |  |
+| AXT Inc (pBN crucibles) |  | Nasdaq:AXTI | unknown | drop |  |  |
 
 ### L6 Chinese strip caster and vacuum sintering furnace builders (`chinese-vim-sc-builders`)
 
@@ -2262,7 +2279,7 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Unknown for Chinese builders; non-Chinese supply is a small pool (ULVAC, ALD, SECO/WARWICK, Consarc).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Shenyang Guangtai Vacuum Technology (Guangtai Vacuum) | China | private | unknown | not_checked |  |  |
 | Shenyang Weitai Technology | China | private | unknown | not_checked |  |  |
@@ -2275,13 +2292,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: Fragmented and mostly unproven: collection sits with e-scrap recyclers such as ERI, while processors (Cyclic, HyProMag, MP, USA Rare Earth) are new and small relative to demand.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Cyclic Materials | Canada (Mesa, Arizona plant) | private | unknown | not_checked | Largest announced Western end-of-life magnet recovery operation by processing ca | supply_agreement ERI (Electronic Recyclers International) 2026-07 |
 | HyProMag (JV of Mkango Rare Earths, CoTec Holdings, Maginito; Univ. of Birmingham technology) | UK (Birmingham); also Germany and US plans | private | unknown | not_checked | Hydrogen route needs magnet-rich feed, so depends on dismantled scrap |  |
-| MP Materials Corp. |  | NYSE:MP | unknown | keep_flagged | Large cap; recycling is a small side line to mining and oxide revenue | supply_agreement Apple 2025 |
+| MP Materials Corp. |  | NYSE:MP | unknown | keep_flagged | [note kept private] | supply_agreement Apple 2025 |
 | Heraeus Remloy (Heraeus Group) | Germany (Bitterfeld) | private | unknown | not_checked |  |  |
-| Ionic Technologies (subsidiary of Ionic Rare Earths) | UK (Belfast) | subsidiary | unknown | keep_flagged |  |  |
+| Ionic Technologies (subsidiary of Ionic Rare Earths) | UK (Belfast) | parent ASX:IXR | unknown | keep_flagged |  |  |
 | ERI (Electronic Recyclers International) | USA | private | unknown | not_checked |  |  |
 | Noveon Magnetics | USA (Texas) | private | unknown | not_checked |  |  |
 | USA Rare Earth, Inc. |  | Nasdaq:USAR | unknown | drop | Own-swarf only |  |
@@ -2292,31 +2309,31 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 
 - Substitution: All-metal (molybdenum or tungsten) hot zone instead of graphite, or the reverse (Technically established for both; the choice is set by the furnace design and cleanliness needs, so it is a design-time switch rather than a drop-in swap. Graphite is cheaper; all-metal is cleaner. Class: hypothesis.); Chinese isostatic graphite blocks instead of Japanese/European grades (Used widely inside China; acceptance for ex-China magnet plants unconfirmed. Class: hypothesis.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep_flagged |  |  |
-| Mersen SA | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
-| SGL Carbon SE | Germany | XETRA:SGL | unknown | keep_flagged |  |  |
-| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged |  |  |
-| Entegris, Inc. (POCO Graphite) | United States | NASDAQ:ENTG | unknown | keep_flagged |  |  |
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mersen SA | France | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SGL Carbon SE | Germany | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Entegris, Inc. (POCO Graphite) | United States | Nasdaq:ENTG | unknown | keep_flagged |  |  |
 | Schunk Carbon Technology |  | private | unknown | not_checked |  |  |
 | Plansee Group |  | private | unknown | not_checked |  |  |
-| Fangda Carbon New Material Co. | China | SSE:600516 | unknown | drop |  |  |
+| Fangda Carbon New Material Co. | China | SSE:600516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L6 Graphite hot zones and refractory crucibles for vacuum melting (`high-purity-graphite-furnace-hot-zones-magnet`)
 
 - Constraint: Not checked; hypothesis only.
 - Substitution: Ceramic crucibles (alumina, zirconia, yttria) or coated graphite; molybdenum or tungsten hot zones in all-metal furnaces (Partial; metal hot zones used for some sintering but costly; graphite remains standard (hypothesis))
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Toyo Tanso Co., Ltd. |  | TSE:5310 | unknown | keep_flagged |  |  |
-| Tokai Carbon Co., Ltd. |  | TSE:5301 | unknown | keep_flagged |  |  |
-| SGL Carbon SE |  | XETRA:SGL | unknown | keep_flagged |  |  |
-| Mersen S.A. |  | Euronext Paris:MRN | unknown | keep_flagged |  |  |
+| Toyo Tanso Co., Ltd. |  | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Tokai Carbon Co., Ltd. |  | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SGL Carbon SE |  | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mersen S.A. |  | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Schunk Carbon Technology / Xycarb |  | private | unknown | not_checked |  |  |
 | Chinese isostatic graphite makers (e.g. Fangda Carbon 600516.SS, others) |  | unknown | unknown | not_checked |  |  |
-| Entegris (POCO Graphite) |  | NASDAQ:ENTG | unknown | drop |  |  |
+| Entegris (POCO Graphite) |  | Nasdaq:ENTG | unknown | drop |  |  |
 
 ### L6 Hydrogen processing of magnet scrap (HPMS) furnaces and powder-handling equipment (`hydrogen-processing-hpms-equipment`)
 
@@ -2325,11 +2342,11 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 0 confirmed merchant equipment makers
 - Concentration: Unknown; likely in-house builds by process owners plus a few bespoke furnace builders
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | HyProMag (Mkango/Maginito JV, Birmingham University technology) |  | private | unknown | not_checked |  |  |
 | Noveon Magnetics |  | private | unknown | not_checked |  |  |
-| USA Rare Earth, Inc. |  | NASDAQ:USAR | unknown | drop |  |  |
+| USA Rare Earth, Inc. |  | Nasdaq:USAR | unknown | drop |  |  |
 | MP Materials Corp. |  | NYSE:MP | unknown | drop |  |  |
 | Centorr Vacuum Industries |  | private | unknown | drop |  |  |
 
@@ -2338,13 +2355,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Not researched; Elmet's five-fold powder expansion suggests demand for it.
 - Substitution: Buy finished W/Mo cathodes and crucibles from existing producers (Plansee, GTP, Chinese makers) instead of building a line (High for new non-China rare-earth metal makers; this removes the need for the equipment node.); Hot isostatic pressing or vacuum sintering of W/Mo instead of hydrogen sintering (Possible for some shapes but not the standard route for long rod; hypothesis.); Non-tungsten cathodes (e.g. molybdenum, or graphite in some cell designs) (Partly feasible; tungsten is standard for NdPr cells per the parent record.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Plansee Group (in-house lines) |  | private | unknown | not_checked |  |  |
-| Elmet Group (in-house lines) |  | private | unknown | not_checked |  |  |
+| Elmet Group (in-house lines) |  | Nasdaq:ELMT | unknown | not_checked |  |  |
 | Chinese W/Mo furnace builders (names unconfirmed; e.g. Hunan and Luoyang specialists) | China | unknown | unknown | not_checked |  |  |
-| SECO/WARWICK | Poland | Warsaw Stock Exchange:SWG | unknown | drop |  |  |
-| Chugai Ro Co. | Japan | Tokyo Stock Exchange:1964 | unknown | drop |  |  |
+| SECO/WARWICK | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Chugai Ro Co. | Japan | Tokyo Stock Exchange:1964 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L6 Induction power supplies and furnace controls (`induction-power-supplies`)
 
@@ -2352,29 +2369,29 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 0 confirmed for rare-earth magnet melting
 - Concentration: Unknown. I could not size shares.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) |  | NASDAQ:PKOH | unknown | keep |  |  |
+| Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) |  | Nasdaq:PKOH | unknown | keep |  |  |
 | inTEST Corp (Ambrell) |  | NYSE American:INTT | unknown | keep |  |  |
 | Inductotherm Group (incl. Consarc, ABP Induction, Inductoheat) |  | private | unknown | not_checked |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) |  | subsidiary | unknown | keep_flagged |  |  |
-| Neturen Co., Ltd. |  | Tokyo Stock Exchange:5976 | unknown | keep_flagged |  |  |
-| Electrotherm (India) Ltd |  | NSE:ELECTHERM | unknown | keep_flagged |  |  |
+| Neturen Co., Ltd. |  | Tokyo Stock Exchange:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Electrotherm (India) Ltd |  | NSE:ELECTHERM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 
 ### L6 Fine-grain and extruded graphite blocks for anodes and cell linings (`isostatic-graphite-anodes-cell-lining`)
 
 - Constraint: Graphite is already mapped in four chains and competes with semiconductor use; no rare-earth-specific constraint found.
 - Substitution: Tungsten or molybdenum anodes or crucibles instead of graphite (Used only where graphite carbon contamination is unacceptable; far costlier and tungsten supply is Chinese-controlled (see parent).); Inert (oxygen-evolving) anodes in place of consumed graphite (Research stage for rare-earth cells; not confirmed in production.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep_flagged |  |  |
-| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged |  |  |
-| Ibiden Co., Ltd. | Japan | TSE:4062 | unknown | keep_flagged |  |  |
-| Mersen S.A. | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
-| SGL Carbon SE | Germany | XETRA:SGL | unknown | keep_flagged |  |  |
-| Entegris, Inc. (POCO Graphite) | United States | NASDAQ:ENTG | unknown | keep_flagged |  |  |
-| Fangda Carbon New Material Co., Ltd. | China | SSE:600516 | unknown | keep_flagged |  |  |
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ibiden Co., Ltd. | Japan | TSE:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown | keep_flagged |  |  |
+| Mersen S.A. | France | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| SGL Carbon SE | Germany | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Entegris, Inc. (POCO Graphite) | United States | Nasdaq:ENTG | unknown | keep_flagged |  |  |
+| Fangda Carbon New Material Co., Ltd. | China | SSE:600516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Schunk Carbon Technology |  | private | unknown | not_checked |  |  |
 | GrafTech International |  | NYSE:EAF | unknown | drop |  |  |
 
@@ -2383,13 +2400,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Volumes are limited by scrap availability, not quantified.
 - Substitution: Primary mined and separated Dy/Tb (ionic clay, Lynas Malaysia, Chinese supply) (Main alternative but scarce ex-China; recycling is a complement, not replacement); Grain-boundary diffusion and Dy/Tb-free magnet grades, ferrite or Ce-substituted magnets (Reduces heavy REE need per magnet; partial)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | USA Rare Earth, Inc. | US | Nasdaq:USAR | unknown | keep_flagged | Sample-scale producer, qualification stage; plant not confirmed producing at com | strategic investment and IP access (separation, recycling) Carester 2026-07-23 |
-| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | Large cap; recycling is small and early | magnet supply plus recycling build-out Apple 2026-11-06 |
+| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | [note kept private] | magnet supply plus recycling build-out Apple 2026-11-06 |
 | Carester SAS (Caremag) | France | private | unknown | not_checked |  |  |
-| Mkango Rare Earths (HyProMag, Remloy) via Crown PropTech Acquisitions merger | UK/Germany | private | unknown | not_checked |  |  |
-| REEcycle / Hall Chadwick Acquisition Corp | US | Nasdaq (SPAC):HCAC | unknown | not_checked |  |  |
+| Mkango Rare Earths (HyProMag, Remloy) via Crown PropTech Acquisitions merger | UK/Germany | MKAR (proposed; no exchange or periodic report on file) | unknown | not_checked |  |  |
+| REEcycle / Hall Chadwick Acquisition Corp | US | private (listing of a related company: Nasdaq:HCAC (SPAC; type unknown)) | unknown | not_checked |  |  |
 | Cyclic Materials | Canada | private | unknown | not_checked |  |  |
 | REalloys Inc. / Saskatchewan Research Council | US/Canada | Nasdaq:ALOY | unknown | drop |  |  |
 | Evolution Metals & Technologies Corp. | US | Nasdaq:EMAT | unknown | drop |  |  |
@@ -2401,14 +2418,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Not quantified. Oxide roasting is broad; high-purity powder is narrower (hypothesis).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Elmet Group Co. |  | US (SEC filer; exchange not confirmed):ELMT | unknown | keep_flagged | Powder and refractory-metal component maker, growing fast on defense and medical |  |
-| Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit) |  | TSX/NYSE (per its 40-F, exchange not independently checked):CGAU | unknown | keep_flagged | Oxide and pure MoO3 upgrader; Mo unit is a minor part of a gold-copper miner. |  |
-| Jinduicheng Molybdenum Group |  | SSE:601958 | unknown | keep_flagged |  |  |
+| Elmet Group Co. |  | Nasdaq:ELMT | unknown | keep_flagged | Powder and refractory-metal component maker, growing fast on defense and medical |  |
+| Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit) |  | TSX:CG / NYSE:CGAU | unknown | keep_flagged | Oxide and pure MoO3 upgrader; Mo unit is a minor part of a gold-copper miner. |  |
+| Jinduicheng Molybdenum Group |  | SSE:601958 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Plansee Group |  | private | unknown | not_checked |  |  |
-| Molymet (Molibdenos y Metales) |  | Santiago:MOLYMET | unknown | keep_flagged |  |  |
-| CMOC Group |  | HKEX/SSE:3993.HK / 603993.SS | unknown | keep_flagged |  |  |
+| Molymet (Molibdenos y Metales) |  | Santiago:MOLYMET (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| CMOC Group |  | HKEX:3993 / SSE:603993 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Freeport-McMoRan |  | NYSE:FCX | unknown | keep_flagged |  |  |
 
 ### L6 Chinese strip caster, HD furnace and field press builders (unnamed) (`ndfeb-equipment-chinese-builders`)
@@ -2418,11 +2435,11 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Not found
 - Concentration: Unverified. Hypothesis: Chinese vendors dominate by number of lines; ex-China only a few vendors (ULVAC, Hosokawa, Netzsch, ALD, SECO/WARWICK) are evidenced.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Suzhou Torin Drive | China | unknown | unknown | not_checked |  |  |
-| ULVAC Korea (subsidiary of ULVAC, Inc.) | Korea | TSE:6728 | unknown | keep | Confirmed ex-China supplier of magnet lines to a US startup. | supply_agreement Evolution Metals & Technologies Corp. (EMAT) 2026-05-13 $3.8M outstanding at 2026-09-30 |
-| Hosokawa Micron (Hosokawa Alpine jet mills) | Japan | TSE:6277 | unknown | keep_flagged |  |  |
+| ULVAC Korea (subsidiary of ULVAC, Inc.) | Korea | parent TSE:6728 | unknown | keep | Confirmed ex-China supplier of magnet lines to a US startup. | supply_agreement Evolution Metals & Technologies Corp. (EMAT) 2026-05-13 $3.8M outstanding at 2026-09-30 |
+| Hosokawa Micron (Hosokawa Alpine jet mills) | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Netzsch (Netzsch Grinding and Dispersing) | Germany | private | unknown | not_checked |  |  |
 | Shenyang Guangtai Vacuum Technology | China | unknown | unknown | not_checked |  |  |
 
@@ -2431,13 +2448,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Capacity and magnet-specific experience not verified.
 - Substitution: Chinese-built equipment (Shenyang Guangtai Vacuum, others) (Technically proven and cheaper, with 1,000+ sets reportedly supplied globally, but excluded for plants that want China-free supply or face export or policy limits.); Retrofitting generic European vacuum heat-treatment or sintering furnaces for magnet use (Possible for sintering and diffusion steps; jet milling and low-oxygen handling are more specialised.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | TSE:6728 | unknown | keep | Described as leading maker of sintered magnet production machinery (customer pre | purchase_order Evolution Metals & Technologies (via ULVAC Korea) 2026-05-13 not disclosed; $3.8M commitment outstanding at 2026-09-30 |
-| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | Japan/Germany | TSE:6277 | unknown | keep_flagged |  |  |
+| ULVAC, Inc. | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Described as leading maker of sintered magnet production machinery (customer pre | purchase_order Evolution Metals & Technologies (via ULVAC Korea) 2026-05-13 not disclosed; $3.8M commitment outstanding at 2026-09-30 |
+| Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) | Japan/Germany | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | NETZSCH Group (Netzsch-Feinmahltechnik) | Germany | private | unknown | not_checked |  |  |
-| SECO/WARWICK S.A. (Retech division) | Poland/US | WSE (Warsaw):SWG | unknown | keep_flagged |  |  |
-| PVA TePla AG | Germany | XETRA:TPE | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. (Retech division) | Poland/US | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) | Germany | subsidiary | unknown | keep_flagged |  |  |
 | Ipsen | Germany/US | private | unknown | not_checked |  |  |
 | Consarc (Inductotherm) | US | private | unknown | not_checked |  |  |
@@ -2448,26 +2465,26 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Generic vacuum and induction components, shared with other chains.
 - Substitution: Different pump brands or technologies (dry screw vs oil-sealed Roots) are interchangeable by design; alternative melting route (arc or non-strip-cast ingot casting) exists but gives lower magnet performance (High for pumps/power supplies; copper wheel has no practical substitute in strip casting)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Atlas Copco (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown | keep_flagged | Large cap; vacuum is a division, magnet furnaces a tiny share of revenue |  |
-| Ingersoll Rand Inc. | US | NYSE:IR | unknown | keep_flagged | Large cap; pump maker but no evidence it supplies magnet furnaces |  |
-| Park-Ohio Holdings (Ajax Tocco Magnethermic) | US | NASDAQ:PKOH | unknown | keep_flagged | Small-mid cap; induction is part of Engineered Products segment; rare-earth melt |  |
-| ULVAC Inc. | Japan | Tokyo Stock Exchange:6728 | unknown | keep | Mid cap; furnace-level supplier, component split unknown. ULVAC order backlog no |  |
-| Ebara Corporation | Japan | Tokyo Stock Exchange:6361 | unknown | keep_flagged |  |  |
+| Atlas Copco (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
+| Ingersoll Rand Inc. | US | NYSE:IR | unknown | keep_flagged | [note kept private] |  |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) | US | Nasdaq:PKOH | unknown | keep_flagged | [note kept private] |  |
+| ULVAC Inc. | Japan | Tokyo Stock Exchange:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | [note kept private] |  |
+| Ebara Corporation | Japan | Tokyo Stock Exchange:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Busch Group (incl. Pfeiffer Vacuum Technology) |  | private | unknown | not_checked |  |  |
 | Inductotherm Group (incl. Consarc) |  | private | unknown | not_checked |  |  |
-| inTEST Corp (Ambrell induction heating) | US | NYSE American:INTT | unknown | drop | Small cap; backlog growing but not attributable to magnet-furnace demand; market |  |
+| inTEST Corp (Ambrell induction heating) | US | NYSE American:INTT | unknown | drop | [note kept private] |  |
 
 ### L6 Phosphine and olefin-derived phosphinic/phosphonic intermediates (`phosphine-alkylation-intermediates`)
 
 - Constraint: Cyanex-type routes depend on phosphine handling and hazardous synthesis; makers not confirmed.
 - Substitution: Phosphorus-chloride/alcohol route extractants (P507, PC88A, D2EHPA) that avoid phosphine (Established, used mainly in China. Circuit redesign needed to switch; separation performance differs for heavy rare earths.); Amine, naphthenic acid or ion-exchange separations (Partial; weaker for heavy rare earths.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Syensqo (Cyanex extractants, ex-Cytec/Solvay) |  | Euronext Brussels:SYENS | unknown | keep_flagged |  |  |
-| Jiangsu Nata Opto-electronic Material |  | SZSE ChiNext:300346 | unknown | drop |  |  |
+| Syensqo (Cyanex extractants, ex-Cytec/Solvay) |  | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown | keep_flagged |  |  |
+| Jiangsu Nata Opto-electronic Material |  | SZSE ChiNext:300346 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 | Entegris |  | Nasdaq:ENTG | unknown | drop |  |  |
 
 ### L6 Continuous pilot and demonstration SX plants (testing facilities) (`pilot-demo-plants-sx`)
@@ -2477,20 +2494,20 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: At least 5-6 operating or planned in the US and Canada (hypothesis).
 - Concentration: Highly fragmented and project-specific; each developer runs its own pilot. The gate is process know-how concentrated in SRC, Hatch, Orbital and a few operators.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Aclara Resources | Canada | TSX:ARA | unknown | keep_flagged |  |  |
-| Ucore Rare Metals | Canada | TSXV:UCU | unknown | keep_flagged |  | funding agreement US Department of War (DoD) 2026-05 |
+| Aclara Resources | Canada | TSX:ARA (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ucore Rare Metals | Canada | [note kept private] | unknown | keep_flagged |  | funding agreement US Department of War (DoD) 2026-05 |
 | Energy Fuels Inc. |  | NYSE American:UUUU | unknown | keep_flagged |  |  |
 | USA Rare Earth, Inc. |  | Nasdaq:USAR | unknown | keep_flagged |  |  |
 | Rare Element Resources Ltd |  | OTC:REEMF | unknown | keep_flagged |  |  |
-| Neo Performance Materials Inc. |  | TSX:NEO | unknown | keep_flagged |  |  |
+| Neo Performance Materials Inc. |  | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Saskatchewan Research Council (Rare Earth Processing Facility, Saskatoon) |  | state_owned | unknown | not_checked |  |  |
 | Hatch Ltd |  | private | unknown | not_checked |  |  |
 | Orbital Engineering, Inc. |  | private | unknown | not_checked |  |  |
 | Momentum Technologies |  | private | unknown | not_checked |  |  |
-| Rainbow Rare Earths Ltd |  | LSE (AIM):RBW | unknown | keep_flagged |  |  |
-| Ramaco Resources, Inc. |  | Nasdaq:METC | unknown | drop |  |  |
+| Rainbow Rare Earths Ltd |  | LSE:RBW (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ramaco Resources, Inc. |  | Nasdaq:METC / Nasdaq:METCB | unknown | drop |  |  |
 
 ### L6 Acid leaching, solvent-extraction circuits and reagents for long-loop recycling (`recycling-hydromet-reagents-equipment`)
 
@@ -2499,14 +2516,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 0 confirmed producing ex-China at commercial scale; 3 under construction or demonstration (Carester, REEcycle, MP Materials line)
 - Concentration: Unknown. Outside China essentially no verified commercial-scale producers yet; China likely holds nearly all operating capacity (hypothesis).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | Large cap, one line only; recycling is planned/early, not yet a producing line | development, manufacture and supply of magnets plus scaled recycling at Mountain Pass Apple 2026-11-06 |
+| MP Materials Corp. | US | NYSE:MP | unknown | keep_flagged | [note kept private] | development, manufacture and supply of magnets plus scaled recycling at Mountain Pass Apple 2026-11-06 |
 | Carester SAS (Caremag) | France | private | unknown | not_checked | Planned, not producing | right to purchase a portion of Caremag oxide output; Carester access to USAR feed from Serra Verde and Round Top USA Rare Earth / LCM Europe 2026-07-23 |
-| REEcycle (merging with Hall Chadwick Acquisition Corp) | US | Nasdaq:HCAC | unknown | not_checked | Pre-commercial |  |
-| Mkango Rare Earths (HyProMag, Maginito, Heraeus Remloy) | UK/Germany/Poland | private | unknown | not_checked | Planned/short-loop; not confirmed maker of this part |  |
+| REEcycle (merging with Hall Chadwick Acquisition Corp) | US | private (merging with Hall Chadwick Acquisition Corp, Nasdaq:HCAC (SPAC; type unknown)) | unknown | not_checked | Pre-commercial |  |
+| Mkango Rare Earths (HyProMag, Maginito, Heraeus Remloy) | UK/Germany/Poland | MKAR (proposed; no exchange or periodic report on file) | unknown | not_checked | Planned/short-loop; not confirmed maker of this part |  |
 | Cyclic Materials | Canada | private | unknown | not_checked | Unverified |  |
-| Ionic Rare Earths | UK/Australia | ASX:IXR | unknown | keep_flagged | Unverified |  |
+| Ionic Rare Earths | UK/Australia | ASX:IXR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Unverified |  |
 | Energy Fuels Inc. | US | NYSE American:UUUU | unknown | drop | Primary separator; recycling of magnets not confirmed |  |
 | American Resources Corp (ReElement Technologies) | US | Nasdaq:AREC | unknown | drop | Minority interest; maker status unconfirmed |  |
 
@@ -2517,13 +2534,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Unconfirmed; China believed dominant (hypothesis).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Syensqo (Cyanex extractants, ex Cytec/Solvay) |  | Euronext Brussels:SYENS | unknown | keep_flagged |  |  |
+| Syensqo (Cyanex extractants, ex Cytec/Solvay) |  | Euronext Brussels:SYENS (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Syensqo SA/ADR (CIK 2004340); not verified as this company)) | unknown | keep_flagged |  |  |
 | Daihachi Chemical Industry (PC88A) | Japan | private | unknown | not_checked |  |  |
 | Luoyang Zhongda Chemical | China | unknown | unknown | not_checked |  |  |
 | Chinese extractant producers and mixer-settler fabricators (GRINM, Baotou Research Institute and others) | China | unknown | unknown | not_checked |  |  |
-| Ucore Rare Metals (RapidSX technology) | Canada | TSXV:UCU | unknown | drop |  | funding agreement US Army Contracting Command-Orlando (DoD)  US$22.4M modified plus US$18.4M Phase 2 |
+| Ucore Rare Metals (RapidSX technology) | Canada | TSXV:UCU (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, another row names TSXV:UCU with Ucore Rare Metals Inc. (CIK 1495651); not verified as this company)) | unknown | drop |  | funding agreement US Army Contracting Command-Orlando (DoD)  US$22.4M modified plus US$18.4M Phase 2 |
 
 ### L6 Dy/Tb oxide-to-metal and alloy metallization (downstream, not an input) (`reo-metallization-furnaces`)
 
@@ -2532,13 +2549,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown. One non-Chinese producer of Dy/Tb metal confirmed today (Energy Fuels' Korean Metals Plant).
 - Concentration: China dominates by hypothesis; ex-China, one confirmed Dy/Tb metal maker.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) | South Korea (plant); US (parent) | NYSE American:UUUU | unknown | not_checked | Only non-Chinese Dy/Tb metal maker confirmed producing today |  |
 | REalloys Inc. (PMTCM, Euclid, Ohio) | US | Nasdaq:ALOY | unknown | keep | Small producer; Dy/Tb metal not confirmed | supply contract Defense Logistics Agency 2026-03-02; right of first offer on facility output U.S. Army; processing arrangement (Dy/Tb metallization pilot, comme |
-| Less Common Metals Ltd (UK) | United Kingdom | Nasdaq:USAR | unknown | keep_flagged | Established merchant metal and alloy maker |  |
+| Less Common Metals Ltd (UK) | United Kingdom | parent Nasdaq:USAR | unknown | keep_flagged | Established merchant metal and alloy maker |  |
 | Chinese metal smelters (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549, China Rare Earth Resources SZSE:000831, Ganzhou and Baotou smelters) | China | public | unknown | keep_flagged |  |  |
-| Neo Performance Materials |  | TSX:NEO | unknown | drop |  |  |
+| Neo Performance Materials |  | TSX:NEO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L6 Tungsten APT and high-purity tungsten powder (`tungsten-apt-powder-rare-earth`)
 
@@ -2547,16 +2564,16 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: unknown
 - Concentration: China about 80% of tungsten supply (Almonty MD&A)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Elmet Group Co. |  | US (listing venue not confirmed in filing quotes):ELMT | unknown | keep_flagged | Only US-owned vertically integrated W/Mo products maker (company claim) | equity investment, concentrate supply, prepayment facility, Springer APT JV Blue Moon Metals 2026-09-11; 4.99% share purchase plus offtake of concentrate and bl |
+| Elmet Group Co. |  | Nasdaq:ELMT | unknown | keep_flagged | Only US-owned vertically integrated W/Mo products maker (company claim) | equity investment, concentrate supply, prepayment facility, Springer APT JV Blue Moon Metals 2026-09-11; 4.99% share purchase plus offtake of concentrate and bl |
 | Global Tungsten & Powders (Plansee Group) |  | private | unknown | not_checked |  |  |
-| Xiamen Tungsten Co. |  | SSE:600549 | unknown | keep_flagged |  |  |
-| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) |  | SZSE:000657 (parent) / 002378 (Zhangyuan) | unknown | keep_flagged |  |  |
-| A.L.M.T. Corp. |  | subsidiary | unknown | keep_flagged |  |  |
-| Masan High-Tech Materials (H.C. Starck Solutions) |  | HOSE/UPCoM Vietnam:MSR | unknown | keep_flagged |  |  |
+| Xiamen Tungsten Co. |  | SSE:600549 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) |  | SZSE:000657 / SZSE:002378 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| A.L.M.T. Corp. |  | parent TYO:5802 | unknown | keep_flagged |  |  |
+| Masan High-Tech Materials (H.C. Starck Solutions) |  | HOSE:MSR (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Kennametal Inc. |  | NYSE:KMT | unknown | drop |  |  |
-| Almonty Industries Inc. |  | NASDAQ (engine record):ALM | unknown | drop |  | offtake, 90% of Sangdong Phase I Global Tungsten & Powders 2026-07-15 4,410,000 MTU total, min 210,000 MTU/yr, about 490M USD per year at current APT price |
+| Almonty Industries Inc. |  | Nasdaq:ALM | unknown | drop |  |  |
 | Blue Moon Metals / Guardian Metal Resources |  | public | unknown | drop |  |  |
 
 ### L6 Large vacuum pumps, vessels and chill-wheel assemblies for strip casters (`vacuum-pumping-chambers-strip-caster`)
@@ -2566,29 +2583,29 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown for pumps; a handful (4-5) of non-Chinese strip-caster builders appear qualified by magnet makers (hypothesis).
 - Concentration: Integrated strip-caster supply outside China appears concentrated in four or five builders (ULVAC, Consarc, ALD, SECO/WARWICK) with Chinese builders supplying domestic makers. Pumps are not concentrated in the same way: a global oligopoly of Atlas Copco, Busch/Pfeiffer, Ebara, ULVAC and Chinese makers, all interchangeable. Hypothesis.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) | Japan | TSE:6728 | unknown | keep | Leading supplier of integrated rare-earth magnet production lines outside China, | purchase_order Evolution Metals & Technologies Corp. (Nasdaq: EMAT) 2026-05-14 unknown |
-| Atlas Copco (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown | keep_flagged | One of the top global vacuum pump groups (hypothesis) |  |
+| ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Leading supplier of integrated rare-earth magnet production lines outside China, | purchase_order Evolution Metals & Technologies Corp. (Nasdaq: EMAT) 2026-05-14 unknown |
+| Atlas Copco (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | One of the top global vacuum pump groups (hypothesis) |  |
 | Pfeiffer Vacuum Technology (Busch Group) | Germany | private | unknown | not_checked |  |  |
-| Ebara Corporation | Japan | TSE:6361 | unknown | keep_flagged |  |  |
+| Ebara Corporation | Japan | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Consarc Corporation (Inductotherm Group) | United States | private | unknown | not_checked |  |  |
-| ALD Vacuum Technologies (AMG Critical Materials) | Germany | subsidiary | unknown | keep_flagged |  |  |
-| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG | unknown | keep_flagged |  |  |
+| ALD Vacuum Technologies (AMG Critical Materials) | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
+| SECO/WARWICK S.A. | Poland | Warsaw Stock Exchange:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Shenyang Guangtai Vacuum Technology | China | unknown | unknown | not_checked |  |  |
 
 ### L6 High-vacuum pumps and hydrogen-safe systems (`vacuum-pumping-systems-melt`)
 
 - Substitution: Oil-sealed rotary vane plus diffusion pumps instead of dry pumps (Works and is cheaper, but risks oil contamination of rare-earth powder and is a hydrogen fire risk. Still used in some Chinese furnaces.); Chinese-made pumps (e.g. Kyky, Beijing Zhongke Keyi and similar, unverified) (Used in China. Western government-backed buyers may avoid them. Not verified in this pass.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Atlas Copco AB (Edwards Vacuum, Leybold) |  | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown | keep_flagged | Largest Western vacuum supplier. Magnet-grade product is not separately confirme |  |
+| Atlas Copco AB (Edwards Vacuum, Leybold) |  | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Largest Western vacuum supplier. Magnet-grade product is not separately confirme |  |
 | Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) |  | NYSE:IR | unknown | keep_flagged | General industrial vacuum. High-vacuum or hydrogen-safe magnet use is not confir |  |
 | Agilent Technologies (Varian vacuum) |  | NYSE:A | unknown | keep_flagged | Small part of Agilent. Use in magnet furnaces is not confirmed. |  |
-| ULVAC Inc. |  | TSE:6728 | unknown | keep | Both pump maker and furnace builder. Backlog not found. |  |
-| Ebara Corporation (incl. Osaka Vacuum) |  | TSE:6361 | unknown | keep_flagged | Magnet use is not confirmed. |  |
-| Shimadzu Corporation |  | TSE:7701 | unknown | keep_flagged | Small part of Shimadzu. Magnet use is not confirmed. |  |
+| ULVAC Inc. |  | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Both pump maker and furnace builder. Backlog not found. |  |
+| Ebara Corporation (incl. Osaka Vacuum) |  | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Magnet use is not confirmed. |  |
+| Shimadzu Corporation |  | TSE:7701 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Shimadzu Corporation/ADR (CIK 1648512); not verified as this company)) | unknown | keep_flagged | Small part of Shimadzu. Magnet use is not confirmed. |  |
 | Busch Group (incl. Pfeiffer Vacuum Technology) |  | private | unknown | not_checked | Private, so no backlog to check. Pfeiffer may still have a minority listing in F |  |
 | IDEX Corp (Gast) |  | NYSE:IEX | unknown | drop | Probably not a relevant maker for furnaces. |  |
 
@@ -2597,14 +2614,14 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Elemental phosphorus is Chinese-dominated (hypothesis) but non-Chinese PCl3/POCl3 trade exists (OEC 2023 snippet: Germany, US, Japan, India, Poland). No shortage evidence.
 - Substitution: Phosphorylation via P2O5 or phosphoric acid (thermal or purified wet-process) instead of PCl3/POCl3 (Possible for some esters (D2EHPA is classically made from P2O5), but P2O5 itself comes from yellow phosphorus; so substitution does not escape the phosphorus root.); Wet-process phosphoric acid based routes (Limited; purity is insufficient for most organophosphorus intermediates without extra purification.); Non-phosphorus extractants (naphthenic acid, amines) or ion exchange (Low near term for full-scale NdPr/Dy/Tb separation.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ICL Group Ltd | Israel | NYSE and TASE:ICL | unknown | keep_flagged | Large cap; converter of P4, product-level makes of chlorides unconfirmed |  |
-| Hubei Xingfa Chemicals Group | China | SSE:600141 | unknown | keep_flagged |  |  |
-| Yunnan Yuntianhua Co | China | SSE:600096 | unknown | keep_flagged |  |  |
-| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | China | SZSE:002895 | unknown | keep_flagged |  |  |
-| Zhejiang Xin'an Chemical Industrial Group | China | SSE:600596 | unknown | keep_flagged |  |  |
-| LANXESS | Germany | XETRA:LXS | unknown | keep_flagged |  |  |
+| ICL Group Ltd | Israel | NYSE:ICL; also listed on TASE (symbol there not recorded) | unknown | keep_flagged | [note kept private] |  |
+| Hubei Xingfa Chemicals Group | China | SSE:600141 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Yunnan Yuntianhua Co | China | SSE:600096 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) | China | SZSE:002895 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Zhejiang Xin'an Chemical Industrial Group | China | SSE:600596 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| LANXESS | Germany | XETRA:LXS (not registered for SEC periodic reports (F-6EF 0001193805-25-000850 2025-06-10); no verified US equity line) | unknown | keep_flagged |  |  |
 | Italmatch Chemicals |  | private | unknown | not_checked |  |  |
 | Taixing Shenlong Chemical and Fu Tong Chemical (China) | China | unknown | unknown | not_checked |  |  |
 
@@ -2613,7 +2630,7 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Same equipment class as magnet-making hydrogen furnaces; no lead-time evidence found.
 - Substitution: Chemical or hydrometallurgical recycling that dissolves magnets in acid (e.g. Cyclic Materials, Solvay, others), skipping HD (Feasible and commercial in places, but gives oxides rather than ready-to-sinter powder; different cost and product.); Mechanical crushing/milling of demagnetised magnets under inert gas (Possible but needs fully demagnetised pieces and gives oxidation-prone powder; HD is the preferred route for sintered magnets.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | HyProMag (Mkango Rare Earths / CoTec JV; HPMS process from Univ. of Birmingham) |  | private | unknown | not_checked |  |  |
 | MP Materials Corp. |  | NYSE:MP | unknown | drop |  |  |
@@ -2624,27 +2641,27 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: No shortage evidence found; multiple interchangeable vendors; fab demand is larger and cyclical. Hypothesis.
 - Substitution: Oil-sealed rotary-vane instead of dry pumps, or liquid-ring and diffusion pumps for sintering (High: interchangeable among vendors and technologies for most duties; dry pumps preferred for cleanliness and powder contamination.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Atlas Copco AB (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / ATCO-B | unknown | keep_flagged |  |  |
-| Ebara Corporation | Japan | TSE:6361 | unknown | keep_flagged |  |  |
-| ULVAC Inc | Japan | TSE:6728 | unknown | keep_flagged |  |  |
-| Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) | US | NYSE:IR | unknown | keep_flagged | Large cap, one line only; no backlog figure retrieved. |  |
+| Atlas Copco AB (Edwards Vacuum, Leybold) | Sweden | Nasdaq Stockholm:ATCO-A / Nasdaq Stockholm:ATCO-B (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ebara Corporation | Japan | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| ULVAC Inc | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) | US | NYSE:IR | unknown | keep_flagged | [note kept private] |  |
 | Busch Group (incl. Pfeiffer Vacuum Technology) | Germany | private | unknown | not_checked |  |  |
 | Kashiyama Industries | Japan | private | unknown | not_checked |  |  |
 | Agilent Technologies (Varian vacuum) | US | NYSE:A | unknown | drop |  |  |
 | IDEX Corp (Gast) | US | NYSE:IEX | unknown | drop | Not a maker of this product at furnace scale. |  |
-| Hanbell Precise Machinery | Taiwan | TWSE:8478 | unknown | drop |  |  |
+| Hanbell Precise Machinery | Taiwan | TWSE:8478 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L7 EV motor and wind-generator decommissioning and take-back logistics (`eol-motor-wind-ev-takeback`)
 
 - Constraint: Large streams arrive late (EU projections to 2030); not yet an organised supply. Hypothesis.
 - Substitution: Mine-derived primary NdPr oxide and metal (Primary supply is far larger today; recycling is a complement, not a replacement, until the 2030s); Post-industrial swarf and production scrap (already available, cleaner) (High; this is where early recyclers actually get feed, e.g. the 10-year Cyclic and Vacuumschmelze deal for magnet production byproducts)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| MP Materials Corp. |  | NYSE:MP | unknown | keep_flagged | Large cap, one line; no backlog figure found in the 10-K or 10-Q text searched. |  |
-| Mkango Resources Ltd (HyProMag) |  | AIM/TSXV (hypothesis):MKA | unknown | keep_flagged |  | feedstock pre-processing spoke sites SC and NV Intelligent Lifecycle Solutions (ILS) |
+| MP Materials Corp. |  | NYSE:MP | unknown | keep_flagged | [note kept private] |  |
+| Mkango Resources Ltd (HyProMag) |  | MKA (listings unpaired: AIM / TSXV); not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12) | unknown | keep_flagged |  |  |
 | American Resources Corp (ReElement Technologies) |  | Nasdaq:AREC | unknown | keep_flagged |  |  |
 | Cyclic Materials |  | private | unknown | not_checked |  | 10-year recycling of magnet production byproducts (Sumter, SC) Vacuumschmelze (VAC) |
 | Intelligent Lifecycle Solutions (ILS) |  | private | unknown | not_checked |  |  |
@@ -2657,29 +2674,29 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 0 confirmed with verified evidence; 2 (ERI, Sims SLS) medium via press/web snippets; 3 listed filers low-confidence (ITAD/e-scrap confirmed, magnet stream not)
 - Concentration: ITAD market led by a few operators (ERI, Sims, Iron Mountain, Ingram Micro, Sage per HPE 10-K); share data not found.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | ERI (Electronic Recyclers International) | US | private | unknown | not_checked | Largest US ITAD/e-scrap network with a named rare-earth partnership; magnet tonn | supply/processing partnership plus ERI investment Cyclic Materials 2026-07-21 |
-| Sims Lifecycle Services (division of Sims Limited) | Australia/US | ASX:SGM | unknown | not_checked | Listed ITAD operator with the clearest listed link to hard-drive magnet pre-sort |  |
-| Iron Mountain Inc (Asset Lifecycle Management) | US | NYSE:IRM | unknown | not_checked | Large cap, one line; hard-drive magnet stream not confirmed. |  |
+| Sims Lifecycle Services (division of Sims Limited) | Australia/US | parent ASX:SGM | unknown | not_checked | Listed ITAD operator with the clearest listed link to hard-drive magnet pre-sort |  |
+| Iron Mountain Inc (Asset Lifecycle Management) | US | NYSE:IRM | unknown | not_checked | [note kept private] |  |
 | Envela Corp (ECHG / DGSE, commercial segment) | US | NYSE American:ELA | unknown | drop | Small US listed e-scrap processor; no evidence it pre-sorts magnet fractions. Li |  |
-| Sibanye-Stillwater (Reldan e-scrap recycling) | South Africa/US | NYSE ADR / JSE:SBSW | unknown | drop | Excluded in practice as maker of magnet fraction; precious-metals e-scrap only. |  |
+| Sibanye-Stillwater (Reldan e-scrap recycling) | South Africa/US | NYSE:SBSW; also listed on JSE (symbol there not recorded) | unknown | drop | Excluded in practice as maker of magnet fraction; precious-metals e-scrap only. |  |
 
 ### L7 Induction power supplies, PLC controls and oxygen/dew-point sensors (`furnace-controls-power-supplies`)
 
 - Constraint: Not researched.
 - Substitution: Furnace builders make their own induction supplies. Any major PLC brand can be swapped in. (High. The parts are standardised and multi-sourced, so substitution is mostly an engineering and requalification effort.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| inTEST Corp (Ambrell induction heating division) |  | NYSE American:INTT | unknown | keep_flagged | Small-cap induction heating specialist. Not confirmed as a supplier to magnet pl |  |
-| Park-Ohio Holdings (Ajax Tocco Magnethermic) |  | NASDAQ:PKOH | unknown | keep_flagged | Mid-size diversified industrial; induction is a part of its business. |  |
-| Neturen Co., Ltd. |  | TSE:5976 | unknown | keep_flagged |  |  |
+| inTEST Corp (Ambrell induction heating division) |  | NYSE American:INTT | unknown | keep_flagged | [note kept private] |  |
+| Park-Ohio Holdings (Ajax Tocco Magnethermic) |  | Nasdaq:PKOH | unknown | keep_flagged | Mid-size diversified industrial; induction is a part of its business. |  |
+| Neturen Co., Ltd. |  | TSE:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Inductotherm Group / Consarc |  | private | unknown | not_checked |  |  |
 | Ultraflex Power Technologies |  | private | unknown | not_checked |  |  |
-| Rockwell Automation |  | NYSE:ROK | unknown | drop | Large cap; one line only. Supply to magnet lines is not confirmed. |  |
-| Tungray Technologies | Singapore | Nasdaq:TRSG | unknown | drop | Micro-cap. It is a weak candidate and not a confirmed maker of this part. No mar |  |
-| Vaisala |  | Nasdaq Helsinki:VAIAS | unknown | drop |  |  |
+| Rockwell Automation |  | NYSE:ROK | unknown | drop | [note kept private] |  |
+| Tungray Technologies | Singapore | Nasdaq:TRSG | unknown | drop | [note kept private] |  |
+| Vaisala |  | Nasdaq Helsinki:VAIAS (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L7 Graphite and molybdenum hot zones, heating elements and insulation for sintering furnaces (`high-purity-graphite-moly-hot-zones-magnet-furnaces`)
 
@@ -2688,17 +2705,17 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Unknown for magnet hot zones; isostatic graphite is concentrated among Japanese, German, US and Chinese makers (hypothesis).
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Toyo Tanso Co., Ltd. | Japan | TSE:5310 | unknown | keep_flagged | Leading isostatic graphite maker. | supply order (nuclear graphite) X Energy  [withheld] order cited by aggregator |
-| Tokai Carbon Co., Ltd. | Japan | TSE:5301 | unknown | keep_flagged | Major special-graphite maker. |  |
-| SGL Carbon SE | Germany | XETRA:SGL | unknown | keep_flagged |  |  |
-| Mersen S.A. (includes Calcarb felt) | France | Euronext Paris:MRN | unknown | keep_flagged |  |  |
-| Entegris, Inc. (POCO Graphite) | US | NASDAQ:ENTG | unknown | keep_flagged |  |  |
-| Ibiden Co., Ltd. | Japan | TSE:4062 | unknown | keep_flagged |  |  |
-| Fangda Carbon New Material Co. | China | SSE:600516 | unknown | keep_flagged |  |  |
+| Toyo Tanso Co., Ltd. | Japan | TSE:5310 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Leading isostatic graphite maker. | [note kept private] |
+| Tokai Carbon Co., Ltd. | Japan | TSE:5301 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Major special-graphite maker. |  |
+| SGL Carbon SE | Germany | XETRA:SGL (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Mersen S.A. (includes Calcarb felt) | France | Euronext Paris:MRN (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
+| Entegris, Inc. (POCO Graphite) | US | Nasdaq:ENTG | unknown | keep_flagged |  |  |
+| Ibiden Co., Ltd. | Japan | TSE:4062 (SEC registration not checked (SEC company_tickers_exchange.json, read 2026-12-12, lists Ibiden Co., Ltd./ADR (CIK 1654508); not verified as this company)) | unknown | keep_flagged |  |  |
+| Fangda Carbon New Material Co. | China | SSE:600516 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Plansee Group (incl. Global Tungsten & Powders) | Austria | private | unknown | not_checked |  |  |
-| Elmet Group Co. | US | ELMT | unknown | not_checked |  |  |
+| Elmet Group Co. | US | Nasdaq:ELMT | unknown | not_checked |  |  |
 | Schunk Carbon Technology | Germany | private | unknown | not_checked |  |  |
 | A.L.M.T. Corp. | Japan | subsidiary | unknown | drop |  |  |
 
@@ -2707,10 +2724,10 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Not researched; shared with superalloy VIM furnaces (Inductotherm/Consarc, Ajax Tocco, others) as hypothesis.
 - Substitution: Other melting routes (arc or resistance melting) or buying finished alloy from Chinese alloy makers (Low for new Western plants that want their own alloy; buying alloy is the practical route.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC Korea, Ltd. (ULVAC Inc.) |  | TSE:6728 | unknown | keep |  | equipment supply, 8 contracts Evolution Metals & Technologies Corp (EMAT) 2026-05-13 |
-| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) |  | NASDAQ:PKOH | unknown | keep |  |  |
+| ULVAC Korea, Ltd. (ULVAC Inc.) |  | parent TSE:6728 | unknown | keep |  | equipment supply, 8 contracts Evolution Metals & Technologies Corp (EMAT) 2026-05-13 |
+| Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) |  | Nasdaq:PKOH | unknown | keep |  |  |
 | inTEST Corp (Ambrell) |  | NYSE American:INTT | unknown | keep_flagged |  |  |
 | Inductotherm Group / Consarc |  | private | unknown | not_checked |  |  |
 | ALD Vacuum Technologies (AMG Critical Materials) |  | subsidiary | unknown | keep_flagged |  |  |
@@ -2720,7 +2737,7 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: Magnets are unlabelled and mix of alloys unknown; separator makers are established and diversified.
 - Substitution: Manual dismantling and hand sorting (Works today and is the current default for end-of-life magnets, but labour-heavy and slow.); Skip sorting: whole-scrap hydrogen processing (HPMS) or shredding with downstream chemical separation (Feasible for swarf and some mixed feed, lowers need for alloy ID but gives mixed-grade output.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | Hitachi High-Tech (Hitachi analytical XRF; also Hitachi magnet-extraction machines) | Japan | subsidiary | unknown | not_checked |  |  |
 | Steinert GmbH | Germany | private | unknown | not_checked |  |  |
@@ -2728,23 +2745,23 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 | Bunting Magnetics | US | private | unknown | not_checked |  |  |
 | Sesotec / Redwave / Pellenc ST | Germany/Austria/France | private | unknown | not_checked |  |  |
 | Cyclic Materials; HyProMag (Mkango-linked); AMP Robotics | Canada/UK/US | private | unknown | not_checked |  |  |
-| Tomra Systems ASA (Tomra Recycling/Mining) | Norway | Euronext Oslo:TOM | unknown | drop |  |  |
-| Metso Corporation | Finland | Nasdaq Helsinki:METSO | unknown | drop |  |  |
+| Tomra Systems ASA (Tomra Recycling/Mining) | Norway | Euronext Oslo:TOM (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
+| Metso Corporation | Finland | Nasdaq Helsinki:METSO (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 | Thermo Fisher Scientific | US | NYSE:TMO | unknown | drop |  |  |
-| Bruker Corporation | US | NASDAQ:BRKR | unknown | drop |  |  |
-| Rigaku Holdings | Japan | TSE:268A | unknown | drop |  |  |
+| Bruker Corporation | US | Nasdaq:BRKR | unknown | drop |  |  |
+| Rigaku Holdings | Japan | [note kept private] | unknown | drop |  |  |
 
 ### L7 Custom vacuum chamber fabrication and engineering capacity (`magnet-line-fabrication-capacity`)
 
 - Constraint: Furnace builders are few and custom-build; capacity not published.
 - Substitution: Buy furnaces from Chinese builders such as Shenyang Guangtai (Technically feasible but conflicts with the goal of a non-China supply chain, and export or sanction exposure applies. Class: hypothesis, per trade-press note on the map record.); Use another furnace maker with adjacent experience (for example Centorr, Solar Manufacturing, TAV, or in-house builds) (Possible for sintering; magnet-specific process experience is thinner. Hypothesis.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | TSE:6728 | unknown | keep_flagged | Likely the main non-China full-line supplier. Not confirmed by a primary source  |  |
-| SECO/WARWICK S.A. (incl. Retech) | Poland | WSE (Warsaw):SWG | unknown | keep_flagged | Listed in Warsaw, small or mid-size, probably overlooked by US investors. Backlo |  |
-| ALD Vacuum Technologies GmbH | Germany | Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
-| PVA TePla AG | Germany | XETRA:TPE | unknown | keep_flagged |  |  |
+| ULVAC, Inc. | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Likely the main non-China full-line supplier. Not confirmed by a primary source  |  |
+| SECO/WARWICK S.A. (incl. Retech) | Poland | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Listed in Warsaw, small or mid-size, probably overlooked by US investors. Backlo |  |
+| ALD Vacuum Technologies GmbH | Germany | parent Euronext Amsterdam:AMG | unknown | keep_flagged |  |  |
+| PVA TePla AG | Germany | XETRA:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Ipsen International | Germany/US | private | unknown | not_checked |  |  |
 | Centorr Vacuum Industries | US | private | unknown | keep_flagged |  |  |
 | Shenyang Guangtai Vacuum Technology | China | private | unknown | not_checked |  |  |
@@ -2756,12 +2773,12 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown. No qualified-supplier list for rare-earth casters found.
 - Concentration: Not quantified. Qualitatively fragmented: several Western and Japanese makers plus many Chinese ones. Hypothesis.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | US | NASDAQ:PKOH | unknown | keep_flagged |  |  |
+| Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) | US | Nasdaq:PKOH | unknown | keep_flagged |  |  |
 | inTEST Corporation (Ambrell precision induction heating) | US | NYSE American:INTT | unknown | keep_flagged |  |  |
 | Inductotherm Group (Inductotherm, Inductoheat, Pillar, Radyne, Consarc) | US | private | unknown | not_checked |  |  |
-| Neturen Co., Ltd. | Japan | Tokyo:5976 | unknown | keep_flagged |  |  |
+| Neturen Co., Ltd. | Japan | Tokyo:5976 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | TRUMPF Huettinger (TruHeat MF) | Germany | private | unknown | not_checked |  |  |
 | Ultraflex Power Technologies; Pillar Induction; Chinese induction power supply builders (unnamed) |  | unknown | unknown | not_checked |  |  |
 
@@ -2772,15 +2789,15 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 1 confirmed non-Chinese full-line vendor (ULVAC) with a named customer; others unconfirmed
 - Concentration: High: a few vendors, with ULVAC the only one confirmed on a current magnet order in SEC filings.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | TSE:6728 | unknown | keep | Only vendor of a full magnet line with documented current customers; conglomerat | equipment supply contracts via ULVAC Korea, 8 contracts 13 May 2026 for vacuum induction melting and continuous vacuum sintering furnaces; 13 further machines o |
+| ULVAC, Inc. | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep | Only vendor of a full magnet line with documented current customers; conglomerat | equipment supply contracts via ULVAC Korea, 8 contracts 13 May 2026 for vacuum induction melting and continuous vacuum sintering furnaces; 13 further machines o |
 | ULVAC Korea, Ltd. | South Korea | subsidiary | unknown | keep |  |  |
-| SECO/WARWICK S.A. | Poland | WSE:SWG | unknown | keep_flagged | Small-cap, backlog about [withheld] is a growing-order-book candidate for the ba |  |
+| SECO/WARWICK S.A. | Poland | WSE:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | [note kept private] |  |
 | NETZSCH (Netzsch-Feinmahltechnik) | Germany | private | unknown | not_checked |  |  |
-| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | Japan | TSE:6277 | unknown | drop | Jet mill maker; not confirmed as a current NdFeB supplier; backlog not found. |  |
+| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | Japan | TSE:6277 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop | Jet mill maker; not confirmed as a current NdFeB supplier; backlog not found. |  |
 | ALD Vacuum Technologies GmbH | Germany | subsidiary | unknown | drop |  |  |
-| PVA TePla AG | Germany | Xetra:TPE | unknown | drop |  |  |
+| PVA TePla AG | Germany | Xetra:TPE (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 
 ### L7 Qualified rare-earth strip-casting furnace builders (delivery slots) (`strip-caster-furnace-builders-capacity`)
 
@@ -2789,10 +2806,10 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: 1 confirmed non-Chinese builder (ULVAC); SECO/WARWICK partially confirmed; ALD and Consarc unconfirmed
 - Concentration: High: ULVAC claims over 70% share in its continuous magnet furnace lines (company claim); Chinese builders serve China.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC, Inc. | Japan | TSE:6728 | unknown | keep_flagged | Dominant ex-China builder; claims more than 70% share in continuous magnet-proce | equipment purchase Evolution Metals & Technologies (EMAT) 2026-05-14 unknown |
-| SECO/WARWICK S.A. (Retech unit) | Poland | Warsaw (WSE):SWG | unknown | keep_flagged | Western challenger; first rare-earth strip caster order is recent | strip casting system order Undisclosed US customer 2026 unknown |
+| ULVAC, Inc. | Japan | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Dominant ex-China builder; claims more than 70% share in continuous magnet-proce | equipment purchase Evolution Metals & Technologies (EMAT) 2026-05-14 unknown |
+| SECO/WARWICK S.A. (Retech unit) | Poland | Warsaw:SWG (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Western challenger; first rare-earth strip caster order is recent | strip casting system order Undisclosed US customer 2026 unknown |
 | Consarc (Inductotherm Group) | United States | private | unknown | not_checked | Unconfirmed |  |
 | Shenyang Guangtai Vacuum Technology | China | private | unknown | not_checked | Supplies Chinese magnet makers (hypothesis) |  |
 | ALD Vacuum Technologies GmbH | Germany | subsidiary | unknown | drop | Unconfirmed |  |
@@ -2804,13 +2821,13 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Qualified makers: Unknown
 - Concentration: Concentrated in a few global vacuum-pump groups; not verified for magnet use.
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
-| ULVAC Inc |  | TSE:6728 | unknown | keep_flagged | Backlog not checked; ULVAC reports order backlog in Japanese results releases (u |  |
-| Atlas Copco AB (Edwards Vacuum, Leybold) |  | Nasdaq Stockholm:ATCO-A | unknown | keep_flagged |  |  |
+| ULVAC Inc |  | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged | Backlog not checked; ULVAC reports order backlog in Japanese results releases (u |  |
+| Atlas Copco AB (Edwards Vacuum, Leybold) |  | Nasdaq Stockholm:ATCO-A (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 | Busch Group (incl. Pfeiffer Vacuum) |  | private | unknown | not_checked |  |  |
 | Ingersoll Rand Inc. |  | NYSE:IR | unknown | drop | Makes vacuum pumps; magnet-furnace use unconfirmed. Backlog figure not extracted |  |
-| Ebara Corporation |  | TSE:6361 | unknown | drop |  |  |
+| Ebara Corporation |  | TSE:6361 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | drop |  |  |
 | Agilent Technologies (Varian vacuum) |  | NYSE:A | unknown | drop |  |  |
 
 ### L7 Water-cooled copper chill wheels (precision copper alloy forgings with internal channels) (`water-cooled-copper-chill-wheels`)
@@ -2818,10 +2835,10 @@ Feed comes from mining [rare-earth-mining-concentrate]. Bastnasite comes from Mo
 - Constraint: No data found; wheels are made in-house or by specialist machine shops by the furnace builders (hypothesis).
 - Substitution: Melt spinning or gas atomisation instead of strip casting (Low for sintered magnets. Melt spinning also uses a cooled wheel, and the parent record rates the substitution as low. Hypothesis.); Other cooled metal wheel materials, such as steel or molybdenum rims on a copper body (Unknown. Not researched.)
 
-| Company | Country | Listing | Market cap | Verdict | Position | Agreements |
+| Company | Country | Listing | [note kept private] | Verdict | Position | Agreements |
 |---|---|---|---|---|---|---|
 | ALD Vacuum Technologies (AMG Critical Materials) |  | subsidiary | unknown | keep_flagged |  |  |
-| ULVAC Inc |  | TSE:6728 | unknown | keep_flagged |  |  |
+| ULVAC Inc |  | TSE:6728 (not in SEC's ticker file (no company of this name in SEC company_tickers_exchange.json, read 2026-12-12)) | unknown | keep_flagged |  |  |
 
 ## Researched nodes: ten attributes
 
@@ -2832,13 +2849,13 @@ Tags give the evidence class of each claim: verified (a fact from a primary sour
 Claims by class: management_projection 1, hypothesis 5, unknown 1 | priority medium
 
 1. **Product**: Permanent-magnet synchronous motors (typically 3-400 kW compressor motors at 15,000-40,000 rpm with active magnetic bearings; EC fan motors of 0.1-10 kW; PM/EC pump motors) using sintered NdFeB rotor magnets, often N-series or higher-temperature M/H/SH grades, built into oil-free centrifugal chiller compressors, EC fans and variable-speed pumps. Grade and exact magnet mass per unit not confirmed.
-2. **Demand growth to 2030**: Unknown for the magnet-bearing motors themselves. Direction is strongly up: Trane reported total backlog of about $12.5B, up about 73% year on year, with data centers named as a key driver. (Backlog figure comes from search-result summaries of Trane's Q3 2026 release; sources conflicted on bookings and revenue, so I did not treat any figure as verified. No 2030 unit forecast for PM chiller motors, EC fans or pump motors was found.) [hypothesis] <https://www.zacks.com/stock/news/3018796/trane-technologies'-q3-earnings-beat-on-strong-commercial-hvac-demand>
-3. **Makers**: 3 makers: 3 not_checked; listed: Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery (TWSE:8478), Magnetic Valley Technology (SSE STAR:688448), Delta Electronics (TWSE:2308), Nidec (TSE:6594), Sanyo Denki (TSE:6516), Regal Rexnord (NYSE:RRX), Franklin Electric (NASDAQ:FELE), Xylem (NYSE:XYL), SKF (public)
+2. [note kept private]
+3. **Makers**: 3 makers: 3 not_checked
 4. **Capacity**: Unknown. No total or by-maker capacity for magnetic-bearing chiller compressors, EC fans or PM pump motors was found. (No filing or release giving unit capacity was found in the single web search and the SEC searches I ran.) [unknown]
 5. **Capacity expansions**: Garrett Motion (Nasdaq:GTX); New oil-free E-Cooling compressor for industrial HVAC and data center cooling; in development and testing, not producing. Award(s) secured from HVAC customers.; adds Unknown; capex Unknown; Production start targeted per Q3 2026 10-Q (date not stated in the quote I read); announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1735707/000173570726000034/gtx-20260930.htm>
 6. **Qualification and lead times**: Chillers must be tested at rated load in factory test stands and meet efficiency and reliability requirements of data center operators; magnetic-bearing compressors need rotor-dynamics validation, bearing-controller software and magnet temperature margins. Garrett says its oil-free E-Cooling compressor is still in development and testing ahead of production, with awards from HVAC customers. Formal lead times not found.; lead time Unknown; the Garrett statement implies multi-year development for a new entrant. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1735707/000173570726000034/gtx-20260930.htm>
 7. **Substitutes**: Induction motors with conventional oil-lubricated or ceramic bearings: Fully feasible today, at lower efficiency and higher maintenance; this is the stated fallback. [hypothesis]; Ferrite or other rare-earth-free PM motors, synchronous reluctance motors: Feasible for fans and pumps; harder for very high-speed compressors. Not confirmed in sources I read. [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: No magnet-specific shortage, allocation or price increase for cooling motors was found. Demand strength (backlog up about 73% at Trane) shows the end market is tight, but that is for whole chillers. [hypothesis] <https://www.zacks.com/stock/news/3018796/trane-technologies'-q3-earnings-beat-on-strong-commercial-hvac-demand>
+8. **Shortage and pricing evidence**: unknown [unknown]
 9. **Inputs (suppliers to the makers)**: Sintered NdFeB magnets, including high-grade grades with dysprosium or terbium grain-bound (component; constrained: yes); High-speed permanent-magnet motors, magnetic bearings and drives for oil-free compressors (component; constrained: unknown); Thin-gauge silicon steel / amorphous or nanocrystalline core material (material; constrained: unknown)
 10. **Expansion equipment**: High-speed rotor balancing, automatic winding and motor test equipment (equipment; constrained: unknown; terminal: Specialised capital equipment, already mapped in cooling chain.)
 
@@ -2848,11 +2865,11 @@ Claims by class: verified 2, hypothesis 9, unknown 1 | priority high
 
 1. **Product**: Brushless DC, torque, frameless and linear motors and electromechanical or electrohydraulic actuators using SmCo (typically 2:17 grades, 250-350 C capable) or high-temperature NdFeB (with Dy/Tb) rotor magnets, qualified to MIL-STD and DFARS 225.7018 origin rules; supplied as motors, actuators, gimbals, fin-actuation systems and guidance units.
 2. **Demand growth to 2030**: Not quantified. Direction is up: munitions and interceptor replenishment (CSIS says Tomahawk, Patriot and THAAD stockpiles could take at least 3 years to replenish) and reported listed-company backlog growth of 14-20% year on year. I found no sourced 2030 CAGR for actuators or SmCo. (Trade-press search snippet (CSIS via press) plus filing backlogs; no forecast document read.) [hypothesis] <https://wtop.com/national/2026/08/us-faces-new-pressure-to-build-weapons-without-chinas-rare-earth-magnets/>
-3. **Makers**: 15 makers: 2 keep_flagged, 13 not_checked; listed: Moog Inc. (NYSE:MOG-A / MOG-B), Allient Inc (formerly Allied Motion) (Nasdaq:ALNT), Curtiss-Wright Corp (NYSE:CW), Woodward, Inc. (NYSE/Nasdaq:WWD), Parker-Hannifin Corp (NYSE:PH), TransDigm Group (NYSE:TDG)
+3. [note kept private]
 4. **Capacity**: Unknown. No source states actuator or motor capacity in units. Demand-side backlog is recorded per maker. (Makers report backlog, not capacity. Constraint is upstream SmCo magnet and samarium supply, not motor assembly.) [unknown]
-5. **Capacity expansions**: MP Materials; $150 million loan to expand processing for samarium (upstream of this part); announced [hypothesis] <https://www.barchart.com/story/news/639430/pentagon-moves-to-secure-rare-earth-metals-for-next-gen-weapons>; REalloys (Terves); Defense Logistics Agency contract for metallothermal samarium and gadolinium production; announced [hypothesis] <https://finance.yahoo.com/sectors/technology/articles/3-defense-stocks-replenish-america-010000101.html>
+5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Programme-level qualification to customer and military standards, then DFARS specialty-metals rules; from 2027 procurement rules are reported to bar covered-country (China) magnets in US defense systems. Changing magnet source normally means requalifying the motor.; lead time Not sourced; typically multi-year for new aerospace and defense programmes (my knowledge). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
-7. **Substitutes**: Alnico or ferrite magnets for non-critical uses: Low for missile fins and gimbals (weaker, bulkier). [hypothesis]; NdFeB with heavy rare earth diffusion instead of SmCo: Medium below about 150-200 C; still Chinese-linked supply and needs requalification. [hypothesis]; Induction or switched-reluctance motors, or hydraulic actuation (no magnets): Low to medium; weight, size and bandwidth penalties. Aura Systems (AUSI) states it is pursuing an alternative to PM motors. [hypothesis]
+7. [note kept private]
 8. **Shortage and pricing evidence**: Shortage: China supplies nearly all samarium; April 2025 export controls squeezed SmCo supply. Arnold stockpiled over a year of samarium; a French stockpile processed via Solvay and Less Common Metals is a stopgap of 'more than a year'. (2026-08) [hypothesis] <https://www.realcleardefense.com/critical-minerals/articles/us-faces-new-pressure-to-build-weapons-without-chinas-rare-earth-magnets-2026-08-04>; Shortage: Woodward 10-K: certain rare earth metals and components containing them may be subject to greater supply constraints. (2026-11-19) [verified] <https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm>; Shortage: Allient lists rare earth magnets as a raw material it purchases (sole-source language in filing). (2026-11) [verified] <https://www.sec.gov/Archives/edgar/data/46129/000110465926122681/alnt-20260930x10q.htm>; Pricing: Magnets are a small share of weapon cost, so defense primes can absorb higher magnet prices; pricing power sits mostly with the magnet and samarium suppliers, not the motor makers. (2026-08-04) [hypothesis] <https://www.realcleardefense.com/critical-minerals/articles/us-faces-new-pressure-to-build-weapons-without-chinas-rare-earth-magnets-2026-08-04>
 9. **Inputs (suppliers to the makers)**: Samarium-cobalt magnets (component; constrained: yes); Sintered NdFeB magnets (component; constrained: yes); Samarium oxide and metal (material; constrained: yes)
 10. **Expansion equipment**: Motor stator winding and rotor assembly equipment (equipment; constrained: unknown)
@@ -2863,7 +2880,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 8 | priority hi
 
 1. **Product**: Permanent-magnet synchronous traction motor, roughly 60 to 300+ kW per passenger-car motor, using sintered NdFeB high-coercivity (heat-resistant) grades with Dy/Tb grain-boundary diffusion, delivered as stator, rotor and housing or integrated with inverter and gearbox as an electric drive unit. Magnet mass per motor of about 1 to 3 kg is my estimate (hypothesis).
 2. **Demand growth to 2030**: Not quantified from a primary source. Direction is up: MP Materials 10-K names traction motors in passenger and commercial xEVs as the first listed rare-earth end market. China passenger-car drive-motor installs by FinDreams were 3.81M sets in 2025 (25.6% share) per Gasgoo; FinDreams share fell to about 20% in Jan-Aug 2026 as the market fragments. No 2030 unit forecast found. (Directional only. A 2030 volume figure was not found in SEC filings or in the two web searches. Hybrid and EV growth outside China, and a shift to rare-earth-free or reduced-magnet motors, are the two swing factors.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm>
-3. **Makers**: 20 makers: 4 keep, 15 keep_flagged, 1 not_checked; listed: BorgWarner Inc. (NYSE:BWA), Tesla, Inc. (NASDAQ:TSLA), Lucid Group (NASDAQ:LCID), Dauch Corp (formerly American Axle and Manufacturing) (NYSE:AXL), Magna International (Magna Powertrain eDrive) (NYSE/TSX:MGA), Allient Inc. (NASDAQ:ALNT)
+3. [note kept private]
 4. **Capacity**: Global capacity not found. China passenger-car installs: FinDreams 3.81M motor sets in 2025 (25.6% share). Allient reports $232.9M total motor-business backlog at 2025 year-end (all end markets, not traction only). (No filing states a global traction-motor capacity. Automaker in-house makers dominate China volume; supplier capacity is mostly undisclosed.) [hypothesis] <https://autonews.gasgoo.com/articles/market-industry/2057335012096139265>
 5. **Capacity expansions**: Sona Comstar (NSE:SONACOMS); EV capex raised to Rs 1,200 crore (secondary report); Rs 1,250 crore traction motor contract for two electric two-wheeler programmes (Oct 2026 report); announced [hypothesis] <https://www.autocarpro.in/news/sona-comstar-raises-capex-to-rs-1200-crore-for-ev-biz-116802?amp=1>
 6. **Qualification and lead times**: Automotive process and product validation (IATF 16949, PPAP), 2-3 year program sourcing, then magnet and winding qualification for temperature, demagnetisation and NVH. Magnet supplier is locked per program, so changing grade or source needs revalidation (my knowledge, hypothesis).; lead time Program award to start of production about 2-3 years; new motor plant 12-24 months (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1062231/000106223126000020/dch-20251231.htm>
@@ -2896,7 +2913,7 @@ Claims by class: hypothesis 5, unknown 1 | priority high
 3. **Makers**: 18 makers: 6 keep_flagged, 12 not_checked; listed: Yaskawa Electric (TSE:6506), Fanuc (TSE:6954), Nidec Corporation (TSE:6594), Regal Rexnord (Kollmorgen and Altra brands) (NYSE:RRX), Allient Inc (Nasdaq:ALNT), Harmonic Drive Systems (TSE:6324)
 4. **Capacity**: Unknown. No total or by-maker servo motor or humanoid-actuator capacity figure was found. (Not searched beyond SEC phrases; no primary source read.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
-6. **Qualification and lead times**: Customer qualification of motor plus drive plus encoder as a system: torque ripple, thermal derating and demagnetization margin (magnet grade/Dy content), IP rating, [withheld] month design-in for OEM robots; automotive and machine-tool customers typically require multi-year qualification. Humanoid actuators are still in prototype/pilot qualification.; lead time Not found; typical 6-18 months to qualify a new motor supplier (own knowledge). [hypothesis]
+6. [note kept private]
 7. **Substitutes**: Induction or ferrite/reluctance motors for low-end drives: Feasible for low-performance or cost-driven drives; poor for compact high-torque robot joints (larger, heavier, less efficient). [hypothesis]; Heavy-rare-earth-free or reduced-Dy NdFeB (grain-boundary diffusion), SmCo, or magnet-free synchronous reluctance and wound-rotor designs: Reduced-Dy is in production; magnet-free options are research or early commercial and cost torque density. [hypothesis]
 8. **Shortage and pricing evidence**: Shortage: Regal Rexnord states many of its products contain key materials such as rare earth magnets and that China placed export controls on certain magnets (from the map record; not re-read in this pass). [hypothesis] <https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=regal+rexnord>
 9. **Inputs (suppliers to the makers)**: Sintered NdFeB permanent magnets (servo grades) (component; constrained: yes); High-resolution optical/magnetic encoders and resolvers (component; constrained: unknown); IGBT/SiC power modules and microcontrollers for servo drives (component; constrained: unknown); Precision reducers (strain-wave and cycloidal gears) (component; constrained: unknown); Electrical steel laminations for stators (material; constrained: no; terminal: Commodity material.)
@@ -2907,13 +2924,13 @@ Claims by class: hypothesis 5, unknown 1 | priority high
 Claims by class: hypothesis 7, unknown 1 | priority high
 
 1. **Product**: Permanent-magnet synchronous generator (PMSG) for a wind turbine nacelle: direct-drive (low speed, 6-20+ MW offshore, roughly 3-6 t NdFeB per MW class varies by design; figure not verified) or medium-speed with a single-stage gearbox (higher speed, smaller magnet mass). Rotor carries arrays of sintered NdFeB magnet poles (typically N40-N48 class with Dy/Tb-lean or Dy-free grades, coated, glued or bolted in modules), stator of laminated electrical steel with copper windings (vacuum pressure impregnated), and bearings. Medium voltage output.
-2. **Demand growth to 2030**: Not quantified from a verified source. Direction: Chinese tender volumes were 120.9 GW for 10 OEMs in 9M2026 (-5.2% y/y), so near-term demand is flat-to-down in China; offshore and export are the PM-intensive growth pockets. Map notes IEA expects Europe to hold about half of global wind magnet scrap by 2030. (Chinese press summary of 9M2026 bid awards; no primary 2030 forecast read in this pass.) [hypothesis] <https://news.10jqka.com.cn/20261209/c682674563.shtml>
-3. **Makers**: 10 makers: 7 keep_flagged, 3 not_checked; listed: Goldwind (Xinjiang Goldwind Science & Technology) (SZSE / HKEX:002202 / HKEX:2208), Mingyang Smart Energy (SSE:601615), Windey Energy (Zhejiang Windey / Yunda) (SZSE:300772), Sany Renewable Energy (SSE STAR:688349), Shanghai Electric Wind Power (Dianqi Fengdian) (SSE STAR:688660), Siemens Gamesa Renewable Energy (subsidiary)
+2. [note kept private]
+3. [note kept private]
 4. **Capacity**: Unknown. Generator capacity is not reported separately; it is bounded by turbine OEM nacelle output. Magnet demand for wind is the relevant constraint, not generator assembly. (No source found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Generator is type-certified together with the turbine (IEC 61400, DNV/GL type certification); an offshore platform takes multiple years of prototype and field testing. Magnet suppliers need to qualify grade, coating and corrosion tests with the OEM. Lead time for new generator supplier: years (hypothesis).; lead time Years for offshore; exact figure not found [hypothesis]
 7. **Substitutes**: Geared turbines with doubly-fed induction or induction generators (almost no rare earth): High; this is the Vestas/GE onshore mainstream; lower efficiency and gearbox reliability issues; cannot match direct-drive in the largest offshore sizes easily. [hypothesis]; Electrically excited synchronous generators / wound-rotor (rare-earth-free): Medium; heavier and costlier, being developed by several OEMs [hypothesis]; Superconducting generators: Developmental [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: Siemens Gamesa/Envision/Goldwind magnet-dependency: China export licensing of magnets creates supply risk for PM wind generators (map constraint). No wind-specific allocation or price rise found in this pass. [hypothesis] <https://finance.ifeng.com/c/8rRchNsuDI4>; Pricing: Chinese press (Dec 2026) says turbine prices have stopped falling and the industry has shifted from price competition to delivery competition; not generator-specific. [hypothesis] <https://news.10jqka.com.cn/20261209/c682674563.shtml>
+8. **Shortage and pricing evidence**: unknown [unknown]
 9. **Inputs (suppliers to the makers)**: Sintered NdFeB magnets (component; constrained: yes); Electrical steel laminations for stator (material; constrained: unknown); Copper winding wire/bar (material; constrained: unknown; terminal: Commodity); Large main bearings for direct-drive generators (component; constrained: unknown)
 10. **Expansion equipment**: Winding and vacuum pressure impregnation equipment (equipment; constrained: unknown)
 
@@ -2922,13 +2939,13 @@ Claims by class: hypothesis 7, unknown 1 | priority high
 Claims by class: verified 1, management_projection 2, hypothesis 7 | priority medium
 
 1. **Product**: Melt-spun (rapidly quenched) isotropic NdFeB powder; compression- or injection-bonded magnets in polymer binder; hot-pressed and die-upset (hot-deformed) fully dense anisotropic magnets in ring or arc form. Exact grades not confirmed.
-2. **Demand growth to 2030**: Unknown for this niche. Neo says Magnequench revenue rose 42% year over year in Q3 2026 on record bonded magnet volumes. EM&T cites about +50% ex-China magnet demand growth by 2035 (all magnet types). (Search snippet of Neo release (not opened) and EM&T presentation quoting IEA. No bonded-specific 2030 forecast found.) [hypothesis] <https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/>
-3. **Makers**: 5 makers: 1 keep, 3 keep_flagged, 1 not_checked; listed: Neo Performance Materials (Magnequench) (TSX:NEO), Daido Steel / Daido Electronics (TSE:5471), Evolution Metals & Technologies Corp. (Korean operating companies) (Nasdaq:EMAT), Arnold Magnetic Technologies (subsidiary)
-4. **Capacity**: Unknown in total. Only confirmed figure: EM&T [withheld] t/y of magnet capacity operating in Korea (bonded and sintered combined), with a [withheld] t/y target for [withheld]6E and a [withheld] t/y target 2028-30E. (EM&T management presentation; no Neo, Daido or Chinese bonded capacity figure found.) [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm>
-5. **Capacity expansions**: Neo Performance Materials (TSX:NEO); Begins commercial production in Europe (Magnequench); European Integrated Magnet Project selected for EUR 126M grant; unknown [hypothesis] <https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/>; Evolution Metals & Technologies (Nasdaq:EMAT); Korea expansion to 10,000 t/y using 13 ULVAC lines (mostly sintered); 55,000 t/y planned US campus; adds 9,000 t/y Korea 2026E target; 55,000 t/y US; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm>; Remloy (recycled alloy powder, Bitterfeld, Germany); Melting-based recycling plant producing NdFeB alloy powders for the bonded and hot-deformed markets; unknown [verified] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm>
+2. [note kept private]
+3. [note kept private]
+4. [note kept private]
+5. [note kept private]
 6. **Qualification and lead times**: Automotive, appliance and industrial motor customers require multi-year part qualification; melt-spun powder grades are tied to patents and process know-how. Specific lead times not found.; lead time Unknown; typically 1-3 years (hypothesis, from the sintered-magnet node on the map) [hypothesis]
 7. **Substitutes**: Ferrite bonded magnets: Cheap but much weaker; needs larger motors [hypothesis]; Sintered NdFeB: Stronger but needs more Dy/Tb, tooling and machining; unsuitable for complex shapes [hypothesis]; SmCo or iron nitride: Costly or not yet commercial [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: Neo guidance raised to $180-185M adjusted EBITDA for 2026 from $140-150M, with Magnequench revenue +42% YoY. This is a sign of strong demand, not a documented shortage. No backlog, order book or book-to-bill figure was found. [hypothesis] <https://investornews.com/member_news/neo-performance-materials-reports-third-quarter-2026-results/>
+8. **Shortage and pricing evidence**: unknown [unknown]
 9. **Inputs (suppliers to the makers)**: Melt-spun NdFeB ribbon (rapidly quenched powder) (material; constrained: yes); NdPr metal and NdFeB alloy (material; constrained: unknown)
 10. **Expansion equipment**: Melt-spinning (rapid solidification) equipment (equipment; constrained: unknown); Hot-press and die-upset equipment (equipment; constrained: unknown)
 
@@ -2938,7 +2955,7 @@ Claims by class: verified 2, hypothesis 5, unknown 1 | priority medium
 
 1. **Product**: Finished NdFeB or SmCo magnet parts: ground to drawing tolerance, coated (Ni-Cu-Ni, epoxy, Al or Zn), optionally Dy/Tb-diffused, magnetised or supplied unmagnetised. Specs: dimensional tolerance, coating thickness and salt-spray/PCT corrosion hours, coercivity (Hcj) grades such as 42SH to 48UH, and batch traceability.
 2. **Demand growth to 2030**: Not found as a separate figure. It follows magnet demand; the engine's map record cites about 250 kt of NdFeB demand in 2024, and finishing demand tracks that. No 2030 growth figure was confirmed in this pass. (Not quantified for this step; refer to the sintered-ndfeb-magnets node. GBD share of high-grade magnets is rising (hypothesis).) [unknown]
-3. **Makers**: 9 makers: 8 keep_flagged, 1 not_checked; listed: JL Mag Rare-Earth Co., Ltd. (SZSE / HKEX:300748 / 6680), Shin-Etsu Chemical (TSE:4063), TDK Corporation (TSE:6762), Ningbo Yunsheng Co. (SSE:600366), Beijing Zhong Ke San Huan High-Tech (SZSE:000970), Chengdu Galaxy Magnets (SZSE:300127)
+3. [note kept private]
 4. **Capacity**: Unknown for finishing as a stand-alone step. Finishing is bundled with magnet capacity. JL Mag has about 40,000 t/y magnet capacity at end-2025 with a 20,000 t Baotou plant under construction (web snippet, unverified). (One web search plus SEC full-text. No filing was opened that states finishing or GBD capacity. USA Rare Earth's installed Stillwater finishing lines come from the map record, not from a document I read.) [hypothesis] <https://news.metal.com/newscontent/103884658-JL-MAG-Rare-Earth-Q1-2026-Revenue-Up-161-YoY-Net-Profit-Surges-201-Cash-Flow-Doubles>
 5. **Capacity expansions**: JL Mag Rare-Earth; Baotou green manufacturing facility of 20,000 t/y, under construction; company targets 60,000 t by 2027; under_construction [hypothesis] <https://news.metal.com/newscontent/103884658-JL-MAG-Rare-Earth-Q1-2026-Revenue-Up-161-YoY-Net-Profit-Surges-201-Cash-Flow-Doubles>; USA Rare Earth (Nasdaq:USAR); First finishing line installed at Stillwater, second expected by end of 2026 (from map record; not re-verified here); unknown [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
 6. **Qualification and lead times**: Automotive (IATF 16949 and PPAP), defense (traceability, domestic content) and wind customers audit the finishing line: coating adhesion, corrosion testing (salt spray, pressure-cooker), Hcj uniformity after GBD, dimensional capability. Typical lead time about 1 to 3 years, taken from the map record for magnets.; lead time 1-3 years (map record) [hypothesis]
@@ -2953,7 +2970,7 @@ Claims by class: verified 3, management_projection 5, hypothesis 9 | priority hi
 
 1. **Product**: Sintered NdFeB magnet blanks and finished parts, grades N to 54, M, H, SH, UH, EH and AH (intrinsic coercivity 12 to 35 kOe, operating to 80 to 230 C), Dy/Tb-lean via grain-boundary diffusion, Ni-Cu-Ni or epoxy coated, arcs, blocks and rings, magnetised or not; roughly 28 to 32 wt% rare earth (Nd, Pr, 0 to 10% Dy/Tb), about 1% boron, balance iron.
 2. **Demand growth to 2030**: Not found in a primary source. Hypothesis: global NdFeB magnet demand growing at roughly 8 to 10 percent a year from about 200 to 250 kt in 2025 toward 300 to 400 kt by 2030, with robotics named as the fastest-growing driver. Chinese output alone was about 330 kt in 2025 (SMM). (China production estimate 330,000 t in 2025 (SMM) is trade-press. IperionX's 20-F says oxide demand for NdFeB is forecast to grow strongly through 2040 with robotics the largest driver by 2040 (company-cited forecast). No 2030 tonnage located.) [hypothesis] <https://news.metal.com/newscontent/103696189-2025-ndfeb-market-cost-pressures-and-export-policy-shiftssmm-analysis>
-3. **Makers**: 18 makers: 5 keep, 8 keep_flagged, 5 not_checked; listed: JL Mag Rare-Earth Co., Ltd. (SZSE and HKEX:300748 / 6680), Ningbo Yunsheng Co., Ltd. (SSE:600366), Beijing Zhong Ke San Huan High-Tech Co. (SZSE:000970), Yantai Zhenghai Magnetic Material Co. (SZSE:300224 (unverified)), Chengdu Galaxy Magnets Co. (SZSE:300127), Anhui Earth-Panda Advanced Magnetic Material Co. (public)
+3. [note kept private]
 4. **Capacity**: China: installed sintered capacity estimates range 380,000 t (Skillings) to 600,000 t (Asian Metal); output about 330,000 t in 2025 (SMM) or 340-350 kt (other). Ex-China is a small fraction: Neo Narva 2,000 t/y initial (5,000 t planned phase 1), VAC Hanau (not found), Japanese makers (not found), MP Independence (early commercial, 1,000 t/y design) and USA Rare Stillwater (first commercial sales Q3 2026). (Chinese totals vary by blank vs finished and nameplate vs operating; all from trade press snippets I could not open.) [hypothesis] <https://www.skillings.net/rare-earths-supply-chain-2026-magnet-capacity-reaches-300000-tonnes/>
 5. **Capacity expansions**: MP Materials (NYSE:MP); Independence (Fort Worth TX) metal, alloy and magnet plant commissioning; 10X facility in Northlake, Texas, under construction since spring 2026; heavy rare earth refining extension; $150M samarium project loan from DoW (Aug 2025); GM magnetic precursor sales begun; adds 10X: stated target 10,000 t/y of magnets (company statements, not read in the 10-Q excerpt); Independence 1,000 t/y design; capex not found in text read; 10X construction began spring 2026; Independence on industrial-scale equipment; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; USA Rare Earth (Nasdaq:USAR); Stillwater, Oklahoma magnet plant achieved first commercial magnet sales (Q3 2026); broke ground on metals and magnets facility in Blacksburg, South Carolina; owns Less Common Metals (UK) with planned LCM plant in France; CHIPS Act award agreements June 2026; January 2026 plan reported at 10,000 t/y NdFeB magnets backed by $1.6bn; adds 10,000 t/y NdFeB magnets (reported plan); capex $1.6bn funding package (press); Stillwater commercial sales 2026; Blacksburg groundbreaking 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/exhibit991-earningsrelease.htm>; Neo Performance Materials (TSX:NEO); Narva, Estonia NdFeB plant opened Sept 2025; shipping qualified sintered magnets to a Tier 1 EV traction customer; phase 1 nameplate 2,000 t/y to expand to 5,000 t/y; possible phase 2 5 to 15 kt/y with no committed site; Silmet Dy and Tb oxide line commissioned; adds 2,000 t/y initial, 5,000 t/y phase 1; capex not found; opened 19 Sept 2025; completed [management_projection] <https://projectblue.com/blue/news-analysis/1321/neo-performance-materials-opens-narva-ndfeb-magnet-production-facility>; JL Mag Rare-Earth (SZSE:300748); Expansion from 40,000 t/y high-performance magnet capacity (2025) to 60,000 t/y by end of 2027; adds 20,000 t/y; capex not found; end 2027; announced [management_projection] <https://www.asianmetal.com/news/2306079/JL-MAG-posts-record-rare-earth-magnet-sales-in-2025>; Northern Zhaobao (China Northern Rare Earth JV); Sintered NdFeB trial production completed Oct 2025, target 3,000 t/y; adds 3,000 t/y; capex not found; 2025; under_construction [management_projection] <https://rareearthexchanges.com/?p=14300>
 6. **Qualification and lead times**: Automotive and wind customers qualify the magnet grade, coating, dimensional tolerance, Dy/Tb content and traceability; PPAP-style qualification plus motor validation. Defense needs DFARS-compliant, non-Chinese-origin material through the oxide level. MP Materials reports delivering magnets for customer qualification and regulatory testing in 2026 and began trial production of automotive-grade sintered NdFeB at Independence.; lead time Hypothesis: 12 to 36 months for automotive and wind; vacuum sintering and jet-mill equipment lead times of 9 to 18 months (not verified). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000047/mpmcq22026er.htm>
@@ -2968,11 +2985,11 @@ Claims by class: verified 6, hypothesis 11 | priority high
 
 1. **Product**: Sintered samarium-cobalt permanent magnets, mainly Sm2Co17 (2:17, energy product about 24-33 MGOe, maximum use temperature 300-350 C; high-temperature variants to about 500 C) and SmCo5 (1:5, about 16-24 MGOe), delivered as machined, coated, magnetised blocks, rings, arcs and discs or as magnet assemblies; feed is samarium metal (99.5%+), cobalt metal and iron, copper and zirconium additions.
 2. **Demand growth to 2030**: Industry-report estimates of the SmCo market: about 4% a year to 2030 (USD 436m in 2023 to USD 575m in 2030); defense, drone and humanoid-robot demand is not captured and could grow faster. (Paid market-research snippets seen through web search only; figures were not opened and capacity-side numbers are missing. China also export-controls samarium, so supply, not demand, may set volumes.) [hypothesis] <https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Samarium-Cobalt-Magnet-Research-41808431>
-3. **Makers**: 9 makers: 1 keep, 3 keep_flagged, 5 not_checked; listed: Arnold Magnetic Technologies (RECOMA SmCo) (NYSE:CODI), Shin-Etsu Chemical (TSE:4063), TDK Corporation (TSE:6762), Daido Steel (Daido Electronics) (TSE:5471), Chinese SmCo makers (Zhong Ke San Huan SZSE:000970, Ningbo Yunsheng SSE:600366, Yantai Zhenghai SZSE:300224, Chengdu Galaxy SZSE:300127, Hunan Hengchuang and others) (public)
+3. [note kept private]
 4. **Capacity**: Unknown. Global SmCo output is likely in the low thousands of tonnes a year, mostly Chinese (my estimate, not sourced). Non-Chinese capacity is a few hundred tonnes at most. (No source found with producer-level tonnage. Search budget exhausted; none of the SEC filings state SmCo tonnage.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm>
-5. **Capacity expansions**: Energy Fuels (acquiring Vacuumschmelze, VAC); Agreement to buy VAC (VACOMAX SmCo and VACODYM NdFeB magnets, plants in Germany, Finland, Slovakia, US, China, India distribution) from Ara Partners for about USD 1.9bn (USD 718m cash plus 65.853m new shares at USD 16.12). Completion targeted early 2027 (press report); 8-K of 13 Oct 2026 says closing conditions remain.; adds None; ownership change giving a mine-to-magnet chain; capex USD 1.9bn deal value (press); USD 250m Goldman Sachs term loan commitment (press); announced June 2026, close targeted early 2027; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm>; MP Materials; Samarium oxide production build-out funded by a USD 150m Department of War loan (Samarium Project Loan, August 2025); SmCo magnets would be a downstream use.; adds unknown; capex USD 150m loan; unknown; announced [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000047/mpmcq22026er.htm>; USA Rare Earth; Stillwater, Oklahoma magnet plant (main NdFeB, company says it addresses SmCo defense procurement rules) plus acquired Less Common Metals (UK metals and alloys, samarium metal used but supply-limited) and a planned LCM France facility.; adds unknown; capex unknown; unknown; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; Ramaco Resources; MOU to supply customised oxide blends including samarium to Mulberry Industries, a US maker of NdFeB, SmCo and AlNiCo magnets.; adds unknown; capex unknown; unknown; announced [verified] <https://www.sec.gov/Archives/edgar/data/1687187/000121390025124900/ea027076501ex99-1_ramaco.htm>
+5. [note kept private]
 6. **Qualification and lead times**: Defense and aerospace parts need customer and prime-contractor qualification of the exact magnet grade, process route and plant (aerospace quality systems, material traceability, magnetic-property and temperature-stability testing, often drawings that fix the supplier). US Department of War procurement rules are moving to bar SmCo and NdFeB magnets mined, refined, separated, melted or produced in China or other covered countries, so origin of samarium and cobalt must be documented.; lead time Typically 6-24 months to qualify a new source for defense or aerospace programs; new furnaces and presses take 12-24 months to commission (hypothesis, own knowledge). SmCo heat treatment alone takes days per batch. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000121390026100190/ea030552601ex99-1.htm>
-7. **Substitutes**: Sintered NdFeB with dysprosium or terbium (up to about 200-220 C grades): Partial. Works in many motors up to about 200 C but loses strength above that and needs the heavy rare earths China also controls; cannot replace SmCo in 250-350 C or high-reliability uses. [hypothesis]; Alnico (aluminium-nickel-cobalt) magnets: Partial. Very good temperature stability but much lower coercivity and strength; also cobalt-dependent; used in some sensors and instruments. [hypothesis]; Ferrite or iron-nitride (for example Niron) magnets: Low for defense uses today; weaker and larger. Iron-nitride is early in commercial production. [hypothesis]; Redesign to induction or wound-field motors, or electromagnets: Possible in some motors at a cost in size, weight and efficiency; unlikely for missile and flight-control actuators. [hypothesis]
+7. [note kept private]
 8. **Shortage and pricing evidence**: Shortage: China added samarium to its export-control list (April 2025); controls were suspended for a year in November 2025 and market participants were watching 10 November 2026 for reintroduction. Current status after that date not confirmed. [hypothesis] <https://www.fastmarkets.com/insights/chinas-looming-november-export-controls-test-rare-earth-refining-recycling-ambitions/>; Shortage: Samarium prices outside China have decoupled: Platts-type North American CIF prices around USD 800/kg (August) against low single-digit USD per kg in China historically; a promotional article claims a 346x premium (low reliability). [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/090926-factbox-chinas-export-controls-weigh-on-global-critical-minerals-supply>; Shortage: Western magnet makers report raw-material shortages: USA Rare Earth says participants face higher costs, delays and difficulty obtaining dysprosium, samarium and gadolinium, and that samarium metal availability for its UK subsidiary Less Common Metals has been limited. [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; Shortage: Allegro Microsystems says Chinese export restrictions including samarium have disrupted its ability to reliably source materials for magnetic sensors. [verified] <https://www.sec.gov/Archives/edgar/data/866291/000119312526233537/algm-20260327.htm>; Shortage: Arnold advises SmCo and NdFeB users to plan for continued disruption through 2026 and says it has secured non-Chinese samarium and cobalt, with SmCo made in Switzerland and Thailand. [hypothesis] <https://www.arnoldmagnetics.com/blog/chinas-rare-earth-export-delays-2025-2026-magnet-supply-chain-outlook/>; Pricing: Non-Chinese samarium sellers can charge large premiums; MP Materials was lent USD 150m by the Department of War specifically to build samarium oxide production, a signal that the government treats samarium as a gap. [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
 9. **Inputs (suppliers to the makers)**: Samarium oxide and samarium metal (material; constrained: yes); Cobalt metal and samarium-cobalt alloy feed (raw_material; constrained: yes); SmCo swarf recycling and alternatives (process; constrained: unknown)
 10. **Expansion equipment**: Samarium metal reduction and distillation furnaces and vacuum induction melting for SmCo alloy (equipment; constrained: unknown); Magnet manufacturing equipment for SmCo (jet mills, magnetic field presses, vacuum sintering and heat-treat furnaces) (equipment; constrained: unknown); SmCo grinding, coating, plating and magnetising (process; constrained: no; terminal: Generic machining and finishing)
@@ -2984,12 +3001,12 @@ Claims by class: verified 1, management_projection 1, hypothesis 7 | priority me
 
 1. **Product**: Refined cobalt metal, about 99.8% Co minimum (alloy-grade or electrolytic cathode, rounds, briquettes, cut pieces), low sulfur, carbon and trace impurities; used to make Sm-Co master alloy or ingot. Content is about 50-66% cobalt by mass of the magnet (hypothesis).
 2. **Demand growth to 2030**: Cobalt overall: DRC quotas cap 2026 and 2027 exports at 96,600 t per year, about half of 2024 exports; SmCo cobalt demand growth is unknown (small share of total) (Search snippet only; no SmCo-specific cobalt tonnage found. DLA stockpile buying up to $900M of alloy-grade cobalt from Glencore adds a defense-driven demand.) [hypothesis] <https://www.argusmedia.com/en/news-and-insights/latest-market-news/2903231-us-aims-to-grow-mineral-stockpile>
-3. **Makers**: 8 makers: 1 keep, 6 keep_flagged, 1 not_checked; listed: Vale Base Metals (Vale S.A.) (NYSE:VALE), Glencore (LSE:GLEN), CMOC Group (HKEX/SSE:3993.HK), Umicore (Euronext Brussels:UMI), Sumitomo Metal Mining (TSE:5713), Zhejiang Huayou Cobalt (SSE:603799)
+3. [note kept private]
 4. **Capacity**: Unknown for alloy-grade cobalt specifically. Vale refined 973 t cobalt metal at Port Colborne and 2,266 t cobalt rounds at Long Harbour in 2025. (Vale 20-F for 2025. Other makers' capacity not retrieved.) [verified] <https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm>
 5. **Capacity expansions**: Electra Battery Materials; Cobalt refinery in Ontario, battery-grade cobalt sulfate; amended cooperation with Positive pCAM facility (Nov 2026); unknown [management_projection] <https://www.sec.gov/Archives/edgar/data/1907184/000117184326007502/exh_991.htm>; Glencore (DLA); US Defense Logistics Agency stockpile cobalt contract up to $900M over five years; announced [hypothesis] <https://www.argusmedia.com/en/news-and-insights/latest-market-news/2903231-us-aims-to-grow-mineral-stockpile>
 6. **Qualification and lead times**: Defense SmCo buyers need traceable non-Chinese material; magnet makers qualify a cobalt source by chemistry and lot certification. Specific lead times not found.; lead time unknown [hypothesis]
 7. **Substitutes**: Cobalt-free permanent magnets (NdFeB, ferrite) for lower temperatures: Not a substitute at above 150-200 C; SmCo is chosen for temperature stability [hypothesis]; Recycled cobalt from SmCo swarf and superalloy scrap: Partly feasible; unquantified [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: DRC quotas cap exports at 96,600 t per year for 2026-2027, about half of 2024 exports; shipment delays reported in Q1 2026 [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/011326-trade-review-asian-cobalt-market-to-stay-supported-in-q1-on-drc-congo-shipment-delays>; Pricing: Cobalt metal reached about $53,000 per tonne at end of 2025 after DRC export limits; analysts expected easing as quotas normalize; Nov 2026 headline says DRC suspended exports amid a price drop [hypothesis] <https://www.nasdaq.com/articles/cobalt-market-2025-year-end-review>
+8. [note kept private]
 9. **Inputs (suppliers to the makers)**: Cobalt hydroxide and intermediates (DRC copper-cobalt mines) (raw_material; constrained: yes; terminal: Mined by-product); Alloy-grade cobalt refining outside China (process; constrained: yes)
 10. **Expansion equipment**: Vacuum induction melting and strip-casting furnaces for SmCo alloy (equipment; constrained: unknown)
 
@@ -3014,9 +3031,9 @@ Claims by class: verified 4, management_projection 5, hypothesis 9 | priority hi
 
 1. **Product**: (a) NdPr metal: ingot or lump, Nd+Pr about 99.5% or better, Pr/Nd ratio matched to the magnet grade, low oxygen, carbon and fluorine, made from 99.5%+ NdPr oxide. Dy and Tb metals separately. (b) NdFeB strip-cast alloy flake: roughly 29-32 wt% rare earth (Nd, Pr, with Dy/Tb for high-coercivity grades), about 1% boron, balance iron, 0.2-0.5 mm flakes with columnar grains (ranges are hypothesis from general industry knowledge). Rapidly quenched powder for bonded magnets is a separate melt-spun product.
 2. **Demand growth to 2030**: Ex-China NdPr oxide demand projected about 52 kt/yr by 2028 versus about 27 kt/yr ex-China production; global NdFeB output about 330,000 t in 2025 (China) and rising with EVs, wind, robots and defense. Metal and alloy demand scales roughly 1:1 with magnet tonnage. (S&P Global and SMM figures seen only as search snippets; alloy tonnage assumed to track magnet tonnage (my inference).) [hypothesis] <https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20NdPr%20oxide%20-%20Oct26.pdf>
-3. **Makers**: 9 makers: 3 keep, 4 keep_flagged, 2 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American:UUUU), USA Rare Earth, Inc. (Less Common Metals, Cheshire UK) (NASDAQ:USAR), REalloys Inc. (NASDAQ:ALOY), SRE Vietnam (subsidiary of Tokai Trading Co., Ltd.) (subsidiary)
-4. **Capacity**: China Northern Rare Earth alone about 100,000 t/yr magnetic alloy capacity in 2025, rising to about 150,000 t/yr with a 50,000 t strip-cast expansion at Baotou. Ex-China: Energy Fuels Korean Metals Plant 1,300 tpa installed alloy (3,600 tpa target); Less Common Metals about 1,500 t/yr metal; MP Independence capacity not found. (Chinese and LCM figures are trade-press snippets; KMP installed figure is from a 10-Q; 3,600 tpa is a company target. Global total not found.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
-5. **Capacity expansions**: Energy Fuels (ex-ASM Korean Metals Plant); Phase 2 alloy expansion from 1,300 to 3,600 tpa with more furnaces and a second strip caster; eight furnaces added H1 2026; planned US Advanced Materials Plant; adds +2,300 tpa alloy; capex unknown; 2026 onward; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; China Northern Rare Earth; 50,000 t/yr strip-cast alloy expansion at Baotou, in trial production; adds +50,000 t/yr; capex unknown; 2026; under_construction [hypothesis] <https://news.metal.com/en/newscontent/103867901-china-northern-rare-earth-major-product-production-hit-record-highs-net-profit-in-2025-up-12417-yoy>; USA Rare Earth; Acquired Less Common Metals Nov 2025; expansion of UK LCM and a planned LCM facility in France; adds unknown; capex unknown; unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; MP Materials; Added strip casting for NdFeB alloy flake in 2025; Independence integrated metal, alloy and magnet plant; magnets started Dec 2025; 10X Facility planned; adds unknown; capex unknown; 2025; completed [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Evolution Metals & Technologies; Bought vacuum induction melting and continuous vacuum sintering furnaces from ULVAC Korea; NdPr metal from SRE Vietnam via Senri; adds unknown; capex unknown; 2026; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>; REalloys; Euclid, Ohio plant supplies metals and alloys to US DLA; four new NdPr metallization units at SRC facility; about 80% offtake of forecast NdPr metal and Dy/Tb oxide for funding; adds unknown; capex unknown; 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>; Vulcan Elements / ReElement Technologies; Office of Strategic Capital loans of $620M to Vulcan and $80M to ReElement for a domestic magnet chain; adds unknown; capex $700M government loans; unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1590715/000147793225008406/arec_10qa.htm>
+3. [note kept private]
+4. [note kept private]
+5. [note kept private]
 6. **Qualification and lead times**: Magnet makers qualify each alloy source on composition tolerance, oxygen, carbon and nitrogen, free alpha-iron, grain structure and lot consistency by running sample magnets through sintering, diffusion and demagnetisation tests. Automotive, defense and wind customers add audits. USAR says oxides sent to LCM need qualification before conversion to metal and strip casting.; lead time Not found in sources; my estimate is 6-18 months to qualify a new alloy source and 12-24 months to order, install and commission strip casters and furnaces. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
 7. **Substitutes**: Recycled magnet swarf and end-of-life magnets re-melted or processed into metal and alloy: Real but small, limited by feedstock volume; adds an alternate route into the alloy step, not out of it. [hypothesis]; Rare-earth-free magnets (ferrite, iron nitride) or reluctance and wound-field motors: Removes need for NdPr metal but with lower performance or redesign; not a 2030 drop-in for high-performance motors. [hypothesis]; Imported metal from Vietnam or elsewhere (SRE Vietnam via Senri to Evolution Metals): Available now, but feed origin not established, so it may not remove China dependence. [hypothesis]
 8. **Shortage and pricing evidence**: Shortage: DoW price floor $110/kg NdPr products from Mountain Pass through 2035; MP recognized price-protection income through Q3 2026, meaning the market benchmark was below $110. [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Shortage: Aug 2026 North American NdPr oxide offers $115-120/kg CIF with some sales below a $110 support level; Platts FOB China about $112/kg in July. No Dec 2026 price found. [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/081826-rare-earths-ndpr-oxide-sales-heard-below-support-levels-of-110kg-cif-north-america>; Shortage: China extended suspension of some rare earth export controls to Jan 10 2027; April 2025 controls on Sm, Gd, Tb, Dy etc remain. [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027>; Shortage: Apple prepayments and GM long-term supply of NdPr metal at MP. [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Pricing: Government-backed floor and offtakes (DoW at MP; DLA at REalloys Euclid) show buyers pay above-market for ex-China supply; the premium over Chinese prices is not quantified in my sources. [verified] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>
@@ -3029,12 +3046,12 @@ Claims by class: verified 3, management_projection 1, hypothesis 12 | priority h
 
 1. **Product**: Mixed rare earth concentrate or intermediate: bastnasite flotation concentrate (about 50-60% REO), monazite/xenotime heavy-mineral concentrate (about 55-60% REO, thorium bearing), or ionic-clay mixed carbonate/oxalate (about 90%+ REO equivalent, low thorium, heavy-rare-earth rich). For magnets the key quality points are the NdPr share of total oxide and, for heavy-rich feeds, the Dy+Tb share, plus low thorium/uranium for licensing.
 2. **Demand growth to 2030**: Magnet rare earth oxide (NdPr) demand commonly forecast to roughly double between 2024 and 2030 (about 80-100 kt NdPr oxide by 2030 vs about 50-60 kt now); not confirmed in this research. (Industry-wide forecasts from memory (Adamas, Benchmark-style); I did not open a source in this session. Direction is supported by the primary filings that MP is adding Independence magnet capacity and a 10X facility, and Lynas/Iluka/Arafura are expanding.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
-3. **Makers**: 12 makers: 4 keep, 5 keep_flagged, 3 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), MP Materials Corp. (NYSE:MP), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Energy Fuels Inc. (NYSE American:UUUU), Tronox Holdings plc (NYSE:TROX)
+3. [note kept private]
 4. **Capacity**: World mine production about 390 kt REO in 2024 (USGS, from memory), China about 270 kt; ex-China mines mainly Mountain Pass (about 45 kt REO concentrate), Mount Weld (Lynas, up to 12 ktpa NdPr oxide-equivalent plan), Myanmar (about 30-40 kt, unstable), plus mineral-sand monazite in India, Brazil, Vietnam, Madagascar. (USGS Mineral Commodity Summaries figures recalled from knowledge; not opened. Search snippet: S&P-cited projection that China's share falls to about 63% by 2030. Ionic-clay heavy rare earth output outside China is small: Lynas 8 t Dy+Tb in Q1 2026 and 19 t in Apr-Jun 2026, first commercial production.) [hypothesis] <https://news.metal.com/newscontent/104021087-lynas-reports-8-increase-in-rare-earth-production-despite-pr-nd-decline-sales-revenue-up-70-yoy>
-5. **Capacity expansions**: Arafura Rare Earths (ASX:ARU); Nolans NdPr project, Northern Territory: FID May 2026, 4,440 t/yr NdPr oxide, construction from Sept 2026, first production mid-2029; adds 4,440 t NdPr oxide per year; capex US$1.6bn (reported); mid-2029; announced [management_projection] <https://www.kitco.com/news/off-the-wire/2026-05-21/arafura-approves-16-billion-rare-earth-project>; Iluka Resources (ASX:ILU); Eneabba refinery in Western Australia, processing monazite and other feeds into separated oxides; four-year 1,200 t magnet oxide supply deal June 2026; adds about 5,500 t/yr NdPr (reported); capex unknown here (A$1.7bn government loan from earlier public statements, from memory); unknown here; under_construction [hypothesis] <https://www.nasdaq.com/articles/rare-earths-stocks-5-biggest-asx-companies>; Lynas Rare Earths (ASX:LYC); Heavy rare earth (Dy, Tb) production started in Malaysia; A$750M placement to expand resource and move to metals and magnets; adds Dy+Tb 19 t in Apr-Jun 2026 quarter; capex A$750M raised (reported); 2025-2026; completed [hypothesis] <https://news.metal.com/newscontent/104021087-lynas-reports-8-increase-in-rare-earth-production-despite-pr-nd-decline-sales-revenue-up-70-yoy>; MP Materials (NYSE:MP); Heavy rare earth separation at Mountain Pass extended; 917 t NdPr oxide in Q1 2026 (+63% y/y); 10X magnet plant in Texas under construction; adds Dy+Tb target over 200 t/yr (reported); capex unknown here; 2026-2028; under_construction [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Energy Fuels (NYSE American/TSX:UUUU); White Mesa Mill separation circuit up to 10,000 t monazite; mineral sands feed (Donald, Vara Mada, Bahia, Kwale) and Australian Strategic Materials acquisition; adds up to 10,000 t monazite processing; capex unknown here; 2025-2026; completed [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm>
+5. [note kept private]
 6. **Qualification and lead times**: No customer qualification at the mine level; the concentrate is sold to a separation plant under offtake, with specs on REO grade, thorium/uranium content, impurities (Fe, P, Ca, F) and the Nd/Pr/Dy/Tb distribution. Real gating items are environmental, radioactive-materials (thorium) licences and the separation plant being built and optimised for that specific feed. Feed-specific separation flowsheets are tuned per ore.; lead time Greenfield mine to first concentrate typically 7-15 years including permitting; Arafura Nolans: FID May 2026, construction from Sept 2026, first production targeted mid-2029 (about 3 years from FID). Brownfield by-product (monazite from existing mineral sands) can be faster. [hypothesis] <https://www.miningweekly.com/article/australias-arafura-approves-16-billion-rare-earths-project-2026-05-21>
 7. **Substitutes**: Recycled magnet swarf and end-of-life magnets as feed (REEcycle, USA Rare Earth, others): Real but small before 2030; limited by collection volume (EV and wind magnets still in service) and only returns NdPr/Dy already in circulation. [hypothesis]; Rare-earth-free or reduced-heavy-rare-earth magnets (ferrite, iron nitride, grain-boundary diffusion to cut Dy/Tb, Ce/La substitution, wound-rotor and induction motors): Works for many EV and industrial motors with efficiency/size penalty; poor fit for high-temperature defense and aerospace and for compact servo motors. Does not remove NdPr demand. [hypothesis]; Alternative ore sources: Greenland eudialyte (Tanbreez), Brazil/Malaysia ionic clay, coal-related materials (Ramaco Brook Mine), Mkango Songwe, phosphate/tailings: All pre-production or early; none yet significant against China's ionic clay heavy rare earth supply. [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: MP Materials ended concentrate sales to China in July 2025 to align with DoW agreements and now has a 10-year NdPr price floor from Oct 1 2025 to Dec 31 2035 on NdPr products including concentrate, oxide and metal. (2026-11-06) [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Shortage: Western heavy rare earth scarcity is leading to bill-and-hold sales of mixed heavy products to defense: MP booked $31.6M of a mixed heavy rare earth product (Sm, Eu, Gd and others) sold to a US aerospace and defense customer. (2026-11-06) [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Shortage: Lynas-JARE long-term deal (March 2026) gives JARE rights to at least 50% of Lynas heavy rare earth output with floor price and profit sharing; China imposed export controls on MP and USA Rare Earth; unverified source claims Dy and Tb prices outside China rose several-fold. (2026-03) [hypothesis] <https://news.metal.com/newscontent/103808279-lynas-and-jare-sign-long-term-rare-earth-supply-deal-with-floor-price-and-profit-sharing-mechanismssmm-analysis>; Shortage: Iluka signed a four-year supply deal (June 2026) for 1,200 t of magnet rare earth oxides from its Eneabba refinery; Energy Fuels will buy 100% of Donald project concentrate under a life-of-mine offtake. (2026-06) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm>; Pricing: Western producers have government-set floors (MP NdPr floor to 2035; Lynas-JARE floor) which shows prices outside China are administered above the Chinese domestic level; exact $/kg floor not confirmed here (MP's floor was $110/kg NdPr in the 2025 announcement, from memory). (2026) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
+8. [note kept private]
 9. **Inputs (suppliers to the makers)**: Separation plants able to process each concentrate type (heavy rare earth capable) (process; constrained: yes); Heavy rare earth feed (ionic clay mixed carbonate, xenotime) outside China (raw_material; constrained: yes); Radioactive tailings handling and licensing (thorium/uranium in monazite) (service; constrained: unknown); Heavy mineral sands mining (source of by-product monazite) (raw_material; constrained: no; terminal: Mined ore; monazite is a by-product of titanium and zircon mining.)
 10. **Expansion equipment**: Mining, grinding and flotation equipment and reagents (equipment; constrained: no; terminal: Generic mining and mineral processing equipment (mills, flotation cells, magnetic separators) with many suppliers.)
 
@@ -3044,7 +3061,7 @@ Claims by class: verified 4, calculated 1, management_projection 7, hypothesis 1
 
 1. **Product**: Separated rare-earth oxides at 99.5% to 99.99% purity as powder: NdPr oxide (Nd2O3 plus Pr6O11, usually 99.5% min, with low Fe, Ca, Cl and radioactive content) for magnet metal and alloy; Dy2O3 and Tb4O7 (99.5% to 99.9%) for grain-boundary diffusion and alloying; Sm2O3 (99.9%) for samarium metal. Input is mixed rare-earth carbonate (MREC), monazite or bastnaesite concentrate, or xenotime and ionic-clay carbonate.
 2. **Demand growth to 2030**: Not found in a primary source in this pass. Direction: demand for NdPr oxide and heavy rare earths outside China is being pulled by government-backed magnet plants (MP 10X, USA Rare Earth Stillwater, Vulcan Elements) and by price-floor offtakes. Energy Fuels and Lynas planned volumes of roughly 6,000 and 10,800 tonnes per year of NdPr each by about 2029 imply an ex-China NdPr supply target of tens of thousands of tonnes, but no demand forecast was verified. (No market-size source was opened; the figures quoted are company supply plans, not demand forecasts. Needs an IEA, Adamas or Benchmark figure.) [unknown]
-3. **Makers**: 9 makers: 2 keep, 4 keep_flagged, 3 not_checked; listed: Lynas Rare Earths (ASX:LYC), MP Materials Corp. (NYSE:MP), Energy Fuels Inc. (NYSE American:UUUU), Neo Performance Materials (Silmet, Estonia) (TSX:NEO), Solvay rare earths, La Rochelle (subsidiary), Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others) (SSE / SZSE:600111 / 600392 / 600549)
+3. [note kept private]
 4. **Capacity**: Ex-China separated NdPr oxide, order of 6,000 to 8,000 tonnes per year run-rate in H2 2026: Lynas 2,082 t NdPr in the September 2026 quarter (about 8,300 t/yr annualised); MP Materials 840 to 917 t per quarter in H1 2026 (about 3,400 to 3,700 t/yr); Energy Fuels Phase 1 design 850 to 1,000 t/yr. Neo Silmet adds a smaller amount. Heavy rare earths ex-China: Lynas 23 t Dy plus Tb in the September 2026 quarter; MP and Energy Fuels at commissioning or pilot scale. (2,082 t x 4 = 8,328 t/yr (Lynas); MP 840 to 917 t x 4 = 3,360 to 3,668 t/yr. Lynas and MP are summed only as an upper-bound order of magnitude and overlap in no way. Lynas figures come from a web search summary (hypothesis-grade), MP's from its release as summarised by search; Energy Fuels from its 10-Q (verified). China's separation capacity not quantified here.) [calculated] <https://www.engineeringnews.co.za/article/lynas-posts-67-higher-rare-earth-oxide-output-in-q3-2026-04-21>
 5. **Capacity expansions**: MP Materials; Heavy rare earth separation circuit at Mountain Pass (Dy, Tb); commissioning said to begin in Q2 2026; also magnet recycling with Apple plus 10X magnet plant in Northlake, Texas (construction started spring 2026); 2026 capex guidance $500 to 600 million; adds unknown; capex $500 to 600 million total 2026 capex guidance (web summary); HREE commissioning 2026 (status of Dy and Tb output unconfirmed); under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Energy Fuels; Phase 2 separation circuit at White Mesa Mill to reach about 6,000 t/yr separated NdPr and 200 to 300 t/yr Tb plus Dy in total, using Vara Mada, Bahia and Donald monazite; acquired Australian Strategic Materials (completed 28 Aug 2026) adding the Korean Metals Plant for NdPr, Dy and Tb metals and NdFeB alloy; adds about 5,000 t/yr NdPr above Phase 1 (6,000 minus about 1,000); capex unknown; Phase 2 2029; feed projects 2028 to 2030; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; USA Rare Earth; Consolidated rare earth separation plant (own), plus Less Common Metals (UK, acquired), France LCM plant, Stillwater OK magnet plant, Blacksburg SC facility; adds unknown; capex unknown; early 2028; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; Lynas Rare Earths; Expansion of heavy rare earth separation circuit in Malaysia announced 29 Oct 2025; target 900 t per month NdPr nameplate; Texas plans not verified; adds 900 t/month NdPr target equals 10,800 t/yr (calculated); capex unknown; unknown; under_construction [management_projection] <https://announcements.asx.com.au/asxpdf/20260421/pdf/06ypfwgh3p6xmg.pdf>; Mkango Rare Earths (Maginito) via SPAC Crown PropTech; Pulawy, Poland rare earth separation plant to make NdPr oxide, described as in early stages of development and not constructed; business combination agreement amended 2 Sep 2026; adds unknown; capex unknown; unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm>; REalloys; Contracted about 80% of the output of the Saskatchewan Research Council's rare earth processing facility (REPF) on a cost-plus basis; NdPr metallisation capability from Q1 2027; adds unknown; capex unknown; Q1 2027; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>; Rare Element Resources; Demonstration plant to produce up to 10 tons of NdPr oxide; adds 10 t NdPr oxide demonstration; capex unknown; unknown; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1419806/000141980626000018/reemf-20260930x10q.htm>; Aclara Resources; Heavy rare earth separation facility at Port of Vinton, Louisiana, reported at $277 million investment (local-government statement in an unrelated 8-K); not independently verified; adds unknown; capex $277 million (as stated in snippet); unknown; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1849867/000184986726000005/clst-20260407xex99d2.htm>
 6. **Qualification and lead times**: Customers (magnet makers, metal makers) qualify each oxide source on chemical purity (Nd plus Pr content, impurities Fe, Ca, Si, Cl, F, thorium and uranium), particle size and lot-to-lot consistency, then make test alloys and magnets and test magnet properties and traceability. US defence customers add origin rules (no Chinese-origin material in defence supply). Heavy oxides for grain-boundary diffusion are qualified in the same way. Heavy rare earth separation needs further pilot-scale proof.; lead time Typically 12 to 24 months of customer sampling for a new oxide source (hypothesis). New separation plants take 3 to 5 years from financing to nameplate: Energy Fuels' Phase 1 circuit needed modifications in 2024 and Phase 2 is planned for 2029; USA Rare Earth does not expect its consolidated separation plant before early 2028; Lynas Malaysia has been ramping toward 900 t/month NdPr for years. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
@@ -3058,7 +3075,7 @@ Claims by class: verified 4, calculated 1, management_projection 7, hypothesis 1
 Claims by class: verified 4, management_projection 1, hypothesis 10, unknown 2 | priority high
 
 1. **Product**: Samarium oxide (Sm2O3) at 99.5 to 99.9 percent (3N to 3N5) purity, low in other rare earths such as Nd, Gd and Eu, as powder; and samarium metal ingot or distilled lump at 99.5 percent or higher rare-earth purity, with controlled oxygen, calcium and tantalum contamination, supplied to SmCo alloy casters and powder makers. Alloy-ready Sm-Co master alloy is a separate node (cobalt-for-smco).
-2. **Demand growth to 2030**: Unknown in tonnes. SmCo is a niche (a few thousand tonnes of magnets per year, hypothesis), so Sm demand is of order low thousands of tonnes oxide; defense procurement rules (no China-origin SmCo for DoW) and humanoid/drone/aerospace actuators are the stated growth drivers. No sourced 2030 figure found. (No source found in this pass giving samarium tonnage or 2030 forecast; USAR 10-Q (2026-11-12) says future US restrictions are expected to prohibit DoW buying SmCo/NdFeB magnets mined, refined or produced in China, which creates non-Chinese demand but is not quantified.) [unknown] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
+2. [note kept private]
 3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: China Northern Rare Earth (Group) High-Tech (SSE:600111), Shenghe Resources Holding (SSE:600392), Lynas Rare Earths (ASX:LYC), USA Rare Earth (incl. Less Common Metals Ltd, UK) (Nasdaq:USAR), Neo Performance Materials (TSX:NEO), USA Rare Earth (Stillwater magnet plant, Less Common Metals) (Nasdaq:USAR)
 4. **Capacity**: Unknown. Global Sm oxide capacity is overwhelmingly Chinese (not quantified here). Outside China: Lynas has begun commercial Sm oxide at Kuantan, Malaysia (rate not found); MP Materials is building Sm oxide separation at Mountain Pass; ReElement reports 99.9 percent Sm oxide; Less Common Metals (UK) makes Sm metal but USAR says its Sm metal feed is limited. (No tonnage figure found for any maker in this pass.) [unknown] <https://news.metal.com/en/newscontent/103817505-Lynas-Produces-Samarium-Oxide-in-Malaysia-Expanding-Rare-Earth-Production-Beyond-China>
 5. **Capacity expansions**: MP Materials (NYSE:MP); Extend heavy-rare-earth refining at Mountain Pass to include samarium oxide separation, funded by a USD 150.0m, 12-year, 5.38 percent unsecured promissory note to the Department of War (Samarium Project Loan, issued August 2025, maturing 2037); also recommission chlor-alkali facilities.; adds Not stated; capex USD 150.0m loan; Loan Aug 2025; project status in progress as of 10-Q Q3 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Lynas Rare Earths (ASX:LYC); First on-spec samarium oxide at Lynas Malaysia heavy rare earths separation facility, part of the October 2025 phased heavy-RE expansion.; adds Not found; capex Not found; March 2026; completed [hypothesis] <https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19>; ReElement Technologies (private); Announced high-purity (over 99.9 percent) samarium oxide from recycled material and ore to feed SmCo magnet materials.; adds Not found; capex Not found; 2026; unknown [hypothesis] <https://news.metal.com/newscontent/103739107-reelement-achieves-high-purity-samarium-oxide-production-expands-rare-earth-magnet-ventures>; REalloys Inc. (Nasdaq:ALOY); Evaluating opportunities to produce yttrium, samarium and gadolinium oxides for defense and technology markets.; adds Not stated; capex Not stated; Evaluation stage per 10-Q Q3 2026; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>; USA Rare Earth (Nasdaq:USAR); Heavy rare earth hydrometallurgy plant in Colorado targeting oxide production in Q3 2026 (headline only; Sm not confirmed); Less Common Metals expansion in UK and planned LCM facility in France.; adds Not found; capex Not found; 2026; unknown [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
@@ -3075,12 +3092,12 @@ Claims by class: verified 2, hypothesis 7, unknown 1 | priority medium
 
 1. **Product**: Refined cobalt metal, about 99.8% Co minimum (cathode, rounds, briquettes or crushed cathode), low in S, C, Si and Fe-group impurities, for vacuum induction melting into SmCo alloy (Sm2Co17 and SmCo5 compositions)
 2. **Demand growth to 2030**: Unknown for this node. SmCo magnet demand is small (low thousands of tonnes per year worldwide) so its cobalt need is a small fraction of the roughly 220-300 kt global refined cobalt market. The relevant driver is defense and aerospace demand plus DFARS-compliant sourcing from 2027, which shifts demand to non-Chinese metal. No quantified figure found. (No source found giving SmCo cobalt demand growth. USA Rare Earth 10-K says DFARS 225.7018 bars covered SmCo and NdFeB magnets and materials from China from 1 January 2027.) [unknown] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
-3. **Makers**: 7 makers: 7 not_checked; listed: Vale Base Metals (Vale S.A.) (NYSE:VALE), Sherritt International (TSX:S), Umicore (Euronext Brussels:UMI), Sumitomo Metal Mining (TSE:5713), Glencore (Nikkelverk Norway; Kokkola Finland) (LSE:GLEN), Electra Battery Materials (NASDAQ / TSX-V:ELBM)
+3. [note kept private]
 4. **Capacity**: Vale produced 973 t refined cobalt metal (rounds) at Port Colborne and 2,266 t at Long Harbour in 2025 (about 3.2 kt). Vale Base Metals cobalt finished production was 2,650 t in 9M26. No total for other non-Chinese metal refiners (Sherritt, Umicore, Sumitomo Metal Mining, Glencore Nikkelverk, Jervois, others) found; alloy-grade share unknown. (Vale figures read from its 20-F and 6-K; other capacities not found, and rest-of-world total is not computed.) [verified] <https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm>
 5. **Capacity expansions**: Electra Battery Materials (NASDAQ/TSX-V: ELBM); Temiskaming Shores, Ontario cobalt sulfate refinery (battery-grade, not alloy metal); design about 5,120 t/y contained cobalt, crystalliser up to 6,500 t/y. Feed: Glencore hydroxide supply through 2031, ERG 3,000 t/y hydroxide for three years from 2026. LG Energy Solution takes 60% of output to 2029. C$20 million federal funding May 2026.; adds about 5,120 t/y contained cobalt as sulfate; capex Fully funded Oct 2025 (amount not verified); partial commissioning Q4 2026, commercial production Q4 2027; under_construction [hypothesis] <https://www.miningweekly.com/article/cobalt-sulphate-refinery-canada-update-2026-09-04>
 6. **Qualification and lead times**: SmCo magnet makers qualify cobalt lots by chemistry certificates and melt trials; aerospace and defense programs (AS9100, DFARS specialty-metals and magnet rules, material traceability) require known origin. No specific qualification time found; estimate is hypothesis.; lead time Unknown; magnet-maker qualification of a new cobalt source plausibly 6-18 months (hypothesis). New refinery build 3-5 years (Electra: construction restarted 2025, commercial production targeted Q4 2027). [hypothesis] <https://news.metal.com/newscontent/LDRMFRM2X3QTC4YN5RXMNHHFY74OR3TLTRDQ45Q-electra-advances-ontario-cobalt-refinery-toward-commissioning-targets-commercial-production-in-q4-2027>
 7. **Substitutes**: Cobalt-free magnets: sintered or bonded NdFeB, ferrite, iron nitride: Partial. NdFeB cannot match SmCo above about 200-250 C or in corrosion- and radiation-sensitive uses, so defense and aerospace high-temperature motors keep SmCo. NdFeB is itself Chinese-dominated. [hypothesis]; Chinese-refined cobalt metal (cheaper, plentiful): Technically perfect substitute but barred for US defense programs from 2027 (DFARS 225.7018), and Chinese export-control and DRC-quota risk applies. [verified]; Recycled cobalt from superalloy scrap and SmCo swarf: Possible for part of demand; requires remelting and chemistry control. No volume data found. [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: DRC replaced its export ban with annual export quotas on 16 Oct 2025, capped at 96,600 t for 2026 and 2027 (about half of 2024 exports); cobalt metal price reached about US$53,005/t by end of 2025 from near nine-year lows at the start of 2025. Later 2026 items describe weak downstream demand limiting upside, and quotas not used in H1 2026 forfeited into a strategic pool. (2026-07) [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/071426-trade-review-lackluster-demand-to-cap-asian-cobalt-prices-in-q3-despite-dr-congo-supply-risks>; Shortage: Cobalt shortages driven by Congo curbs seen lasting through 2030 (headline). (2026) [hypothesis] <https://www.mining.com/web/cobalt-shortages-driven-by-congo-curbs-seen-lasting-through-2030>; Pricing: Cobalt metal price roughly quintupled-plus from 2025 low to about US$53,005/t by Dec 2025 after DRC curbs; non-Chinese metal refiners are by-product producers that benefit from price but do not control it. (2025-12-31) [hypothesis] <https://www.nasdaq.com/articles/cobalt-market-2025-year-end-review>
+8. [note kept private]
 9. **Inputs (suppliers to the makers)**: Cobalt hydroxide, mixed sulfide and matte intermediates (DRC, Indonesia, Cuba, Finland) (raw_material; constrained: yes; terminal: Mined by-product intermediate; further decomposition is mining.)
 10. **Expansion equipment**: SmCo vacuum induction melting and alloy making (process; constrained: unknown); Solvent extraction, electrowinning and hydrogen reduction plant equipment (equipment; constrained: unknown)
 
@@ -3090,7 +3107,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 5, unknown 1 | 
 
 1. **Product**: Neodymium fluoride / PrNd fluoride as dry low-oxygen powder (oxygen below about 1 wt% is the commonly cited metallization requirement; REalloys claims 0.34 wt% for its HF-free route, company claim), total rare earth oxide near 82-84%, matched Pr/Nd ratio, low Fe/Ca/moisture; high-purity LiF; fine-grain graphite anodes; W/Mo cathodes (separate nodes).
 2. **Demand growth to 2030**: No standalone figure found. It tracks ex-China NdPr metal demand. S&P Global projects announced ex-China NdPr oxide capacity of 58 kt by 2028 but output of about 27 kt, about 25 kt below ex-China demand. (Search snippet of S&P Global NdPr market report (May 2026); not opened.) [hypothesis] <https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20NdPr%20-%2008052026.pdf>
-3. **Makers**: 3 makers: 1 keep_flagged, 2 not_checked; listed: MP Materials Corp. (NYSE:MP), Chinese integrated separators and metal makers (China Northern Rare Earth SSE:600111; Shenghe SSE:600392; China Rare Earth Resources SZSE:000831) (public)
+3. [note kept private]
 4. **Capacity**: Unknown. No ex-China NdF3 capacity figure found; China capacity not published in sources found. (Web search (Chinese and English) and SEC full-text found no tonnage.) [unknown]
 5. **Capacity expansions**: REalloys Inc. (NASDAQ:ALOY); HF-free process producing metallization-grade rare earth fluoride; planned heavy rare earth metallization facility (Euclid, Ohio); announced [management_projection] <https://oilprice.com/Energy/Energy-General/New-Chemistry-Breakthrough-Could-Challenge-Chinas-Rare-Earth-Dominance.amp.html>
 6. **Qualification and lead times**: Metal makers need low oxygen, low moisture and low Fe/Ca fluoride because impurities carry into alloy flake; HF handling and environmental permits; customer qualification of metal and alloy. Lead time not found; analysts say building fluorochemical capacity takes years (permitting, qualification).; lead time Years (analyst view, unquantified) [hypothesis] <https://rareearthexchanges.com/?p=188651>
@@ -3105,7 +3122,7 @@ Claims by class: verified 3, management_projection 4, hypothesis 6 | priority hi
 
 1. **Product**: Heavy-REE-rich intermediate: mixed rare earth carbonate (MREC, roughly 40 to 70 percent TREO, with a heavy fraction), xenotime or monazite heavy mineral concentrate (typically 40 to 60 percent TREO), or ionic clay leach precipitate. Sold by TREO content, the Dy and Tb share of TREO, and low thorium and uranium.
 2. **Demand growth to 2030**: Not found for the feedstock itself. Dy and Tb oxide demand is tied to NdFeB magnet growth, commonly cited by industry at high single to low double digit percent per year. This is a hypothesis and not verified in this pass. (The web search budget ran out before I could source a feedstock-level forecast. A related SEC filing, IMC Rare Earths' 2026 resource update, shows price assumptions and not volume demand.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/2098395/000149315226055154/ex96-1.htm>
-3. **Makers**: 5 makers: 4 keep_flagged, 1 not_checked; listed: Serra Verde Group (Pela Ema, Goias, Brazil) (Nasdaq:USAR), Energy Fuels Inc. (NYSE American:UUUU), MP Materials (NYSE:MP), Lynas Rare Earths (ASX:LYC)
+3. [note kept private]
 4. **Capacity**: Non-China heavy-REE feedstock volume is not confirmed in this pass. Energy Fuels states that its Phase 1 circuit is designed for 8,000 to 10,000 t/yr of monazite and that a Q3 2026 expansion would add up to about 21 tpa Tb, 122 tpa Dy, 148 tpa Sm oxide (separation capacity, not feed). Planned Donald project output is about 9,000 tpa of monazite-xenotime concentrate (plan, not producing). (Company statements in its 10-Q. Feedstock tonnages for Serra Verde, Lynas and Iluka were not confirmed, so they stay unknown.) [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 5. **Capacity expansions**: Energy Fuels (NYSE American/TSX:UUUU); Phase 1 separation expansion for heavy REE oxides at the White Mesa mill; Donald JV with Astron (fully permitted, development stage); Vara Mada (Madagascar) and Bahia (Brazil) as monazite feed projects; pending acquisition of Vacuumschmelze; adds Up to about 21 tpa Tb, 122 tpa Dy oxide (separation); Completion as early as Q1 (year cut off in the quote; probably 2027); under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; IperionX (ASX/Nasdaq:IPX); Tennessee study: heavy rare earth concentrate plus titanium minerals and zircon; adds About 5,287 tpa heavy rare earth concentrate in Phase 2 (study); 14-year staged development; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1898601/000114036126041117/ef20084556_ex99-1.htm>; IMC Rare Earths (IMC); Brazil ionic clay project; mixed carbonate samples, in-situ recovery trials, scoping study; adds unknown; unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/2098395/000149315226055156/ex99-1.htm>
 6. **Qualification and lead times**: Feedstock must be accepted by a particular separation plant: TREO grade, heavy fraction, impurities (Th, U, Fe, Al, Mn, sulphate), and a radioactive-material import and handling licence for monazite. Offtake terms and price floors are set by contract. In practice a new feed needs sample trials, pilot test work and plant tuning. Lead times were not sourced here and are probably 1 to 3 years (hypothesis).; lead time unknown, probably 1 to 3 years (hypothesis) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
@@ -3120,7 +3137,7 @@ Claims by class: verified 3, management_projection 2, hypothesis 13, unknown 1 |
 
 1. **Product**: Heavy-rare-earth-bearing concentrate for separation: (a) mixed rare earth carbonate (MREC) from ion-adsorption clay leaching, typically 35-50% TREO carbonate containing Nd, Pr, Dy, Tb, Y; (b) xenotime (YPO4) or monazite-xenotime heavy mineral concentrate (about 30-60% TREO) from mineral sands or weathered granite. Key spec is Dy+Tb share of TREO and low uranium/thorium. Delivered to a separation plant.
 2. **Demand growth to 2030**: Not found as a single sourced figure for Dy/Tb. A Nov 2026 investor deck cites about 447,000 t of global magnet rare earth oxide demand (year basis unconfirmed). Treat Dy/Tb growth as unknown. (No primary-source Dy/Tb 2030 demand figure retrieved. Directional: price floors of US$575/kg Dy and US$2,050/kg Tb in the Serra Verde offtake imply government expectation of sustained non-China demand.) [unknown] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm>
-3. **Makers**: 10 makers: 1 keep, 6 keep_flagged, 3 not_checked; listed: USA Rare Earth, Inc. (Serra Verde Pela Ema mine) (Nasdaq:USAR), Lynas Rare Earths (ASX:LYC), Aclara Resources Inc. (TSX:ARA), Energy Fuels Inc. (NYSE American:UUUU), MP Materials Corp. (NYSE:MP), Ramaco Resources (Brook Mine, Wyoming) (Nasdaq:METC)
+3. [note kept private]
 4. **Capacity**: Non-China ionic-clay MREC: only Serra Verde (Brazil) operating, Phase 1; press reports about 100 t/y oxides now, expanding toward 6,400 t/y TREO with roughly a third heavy. Lynas Malaysia separated only 8 t of Dy plus Tb in the quarter reported April 2026. Planned: Aclara Carina 191 t/y Dy+Tb, Lynas Malaysia about 114 t/y Dy oxide and 25 t/y Tb oxide, Energy Fuels Phase 1 expansion up to 122 t/y Dy and 21 t/y Tb oxide separation. (Press figures and company plans; no filed non-China Dy/Tb production total found. USGS MCS 2026 says no non-Chinese heavy rare earth operation had reached sustained commercial-scale output as of 2025.) [hypothesis] <https://www.mining.com/web/serra-verde-to-boost-output-of-scarce-rare-earths-amid-us-deal/>
 5. **Capacity expansions**: USA Rare Earth (Serra Verde); Acquired Serra Verde (Pela Ema, Goias, Brazil) on 3 Sep 2026; Phase 1 heavy MREC sales to US SIIE began Nov 2026; expansion toward about 6,400 t/y TREO per press; adds Press: expansion toward 6,400 t/y oxides; capex Purchase price US$2,573.9m (US$300m cash, US$2,264.3m equity, US$9.6m rollover RSUs); Acquisition closed 2026-09-03; sales from Nov 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; Lynas Rare Earths; Heavy rare earth separation plant at Gebeng, Malaysia, phased; first Dy oxide May 2025, Tb and Sm oxide in 2026; agreed to acquire Meteoric Resources (Caldeira ionic clay, Brazil); adds 5,000 t/y feed; about 114 t/y Dy oxide and 25 t/y Tb oxide at full output (press); capex unknown; initial suite within about two years of Oct 2025; under_construction [hypothesis] <https://news.metal.com/newscontent/103596663/Lynas-to-Build-Heavy-Rare-Earth-Plant-in-Malaysia-for-Supply-Chain-Diversification>; Aclara Resources (TSX:ARA); Carina ionic clay, Goias, Brazil, plus Project Dynamo heavy rare earth separation plant at Port of Vinton, Louisiana; about 200 t Dy and 30 t Tb planned; adds 191 t/y Dy+Tb at Carina (press); capex US$277m reported (Louisiana state release in Catalyst Bancorp 8-K exhibit); production target 2027; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1849867/000184986726000005/clst-20260407xex99d2.htm>; IMC Rare Earths (NYSE American: IMC); Itarantim and Mandim ionic clay, Brazil: resource upgrade to 1.93bn t, first indicated 125.8 Mt; 2.15 Mt REO in place; adds none (resource stage); capex unknown; resource Dec 2026; announced [verified] <https://www.sec.gov/Archives/edgar/data/2098395/000149315226055156/ex99-1.htm>; Energy Fuels (NYSE American/TSX: UUUU); Approved Q3 2026 expansion of Phase 1 White Mesa heavy REE oxide separation; Donald (Australia JV) to deliver about 9,000 tpa monazite-xenotime concentrate; OSC conditional loan up to US$725m; adds up to approx 21 tpa Tb, 122 tpa Dy oxide; capex OSC loan up to US$725m, 20-year; construction approved Q3 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; MP Materials (NYSE: MP); Refining SEG+ stream at Mountain Pass; expects separated Tb and Dy by end 2026; adds unknown; capex unknown; end 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
 6. **Qualification and lead times**: Concentrate must be accepted by a specific separation plant's flowsheet: Dy/Tb grade, impurity limits (U, Th, Fe, Al, Mn), consistent composition; metallurgical test work and pilot runs needed. Downstream, magnet makers and defense buyers qualify the separated oxide/metal and require non-Chinese origin and traceability. Feed to separation is typically locked by offtake contract before financing.; lead time Ionic clay project from discovery to production roughly 6-10 years (hypothesis); Aclara targets 2027; Serra Verde commercial MREC sales began Nov 2026. Separation plant build 2-4 years (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
@@ -3135,9 +3152,9 @@ Claims by class: verified 3, management_projection 2, hypothesis 13, unknown 1 |
 Claims by class: verified 2, hypothesis 9 | priority high
 
 1. **Product**: Complete sintered NdFeB production line: strip-casting furnace (vacuum or argon induction melt, water-cooled copper wheel, flake 0.2-0.5 mm, hypothesis on spec), hydrogen decrepitation vessel, oxygen-free jet mill with classifier (D50 about 3-5 micrometres), inert-atmosphere field press (isostatic or die, 1.5-2 T aligning field), vacuum sintering furnaces (about 1,000-1,100 C, graphite or molybdenum hot zone) and post-sinter annealing and grain-boundary diffusion furnaces. Specifications are hypothesis from industry knowledge, not verified in a source I read.
-2. **Demand growth to 2030**: Equipment demand follows magnet capacity: Chinese sintered NdFeB capacity about 380,000 t in 2025 rising toward 450,000 t by 2027 (analyst estimate); ex-China builds (MP Materials, USA Rare Earth, Noveon, Vulcan, eVAC, HyProMag, Neo Performance) add tens of thousands of tonnes by 2030. A 2030 equipment figure was not found. (Press snippet from a web search; not opened. IDTechEx cited in the same search says capacity will outstrip demand, utilisation falling to 59% by 2037, which means Chinese equipment orders may slow after the current build-out.) [hypothesis] <https://www.skillings.net/rare-earths-supply-chain-2026-magnet-capacity-reaches-300000-tonnes/>
-3. **Makers**: 8 makers: 1 keep, 4 keep_flagged, 3 not_checked; listed: ULVAC, Inc. (TSE:6728), ALD Vacuum Technologies GmbH (owned by AMG Critical Materials) (Euronext Amsterdam:AMG), Hosokawa Micron Corp (Hosokawa Alpine jet mills) (TSE:6277), SECO/WARWICK S.A. (Warsaw:SWG), Chugai Ro Co. (TSE:1964)
-4. **Capacity**: Equipment-maker output not found. Magnet capacity it serves: China about 380,000 t (2025, estimate); ex-China small (eVAC about 2,000 t/yr nameplate, MP Independence and USAR Stillwater ramping). (Equipment vendor shipment data is not public; no vendor capacity or backlog found in SEC filings or search.) [hypothesis] <https://www.skillings.net/rare-earths-supply-chain-2026-magnet-capacity-reaches-300000-tonnes/>
+2. [note kept private]
+3. [note kept private]
+4. [note kept private]
 5. **Capacity expansions**: MP Materials (NYSE:MP); Independence (Fort Worth) magnet plant started NdFeB magnet manufacturing Dec 2025 and is being expanded; second 10X magnet plant at Northlake, Texas under construction since spring 2026. Machinery and equipment plus assets under construction rose to about $1.43B gross from $1.06B at Dec 2025; 9-month 2026 capex $471.8M (company-wide, not only magnet equipment).; adds 10X targets ~10,000 t/yr (company statement, not read here); capex $471.8M PP&E additions, 9M 2026 (company-wide); 10X construction began spring 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; USA Rare Earth (NASDAQ:USAR); Stillwater, OK sintered NdFeB line installed; Phase 1b equipment being procured; customer orders expected from Q2 2026; also Less Common Metals strip-casting lines and a planned 3,750 t/yr metal-making plant at Lacq, France (announced Jan 2026).; adds Lacq metal plant 3,750 t/yr; Stillwater magnet capacity not extracted; capex unknown; 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>; Jinlong Rare Earth (China, Baotou); Phase II to reach 10,000 t magnets by Dec 2026 using automated equipment systems; adds 10,000 t total; capex unknown; Dec 2026; unknown [hypothesis] <https://rareearthexchanges.com/news/china-tightens-its-grip-new-10000-ton-magnet-hub-signals-deeper-control-of-the-global-tech-supply-chain/>; Dongci subsidiary, Tianhe Magnetics, HyProMag USA, eVAC; Chinese NdFeB expansions (Dongci RMB 424M, Tianhe RMB 850M project) and ex-China projects (HyProMag USA Texas hub procuring long-lead equipment; eVAC about 2,000 t/yr running since 2025); adds unknown; capex RMB 424M; RMB 850M; 2025-2026; unknown [hypothesis] <https://news.metal.com/newscontent/103400744/The-subsidiary-of-Dongci-expands-production-capacity-of-NdFeB-with-an-investment-of-424-million>
 6. **Qualification and lead times**: The equipment itself is generic-industrial but process-critical: oxygen below roughly 1,000-2,000 ppm in the powder path, tight particle size distribution, uniform temperature in sintering. Magnet customers (automotive, defense) qualify the magnet and process, not the machine, so a new line needs months of process tuning and PPAP/IATF 16949 or defense (DFARS) qualification before volume sales. USAR states it is still installing and qualifying lines and expects first customer orders in Q2 2026.; lead time Not found for equipment; MP Materials reports Independence made first NdFeB in Dec 2025 and 10X construction began spring 2026. Furnace and mill lead times estimated 9-18 months (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
 7. **Substitutes**: Buy Chinese-made lines (cheapest, most experienced vendors, but subject to Chinese technology and equipment export controls): Already how most ex-China plants were equipped; a press report says Western plants mostly already took delivery, but follow-on lines are exposed to licensing. [hypothesis]; Japanese or European furnaces and jet mills (ULVAC, Ipsen, SECO/WARWICK, ALD, Hosokawa Alpine, Netzsch) integrated by in-house process engineering: Feasible for furnaces and mills; strip casters, HD and field presses are niche, with few non-Chinese vendors (hypothesis). [hypothesis]; Alternative routes: bonded NdFeB, hot-deformed magnets, ferrite, or recycling by hydrogen processing (HPMS) reuse HD and jet-milling steps: Different equipment; bonded and hot-deformed need little of this line; recycling reuses the HD and mill stages. [hypothesis]
@@ -3166,7 +3183,7 @@ Claims by class: verified 2, management_projection 2, hypothesis 8, unknown 1 | 
 
 1. **Product**: Organic extractants for rare-earth SX. Acidic organophosphorus types: P507 (EHEHPA, PC88A equivalent), D2EHPA (P204) and Cyanex 572 and 801. Naphthenic or carboxylic acid for yttrium and heavy-rare-earth work. Needs high purity and low-impurity grade, supplied in drums or totes and diluted in kerosene. Also the commodity reagents, namely 31-33% HCl, 50% NaOH or ammonia, and battery or oxide-precursor-grade oxalic acid.
 2. **Demand growth to 2030**: Unknown in tonnes. Extractant demand scales with ex-China separated oxide output. Announced ex-China NdPr and heavy-rare-earth separation additions imply several-fold growth from a small base. Reagent demand is a small fraction of oxide value. (No source found giving extractant tonnage. Inference from separation expansions: MP's 10X facility, heavy-rare-earth refining, and Lynas, Energy Fuels, Neo and USA Rare Earth plans. MP's 10-K says it will recommission its chlor-alkali plant to make raw materials for separations.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm>
-3. **Makers**: 4 makers: 2 keep_flagged, 2 not_checked; listed: Syensqo (Cyanex phosphinic and phosphonic extractants) (Euronext Brussels:SYENS), Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic) (NYSE:OLN / WLK / DOW)
+3. [note kept private]
 4. **Capacity**: Unknown. No ex-China extractant capacity figure found. Cyanex capacity at Syensqo is not disclosed. The one market figure found is that China consumes over 80% of extractants (web summary). (No filing quantifies extractant production. A market-report snippet states China's share.) [unknown] <https://www.meticulousresearch.com/meticulous-next/rare-earth-separation-chemicals-outlook-2026-2034>
 5. **Capacity expansions**: MP Materials; Recommission the idle Mountain Pass chlor-alkali plant to make HCl, NaOH and sodium hypochlorite for separations. This is a covenant in the DoW partnership financing.; adds Not found; capex Not found; Not stated; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm>; Energy Fuels; Its Donald project study (Oct 2026 8-K) includes a chlor-alkali plant in the oxide-processing circuit.; adds Not found; capex Not found; Not found; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm>
 6. **Qualification and lead times**: Each SX circuit is designed and piloted around a specific extractant, with its isotherms, stage counts and saponification. A switch means re-piloting and re-balancing the whole bank (hypothesis). Product-grade oxide qualification by magnet makers comes on top. NioCorp's Elk Creek design shows a Western circuit built on Cyanex 801 and Cyanex 572 at 35 vol% in D80 kerosene.; lead time Unknown. Re-piloting a circuit is estimated at many months (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm>
@@ -3181,7 +3198,7 @@ Claims by class: verified 4, management_projection 2, hypothesis 5, unknown 1 | 
 
 1. **Product**: 1) Oxide-fluoride electrolysis cells: graphite-lined, tungsten or molybdenum cathode and crucible, DC rectifier (Chinese practice cited at ~3 kA cells), off-gas scrubbing. 2) Calcium-reduction (metallothermic) furnaces for Dy, Tb, Sm metal. 3) Vacuum induction melting and casting furnaces for NdFeB and custom alloys. 4) Strip casters for alloy flake.
 2. **Demand growth to 2030**: Not found as a number for equipment. Proxy: announced ex-China metal/alloy capacity rising from ~2,500 tpa (LCM) plus Korean Metals Plant 1,300 tpa nameplate toward 3,600 tpa, plus 3,750 tpa planned at Lacq, 525 tpa NdPr metal planned at SRC, and Aclara and EMAT lines. (Sum of company-stated targets; not an equipment market forecast.) [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
-3. **Makers**: 4 makers: 1 keep, 1 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (ULVAC Korea) (TSE:6728), In-house builders: Less Common Metals (USA Rare Earth), Korean Metals Plant (Energy Fuels), MP Materials Independence, Chinese metal makers (Baotou, Ganzhou) (public)
+3. [note kept private]
 4. **Capacity**: Unknown for equipment builders. Ex-China metal and alloy output built on this equipment is small (low thousands of tpa) next to China's dominant share. (No source states furnace or cell builder capacity or order books.) [unknown]
 5. **Capacity expansions**: Energy Fuels (Korean Metals Plant, ex-ASM); Eight additional furnaces installed H1 2026; Phase 2 to 3,600 tpa NdFeB alloy with a second strip caster; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; USA Rare Earth (Less Common Metals); Current ~2,500 tpa metal and alloy; 3,750 tpa Lacq, France plan; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>; REalloys (with SRC, Saskatchewan); Four new NdPr metallization units; target 525 tpa NdPr metal; DLA contract; announced [verified] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>; Evolution Metals & Technologies; Eight ULVAC Korea contracts for VIM and sintering furnaces; target ~10,000 tpa magnets; announced [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>; Aclara Metals (Chile); Demo molten-salt electrolysis plant up to 175 kg/day; 767 kg NdPr metal cumulative, targeting >1 t in December; completed [hypothesis] <https://www.mining-technology.com/news/aclara-metals-neodymium-praseodymium-demo-plant/>
 6. **Qualification and lead times**: Equipment itself is not customer-qualified; the metal and alloy it produces must pass magnet-maker qualification (oxygen, carbon, Ca, Fe, Mo/W impurities). Cell and furnace commissioning plus process tuning is the real gate, with fluoride off-gas permits.; lead time Unknown; EMAT signed eight ULVAC Korea contracts in May 2026, but delivery dates were not found. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
@@ -3226,7 +3243,7 @@ Claims by class: verified 1, management_projection 2, hypothesis 9, unknown 1 | 
 
 1. **Product**: Multi-stage countercurrent SX circuits: mixer-settler banks (a few hundred stages for a full NdPr/Dy/Tb/Sm split), compact alternatives such as RapidSX columns, organic tankage, pumps, acid and caustic handling, crud treatment, oxalate precipitation and filtration, and calcination kilns producing 99.5-99.999% oxide. Includes pilot testing and process-control engineering.
 2. **Demand growth to 2030**: Not quantified in primary sources. Ex-China projects seen: Ucore Louisiana about 9,600 t/y TREO planned; Aclara Louisiana separation facility ($494M, basic engineering done Oct 2026); Energy Fuels planned Phase 2 circuit; MP heavy rare earth separation and recycling at Mountain Pass; Ramaco Brook Mine design with mixer-settlers; Mkango Pulawy plant. (Demand for SX equipment follows ex-China separation capacity plans. Plans are listed from press and company documents; no aggregate figure was found.) [hypothesis] <https://www.miningweekly.com/article/project-dynamo-heavy-rare-earths-separation-facility-us-2026-11-06>
-3. **Makers**: 6 makers: 2 keep_flagged, 4 not_checked; listed: Ucore Rare Metals (RapidSX) (TSXV (also OTCQX: UURAF):UCU), Neo Performance Materials (TSX:NEO)
+3. [note kept private]
 4. **Capacity**: Unknown. No source states equipment-maker output. Installed ex-China separation is concentrated in a few plants (Lynas Malaysia, MP Mountain Pass, Neo Silmet, Solvay La Rochelle), each with in-house circuits. (Equipment is built per project, not sold as a catalogue item, so capacity is not measurable. Design and commissioning talent is the real limit.) [unknown]
 5. **Capacity expansions**: Ucore Rare Metals; Louisiana Strategic Metals Complex, Alexandria: RapidSX Machine A (600 t/y TREO) plus up to three production lines (about 9,600 t/y total); capex About $135M for Machine A and line 1 (engineering consortium estimate); No firm commissioning dates for lines 1-3; under_construction [hypothesis] <https://www.engineeringnews.co.za/print-version/ucore-estimates-higher-cost-louisiana-rare-earths-plant-but-markedly-improved-long-term-configuration-2026-05-29>; Ucore (via Red River Bank presentation); First commercial-scale RapidSX module; $75M project; groundbreaking May 28, 2025; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1071236/000107123626000062/rrbi2q26investorpresenta.htm>; Energy Fuels; Planned stand-alone Phase 2 SX circuit to expand NdPr, Tb and Dy production, subject to approvals, financing and engineering; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; Aclara Resources; Louisiana heavy rare earth separation facility (Project Dynamo), basic engineering completed Oct 2026, with Hatch tagged on the project; capex About $494M (up from $277M); announced [hypothesis] <https://www.miningweekly.com/article/project-dynamo-heavy-rare-earths-separation-facility-us-2026-11-06>; USA Rare Earth; Round Top: Fluor and WSP selected as EPCM partners (Jan 2026); announced [hypothesis] <https://im-mining.com/2026/01/23/fluor-and-wsp-on-board-usa-rare-earth-incs-round-top-rare-earth-project/>; Mkango Rare Earths / Crown PropTech SPAC; Pulawy (Poland) rare earth separation plant, early development, not constructed; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm>
 6. **Qualification and lead times**: A new circuit needs bench tests, a continuous pilot plant (MP ran glass mixer-settler pilots), then commercial design with the specific feed composition. Solids carry-over causes crud and organic losses, so each design is feed-specific.; lead time Typically 2-4 years from pilot to commissioning; Ucore's Louisiana plant has no firm commissioning dates after cost and design changes. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mpmcexhibit961123125.htm>
@@ -3241,7 +3258,7 @@ Claims by class: verified 4, management_projection 1, hypothesis 7, unknown 2 | 
 
 1. **Product**: Samarium metal, typically 99 to 99.9 percent rare-earth purity, as distilled ingots, lumps or chunks (low oxygen, low calcium and lanthanum), sold for SmCo alloy melting. Also Sm-Co master alloy. Input: Sm2O3 at 99.5 to 99.9 percent purity.
 2. **Demand growth to 2030**: Unknown for Sm metal alone. Demand follows SmCo magnets (small, defense and aerospace-driven, a few thousand tonnes a year of magnets). No sourced forecast found. (USA Rare Earth 10-Q says a coming US ban on Department of War procurement of Chinese-origin SmCo and NdFeB magnets is expected but may not raise demand for its products. Demand growth is policy-driven and no figure was found.) [unknown] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
-3. **Makers**: 3 makers: 1 keep_flagged, 2 not_checked; listed: Less Common Metals Ltd (Nasdaq:USAR), Chinese rare-earth metal makers (for example China Northern Rare Earth, Shenghe Resources, Ganzhou and Baotou metal smelters) (public), Japanese niche metal makers (for example Santoku, Shin-Etsu Chemical, Daido Steel group) (public)
+3. [note kept private]
 4. **Capacity**: Unknown. No source found for non-Chinese samarium metal capacity. The only upstream capacity figure found is Energy Fuels' planned 140 t/yr of samarium oxide at White Mesa, targeted late 2028 or early 2029. (No operator discloses Sm metal tonnage. Lynas Sm oxide started March 2026 with no tonnage in the snippets.) [unknown] <https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19>
 5. **Capacity expansions**: Less Common Metals (USA Rare Earth); Expansion of the UK LCM facility and a planned LCM facility in France (metals and alloys). Samarium is not named in the text I read.; unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; MP Materials; $150M unsecured Department of War loan (Samarium Project Loan, 12-year, 5.38 percent) to build samarium oxide production. Oxide, not metal. MP also booked a $31.6M bill-and-hold sale of a mixed heavy rare earth product containing samarium, europium and gadolinium.; capex $150M loan; unknown; announced [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Energy Fuels; White Mesa heavy rare earth expansion with up to about 140 t/yr samarium oxide; Korean Metals Plant (via ASM acquisition, pending) makes metals and alloys but no Sm metal found. Planned Vacuumschmelze (VAC) acquisition would add SmCo magnets.; Sm infrastructure late 2028 or early 2029; announced [hypothesis] <https://www.energyfuels.com/australian-strategic-materials-limited-asm/>; Lynas Rare Earths; First samarium oxide produced in Malaysia, March 2026, ahead of April target; oxide only.; 2026-03; completed [hypothesis] <https://www.miningweekly.com/article/lynas-expands-heavy-rare-earths-suite-with-first-samarium-production-2026-03-19>
 6. **Qualification and lead times**: Defense and aerospace SmCo customers need controlled oxygen, calcium and other rare-earth impurities in the metal, plus traceable non-Chinese origin for DFARS-type rules. Qualification happens at magnet and alloy level, so a new Sm metal source needs alloy and magnet trials before use. Sm metal is also sensitive to oxidation and must be packed under argon or oil.; lead time Unknown. Typical defense and aerospace magnet requalification is likely 12 to 36 months (my estimate). Vacuum distillation furnaces and tantalum crucibles also have lead times (hypothesis). [hypothesis]
@@ -3256,7 +3273,7 @@ Claims by class: verified 1, management_projection 4, hypothesis 4, unknown 1 | 
 
 1. **Product**: A government radioactive-materials or naturally-occurring-radioactive-material (NORM) licence, plus licensed residue storage or disposal capacity, for thorium- and uranium-bearing monazite concentrate and its cracking residue (not a physical grade).
 2. **Demand growth to 2030**: Unknown as a number. It follows non-Chinese monazite processing, which Energy Fuels and Tronox both say they plan to grow (Energy Fuels plans monazite feed from Donald, Vara Mada and Bahia). (No sourced forecast for licensing capacity. Direction inferred from company statements of planned monazite feedstock.) [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
-3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: Energy Fuels Inc. (NYSE American:UUUU), Tronox Holdings plc (NYSE:TROX), Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU), Kenmare Resources plc (LSE / Euronext Dublin:KMR)
+3. [note kept private]
 4. **Capacity**: Unknown. No licensed monazite-processing capacity figure was found. The only confirmed licensed US facility is Energy Fuels' White Mesa Mill in Utah. (Not found in filings read. No backlog, order book or book-to-bill figure was found for any maker.) [unknown] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 5. **Capacity expansions**: Energy Fuels (NYSE American/TSX:UUUU); Plans monazite supply from Vara Mada (Madagascar), Bahia (Brazil) and a right to earn up to 49% of the Donald JV (Australia), all to be processed at licensed White Mesa. These are plans, not producing plants.; Upon successful completion of project development, per the 10-Q; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; Tronox (NYSE:TROX); States a strategy to become a supplier of rare-earth oxides from monazite in its existing mining operations and tailing piles in South Africa and Australia.; Unknown; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm>
 6. **Qualification and lead times**: A radioactive materials licence from the state or national regulator (for White Mesa, the Utah Division of Radiation Control, with licence amendments for each alternate feed). Also needed: an approved residue and tailings plan, environmental approval and financial assurance. Lead time is years: the Ute Mountain Ute Tribe appealed the 2014 amendment for alternate feed at White Mesa, showing how long licences can be contested. Lead times for new greenfield licences are my estimate (hypothesis): 3 to 7 years.; lead time Several years (hypothesis) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
@@ -3286,7 +3303,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 3, unknown 2 | 
 
 1. **Product**: Medium-frequency induction vacuum or argon melting furnace, typically about 10 to 500 kg per melt for magnet alloy, with a tilting crucible and tundish. It needs a pumping train, water-cooled copper wheel (if strip casting), and oxygen and leak control. Pour is into cooled moulds or onto a wheel. Exact specifications per builder were not found.
 2. **Demand growth to 2030**: Unknown for SmCo-specific furnaces. Demand for the wider magnet-alloy furnace class is rising with non-China NdFeB and SmCo plant builds. No quantified growth figure found. (No source with a number was found. The qualitative claim in the engine's own map (ULVAC about 3x order intake) is unverified and was not re-checked.) [unknown]
-3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), SECO/WARWICK (incl. Retech) (Warsaw Stock Exchange:SWG), ULVAC, Inc. (and ULVAC Korea) (Tokyo Stock Exchange:6728)
+3. [note kept private]
 4. **Capacity**: Unknown. Furnace-builder output and delivery slots could not be quantified. Web search budget was exhausted, and no SEC filing gives builder capacity. (No source found) [unknown]
 5. **Capacity expansions**: Energy Fuels (customer, for context); Its alloy line has 12 furnaces and one strip caster (about 1,300 tpa NdFeB alloy), ramping toward 3,600 tpa with more furnaces and a second strip caster. This is NdFeB, not SmCo. It shows buyer demand for strip casters.; adds about 2,300 tpa NdFeB alloy more (3,600 less 1,300); Phase 2 ramping, as of Nov 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 6. **Qualification and lead times**: The buyer qualifies the furnace by trial melts: oxygen pickup, composition and flake or ingot structure must hit magnet-grade targets. For defense SmCo, the buyer's own customer qualifies the process. Lead times were not confirmed.; lead time Unknown. Custom vacuum furnaces typically take about 12 to 24 months from order to delivery (hypothesis, own knowledge, not sourced). [hypothesis]
@@ -3331,7 +3348,7 @@ Claims by class: verified 1, hypothesis 7 | priority high
 
 1. **Product**: Vacuum induction melting and strip-casting furnaces, hydrogen decrepitation vessels, batch or continuous vacuum sintering and ageing furnaces, and grain-boundary diffusion furnaces, built to order: high vacuum, hydrogen or argon atmosphere, oxygen-free powder handling, graphite or molybdenum hot zones to about 1,100-1,500 C, tight temperature uniformity.
 2. **Demand growth to 2030**: ULVAC expects orders for its magnet vacuum melting furnaces to roughly triple year on year, mainly from European and US magnet makers. No furnace-count forecast to 2030 found. (Search-result summary of ULVAC May 2026 news; page not opened. Demand follows announced Western magnet capacity.) [hypothesis] <https://www.ulvac.co.jp/en/news/20260507a/>
-3. **Makers**: 9 makers: 1 keep, 3 keep_flagged, 5 not_checked; listed: ULVAC, Inc. (with ULVAC Korea and ULVAC China subsidiaries) (TSE:6728), ALD Vacuum Technologies GmbH (subsidiary), SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG), PVA TePla AG (XETRA:TPE)
+3. [note kept private]
 4. **Capacity**: ULVAC: up to 12 magnet vacuum melting furnaces per year from Japan production starting September 2026 (previously built at its China subsidiary). Other builders: unknown. (ULVAC plan as summarised in search results; not opened.) [hypothesis] <https://www.japanindustrynews.com/2026/05/ulvac-expands-vacuum-furnace-production-to-meet-rare-earth-magnet-demand/>
 5. **Capacity expansions**: ULVAC; Japan production line for magnet vacuum melting furnaces, up to 12 per year; adds up to 12 units per year; operations planned September 2026; announced [hypothesis] <https://www.jcnnewswire.com/english/pressrelease/106683/3/ULVAC-Establishes-Japan-Based-Production-for-Rare-Earth-Magnet-Vacuum-Melting-Furnaces>
 6. **Qualification and lead times**: Magnet makers qualify furnaces on temperature uniformity, vacuum level, oxygen pickup and resulting magnet properties (Br, Hcj) over trial runs. Western makers often buy from vendors with prior magnet references.; lead time Not found. Furnace-specific lead times and backlogs are unpublished; treat as many months (hypothesis). [hypothesis]
@@ -3444,7 +3461,7 @@ Claims by class: verified 2, management_projection 4, hypothesis 5 | priority hi
 
 1. **Product**: Vacuum induction melting plus strip casting (VIM-SC) furnace for NdFeB alloy flake. Typical batch size is a few hundred kg to about 1 t, with a water-cooled copper chill wheel, tundish, argon or vacuum chamber, and vacuum pumping. Related equipment is the continuous vacuum melting furnace (ULVAC Magcaster/FMI) and vacuum sintering and heat-treatment furnaces. Output is flake of about 0.2-0.5 mm.
 2. **Demand growth to 2030**: Strong but unquantified for the whole market. ULVAC expects 2026 orders of its continuous vacuum melting furnaces for rare-earth magnets to be about 3x the prior year. No tonnage or unit forecast to 2030 was found. (ULVAC statement relayed via search snippet. The demand driver is the ex-China NdFeB alloy and magnet build-out: Energy Fuels 3,600 tpa alloy target, MP Materials, Vulcan Elements, USA Rare Earth. Not read in full.) [management_projection] <https://www.ulvac.co.jp/en/news/20260507a/>
-3. **Makers**: 6 makers: 1 keep, 2 keep_flagged, 3 not_checked; listed: ULVAC, Inc. (Tokyo:6728), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), SECO/WARWICK S.A. (Retech division) (Warsaw Stock Exchange:SWG)
+3. [note kept private]
 4. **Capacity**: Planned ULVAC Japan capacity is up to 12 units per year from September 2026, in addition to its existing China production. No figures found for Consarc, ALD, SECO/WARWICK or Chinese builders. (Search snippet of the ULVAC release. The page was not opened.) [management_projection] <https://www.ulvac.co.jp/en/news/20260507a/>
 5. **Capacity expansions**: ULVAC; New Japan production for continuous vacuum melting (strip casting) furnaces, up to 12 units per year, alongside China plant; adds Up to 12 units per year; capex unknown; Start September 2026; announced [management_projection] <https://www.ulvac.co.jp/en/news/20260507a/>; Energy Fuels (customer); Second strip caster purchased and being installed at Korean Metals Plant; adds +2,300 tpa alloy (1,300 to 3,600) in total, per Energy Fuels; capex unknown; Phase 2 ramp-up, 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm>
 6. **Qualification and lead times**: Buyers qualify the whole line. The furnace must give consistent alloy flake thickness and composition (low oxygen, no alpha-iron), and the output must be proven in the customer's sintering and magnet lines. Supplier support during start-up matters, and ULVAC says it is moving toward full mass-production line start-up support.; lead time Not found for strip casters. Hypothesis: 9-18 months from order to commissioning for custom VIM-SC lines. [hypothesis] <https://www.heattreattoday.com/?p=63994>
@@ -3459,7 +3476,7 @@ Claims by class: verified 3, management_projection 1, hypothesis 9 | priority hi
 
 1. **Product**: Sintered NdFeB swarf (sludge or dried powder, with Nd, Pr, Dy, Tb content and oxidation level specified), rejected or off-spec sintered magnets, and dismantled end-of-life magnets or magnet-bearing parts from EV traction motors, wind generators, HDDs and industrial motors. Also SmCo scrap, which is smaller and more valuable per tonne. Buyers want known composition, low oxidation and low contamination, with traceability for brand customers such as Apple.
 2. **Demand growth to 2030**: Not found as a single figure. Scrap arisings are driven by magnet output growth (production swarf) and by retirements of EV and wind motors, which are mostly after 2030. One academic forecast found via search (China, 2029): about 9,000 t of scrap NdFeB from end-of-life new-energy vehicles and 6,200 t from wind turbines. Recycler plans total tens of thousands of t/yr of feed capacity, which is far above the feed these recyclers are known to be collecting today. (Search snippet of an academic paper (not opened). Recycler capacity numbers are management projections from trade press.) [hypothesis] <https://castjournals.cast.org.cn/joweb/sfyj/CN/PDF/10.13355/j.cnki.sfyj.2024.06.003>
-3. **Makers**: 7 makers: 1 keep, 3 keep_flagged, 3 not_checked; listed: MP Materials Corp. (NYSE:MP), USA Rare Earth, Inc. (NASDAQ:USAR), Mkango Magnetic Materials (HyProMag, Maginito, Remloy) (AIM and TSX-V:MKA), Ionic Rare Earths (ASX:IXR)
+3. [note kept private]
 4. **Capacity**: Scrap feed collected is not published. Plant feed capacities (the demand side) are: Cyclic Materials Mesa, Arizona, up to 25,000 t/yr of magnet-bearing input (opened Sept 2026); HyProMag UK 100 t/yr of sintered blocks on one shift (above 300 t/yr multi-shift); Heraeus Remloy, Bitterfeld, about 600 t/yr. HyProMag's first revenue came from 4.1 t of recycled powder in Q1 2026, which shows how far real feed trails nameplate capacity. One SMM analysis puts global rare-earth recycling below 1% of supply. Argus data relayed by search: Jiangxi, Jiangsu and Shandong hold 86% of China's recycling capacity. (All from trade press and search summaries; none read in full. Feed capacity is not output.) [hypothesis] <https://www.metaltechnews.com/story/2026/09/16/tech-metals/cyclic-opens-first-us-magnet-recycling-plant/2948.html>
 5. **Capacity expansions**: MP Materials (NYSE: MP); Apple partnership: $500 million, with a dedicated recycling line at Mountain Pass to process post-industrial and end-of-life magnet feed into NdPr and heavy rare-earth oxide, and recycled-content magnets from Independence, Fort Worth; capex $500 million Apple commitment (announced figure); announced July 2025; 10-K filed Feb 2026 says it is 'incorporating' and 'constructing' a commercial-scale line; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm>; USA Rare Earth (NASDAQ: USAR); Wheat Ridge, Colorado hydromet demonstration plant started June 2026. In July 2026 it made commercial-grade Dy oxide and NdPr oxide samples from swarf from its own Stillwater, Oklahoma magnet plant; capex unknown; June to July 2026 (demo); under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>; Mkango Magnetic Materials (AIM and TSXV: MKA) via Maginito / HyProMag / Remloy; Short-loop recycling (UK, Germany, and a US joint venture with CoTec), medium-loop at Bitterfeld, long-loop chemical route in the UK. HyProMag Germany (Pforzheim) began commercial operation in April 2026 per trade press; capex unknown; 2026; under_construction [hypothesis] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026116595/ea031120301ex99-1.htm>; Cyclic Materials (private); Mesa, Arizona commercial facility opened September 2026 (up to 25,000 t/yr input); planned South Carolina campus; first European site in Germany (25,000 t/yr potential, subject to final investment decision); 10-year recycling deal with VAC; capex unknown; Sept 2026 (Arizona); completed [hypothesis] <https://www.mining.com/cyclic-materials-vac-sign-10-year-rare-earth-magnet-recycling-deal/>
 6. **Qualification and lead times**: Recycled feed must have known chemistry (Nd, Pr, Dy, Tb, B, Co), a known oxidation level, no coating or adhesive contamination, and traceability. Apple's definition of 100% recycled magnets and MP Materials' pilots took nearly five years. Recycled sintered magnets must pass the same grade, coercivity and temperature tests as virgin ones. Long-term scrap offtakes (for example Cyclic and VAC's 10-year deal) are used to secure feed.; lead time Customer qualification of recycled material took about five years in the Apple and MP pilot. New recycling plants take 1-3 years from announcement to first commercial output (Cyclic Arizona and HyProMag Germany opened in 2026). [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000119312525159093/d904727dex991.htm>
@@ -3504,7 +3521,7 @@ Claims by class: hypothesis 6, unknown 2 | priority medium
 
 1. **Product**: Phosphorus trichloride and oxychloride (technical grade, 98-99%+), 2-ethylhexanol (oxo-alcohol, >99%), phosphine and alkyl phosphonic/phosphinic intermediates used to synthesise acidic organophosphorus extractants at roughly 95%+ purity.
 2. **Demand growth to 2030**: unknown (No source found that sizes demand for extractant precursors. Demand follows rare-earth separation capacity outside China (MP Materials, Lynas, Energy Fuels, Iluka, Neo, Solvay, USA Rare Earth, NioCorp) and Ni/Co solvent extraction. Extractant volumes are small next to total phosphorus chemistry. Market-report CAGR figures were not opened.) [unknown]
-3. **Makers**: 6 makers: 3 keep_flagged, 3 not_checked; listed: ICL Group (NYSE/TASE:ICL), LANXESS (XETRA:LXS), Syensqo (Cyanex extractants; former Cytec/Solvay) (Euronext Brussels:SYENS)
+3. [note kept private]
 4. **Capacity**: unknown (No capacity figure found for extractant-grade precursors. Trade data in a search snippet gave 2023 top PCl3 exporters as Germany $21.6M, China $18M, India $7M, Poland $3.87M, Italy $1.53M, and top POCl3 exporters as Germany $15.3M, China $13.1M, US $5.86M, Japan $4.93M, Poland $2.85M (OEC). This shows non-Chinese POCl3 and PCl3 trade is real and comparable in value to China's, but is not capacity.) [unknown] <https://oec.world/profile/hs/phosphorus-oxychloride>
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Rare-earth operators qualify an extractant on separation factor, loading, stripping acidity, phase disengagement, entrainment and degradation in the specific circuit. Precursor changes (different phosphorus or alcohol source) alter impurity profiles (mono/di ester ratio, residual acid), so extractant makers must re-qualify the product with each plant. Pilot plant campaigns are typical. NioCorp's technical report specifies Cyanex 572 at 35 vol% in D80 kerosene, showing circuits are designed around named branded extractants.; lead time unknown; hypothesis: months of pilot testing for a new extractant, longer for a new synthesis route. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm>
@@ -3519,7 +3536,7 @@ Claims by class: verified 1, hypothesis 7, unknown 1 | priority medium
 
 1. **Product**: Batch vacuum furnaces that heat samarium oxide with a reductant (calcium or lanthanum) in a tantalum crucible and distil pure samarium metal out under high vacuum. Hot zone roughly 1,300 to 1,600 C, high-vacuum pump train, tantalum (or tungsten/molybdenum) crucible and condenser, water-cooled vacuum shell, induction or resistance heating, PLC controls. Custom-built per order (hypothesis on parameters; no source read gives a specification).
 2. **Demand growth to 2030**: Unknown as a number. Direction is up: USA Rare Earth plans 10,000 tpa of US sintered NdFeB by 2029 and has Less Common Metals running reduction furnaces and Sm metal production; Evolution Metals is buying vacuum induction melting and sintering furnaces. Samarium-specific furnace demand is small (a handful of units worldwide). (Inferred from company expansion plans; no market-size figure found for this equipment.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
-3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (TSE:6728), ALD Vacuum Technologies (AMG Engineering segment) (Euronext Amsterdam:AMG), SECO/WARWICK S.A. (incl. Retech Systems) (Warsaw Stock Exchange:SWG)
+3. [note kept private]
 4. **Capacity**: Unknown. No source gives annual furnace output or installed base of Sm distillation furnaces. Builder order books are large (see makers) but cover all vacuum furnace types. (Not found.) [unknown]
 5. **Capacity expansions**: AMG Engineering (ALD); Site selection for a US expansion of AMG Engineering (furnace manufacturing); 2026; announced [hypothesis] <https://quartr.com/events/amg-critical-materials-n-v-amg-q3-2026_3gG9wchz>
 6. **Qualification and lead times**: Metal makers qualify a furnace by purity of Sm metal produced (low O, Ca, La), vacuum leak rate, crucible compatibility and repeatability. Builders must show vacuum-metallurgy references. Lead time and qualification length not confirmed by any source; vacuum furnace lead times commonly 9 to 18 months (hypothesis).; lead time Unknown; 9 to 18 months typical for custom vacuum furnaces (hypothesis) [hypothesis]
@@ -3534,7 +3551,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 9, unknown 1 | 
 
 1. **Product**: Cell consumables for NdPr / Nd / Pr / Dy-Fe molten-salt electrolysis: (a) tungsten rod/cathode (high-purity, typically 99.95% W, sintered and swaged or machined, tens of mm diameter, 0.5-1.5 m long); (b) tungsten or molybdenum collecting crucible/cup (99.95% Mo or W, sintered/rolled and welded or machined); (c) graphite anode cylinders/plates and graphite pot or lining (fine-grain or extruded high-density graphite, low ash).
 2. **Demand growth to 2030**: Unknown directly. Tracks NdPr metal output; indirect proxy: magnet-grade NdPr oxide demand roughly doubling by 2030 per industry forecasts (not verified here). No consumption figure per tonne of metal found. (Wear-part volume scales with metal tonnage; no source with cell-level consumable counts found within budget.) [hypothesis]
-3. **Makers**: 6 makers: 5 keep_flagged, 1 not_checked; listed: Elmet Group Co. (US exchange (SEC filer, exchange not confirmed):ELMT), Xiamen Tungsten Co. (SSE:600549), China Tungsten and Hightech Materials / Chongyi Zhangyuan Tungsten (SZSE:002378), Jinduicheng Molybdenum Group (SSE:601958), Mersen S.A. (Euronext Paris:MRN)
+3. [note kept private]
 4. **Capacity**: Not found. No public capacity figure for cell-grade W/Mo cathodes or crucibles. Elmet says it expects a five-fold increase in its US tungsten powder capacity (funded by >US$165m DoW transactions), implying current Western powder capacity is small. (Elmet 10-Q quote; no total market figure.) [unknown] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>
 5. **Capacity expansions**: Elmet Group Co. (NASDAQ/NYSE: ELMT); Five-fold increase in tungsten powder capacity; >$165m across Lewiston ME, Coldwater MI, Euclid OH; also OSRAM acquisition, Elmet Refining & Trading, Blue Moon equity subscription (C$35.0m), and a 4.99% stake in Masan High-Tech Materials (about $124.7m); capex > $165 million; announced 2026; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>
 6. **Qualification and lead times**: Mostly purity and dimensional/density specs, not formal qualification: W/Mo purity, density, no cracking in thermal cycling, graphite ash and porosity. Cell operators trial parts over one or more campaigns. Western operators building new cells have no local qualified supplier base.; lead time Unknown. Custom sintered W/Mo shapes typically take weeks to months; not sourced. [hypothesis]
@@ -3549,7 +3566,7 @@ Claims by class: verified 1, hypothesis 5, unknown 1 | priority medium
 
 1. **Product**: Sm2Co17 and SmCo5 master alloy (about 99.5%+ pure constituents, ingot or strip-cast flake, samarium content controlled to about +/-0.2 wt%, low oxygen, typically under 0.1 wt%), made from cobalt of at least 99.8% and samarium metal of 99.5%+. Unverified specification; hypothesis from industry knowledge.
 2. **Demand growth to 2030**: Not determined. SmCo is a small niche (order of a few thousand tonnes per year versus about 200,000+ tonnes NdFeB; hypothesis). Defense and aerospace demand is rising and US defense procurement rules are expected to bar China-origin SmCo and NdFeB magnets. (The USAR 10-Q says future restrictions are expected to prohibit the Department of War from procuring SmCo and NdFeB magnets produced in China or other covered countries. This is a verified statement of expected regulation, not a demand figure. No quantified 2030 growth was found; web search budget was exhausted.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
-3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: Arnold Magnetic Technologies (RECOMA SmCo) (NYSE:CODI), Beijing Zhong Ke San Huan High-Tech (SZSE:000970), Ningbo Yunsheng (SSE:600366), Yantai Zhenghai Magnetic Material (SZSE:300224), Chengdu Galaxy Magnets (SZSE:300127)
+3. [note kept private]
 4. **Capacity**: Unknown. No capacity figure for SmCo alloy melting was found for any maker. (No source read states tonnes per year. Web search budget was used up before capacity could be searched.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Aerospace and defense customers qualify the magnet maker (AS9100, ITAR, DFARS specialty-metals and sourcing rules) rather than the alloy alone; changing alloy source usually requires re-qualifying magnet lots for coercivity, temperature coefficient and stability. Unconfirmed from filings; hypothesis.; lead time Unknown; expected 12-24 months to qualify a new melt source for defense programs (hypothesis). [hypothesis]
@@ -3580,7 +3597,7 @@ Claims by class: verified 1, hypothesis 10 | priority high
 1. **Product**: Engineering service package, not a physical product: feed-specific flowsheet development (bench and continuous pilot or demonstration SX circuits, typically mixer-settlers, running on real feed), basic and detailed engineering, procurement support, commissioning and operator training for plants making separated NdPr, Dy, Tb, Sm, Y oxides at 99%+ (often 99.5-99.99%) purity.
 2. **Demand growth to 2030**: Unknown as a number. Ex-China separation plants announced but not yet operating include Ucore Louisiana (about 9,000 tpa TREO, three lines), Aclara Project Dynamo (Louisiana), USA Rare Earth (planned plant early 2028), Ramaco Brook Mine (Hatch retained), Iluka Eneabba, Energy Fuels, REalloys. Each needs a pilot-proven design. (Demand for this service scales with the count of new ex-China refineries; no source found quantifying engineer or pilot-plant demand.) [hypothesis] <https://www.engineeringnews.co.za/article/ucore-estimates-higher-cost-louisiana-rare-earths-plant-but-markedly-improved-long-term-configuration-2026-05-29>
 3. **Makers**: 9 makers: 6 keep_flagged, 3 not_checked; listed: Ucore Rare Metals (TSXV:UCU), Aclara Resources (TSX:ARA), Neo Performance Materials (TSX:NEO), Lynas Rare Earths (ASX:LYC), MP Materials (NYSE:MP), Solvay (Syensqo rare earth unit) (Euronext Brussels:SOLB)
-4. **Capacity**: Unknown. Qualitative: reportedly only dozens of people with deep hands-on large-scale separation experience across the US, Europe and Japan; only about three major separators ex-China (Lynas, Solvay, MP, with Neo Silmet smaller). (Press statement in a search summary; no primary source read.) [hypothesis] <https://investornews.com/critical-minerals-rare-earths/china-to-seal-its-rare-earth-brain-trust-as-the-west-scrambles-for-expertise/?print=print>
+4. [note kept private]
 5. **Capacity expansions**: Aclara Resources; Demonstration plant footprint doubled; adds Y, Gd, Sm circuits; Project Dynamo basic engineering done, construction targeted end-2026 subject to financing; capex US$494M (reported); commercial production 2028; announced [hypothesis] <https://www.engineeringnews.co.za/article/aclara-expands-demo-facility-to-separate-more-types-of-rare-earths-2026-10-07>; Ucore Rare Metals; Louisiana Strategic Metals Complex, Orbital-engineered, Machine A first; capex US$135M for Machine A and first line (reported); Machine A commissioning H1-2027; announced [hypothesis] <https://www.nasdaq.com/press-release/ucore-engineering-report-drives-optimized-commercial-deployment-plan-louisiana>
 6. **Qualification and lead times**: Flowsheet must be proven on the actual feed (monazite, bastnasite, ionic-clay MREC, xenotime, recycled magnet oxide) in a continuous pilot or demonstration run before financing and final design; heavy-REE (Dy/Tb/Y/Sm) circuits need extra stages. Lenders and offtakers (DoD, automakers, magnet makers) require product-grade oxide samples.; lead time Hypothesis: pilot plus basic engineering about 12-24 months; Aclara's demo plant at Virginia Tech has been expanded to add yttrium, gadolinium and samarium circuits (press); Ucore Machine A commissioning planned H1-2027 after design change (press). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1687187/000110465926086668/metc-20251231x10ka.htm>
 7. **Substitutes**: Buy a licensed or turnkey process from an existing separator (e.g. Neo says it owns its own separation technology; Lynas or Solvay tolling): Low to medium: tolling exists (USAR says it will rely on third parties until its own plant), but licensing from operators is limited and not independently confirmed. [hypothesis]; Chinese process licensors and EPC contractors: Low and falling: China restricted export of separation technology (reported 2023); Western offtakers and DoD funding discourage it. [hypothesis]; Alternative separation chemistries (ion exchange, chromatography, membrane, ionic-liquid, e.g. SRC, Ucore RapidSX, Phoenix Tailings) : Medium: could shrink plant size but each still needs the same pilot-proving and trained staff; unproven at commercial scale. [hypothesis]
@@ -3596,7 +3613,7 @@ Claims by class: verified 1, hypothesis 2, unknown 2 | priority medium
 
 1. **Product**: Tantalum sheet/plate (typically 99.95%+ pure, electron-beam melted, ASTM B708/B521), deep-drawn or welded into crucibles and liners, plus rod and foil for furnace heating elements and shields.
 2. **Demand growth to 2030**: Unknown. Samarium-cobalt magnet demand is small; tantalum demand is driven mainly by capacitors, superalloys and sputtering targets. No sourced figure for crucible demand. (No source found within the search limits.) [unknown]
-3. **Makers**: 3 makers: 2 keep_flagged, 1 not_checked; listed: Taniobis GmbH (JX Advanced Metals) (TSE:5016), Ningxia Orient Tantalum Industry (SZSE:000962)
+3. [note kept private]
 4. **Capacity**: Unknown for crucible-grade sheet. Only an unsourced industry estimate exists for total tantalum supply; none found for sheet. (Web budget exhausted before any capacity source could be retrieved; SEC searches return only conflict-minerals boilerplate.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Hypothesis: high-purity, electron-beam-melted sheet with low oxygen, low carbon, and low iron/niobium; weld and vacuum-leak integrity. Certification to ASTM B708 and customer purity limits. Lead times not found. [hypothesis]
@@ -3611,7 +3628,7 @@ Claims by class: verified 1, hypothesis 4, unknown 2 | priority low
 
 1. **Product**: Furnace hot zones for vacuum sintering and diffusion furnaces: graphite (isostatic graphite, purified, often CVD-coated) or all-metal (molybdenum or TZM sheet and rod; lanthanated or HCT-doped molybdenum for strength) heating elements, heat shields and graphite felt or rigid-felt insulation; operating range roughly 1,000 to 1,150 C for NdFeB sintering and about 1,300 C for SmCo; vacuum around 1e-2 to 1e-3 Pa; pumping with rotary-vane or dry backing pumps plus Roots boosters and diffusion or turbomolecular pumps; custom machined to each furnace builder's drawings.
 2. **Demand growth to 2030**: Unknown for this component. It follows installation of new sintering and diffusion furnaces and wear replacement, so it scales with magnet capacity additions outside China (stated plant plans exist in the chain's magnet nodes) plus Chinese capacity growth. No sourced figure was found. (No source found in the SEC tools; web search budget exhausted before any industry report could be checked.) [unknown]
-3. **Makers**: 11 makers: 9 keep_flagged, 2 not_checked; listed: Elmet Group Co. (Elmet Technologies) (US exchange (listing venue not confirmed in the filing text I read):ELMT), Toyo Tanso Co., Ltd. (Tokyo Stock Exchange:5310), Tokai Carbon Co., Ltd. (Tokyo Stock Exchange:5301), SGL Carbon SE (XETRA:SGL), Mersen S.A. (Euronext Paris:MRN), Ibiden Co., Ltd. (Tokyo Stock Exchange:4062)
+3. [note kept private]
 4. **Capacity**: Unknown. No source states hot-zone or furnace-builder capacity for magnet-grade furnaces. Elmet's filing states it controls molybdenum powder production, pressing, sintering, forming and milling in the US, but gives no capacity numbers. (No capacity figure found in any filing searched.) [unknown] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Qualified at the furnace builder and magnet-plant level rather than by formal standards: purity and outgassing (carbon, sulphur, oxygen pickup), temperature uniformity across the load, vacuum leak rate and heater life. Grade of graphite (isostatic, ash below a few tens of ppm after halogen purification) matters. A new hot-zone supplier typically needs trial furnace runs and magnet property checks (remanence, coercivity, oxygen content).; lead time Unknown; custom machined graphite sets commonly quoted at months, not confirmed here. [hypothesis]
@@ -3656,10 +3673,10 @@ Claims by class: verified 3, management_projection 1, hypothesis 12 | priority h
 
 1. **Product**: Magnet-bearing end-of-life scrap in sorted, processable form: whole or shredded hard drives, voice-coil and servo motors, EV traction rotors and wind-generator magnets, delivered either as dismantled magnet pieces or as magnet-rich fractions (steel-separated, demagnetised or hydrogen-treated) with a known alloy mix (NdFeB, SmCo, ferrite). Includes the logistics: take-back, shredding, sorting, and data or alloy identification.
 2. **Demand growth to 2030**: Not quantified for this node. Qualitative: Europe is projected to generate about half of global end-of-life magnet scrap from wind turbines and a quarter from EV motors by 2030; Western recyclers have announced capacity far above current scrap volumes (Cyclic Mesa 25,000 t/yr of magnet-bearing product). (REEPRODUCE policy paper via search snippet; no tonnage of collectable scrap found.) [hypothesis] <https://circulareconomy.europa.eu/platform/sites/default/files/2026-07/REEPRODUCE%20policy%20paper_0726.pdf>
-3. **Makers**: 7 makers: 2 keep_flagged, 5 not_checked; listed: MP Materials Corp. (NYSE:MP), Ionic Technologies (subsidiary of Ionic Rare Earths) (subsidiary)
+3. [note kept private]
 4. **Capacity**: No measured collection capacity found. Processing capacity announced: Cyclic Materials Mesa AZ up to 25,000 t/yr magnet-bearing product (one headline says 27,500); Heraeus Remloy about 600 t/yr; Ionic Technologies Belfast demo 30 t/yr; HyProMag Birmingham targets 600 t/yr recycled mixed rare-earth oxide. (Trade press and search snippets; the SEC document opened for HyProMag did not show figures.) [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/09/cyclic-materials-arizona-mineral-facility-opens/>
 5. **Capacity expansions**: Cyclic Materials; Mesa, Arizona commercial magnet recovery plant (mechanical separation to Mag-Xtract magnet concentrate); adds up to 25,000 t/yr magnet-bearing end-of-life product; capex over $20 million; opened Sept 2026; first US shipments expected after; completed [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/09/cyclic-materials-arizona-mineral-facility-opens/>; Cyclic Materials; McBee, South Carolina second site with magnet recovery and rare-earth refining; adds unknown; capex over $82 million; scheduled 2028; announced [hypothesis] <https://electrek.co/2026/09/10/a-new-arizona-plant-is-going-after-the-rare-earth-supply-crunch>; HyProMag (Mkango, CoTec, Maginito, Birmingham Univ.); Birmingham UK magnet recycling and manufacturing facility using hydrogen process (HPMS); adds 600 t/yr recycled mixed rare-earth oxide target; capex unknown; inaugurated 15 Jan 2026; completed [hypothesis] <https://www.spacedaily.com/reports/UK_facility_scales_hydrogen_recycling_of_rare_earth_magnets_999.html>; MP Materials; Scaled magnet recycling at Mountain Pass with NdPr and heavy rare-earth separation, tied to Apple supply agreement; adds unknown; capex unknown; in development (10-Q Q3 2026); announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; USA Rare Earth; Wheat Ridge CO swarf recycling: first commercial-grade Dy oxide and NdPr oxide from Stillwater swarf; adds samples only; capex unknown; announced 14 Jul 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
-6. **Qualification and lead times**: Feed must be identified by alloy (NdFeB vs SmCo vs ferrite), free of heavy contamination (coatings, adhesive, steel) and delivered at consistent volume. The downstream recycler (hydrogen, hydrometallurgical or Mountain Pass-type separation) qualifies the feed. Magnet makers and OEMs (for example Apple with MP Materials) require traceable recycled content. Hazard handling for demagnetising and fine powder, and Li-ion batteries in EV drives.; lead time Unknown; collection networks are described as taking years to build (S&P Global: logistics and feedstock networks are the current issue). [hypothesis] <https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/4/rare-earths-fledgling-rare-earths-recycling-sector-offers-non-china-supply-100009207>
+6. [note kept private]
 7. **Substitutes**: In-house magnet-factory swarf (grinding sludge and off-spec scrap), which avoids collection altogether: High but limited to a small share of magnet output (not quantified here); used by USA Rare Earth at Stillwater to feed Wheat Ridge. [verified]; Imported scrap or pre-processed magnet concentrate from Asia: Possible but exposed to export curbs; EU reportedly preparing to restrict magnet scrap exports. [hypothesis]; Primary mined and separated rare earths in place of recycled feed: Feasible but this is what recycling aims to reduce; heavy rare earth supply outside China is thin. [hypothesis]; Design-for-disassembly and product passports so magnets are labelled and removable: Early; EU policy proposal, not yet in force at scale. [hypothesis]
 8. **Shortage and pricing evidence**: Shortage: Feedstock is described as the major recycling bottleneck: dismantling hard drives and MRI machines is labour-intensive and magnets are unlabelled. (2026-04) [hypothesis] <https://www.spglobal.com/energy/en/news-research/latest-news/metals/040726-rare-earths-series-fledgling-rare-earths-recycling-sector-offers-critical-supply-outside-china>; Shortage: Evolution Metals & Technologies states it has no formal collection or dismantling infrastructure and will rely entirely on third-party suppliers for e-scrap, which is evidence that collection sits with e-scrap recyclers rather than processors. (2026-02-20) [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026018858/ea0275540-10k_evolution.htm>; Shortage: Cyclic Materials secured a sourcing deal with e-scrap recycler ERI (July 2026) to sort and pre-process magnet-bearing electronics, and cites about 155,000 t of regional feedstock in the Southwest. (2026-09) [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/09/cyclic-materials-arizona-mineral-facility-opens/>; Shortage: No evidence of prices or allocation for scrap found; pricing power of collectors not established. (2026) [hypothesis] <https://physicstoday.aip.org/news/rare-earth-recycling-efforts-multiply>
 9. **Inputs (suppliers to the makers)**: E-scrap and hard-drive shredding and pre-sorting networks (service; constrained: yes); EV motor and wind-generator decommissioning and take-back logistics (service; constrained: yes); Manual dismantling labour (process; constrained: unknown; terminal: Generic labour and machining that cannot be decomposed further)
@@ -3671,7 +3688,7 @@ Claims by class: hypothesis 3, unknown 2 | priority medium
 
 1. **Product**: Vacuum-furnace hot zones for magnet sintering, ageing and melting: heaters and structures machined from high-purity fine-grain isostatic graphite, rigid or soft graphite felt insulation, carbon-carbon fasteners and shields, or all-metal molybdenum/tungsten heating elements and multi-layer heat shields, sized to the furnace and rated to about 1,200 C or more under vacuum or argon/hydrogen. Specific purity and ash grades were not confirmed.
 2. **Demand growth to 2030**: Unknown. Demand follows magnet-furnace builds (rare-earth magnet capacity additions outside China) plus replacement of worn hot zones in existing furnaces; no sourced figure found. (No SEC or other source quantified hot-zone demand. The only related evidence is that Evolution Metals & Technologies (EMAT) disclosed purchases of vacuum induction melting and continuous vacuum sintering furnaces from ULVAC Korea, which implies hot-zone demand but gives no number.) [unknown] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
-3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Mersen SA (Euronext Paris:MRN), SGL Carbon SE (XETRA:SGL), Tokai Carbon Co., Ltd. (TSE:5301), Entegris, Inc. (POCO Graphite) (NASDAQ:ENTG)
+3. [note kept private]
 4. **Capacity**: Unknown. No global or by-maker capacity for graphite or molybdenum hot-zone parts was found. (Web search budget was exhausted before any capacity source could be found; SEC full-text search returned no relevant hits for hot zone, isostatic graphite or molybdenum heating element phrases.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Hypothesis: furnace builders and magnet makers qualify a hot zone by temperature uniformity, ultimate vacuum, outgassing and carbon/ash contamination of the magnets, and lifetime; graphite grade and purification level matter most. Lead times and formal qualification periods were not confirmed.; lead time Unknown (not confirmed) [hypothesis]
@@ -3731,7 +3748,7 @@ Claims by class: hypothesis 2, unknown 2 | priority low
 
 1. **Product**: Medium-frequency (about 0.5-10 kHz) IGBT/SiC induction power supplies, about 50 kW to 2 MW, with matched resonant capacitor banks, water-cooled coil leads and PLC/SCADA furnace controls for vacuum or argon melting. These figures are typical specifications from my own knowledge (hypothesis), not sourced.
 2. **Demand growth to 2030**: Unknown. Demand follows new magnet-line furnaces, which is a derived demand. No sourced figure was found for induction supplies. (Not found in SEC search. Magnet capacity growth outside China is the driver (see the parent furnace builders). Any number would be my inference.) [unknown]
-3. **Makers**: 6 makers: 2 keep, 3 keep_flagged, 1 not_checked; listed: Park-Ohio Holdings Corp (Ajax TOCCO Magnethermic) (NASDAQ:PKOH), inTEST Corp (Ambrell) (NYSE American:INTT), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), Neturen Co., Ltd. (Tokyo Stock Exchange:5976), Electrotherm (India) Ltd (NSE:ELECTHERM)
+3. [note kept private]
 4. **Capacity**: Unknown. No public capacity figure for rare-earth-grade induction supplies. Supply is a general industrial product made by many firms. [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Compatibility with the vacuum furnace and coil, tolerance to rare-earth melt and crucible contamination, and low oxygen pickup. Customers qualify the whole furnace, not the supply alone. Lead time is unknown (hypothesis: months, tied to furnace build). [hypothesis]
@@ -3746,7 +3763,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Graphite blocks or machined anode rods/plates and pot-lining pieces: bulk density about 1.7-1.85 g/cc, fine to medium grain, low ash (standard grade under about 0.1-0.5 percent ash; high-purity grades under 20 ppm for semiconductor use are not required for rare-earth cells). Extruded or moulded grades are usually adequate for Chinese 3-10 kA cells. Specific rare-earth-cell grade specifications were not found (hypothesis).
 2. **Demand growth to 2030**: Unknown. Demand follows non-Chinese and Chinese NdPr metal output; no sourced figure for graphite consumed per tonne of metal was found. (No source found; web search budget exhausted and SEC full-text returned zero hits for isostatic or fine-grain graphite.) [unknown]
-3. **Makers**: 8 makers: 7 keep_flagged, 1 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Tokai Carbon Co., Ltd. (TSE:5301), Ibiden Co., Ltd. (TSE:4062), Mersen S.A. (Euronext Paris:MRN), SGL Carbon SE (XETRA:SGL), Entegris, Inc. (POCO Graphite) (NASDAQ:ENTG)
+3. [note kept private]
 4. **Capacity**: Unknown for this use. No sourced global isostatic graphite capacity figure was found. (Industry reports commonly cite Chinese output as the majority of global isostatic graphite capacity and Toyo Tanso as the largest Japanese maker, but I did not read any source (hypothesis only).) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: For rare-earth electrolysis cells: purity (ash, sulphur, metal impurities) and resistance to fluoride-salt attack and oxidation; qualification is by plant trial over a campaign, typically weeks to months (hypothesis, not sourced). Much lighter than semiconductor-grade qualification.; lead time Not found; graphitisation and impregnation cycles make block lead times typically several months (hypothesis). [hypothesis]
@@ -3776,7 +3793,7 @@ Claims by class: verified 1, hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Technical-grade molybdenum trioxide (MoO3, roasted from molybdenite concentrate; pure MoO3 sublimed or ammonium-molybdate-derived for powder) and hydrogen-reduced molybdenum metal powder (typically 99.95%+ Mo, controlled Fisher particle size of a few microns) that is pressed, sintered and rolled or machined into the Mo crucibles/cups of rare-earth electrolysis cells and into Mo furnace hot zones.
 2. **Demand growth to 2030**: Unknown for this specific input. Tied to NdPr metal cell consumable replacement; not quantified in any source read. (No source found. Web search budget was exhausted, so no industry-report figure was obtained.) [unknown]
-3. **Makers**: 7 makers: 6 keep_flagged, 1 not_checked; listed: Elmet Group Co. (US (SEC filer; exchange not confirmed):ELMT), Centerra Gold Inc. (Langeloth Metallurgical Facility, Molybdenum Business Unit) (TSX/NYSE (per its 40-F, exchange not independently checked):CGAU), Jinduicheng Molybdenum Group (SSE:601958), Molymet (Molibdenos y Metales) (Santiago:MOLYMET), CMOC Group (HKEX/SSE:3993.HK / 603993.SS), Freeport-McMoRan (NYSE:FCX)
+3. [note kept private]
 4. **Capacity**: Unknown. Global Mo output is mostly mine and by-product tonnage (not read from a source here); the share going to high-purity powder for crucibles is small and unquantified. (No capacity source obtained.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Purity (about 99.95% Mo for crucibles), low oxygen and carbon, controlled particle size and density after sintering; compatibility with molten fluoride salt and rare-earth metal. Qualification by electrolysis cell operators is by campaign trials (hypothesis, not sourced).; lead time Unknown [hypothesis]
@@ -3806,7 +3823,7 @@ Claims by class: verified 5, hypothesis 6, unknown 1 | priority high
 
 1. **Product**: Complete NdFeB process line for sintered magnets: strip-casting furnace (vacuum induction melt, water-cooled copper wheel, 0.2-0.4 mm flake, about 100s of kg to 1+ t per batch), HD vessels, nitrogen-atmosphere jet mills with classifier, press with 1.5-2 T aligning field (transverse or isostatic, oxygen-controlled), continuous or batch vacuum sintering and ageing furnaces, and grain-boundary-diffusion furnaces. Not verified by named Chinese builders.
 2. **Demand growth to 2030**: Unknown for equipment. Ex-China magnet capacity plans imply new lines: MP Materials targets 10,000 tpa of magnets by 2028 and Energy Fuels' Korean alloy plant is going from 1,300 to 3,600 tpa alloy. Equipment demand follows these. (Derived from stated ex-China magnet and alloy capacity plans; no equipment-market figure found.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
-3. **Makers**: 5 makers: 1 keep, 1 keep_flagged, 3 not_checked; listed: ULVAC Korea (subsidiary of ULVAC, Inc.) (TSE:6728), Hosokawa Micron (Hosokawa Alpine jet mills) (TSE:6277)
+3. [note kept private]
 4. **Capacity**: Unknown. No source states the number of lines or builder capacity. (Not found. Hypothesis from general knowledge: Chinese vendors dominate by line count, and China makes roughly 90 percent of sintered NdFeB magnets.) [unknown]
 5. **Capacity expansions**: Energy Fuels (KMP, Korea); Second strip caster bought and being installed, raising strip-cast alloy capacity from 1,300 to 3,600 tpa; vendor not named in the quote.; adds +2,300 tpa alloy; 2026-2027; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; MP Materials (Independence, Texas); Final stages of commissioning magnet manufacturing equipment, including strip casters and sintering furnaces.; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Evolution Metals & Technologies (EMAT); Eight contracts with ULVAC Korea for vacuum induction melting and continuous vacuum sintering furnaces; $3.8M outstanding as of 30 Sep 2026; delivery planned Nov 2026.; capex $3.8M outstanding commitment; delivery Nov 2026; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>; USA Rare Earth (Stillwater, Oklahoma); Complete sintered NdFeB line: HD, jet milling, press and alignment, sintering.; completed [verified] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm>
 6. **Qualification and lead times**: Customer qualification is of the magnet line, not the machine: a new line is run, magnet batches are tested for remanence, coercivity and consistency, then customer approval (automotive often 12-24 months). Oxygen content and powder handling drive results. Lead times for vacuum furnaces and strip casters are typically many months (hypothesis, not sourced). In filings, ULVAC machinery ordered in May 2026 for Evolution Metals was set for delivery and installation in November 2026, about six months.; lead time About 6 months for ULVAC lines per EMAT filings; Chinese lines unknown [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026094170/ea030312601ex99-1.htm>
@@ -3821,7 +3838,7 @@ Claims by class: verified 3, management_projection 2, hypothesis 4, unknown 1 | 
 
 1. **Product**: Vacuum induction melting/strip-casting furnaces, hydrogen decrepitation vessels, nitrogen or argon jet mills with classifiers and low-oxygen powder handling, and continuous or batch vacuum sintering and diffusion furnaces (roughly 1000-1100 C, below 1e-2 Pa, graphite or molybdenum hot zones) sized for NdFeB magnet lines; delivered as turnkey lines or single machines.
 2. **Demand growth to 2030**: Unknown as a number. Non-Chinese sintered magnet capacity is being built from a very small base (EM&T alone targets 6,000 t/y sintered via 13 ULVAC systems), so equipment orders from outside China are expected to multiply; trade press says ULVAC expects rare-earth furnace orders to roughly triple. (Inferred from announced Western magnet plants (EM&T, USA Rare Earth, MP Materials, others) and a single trade-press statement; no filing quantifies equipment market growth.) [hypothesis] <https://rareearthexchanges.com/?p=178593>
-3. **Makers**: 9 makers: 1 keep, 4 keep_flagged, 4 not_checked; listed: ULVAC, Inc. (TSE:6728), Hosokawa Micron Corporation (Hosokawa Alpine AG, Germany) (TSE:6277), SECO/WARWICK S.A. (Retech division) (WSE (Warsaw):SWG), PVA TePla AG (XETRA:TPE), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary)
+3. [note kept private]
 4. **Capacity**: Unknown. No source found stating annual machine output for ULVAC, Hosokawa Alpine, SECO/WARWICK, PVA TePla or Ipsen for magnet lines. (Not found in the one web search and SEC searches used.) [unknown]
 5. **Capacity expansions**: Evolution Metals & Technologies (customer of ULVAC Korea); Eight equipment supply contracts (May 13, 2026) for vacuum induction melting and continuous vacuum sintering furnaces; press release says thirteen sintered magnet machines; adds Customer target 10,000 t/y total magnets incl. 6,000 t sintered (management_projection); capex Not stated; $3.8M commitment outstanding at 30 Sep 2026; Delivery and installation by November 2026 (target); announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>; MP Materials (customer, strip casting); Added strip casting capability in 2025 for NdFeB alloy flake; equipment vendor not stated in what I read; completed [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>; Hosokawa Alpine; Promoting precision grinding and classification for sintered NdFeB at The Magnetics Show Europe (Feb 2026); no capacity expansion found; unknown [hypothesis] <https://rareearthexchanges.com/?p=91074>
 6. **Qualification and lead times**: Buyer needs magnet-specific process experience: oxygen below a few hundred ppm through the powder line, jet mill particle size control, press and sintering uniformity. ULVAC is described by EM&T as the world's leading maker of sintered magnet production machinery. Customers usually commission a line and tune it over months.; lead time EM&T press release (May 2026) cites expedited delivery and installation of 13 ULVAC machines by November 2026, about 6 months, described as expedited; normal lead time not stated. [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm>
@@ -3836,7 +3853,7 @@ Claims by class: verified 1, hypothesis 2, unknown 2 | priority low
 
 1. **Product**: Dry/oil-sealed and Roots vacuum pump trains reaching roughly 1e-2 to 1e-3 Pa for strip-casting and sintering furnaces; oxygen-free copper or CuCrZr/CuBe alloy water-cooled wheels (typically several hundred mm in diameter, internal channels); alumina/magnesia/zirconia crucibles; medium-frequency (about 1-10 kHz) induction power supplies of roughly 100 kW to 1 MW+. Specifications are general industry knowledge (hypothesis); no source read for exact values.
 2. **Demand growth to 2030**: Unknown for this part specifically. Derives from magnet-making furnace additions; ex-China magnet capacity plans (USAR, MP, Vulcan, Noveon, EMAT) imply a small absolute number of new furnace lines, but no verified sizing found. (No source read quantifying component demand. Qualitative: USA Rare Earth 10-K lists strip-casting lines and vacuum induction melting systems for its build-out; EMAT signed eight ULVAC Korea contracts in May 2026.) [unknown] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
-3. **Makers**: 7 makers: 1 keep, 4 keep_flagged, 2 not_checked; listed: Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A / ATCO-B), Ingersoll Rand Inc. (NYSE:IR), Park-Ohio Holdings (Ajax Tocco Magnethermic) (NASDAQ:PKOH), ULVAC Inc. (Tokyo Stock Exchange:6728), Ebara Corporation (Tokyo Stock Exchange:6361)
+3. [note kept private]
 4. **Capacity**: Unknown. No global production capacity figure for these components found. (Components are general industrial products; no source quantifies rare-earth-furnace-specific capacity.) [unknown]
 5. **Capacity expansions**: Evolution Metals & Technologies (NASDAQ:EMAT); Ordered vacuum induction melting and continuous vacuum sintering furnaces from ULVAC Korea (buyer-side demand for furnace subcomponents); capex $3.8M outstanding commitment at 30 Sep 2026; contracts May 2026; announced [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
 6. **Qualification and lead times**: Furnace builders qualify pumps and power supplies as part of the furnace design; magnet makers qualify the whole furnace by alloy oxygen content and flake microstructure, not each component. Lead times not found (unknown).; lead time unknown [hypothesis]
@@ -3883,7 +3900,7 @@ Claims by class: management_projection 6, hypothesis 5 | priority medium
 2. **Demand growth to 2030**: Unknown as a number. Direction: demand is policy-driven (Apple-MP Materials recycling commitment, EU and US critical-raw-materials recycling targets). Feed pool is limited: swarf is roughly 20-30% of sintered-magnet production, while end-of-life magnets only start to arrive in volume in the 2030s. (No primary source quantifying 2030 recycling demand was found. MP Materials 10-Q (2026-11-06) states it will install scaled magnet recycling at Mountain Pass for Apple, which is a management plan, not a volume. The swarf share is my industry knowledge.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
 3. **Makers**: 6 makers: 2 keep_flagged, 4 not_checked; listed: MP Materials Corp. (NYSE:MP), Ionic Rare Earths (ASX:IXR)
 4. **Capacity**: Unknown in total. Announced or planned: Carester Caremag (Lacq, France) 800 tpa NdPr oxide, 500 tpa Dy oxide, 100 tpa Tb oxide when fully ramped, commissioning targeted late 2026 (not yet producing as of the source); REEcycle 160 tpa magnet-oxide plant planned after a demonstration plant; no verified operating capacity outside China found. (Company-stated targets only. China's operating swarf-recycling capacity not quantified; could not search the web (budget used up).) [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000121390026080645/ea029900101ex99-1.htm>
-5. **Capacity expansions**: MP Materials (NYSE:MP); Dedicated commercial-scale magnet recycling line at Mountain Pass with NdPr and heavy rare earth separation capacity, under the Apple agreement; adds not stated; capex not stated; not stated in the text read; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm>; Carester SAS (private; USA Rare Earth Nasdaq:USAR holds about 13.6% stake); Caremag magnet recycling and heavy rare earth separation facility, Lacq, France; adds 800 tpa NdPr oxide, 500 tpa Dy oxide, 100 tpa Tb oxide at full ramp; capex not stated in the text read; commissioning late 2026; under_construction [management_projection] <https://www.sec.gov/Archives/edgar/data/1970622/000121390026080645/ea029900101ex99-1.htm>; REEcycle (merging with Hall Chadwick Acquisition Corp, Nasdaq:HCAC); Demonstration plant using University of Houston-licensed hydrometallurgical process, then a 160 tpa MREO plant; adds 160 tpa (stated as MREO-sized plant); capex closing needs at least $40.0M minimum cash; demonstration plant described as imminent (Oct-Nov 2026); announced [management_projection] <https://www.sec.gov/Archives/edgar/data/2079013/000182912626012633/hallchadwick_ex99-1.htm>; Mkango Rare Earths (proposed Nasdaq:MKAR via Crown PropTech SPAC); Pulawy (Poland) separation plant to produce NdPr oxide and other oxides; HyProMag recycling is a hydrogen route, not hydromet; adds not stated; capex not stated; not stated; announced [management_projection] <https://www.sec.gov/Archives/edgar/data/1827899/000121390026123708/ea031332301ex99-1.htm>
+5. [note kept private]
 6. **Qualification and lead times**: Output must meet magnet-maker oxide specs (purity, low Fe/Ca/Si/Cl, particle and oxygen limits); brand customers (Apple) require traceable recycled-content certification; feed contract with magnet makers for swarf. Environmental permits for acid and solvent circuits and radiation-free waste handling.; lead time Plant construction and commissioning typically 2-4 years from demonstration; product qualification with magnet makers 6-18 months (hypothesis). [hypothesis]
 7. **Substitutes**: Short-loop recycling (hydrogen decrepitation of magnets to reusable alloy powder, e.g. HyProMag/Mkango): Feasible for clean, known-composition scrap and cheaper; cannot handle mixed or oxidised swarf, so long-loop is still needed for the rest. [hypothesis]; Sending scrap to existing primary separators (MP Materials, Lynas, Solvay, Neo Silmet, Chinese separators): Feasible and already how some scrap is processed; this is the same equipment, so it is a use of existing capacity rather than a substitute. [hypothesis]; Chromatographic/ion-exchange separation (ReElement) instead of solvent extraction: Claimed to need smaller footprint; commercial-scale evidence not verified. [hypothesis]
 8. **Shortage and pricing evidence**: Shortage: No shortage or price-increase evidence specific to recycling circuits found. Related signal: Evolution Metals states it holds about 520 kg of dysprosium metal and has 1.5 t per month of heavy rare earth committed from February 2027, indicating tight heavy rare earth feed. [management_projection] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026113580/ea031009601ex99-1.htm>
@@ -3913,7 +3930,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 7, unknown 1 | 
 
 1. **Product**: Dysprosium and terbium metal (ingot or lump, high purity) and NdFeB or Dy/Tb-bearing alloys, made from separated Dy2O3 and Tb4O7 (or their fluorides). Used as alloy additions or as feed for grain-boundary diffusion in sintered NdFeB magnets. Exact purity and oxygen/carbon specs were not found in a primary source in this pass.
 2. **Demand growth to 2030**: Unknown. No sourced market forecast found. REalloys' own plan targets up to 60 t/yr Dy metal and 25 t/yr Tb metal to support about 3,000 t/yr of magnets by 2030. (Company plan, not a market forecast.) [management_projection] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>
-3. **Makers**: 4 makers: 1 keep, 2 keep_flagged, 1 not_checked; listed: Energy Fuels Inc. (Korean Metals Plant, ex-Australian Strategic Materials) (NYSE American:UUUU), REalloys Inc. (PMTCM, Euclid, Ohio) (Nasdaq:ALOY), Less Common Metals Ltd (UK) (Nasdaq:USAR), Chinese metal smelters (China Northern Rare Earth SSE:600111, Shenghe SSE:600392, Xiamen Tungsten SSE:600549, China Rare Earth Resources SZSE:000831, Ganzhou and Baotou smelters) (public)
+3. [note kept private]
 4. **Capacity**: Unknown. No total or by-maker nameplate for Dy/Tb metal was found. Energy Fuels says it is expanding KMP metal and alloy capacity but no figure was found. (Web search budget was exhausted before KMP capacity could be checked. Any KMP tonnage from memory is unverified and not recorded.) [unknown] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 5. **Capacity expansions**: Energy Fuels (NYSE American/TSX:UUUU); Expanding Korean Metals Plant metal and alloy capacity; planned American Metals Plant to convert Mill-produced oxides to metals and alloys; adds Unknown; capex Unknown; Unknown; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>; REalloys (Nasdaq:ALOY); Dy/Tb metallization pilot and commercial-scale metallization facility with Saskatchewan Research Council; Phase 2 target of 60 t/yr Dy metal and 25 t/yr Tb metal; adds 60 t/yr Dy, 25 t/yr Tb (target); capex Unknown; No later than 2030; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1567900/000162828026073547/aloy-20260930.htm>; USA Rare Earth (Nasdaq:USAR); Expansion of Less Common Metals UK facility and a planned Less Common Metals facility in France; adds Unknown; capex Unknown; Unknown; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm>
 6. **Qualification and lead times**: Magnet makers must qualify metal for oxygen, carbon and impurity limits and for melting behavior; the U.S. defense and January 2027 sourcing rules add provenance limits. Lead time not found.; lead time Unknown [hypothesis]
@@ -3928,12 +3945,12 @@ Claims by class: verified 2, hypothesis 8, unknown 2 | priority high
 
 1. **Product**: Ammonium paratungstate (APT, about 88-89% WO3, 99.9%+ purity crystalline salt) and hydrogen-reduced tungsten metal powder (99.95%+ W, controlled particle size) pressed and sintered into 99.95% W cathode rods and W/Mo crucibles for NdPr molten-salt electrolysis cells.
 2. **Demand growth to 2030**: Not quantified. Demand pull is defense, cutting tools and semiconductors; the cathode use in rare-earth metal cells is a very small share. Elmet plans a five-fold tungsten powder capacity increase (management_projection). (No sourced 2030 demand forecast was found within the search budget.) [unknown]
-3. **Makers**: 6 makers: 5 keep_flagged, 1 not_checked; listed: Elmet Group Co. (US (listing venue not confirmed in filing quotes):ELMT), Xiamen Tungsten Co. (SSE:600549), China Tungsten and Hightech Materials (Chongyi Zhangyuan Tungsten) (SZSE:000657 (parent) / 002378 (Zhangyuan)), A.L.M.T. Corp. (subsidiary), Masan High-Tech Materials (H.C. Starck Solutions) (HOSE/UPCoM Vietnam:MSR)
-4. **Capacity**: Global total unknown (not found). Known: Almonty Sangdong GTP offtake minimum 210,000 MTU/yr concentrate after ramp-up; Elmet plans 5x powder capacity. (No source gave world APT or powder capacity; per-maker figures are partial.) [unknown] <https://www.barchart.com/story/news/3270367/almonty-expands-sangdong-tungsten-offtake-agreement-with-global-tungsten-powders-to-us490-million-in-contracted-annual-revenue-at-current-apt-pricing>
+3. [note kept private]
+4. [note kept private]
 5. **Capacity expansions**: Elmet Group; Five-fold tungsten powder capacity at Lewiston ME, Coldwater MI, Euclid OH (over 165M USD); adds 5x current powder capacity; capex 165M USD; 2026 plan; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>; Elmet / Blue Moon JV; Restart Springer (Nevada) APT plant; binding letter agreement 2026-09-11, definitive agreements expected within 12 months; adds unknown; capex about 75M USD from DoW funds; definitive agreements by Sep 2027; announced [hypothesis] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>; Almonty Industries; Sangdong mine (Korea) processing started July 2026, ramping to Phase I; planned downstream tungsten oxide plant; ramp 2026; under_construction [hypothesis] <https://www.mining-technology.com/news/almonty-processing-operations-sangdong-mine/>
 6. **Qualification and lead times**: Cathode-grade W is about 99.95% purity with low Fe, Mo, K, O and controlled grain size; each cell operator qualifies parts by campaign life and metal carbon/impurity pickup. Specific lead times not found.; lead time Unknown. A Chinese export licence reportedly takes months (Fastmarkets snippet, hypothesis). [hypothesis] <https://www.fastmarkets.com/insights/tungsten-markets-fragmenting-as-domestic-chinese-apt-market-diverges-from-exports/>
 7. **Substitutes**: Molybdenum crucibles/cathodes: Already used in some cell designs; Mo is also Chinese-dominated [hypothesis]; Graphite crucible: Feasible for lower grade metal, carbon pickup [hypothesis]; Tungsten scrap/recycled carbide as feed: Kennametal uses scrap carbide and ore to make oxide (verified in 10-K); partial [verified]
-8. **Shortage and pricing evidence**: Shortage: China licensed only 15 exporters for 2026-27; Western tungsten prices nearly quadruple China's (2026-10) [hypothesis] <https://www.canadianminingjournal.com/news/western-tungsten-prices-nearly-quadruple-chinas-report/>; Shortage: US Department of War committed 450.0M USD of capital to Elmet, including a tungsten prepayment facility for Blue Moon concentrate and 75M USD to a JV restarting the Springer APT plant (2026-11-09) [verified] <https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm>; Pricing: Rotterdam APT rose from about 900-940 USD/mtu in Jan 2026 to 1,650-1,900 by mid-Feb and about 3,050 in late April; China ex-works fell 58% Mar-Sep while Rotterdam rose 39% (2026) [hypothesis] <https://fastmarkets.com/insights/tungsten-2026-geopolitics-sets-global-tone>
+8. [note kept private]
 9. **Inputs (suppliers to the makers)**: Tungsten ore concentrate (scheelite, wolframite) (raw_material; constrained: yes; terminal: Mined raw material)
 10. **Expansion equipment**: Hydrogen reduction furnaces for APT to W powder (equipment; constrained: unknown); APT refinery equipment (autoclaves, ion exchange, crystallizers) (equipment; constrained: unknown)
 - Import warning: tungsten-apt-powder-rare-earth.maker Elmet Group Co..agreements[0]: class 'binding letter agreement; definitive terms pending' is not one of verified, calculated, management_projection, hypothesis, unknown; treated as hypothesis
@@ -3944,7 +3961,7 @@ Claims by class: verified 1, management_projection 1, hypothesis 9 | priority me
 
 1. **Product**: Complete vacuum melt-and-cast chamber for NdFeB strip casting: stainless or carbon steel water-cooled vessel rated for roughly 10^-2 to 10^-3 mbar plus argon backfill; pumping train (backing dry or oil-sealed rotary-vane pumps plus Roots boosters, sized by the furnace builder for batches typically of hundreds of kg to about 1 tonne); water-cooled copper or copper-alloy chill wheel (typically hundreds of mm to about 1 m diameter) with surface speed set to produce 0.2-0.4 mm flake; tundish and flake collection. Sizing and wheel specification are my own knowledge, not sourced here.
 2. **Demand growth to 2030**: Not found as a number for the pump/vessel/wheel sub-component. Proxy: strip-cast alloy capacity is being added at multiple sites (China Northern Rare Earth 50,000 tpa project; Korea Metals Plant 1,300 to 3,600 tpa; USA Rare Earth and Vulcan Elements US capacity), each needing a caster plus pumping. ULVAC says it expects rare-earth-magnet vacuum melting furnace orders of about 3x the prior year. (Inference from caster count growth; the 3x order figure is a search-result snippet (not read in full) citing ULVAC's own statement. Energy Fuels Phase 2 doubles its strip casters from 1 to 2 (read in 10-Q).) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
-3. **Makers**: 8 makers: 1 keep, 4 keep_flagged, 3 not_checked; listed: ULVAC, Inc. (rare-earth magnet vacuum melting/strip casting furnaces; ULVAC Korea, ULVAC China subsidiaries) (TSE:6728), Atlas Copco (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A / ATCO-B), Ebara Corporation (TSE:6361), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), SECO/WARWICK S.A. (Warsaw Stock Exchange:SWG)
+3. [note kept private]
 4. **Capacity**: Unknown for pumps, vessels and wheels as a standalone category. ULVAC new Japan furnace plant: up to 12 units a year from about Sept 2026 (snippet). One caster at Korea Metals Plant supports roughly 1,800 tpa per caster (3,600 tpa with two casters, calculated). (3,600 tpa / 2 casters = 1,800 tpa per caster is arithmetic on a filing statement; ULVAC capacity is from an unopened search snippet.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 5. **Capacity expansions**: ULVAC; New Japan production of rare-earth-magnet vacuum melting furnaces, up to 12 units per year, in addition to China subsidiary production; adds up to 12 furnaces per year; capex unknown; operation from about September 2026; announced [management_projection] <https://www.ulvac.co.jp/en/news/20260507a/>; Consarc (Inductotherm Group); Vacuum induction strip-casting furnace (VIM-SC) commissioned with Vulcan Elements in North Carolina; adds unknown; capex unknown; 2026 (date not confirmed); completed [hypothesis] <https://www.heattreattoday.com/?p=63994>; Energy Fuels (Korea Metals Plant, buyer of caster); Second strip caster purchased and being installed; adds to 3,600 tpa NdFeB alloy total; capex unknown; Phase 2, 2026-2027; under_construction [verified] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
 6. **Qualification and lead times**: Furnace builders must prove oxygen pick-up control, flake thickness uniformity and microstructure (alpha-Fe-free flake), batch size and wheel life. The magnet or alloy maker then qualifies the flake through its own sintering trials and customer magnet approval. Pump trains need compatibility with rare-earth metal fume and dust (filters, oil management). Specifics are my own knowledge.; lead time Not found for pumps. ULVAC and EM&T purchase orders (May 2026) call for delivery and installation of 13 sintered-magnet machines by Nov 2026, about 6 months, described as 'expedited'. Typical furnace lead times of 12-18 months are my own estimate. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026056264/ea029072001ex99-1.htm>
@@ -3960,7 +3977,7 @@ Claims by class: hypothesis 4, unknown 1 | priority low
 
 1. **Product**: Dry (oil-free) rough pumps and Roots boosters sized for 1-10 m3 furnaces, plus turbomolecular, diffusion or cryo pumps reaching about 1e-3 to 1e-5 Pa. Hydrogen service versions need oil-free or inert-purged design, ATEX or equivalent certification, and leak rates better than about 1e-9 mbar l/s. Delivered as pumping skids with valves, gauges and controls.
 2. **Demand growth to 2030**: Unknown for this part. It tracks furnace and magnet-line additions outside China and is not separately reported. Hypothesis: low double-digit percent a year from a small base, while the wider vacuum pump market grows mid single digits a year. (No source found for a growth figure for magnet-line pumping. Web search budget was used up, so no industry report could be checked.) [hypothesis]
-3. **Makers**: 7 makers: 1 keep, 5 keep_flagged, 1 not_checked; listed: Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A / ATCO-B), Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) (NYSE:IR), Agilent Technologies (Varian vacuum) (NYSE:A), ULVAC Inc. (TSE:6728), Ebara Corporation (incl. Osaka Vacuum) (TSE:6361), Shimadzu Corporation (TSE:7701)
+3. [note kept private]
 4. **Capacity**: Unknown. No maker publishes capacity for magnet-grade vacuum pumps. Not constrained at the industry level by anything found. (No capacity figure found in SEC filings. Not checked outside SEC.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Furnace builders (ULVAC, ALD, SECO/WARWICK) design in a pump set and the magnet maker accepts it with the furnace. Hydrogen service needs explosion-safety certification and tests on ultimate pressure, pump-down time and leak rate. Lead time for standard dry pumps is typically weeks to a few months (hypothesis).; lead time Hypothesis: 2-6 months for dry pump skids. Not verified. [hypothesis]
@@ -3977,12 +3994,12 @@ Claims by class: hypothesis 9 | priority low
 
 1. **Product**: Elemental (white/yellow) phosphorus P4, technical grade, shipped as solid under water; phosphorus trichloride (PCl3) and phosphorus oxychloride (POCl3) as fuming liquids of roughly 98-99%+ purity in lined isotanks or drums. Standard industrial grade is enough for extractant synthesis; low arsenic and iron matter for ester purity (hypothesis).
 2. **Demand growth to 2030**: Not found for the extractant use, which is tiny next to glyphosate and flame retardants. Market-report PCl3 forecasts (USD 2.2bn 2025 to 4.0bn 2033) are unverified. (Search snippets of paid market reports; not opened. No filing states growth.) [hypothesis] <https://www.marketsandmarkets.com/ResearchInsight/phosphorus-trichloride-companies.asp>
-3. **Makers**: 8 makers: 6 keep_flagged, 2 not_checked; listed: ICL Group Ltd (NYSE and TASE:ICL), Hubei Xingfa Chemicals Group (SSE:600141), Yunnan Yuntianhua Co (SSE:600096), Sichuan Chuanheng Phosphorus Chemical (Chuanheng Co) (SZSE:002895), Zhejiang Xin'an Chemical Industrial Group (SSE:600596), LANXESS (XETRA:LXS)
+3. [note kept private]
 4. **Capacity**: Global industrial-grade PCl3 capacity about 1.33 million t in 2025 (one report); China yellow phosphorus output about 953,000 t in 2025 (+15.5% y/y). Neither figure is verified from a primary source. No per-maker capacity found. (Web snippets only) [hypothesis] <https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Phosphorus-Trichloride-Competitive-Landscape-39438837>
 5. **Capacity expansions**: Unnamed Korean producer; PCl3 facility of 20,000 t/yr aimed at localising battery material supply chains; adds 20,000 t/yr PCl3; unknown; unknown [hypothesis] <https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Phosphorus-Trichloride-Competitive-Landscape-39438837>
 6. **Qualification and lead times**: Commodity chemical: purity and impurity specs on a certificate of analysis, a supplier audit, and trial lots at the extractant maker. Handling needs dangerous-goods transport licences. In China, yellow phosphorus producers need provincial licences and are restricted by pollution and power-use controls. Lead time not found.; lead time Unknown; likely weeks to months for supplier approval (hypothesis) [hypothesis] <https://www.chinabaogao.com/market/202607/805338.html>
 7. **Substitutes**: Phosphorylation via P2O5 or phosphoric acid (thermal or purified wet-process) instead of PCl3/POCl3: Possible for some esters (D2EHPA is classically made from P2O5), but P2O5 itself comes from yellow phosphorus; so substitution does not escape the phosphorus root. [hypothesis]; Wet-process phosphoric acid based routes: Limited; purity is insufficient for most organophosphorus intermediates without extra purification. [hypothesis]; Non-phosphorus extractants (naphthenic acid, amines) or ion exchange: Low near term for full-scale NdPr/Dy/Tb separation. [hypothesis]
-8. **Shortage and pricing evidence**: Shortage: No shortage found for rare-earth use. Yellow phosphorus price rose 3.8% in January 2026 and PCl3 raw-material cost pressure was reported in H1 2026 as sulphur-driven wet-acid costs shifted demand to thermal phosphorus; 2025 average price was slightly down on new capacity. 2026 began with a PCl3 surplus. (2026) [hypothesis] <https://www.chemanalyst.com/NewsAndDeals/NewsDetails/china-yellow-phosphorous-prices-rise-3-8-in-january-2026-amidst-41211>; Pricing: No evidence of pricing power for this part. POCl3 quoted about 4,600-4,800 yuan/t in Shandong on 2026-02-24 (single-day sample, unopened snippet). ICL states its Industrial Products segment keeps no significant order backlog, so no backlog signal is available. (2026-02-24) [hypothesis] <https://caifuhao.eastmoney.com/news/20260225083702658175160>
+8. [note kept private]
 9. **Inputs (suppliers to the makers)**: Phosphate rock, coke and silica for the phosphorus furnace (raw_material; constrained: unknown; terminal: Mined raw material); Chlorine (chemical; constrained: no; terminal: Commodity chemical)
 10. **Expansion equipment**: Submerged-arc electric phosphorus furnaces and condensers (equipment; constrained: unknown)
 
@@ -4007,7 +4024,7 @@ Claims by class: hypothesis 2, unknown 2 | priority low
 
 1. **Product**: Backing pumps (dry screw or oil-sealed rotary vane) plus Roots boosters, sized for melt chambers of hundreds of kg to about 1 tonne, base pressure around 10^-2 to 10^-3 mbar before argon backfill; for sintering furnaces, dry or oil pumps with diffusion or Roots stages to about 10^-3 to 10^-4 mbar; hydrogen-decrepitation lines need hydrogen-safe, ATEX-rated trains. Delivered as skid-mounted packages with controls. Specification is my own knowledge (hypothesis).
 2. **Demand growth to 2030**: Unknown for this part specifically. It follows ex-China magnet plant build-out (a handful of new strip casters and sintering lines) and is small against semiconductor fab demand for the same pumps. (No source found that sizes pump demand for magnet plants. Not searched beyond SEC full text (web budget exhausted).) [unknown]
-3. **Makers**: 6 makers: 4 keep_flagged, 2 not_checked; listed: Atlas Copco AB (Edwards Vacuum, Leybold) (Nasdaq Stockholm:ATCO-A / ATCO-B), Ebara Corporation (TSE:6361), ULVAC Inc (TSE:6728), Ingersoll Rand Inc. (Gardner Denver, Nash, Elmo Rietschle) (NYSE:IR)
+3. [note kept private]
 4. **Capacity**: Unknown. Not found in any filing; pump makers do not disclose capacity. (No source found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: The furnace builder specifies the pump; magnet makers qualify the whole furnace. Pumps need to tolerate argon, hydrogen (decrepitation) and fine rare-earth dust, with leak-tightness and ATEX/explosion safety for hydrogen. Lead times not found; standard dry pumps are catalogue products, so I expect weeks to a few months (hypothesis).; lead time Unknown (not found) [hypothesis]
@@ -4022,9 +4039,9 @@ Claims by class: verified 1, hypothesis 9 | priority medium
 
 1. **Product**: Collected end-of-life permanent-magnet motors, generators and magnet-bearing assemblies (EV traction motors, wind generator rotors), delivered sorted to a magnet-recovery plant. No standard grade or form; recycler capacity is quoted in tonnes per year of magnet-bearing material.
 2. **Demand growth to 2030**: Not quantified. Announced recycler capacity goes from near zero in 2025 to tens of thousands of tonnes per year of magnet-bearing scrap by 2026-2028. The map record says large EU end-of-life streams arrive late in the decade. (Search snippets on plant announcements plus the map record; no primary source read.) [hypothesis]
-3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: MP Materials Corp. (NYSE:MP), Mkango Resources Ltd (HyProMag) (AIM/TSXV (hypothesis):MKA), American Resources Corp (ReElement Technologies) (Nasdaq:AREC)
+3. [note kept private]
 4. **Capacity**: Unknown for take-back logistics itself. Processing capacity announced: Cyclic Materials Mesa, Arizona up to 25,000 t/yr of magnet-bearing products (opened 2026-09-09, per trade press); Cyclic Germany plan 25,000 t/yr (not yet a final investment decision); HyProMag UK Tyseley up to 300 t/yr of magnet blocks; HyProMag USA Texas about 1,048 to 1,526 t/yr (not built, finishing H1 2027, recycling Q2 2028). (Web search snippets only; not opened.) [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/09/cyclic-materials-arizona-mineral-facility-opens/>
-5. **Capacity expansions**: Cyclic Materials; Mesa, Arizona plant opened; adds up to 25,000 t/yr magnet-bearing products; 2026-09; completed [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/09/cyclic-materials-arizona-mineral-facility-opens/>; Cyclic Materials; Germany and McBee, South Carolina campus (over $82m); announced [hypothesis] <https://finance.yahoo.com/news/cyclic-materials-invests-82m-rare-110314291.html>; HyProMag GmbH (Mkango/CoTec JV); Pforzheim, Germany commercial plant started operations; 2026-04; completed [hypothesis] <https://source.benchmarkminerals.com/article/site-visit-hypromag-opens-uks-first-rare-earth-magnet-recycling-facility>; HyProMag USA (Mkango); Texas hub, Northlake: finishing then recycling; spoke pre-processing sites at ILS in South Carolina and Nevada; finishing H1 2027, recycling Q2 2028; announced [hypothesis] <https://www.accessnewswire.com/newsroom/en/metals-and-mining/hypromag-usa-to-establish-early-magnet-finishing-capability-as-part-of-phased-tex-1196596>; MP Materials; Scaled magnet recycling at Mountain Pass for Apple, including post-consumer feed; announced [verified] <https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm>
+5. [note kept private]
 6. **Qualification and lead times**: Not found. Likely: safe dismantling of high-voltage EV batteries and motors, and a plant able to recover magnets. Recovered feed must also be requalified by magnet makers. Hypothesis.; lead time Unknown; Cyclic reports about 17 months from announcement to opening of Mesa plant (hypothesis) [hypothesis]
 7. **Substitutes**: Mine-derived primary NdPr oxide and metal: Primary supply is far larger today; recycling is a complement, not a replacement, until the 2030s [hypothesis]; Post-industrial swarf and production scrap (already available, cleaner): High; this is where early recyclers actually get feed, e.g. the 10-year Cyclic and Vacuumschmelze deal for magnet production byproducts [hypothesis]
 8. **Shortage and pricing evidence**: unknown [unknown]
@@ -4037,7 +4054,7 @@ Claims by class: hypothesis 7, unknown 1 | priority medium
 
 1. **Product**: Magnet-rich hard-drive fraction (whole drives, shredded drives, or cut-out magnet corners/voice-coil assemblies) with data destroyed or wiped and steel/aluminium/PCB removed; delivered in tonne lots to a rare-earth processor with known NdFeB content.
 2. **Demand growth to 2030**: Unknown for this service. Demand follows Western recycled-magnet processors' feed needs (Cyclic Materials, a South Carolina campus planned for 2028 per trade press). Hard-drive supply: Seagate states hard drives support the majority of exabytes shipped into data centres, so retired-drive volumes should rise with data-centre decommissioning, but no tonnage forecast found. (No sourced forecast of recoverable magnet tonnage; direction inferred from data-centre buildout and Sims' reported 77% FY26 SLS revenue growth.) [hypothesis] <https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm>
-3. **Makers**: 3 makers: 3 not_checked; listed: Sims Lifecycle Services (division of Sims Limited) (ASX:SGM), Iron Mountain Inc (Asset Lifecycle Management) (NYSE:IRM)
+3. [note kept private]
 4. **Capacity**: Unknown. ERI states eight US recycling facilities for the Cyclic partnership; no tonnes of magnet-bearing drives per year found for any operator. (No filing or release stating pre-sorted magnet-fraction tonnage.) [unknown] <https://resource-recycling.com/e-scrap/2026/07/21/eri-cyclic-materials-team-up-on-e-scrap/>
 5. **Capacity expansions**: ERI (Electronic Recyclers International, private); Partnership to pre-process magnet-bearing electronics at eight US facilities and route to Cyclic Materials; ERI also made an investment in Cyclic (Sept 2026), reported as first recycler investment in a rare-earth downstream partner.; adds Unknown; capex Investment amount not found; Partnership July 2026; Cyclic South Carolina campus 2028; announced [hypothesis] <https://resource-recycling.com/e-scrap/2026/09/29/eri-investment-to-help-fund-cyclic-materials-expansion/>; Sims Lifecycle Services (Sims Limited, ASX:SGM); Corner-cut hard-drive separation process that isolates the magnet-bearing corner, aggregated and sent to a downstream chemical processor; hyperscale decommissioning growth.; adds Unknown; capex Unknown; Process described on company site, 2025-2026; unknown [hypothesis] <https://www.simslifecycle.com/?p=13956>
 6. **Qualification and lead times**: Certified data destruction (NAID/R2/e-Stewards-type certification, customer audits), chain of custody, hazmat and environmental permits, and for brand customers traceability of the recovered material. Magnet-fraction buyers also want known NdFeB content and low contamination. Exact specifications not found.; lead time Unknown; new e-scrap facility permitting typically months (hypothesis). [hypothesis] <https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm>
@@ -4052,7 +4069,7 @@ Claims by class: hypothesis 2, unknown 2 | priority low
 
 1. **Product**: Medium-frequency (about 0.5-10 kHz) solid-state induction power supplies, typically 50 kW to several MW, tuned to vacuum induction melting and strip-casting coils. Industrial PLC/HMI control systems for the line. Zirconia (lambda) oxygen analysers reading ppm-level oxygen, and chilled-mirror or capacitive dew-point sensors down to about -60 C. Grades and specifications are hypotheses from general knowledge, not read from a source.
 2. **Demand growth to 2030**: Unknown. It follows capex for ex-China NdFeB lines, which is a derived estimate and not a figure I found. (No source read. This part is a small share of the cost of the furnaces and mills it goes into, so its demand is set by the furnace and jet-mill builders in the parent node.) [unknown]
-3. **Makers**: 5 makers: 3 keep_flagged, 2 not_checked; listed: inTEST Corp (Ambrell induction heating division) (NYSE American:INTT), Park-Ohio Holdings (Ajax Tocco Magnethermic) (NASDAQ:PKOH), Neturen Co., Ltd. (TSE:5976)
+3. [note kept private]
 4. **Capacity**: Unknown. No capacity figure was found for induction supplies, PLCs or sensors dedicated to magnet lines. (These are general industrial products made in volume elsewhere; no magnet-specific capacity data exists in what I searched.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: The parts are integrated and qualified by the furnace or mill builder. Atmosphere sensors need calibration to ppm oxygen and low dew point. Power supplies must match coil impedance and vacuum-safe water cooling. Lead time is unknown, and this is a hypothesis. [hypothesis]
@@ -4067,9 +4084,9 @@ Claims by class: hypothesis 7, unknown 1 | priority medium
 
 1. **Product**: Machined isostatic graphite heaters, posts, trays and boxes (high-purity, fine-grain, ash typically below 20 ppm for clean service, often halogen-purified); rigid or soft graphite felt and carbon-carbon (C/C) baffles; or molybdenum/TZM sheet, rod and mesh heating elements with Mo and stainless reflector packs, sized for batch or continuous NdFeB sintering furnaces (about 1,000-1,100 C, below 1e-2 Pa). Specific ash and density grades for magnet furnaces were not verified.
 2. **Demand growth to 2030**: Not quantified for this part. Demand follows ex-China sintering furnace additions (MP Materials, Vacuumschmelze, Niron-adjacent and Japanese/Korean/Indian magnet plants) plus replacement of worn hot zones. Likely a small fraction of total special-graphite demand, which is driven by semiconductors, SiC and solar. (No source found that quantifies hot-zone demand for magnet furnaces. Inference from the chain map only.) [hypothesis]
-3. **Makers**: 10 makers: 7 keep_flagged, 3 not_checked; listed: Toyo Tanso Co., Ltd. (TSE:5310), Tokai Carbon Co., Ltd. (TSE:5301), SGL Carbon SE (XETRA:SGL), Mersen S.A. (includes Calcarb felt) (Euronext Paris:MRN), Entegris, Inc. (POCO Graphite) (NASDAQ:ENTG), Ibiden Co., Ltd. (TSE:4062)
+3. [note kept private]
 4. **Capacity**: Unknown. No maker states isostatic graphite capacity relevant to magnet hot zones; industry commentary says a large share of isostatic graphite capacity is in China and that ramp-ups are slow. (Not confirmed from a primary source; one third-party report (snippet only) says lead times for new graphite capacity are around 18 months.) [unknown] <https://www.mordorintelligence.com/industry-reports/special-graphite-market>
-5. **Capacity expansions**: Toyo Tanso / SGL Carbon; Expansion for nuclear (X-energy reactor) graphite, not magnet furnaces. Relevant only as competing use of isostatic graphite capacity.; announced [hypothesis] <https://www.nasdaq.com/articles/sgl-carbon-q2-earnings-call-highlights>
+5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Magnet makers qualify hot-zone suppliers mainly through the furnace builder. Needs: low ash and low outgassing, no contamination of 1,000 C sintering (carbon and oxygen pickup in NdFeB degrades coercivity), dimensional stability across cycles. Formal qualification times not found.; lead time Not verified. Graphite block production takes months; a third-party report cites about 18 months for new capacity to ramp. [hypothesis]
 7. **Substitutes**: Graphite versus molybdenum hot zone: Both used today; moly is cleaner and costlier, graphite cheaper and more common. Choice is set by the furnace design, so one can substitute for the other only by changing the furnace. [hypothesis]; Chinese-made graphite and moly parts: Technically workable and cheaper, but excluded where plants require China-free supply. [hypothesis]
 8. **Shortage and pricing evidence**: Shortage: No magnet-specific shortage found. Graphite suppliers report weak industrial demand, which is the opposite of allocation. [hypothesis] <https://www.sglcarbon.com/en/newsroom/news/press-report/expected-lower-sales-but-ebitda-margin-improved-forecast-confirmed/>; Pricing: Toyo Tanso said it would raise prices on orders from October 2026 because of rising manufacturing costs. This is one price rise in a weak market, not a shortage signal. [hypothesis] <https://www2.jpx.co.jp/disc/53100/140120260807514273.pdf>
@@ -4082,7 +4099,7 @@ Claims by class: verified 1, hypothesis 2, unknown 2 | priority medium
 
 1. **Product**: Medium-frequency inverter power supply, water-cooled copper coil and refractory crucible inside a vacuum/argon furnace. Magnet-alloy VIM batch sizes evidenced: 50 kg and 600 kg (ULVAC FVI-50-SC, Magcaster-600C).
 2. **Demand growth to 2030**: Unknown for the component. It follows new alloy melting and strip-casting capacity, for example Energy Fuels' 1,300 tpa installed alloy capacity with a 3,600 tpa target, and EMAT's order of 8 ULVAC furnaces. (No market forecast found for this component.) [unknown] <https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm>
-3. **Makers**: 5 makers: 2 keep, 2 keep_flagged, 1 not_checked; listed: ULVAC Korea, Ltd. (ULVAC Inc.) (TSE:6728), Park-Ohio Holdings (Ajax Tocco / Ajax Magnethermic) (NASDAQ:PKOH), inTEST Corp (Ambrell) (NYSE American:INTT), ALD Vacuum Technologies (AMG Critical Materials) (subsidiary)
+3. [note kept private]
 4. **Capacity**: Unknown; no builder output figures found. [unknown]
 5. **Capacity expansions**: Evolution Metals & Technologies (EMAT); Ordered 8 ULVAC Korea VIM and sintering furnaces for rare-earth metal and magnet production in Korea; delivery by 2026-11-30; announced [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
 6. **Qualification and lead times**: Furnace must hold vacuum or argon, hold low oxygen, and be sized for 50-600 kg melts. The buyer qualifies it through its own magnet-alloy trials. ULVAC contracts require delivery before full installation and commissioning. Lead time is unconfirmed beyond the dated contract.; lead time EMAT contract signed 2026-05-13, delivery due by 2026-11-30 (about 6.5 months), management_projection. [hypothesis] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
@@ -4097,7 +4114,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Magnetic separators (rare-earth drum/roll types, overband), handheld and inline XRF/LIBS alloy analysers, X-ray/NIR/AI-vision sorters, robotic disassembly cells for HDDs, compressors and EV motors.
 2. **Demand growth to 2030**: Unknown. Demand follows magnet recycling build-out (Cyclic Materials, HyProMag, Noveon, Evolution Metals-type platforms) and general scrap-sorting growth; no sourced figure found. (No sizing source found; SEC search returned only an Evolution Metals 8-K stating a planned end-of-life magnet recovery platform (management plan).) [unknown] <https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866226>
-3. **Makers**: 6 makers: 6 not_checked; listed: Hitachi High-Tech (Hitachi analytical XRF; also Hitachi magnet-extraction machines) (subsidiary)
+3. **Makers**: 6 makers: 6 not_checked
 4. **Capacity**: Unknown. Not a capacity-constrained product; general sorter and separator capacity is ample and diversified. (No data found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Customer-side validation on its own scrap mix: detection accuracy for NdFeB vs SmCo vs ferrite, throughput, purity of recovered magnets. No formal certification found; hypothesis.; lead time Unknown; standard separators typically weeks to months (hypothesis). [hypothesis]
@@ -4112,7 +4129,7 @@ Claims by class: hypothesis 3, unknown 2 | priority medium
 
 1. **Product**: Custom-built vacuum melting, strip-casting and sintering furnace chambers (welded stainless or carbon-steel pressure vessels, water-cooled, leak-tight to helium-test standards) with heating, pumping and controls, for NdFeB and SmCo production lines.
 2. **Demand growth to 2030**: Unknown. Non-China magnet capacity plans (US, Europe, Japan, Korea, India) imply many new furnace lines, but I found no quantified furnace demand figure. (No source read. SEC search found only customer-side mentions (EMAT 8-K 2026-10-29 on new strip-cast and sintering furnace lines).) [unknown]
-3. **Makers**: 7 makers: 5 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (TSE:6728), SECO/WARWICK S.A. (incl. Retech) (WSE (Warsaw):SWG), ALD Vacuum Technologies GmbH (Euronext Amsterdam:AMG), PVA TePla AG (XETRA:TPE)
+3. [note kept private]
 4. **Capacity**: Not published by any builder; unknown. (Map record says capacity is not published. I found nothing to contradict this.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Hypothesis: proven magnet-specific experience (low-oxygen, inert-gas handling, hydrogen decrepitation and sintering profiles), pressure-vessel codes (ASME/PED), helium leak testing and temperature-uniformity acceptance runs at the customer's site. Not verified.; lead time Unknown. Custom furnaces typically take many months; no source read. [hypothesis]
@@ -4129,7 +4146,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Water-cooled medium-frequency (roughly 0.5-10 kHz) solid-state inverter power supplies, typically 100 kW to several MW, with matched capacitor banks and water-cooled coils, used to induction-melt NdFeB and rare-earth alloy charges inside vacuum induction melting and strip-casting furnaces.
 2. **Demand growth to 2030**: Unknown. Demand follows new strip-caster / vacuum induction furnace installs for magnet and rare-earth alloy plants outside China. Evidence that such plants are being ordered: Evolution Metals & Technologies has contracted ULVAC Korea for vacuum induction melting and continuous sintering furnaces (10-Q filed 2026-11-16); Energy Fuels cites vacuum induction furnaces at its Hanau (Germany) plant. No source gives a growth figure for the power supplies themselves. (No quantified forecast found. The qualitative signal comes from filings that mention furnace purchases, not from supply-side data.) [unknown] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026120641/ea0312043-10q_evolution.htm>
-3. **Makers**: 6 makers: 3 keep_flagged, 3 not_checked; listed: Park-Ohio Holdings Corp (Ajax Tocco Magnethermic) (NASDAQ:PKOH), inTEST Corporation (Ambrell precision induction heating) (NYSE American:INTT), Neturen Co., Ltd. (Tokyo:5976)
+3. [note kept private]
 4. **Capacity**: Unknown. No industry capacity figure for MF induction supplies serving rare-earth melting was found. (Not researched beyond SEC full-text search; no filing states capacity. The product is a standard industrial one built to order by many firms.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Furnace builders qualify the supply to the furnace (power rating, frequency, coil and crucible match, control integration) and the magnet maker qualifies the whole caster. A drop-in swap of the supply is possible in principle but is not documented in any source I found. Not confirmed for this part.; lead time Unknown; no source found. [hypothesis]
@@ -4144,7 +4161,7 @@ Claims by class: verified 2, hypothesis 7 | priority medium
 
 1. **Product**: Vacuum induction melting / strip-casting furnaces, hydrogen decrepitation furnaces, nitrogen jet mills, magnetic-field presses, continuous vacuum sintering and grain-boundary-diffusion furnaces; oxygen-controlled (ppm-level) and hydrogen-safe, delivered as a turnkey line or by module.
 2. **Demand growth to 2030**: Not quantified. Ex-China sintered magnet plants (MP Materials, USA Rare Earth, Evolution Metals, Energy Fuels alloy and others) are all ordering lines; ULVAC says continuous vacuum melting furnace orders for rare-earth magnets will be about 3x year over year, mainly from European and US magnet makers. (ULVAC forecast comes from a search snippet of its May 2026 notice that I could not open; no total market figure found.) [hypothesis] <https://www.ulvac.co.jp/en/news/20260507a/>
-3. **Makers**: 4 makers: 2 keep, 1 keep_flagged, 1 not_checked; listed: ULVAC, Inc. (TSE:6728), ULVAC Korea, Ltd. (subsidiary), SECO/WARWICK S.A. (WSE:SWG)
+3. [note kept private]
 4. **Capacity**: Unknown in total. Only ULVAC melting furnace capacity of up to 12 units a year (Japan, from Sept 2026) was seen, via a search snippet. (No vendor discloses magnet-line capacity; not confirmed in a primary document.) [hypothesis] <https://www.ulvac.co.jp/en/news/20260507a/>
 5. **Capacity expansions**: ULVAC; Japan production of continuous vacuum melting furnaces for rare-earth magnets, up to 12 units a year; adds up to 12 units/yr; capex unknown; from Sept 2026; announced [hypothesis] <https://www.ulvac.co.jp/en/news/20260507a/>
 6. **Qualification and lead times**: Equipment must hold ppm-level oxygen and moisture control, safe hydrogen handling, and be proven on NdFeB (grain size, alignment, sintered density). Buyers usually want a vendor with magnet-line references. Korean delivery contracts carry performance guarantee insurance (ULVAC Korea).; lead time ULVAC lead time about 6 months (map record, from filings); Evolution Metals ordered 13 more ULVAC machines on an 'accelerated schedule' (Oct 2026). [verified] <https://www.sec.gov/Archives/edgar/data/1866226/000121390026113120/ea030993701ex99-1.htm>
@@ -4160,7 +4177,7 @@ Claims by class: verified 1, management_projection 2, hypothesis 9 | priority hi
 
 1. **Product**: Vacuum induction melting plus strip-casting (VIM-SC) furnace producing 0.2-0.5 mm NdFeB alloy flake: water-cooled copper chill wheel, tundish, induction crucible, vacuum or argon vessel, typically batch sizes of hundreds of kg to ~1 t per heat (batch size not confirmed).
 2. **Demand growth to 2030**: ULVAC expects its rare-earth magnet furnace orders to roughly triple in 2026 versus 2025, mainly from Europe and North America. No 2030 figure found. (Company statement relayed by press; no multi-year forecast found.) [management_projection] <https://www.ulvac.co.jp/en/news/20260507a/>
-3. **Makers**: 4 makers: 2 keep_flagged, 2 not_checked; listed: ULVAC, Inc. (TSE:6728), SECO/WARWICK S.A. (Retech unit) (Warsaw (WSE):SWG)
+3. [note kept private]
 4. **Capacity**: ULVAC Japan line: up to 12 continuous vacuum melting furnace units per year, operations planned from September 2026, in addition to its existing China facility. Global builder capacity is not known. (Trade summaries of ULVAC's 1 May 2026 release (BIS Infotech, Washinmura); I did not open the primary release. Whether these are all strip casters or include other continuous furnaces is not confirmed.) [hypothesis] <https://www.bisinfotech.com/ulvac-establishes-japan-based-production-for-rareearth-magnet-vacuum-melting-furnaces/>
 5. **Capacity expansions**: ULVAC; New Japan production line for rare-earth magnet vacuum melting furnaces, dual-site with China; adds Up to 12 units per year; capex unknown; Operations planned September 2026; announced [management_projection] <https://www.jcnnewswire.com/pressrelease/106683/3/>
 6. **Qualification and lead times**: Furnace must hold vacuum or argon with very low oxygen, give controlled wheel speed and flake thickness, and be accepted by the magnet maker on alloy quality. Builders need magnet-process references. ULVAC claims over 70% share in each of its continuous furnace lines for the main magnet processes (per its release, as summarised in the search result).; lead time About one year normal. A 2026-10-02 Nikkan Kogyo article reported 2-3 month delays at ULVAC's Chigasaki plant (unconfirmed which products). Company expects normalisation within 6-12 months. [hypothesis] <https://newswitch.jp/p/50431>
@@ -4194,7 +4211,7 @@ Claims by class: hypothesis 3, unknown 2 | priority low
 
 1. **Product**: Forged copper-alloy wheel, typically hundreds of mm to about 1 m in diameter, with internal water cooling channels and a precision-ground rim. Alloy grade, rim roughness and dimensional tolerances are not sourced; the CuCrZr-type alloy is my hypothesis.
 2. **Demand growth to 2030**: Unknown. Demand follows installed strip casters, so it follows sintered NdFeB capacity growth. No wheel-specific figure was found. (Not researched. Web search budget was exhausted. Wheels are a wear part, so demand has a replacement component on top of new casters.) [unknown]
-3. **Makers**: 2 makers: 2 keep_flagged; listed: ALD Vacuum Technologies (AMG Critical Materials) (subsidiary), ULVAC Inc (TSE:6728)
+3. [note kept private]
 4. **Capacity**: Unknown. No wheel production capacity found for any maker. (No source found.) [unknown]
 5. **Capacity expansions**: unknown [unknown]
 6. **Qualification and lead times**: Not found. Hypothesis: the furnace builder qualifies the wheel alloy and surface for flake thickness and microstructure, and the magnet maker re-qualifies the flake and magnet properties after a wheel change.; lead time Unknown [hypothesis]
@@ -4502,17 +4519,17 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 
 ## Shortlist: public suppliers worth a full evaluation
 
-| Company | Listing | Market cap (date) | Evidence strength | Nodes | Why | Open questions |
+| Company | Listing | [note kept private] | Evidence strength | Nodes | Why | Open questions |
 |---|---|---|---|---|---|---|
-| Energy Fuels Inc. (dropped by a verifier) | NYSE American / TSX:UUUU | unknown (-) | strong | ndpr-metal-alloy, rare-earth-separation, heavy-rare-earths-dy-tb, smco-magnets | Energy Fuels is the broadest non-China rare-earth chain on a small base. At White Mesa (Utah) it separates NdPr oxide at commercial scale and makes Dy and Tb oxide only at pilot scale. It bought the Korean Metals Plant (via Australian Strategic Materials, closed 28 Aug 2026), which turns oxide into  | Market cap not found. [withheld] shares outstanding at [withheld] Oct 2026 per the 10-Q cover, but no price or stated market cap was read.; How is the VAC acquisition financed, and what are the closin |
+| Energy Fuels Inc. (dropped by a verifier) | NYSE American / TSX:UUUU | unknown (-) | strong | ndpr-metal-alloy, rare-earth-separation, heavy-rare-earths-dy-tb, smco-magnets | Energy Fuels is the broadest non-China rare-earth chain on a small base. At White Mesa (Utah) it separates NdPr oxide at commercial scale and makes Dy and Tb oxide only at pilot scale. It bought the Korean Metals Plant (via Australian Strategic Materials, closed 28 Aug 2026), which turns oxide into  | [note kept private] |
 | Compass Diversified Holdings (Arnold Magnetic Technologies) | NYSE:CODI | unknown (-) | moderate | smco-magnets, bonded-hot-deformed-ndfeb, sintered-ndfeb-magnets | Arnold (RECOMA SmCo) is one of the few Western SmCo makers qualified for defense and aerospace work. It makes SmCo in Switzerland and Thailand and says it has secured non-Chinese samarium and cobalt. The listed parent is a diversified holding company, so Arnold is only one subsidiary and does not by | Arnold revenue and operating profit share inside CODI, and any magnet price increases or backlog.; Capacity at the Swiss and Thai SmCo plants.; Parent leverage and governance issues that may swamp the |
-| Elmet Group Co. | US listing (venue not confirmed in the filing text):ELMT | unknown (-) | moderate | tungsten-apt-powder-rare-earth, molybdenum-oxide-powder-rare-earth, vacuum-furnace-hot-zones | Elmet makes tungsten and molybdenum powder and machined parts. In rare-earth magnet plants these metals are used for the electrolysis cathodes and the heating parts of vacuum furnaces. Outside China the supply chain for tungsten powder is thin, because China is about 80% of tungsten supply and licen | Market cap not found. A stated market capitalisation and the exchange are needed.; What share of the backlog is rare-earth or magnet related? Probably very little; defence dominates.; Absolute backlog |
-| Evolution Metals & Technologies Corp. (dropped by a verifier) | Nasdaq:EMAT | unknown (-) | moderate | sintered-ndfeb-magnets, ndpr-metal-alloy, magnet-manufacturing-equipment | EMAT owns a Korean sintered NdFeB maker (KMMI) and a bonded magnet maker (NS World). It signed binding supply contracts with ULVAC Korea for vacuum induction melting and sintering furnaces (8 contracts dated 13 May 2026; the release says 13 machines, delivery targeted Nov 2026; USD 3.8m commitment o | Revenue by magnet line and capacity at KMMI.; Whether the furnaces were delivered and commissioned, and the total contract value.; Financing terms and dilution (Yorkville debenture).; Origin of SRE Vi |
-| ULVAC, Inc. | TSE:6728 | unknown (-) | moderate | magnet-manufacturing-equipment, rare-earth-metal-electrolysis-furnaces | ULVAC is the best-evidenced non-Chinese supplier of complete rare-earth magnet lines (vacuum induction melting and strip casting, hydrogen, sintering and diffusion furnaces). Binding contracts with Evolution Metals via ULVAC Korea are confirmed. The company says orders of its continuous vacuum melti | Magnet furnaces as share of ULVAC revenue and order backlog.; Whether ULVAC itself confirms the 3x order figure (ULVAC release not opened).; Market cap not found. |
-| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277 | unknown (-) | weak | magnet-manufacturing-equipment | The jet mill that grinds NdFeB flakes to a few microns is a distinct step. Search results show a Hosokawa Alpine rare-earths page and an AFG-R mill for NdFeB, and an IDTechEx line that Alpine supplies most of the world's NdFeB jet mills (analyst claim, not opened). Small-cap exposure to a niche step | Share of revenue from magnet powder mills, order trends, and whether it supplies new Western plants (USAR Stillwater, MP, Neo).; Market cap not found. |
+| Elmet Group Co. | US listing (venue not confirmed in the filing text):ELMT | unknown (-) | moderate | tungsten-apt-powder-rare-earth, molybdenum-oxide-powder-rare-earth, vacuum-furnace-hot-zones | Elmet makes tungsten and molybdenum powder and machined parts. In rare-earth magnet plants these metals are used for the electrolysis cathodes and the heating parts of vacuum furnaces. Outside China the supply chain for tungsten powder is thin, because China is about 80% of tungsten supply and licen | [note kept private] |
+| Evolution Metals & Technologies Corp. (dropped by a verifier) | Nasdaq:EMAT | unknown (-) | moderate | sintered-ndfeb-magnets, ndpr-metal-alloy, magnet-manufacturing-equipment | [note kept private] | Revenue by magnet line and capacity at KMMI.; Whether the furnaces were delivered and commissioned, and the total contract value.; Financing terms and dilution (Yorkville debenture).; Origin of SRE Vi |
+| ULVAC, Inc. | TSE:6728 | unknown (-) | moderate | magnet-manufacturing-equipment, rare-earth-metal-electrolysis-furnaces | ULVAC is the best-evidenced non-Chinese supplier of complete rare-earth magnet lines (vacuum induction melting and strip casting, hydrogen, sintering and diffusion furnaces). Binding contracts with Evolution Metals via ULVAC Korea are confirmed. The company says orders of its continuous vacuum melti | [note kept private] |
+| Hosokawa Micron Corp (Hosokawa Alpine jet mills) | TSE:6277 | unknown (-) | weak | magnet-manufacturing-equipment | [note kept private] | [note kept private] |
 | Mkango Resources Ltd (HyProMag) (new to the engine) | AIM / TSXV (hypothesis, not verified):MKA | unknown (-) | weak | eol-motor-wind-ev-takeback, magnet-swarf-and-end-of-life-recycled-feed | Mkango holds a stake in HyProMag, which recycles end-of-life and scrap magnets with hydrogen (a process that crumbles sintered magnets back to powder so they can be re-made). Listed pure plays on non-Chinese magnet recycling are few, and recycled feed is the source EM&T and USA Rare Earth both say i | Is the Tyseley or Pforzheim plant producing recycled magnet alloy today, and at what tonnage?; Mkango's actual ownership share of HyProMag and where the shares trade.; Any binding customer offtake or  |
 | Neo Performance Materials Inc. | TSX:NEO | unknown (-) | weak | bonded-hot-deformed-ndfeb, pilot-demo-plants-sx | Neo owns Magnequench, the main source of the rapidly-quenched NdFeB powder used in bonded magnets, and it runs the Silmet separation plant in Estonia that makes Tb and Dy oxides. Few makers exist outside China for either step, and the task's pass says powder supply is concentrated in Neo (Magnequenc | Read Neo's Q3 2026 release or filings for the guidance, segment revenue and any order book or offtake.; Market share of Magnequench powder globally and who else makes it (Daido, Chinese makers).; Owne |
-| REalloys Inc. (dropped by a verifier) | Nasdaq:ALOY | unknown (-) | weak | ndpr-metal-alloy, heavy-rare-earths-dy-tb, rare-earth-separation | REalloys aims to be a US metal and alloy maker (Euclid, Ohio) tied to rare-earth processing at the Saskatchewan Research Council (SRC). The 10-Q says it holds rights to about 80% of the SRC rare-earth processing facility output on a cost-plus basis (the verifier could not re-read the 80% figure). It | Euclid actual output, product mix (NdPr metal vs other alloys) and customers.; Market cap and dilution: it moved from Blackboxstocks to Nasdaq in Feb 2026.; Will the SRC supply arrangement actually de |
+| REalloys Inc. (dropped by a verifier) | Nasdaq:ALOY | unknown (-) | weak | ndpr-metal-alloy, heavy-rare-earths-dy-tb, rare-earth-separation | REalloys aims to be a US metal and alloy maker (Euclid, Ohio) tied to rare-earth processing at the Saskatchewan Research Council (SRC). The 10-Q says it holds rights to about 80% of the SRC rare-earth processing facility output on a cost-plus basis (the verifier could not re-read the 80% figure). It | [note kept private] |
 | SECO/WARWICK S.A. | Warsaw Stock Exchange:SWG | unknown (-) | weak | strip-caster-furnace-builders-capacity, ndfeb-equipment-non-chinese-vendors, rare-earth-metal-vacuum-reduction-furnaces, vacuum-induction-melting-furnaces | SECO/WARWICK builds vacuum furnaces and, through Retech, melting and casting systems. The task reports a group order book of about PLN 713.8M at end of Q1 2026 with new orders up 56% year on year to PLN 206M, vacuum segment sales up 52%, and a US rare-earth strip-casting system named as a major cont | Open the Q1-Q3 2026 results and confirm the backlog date, total and the rare-earth contract value and customer.; Is the US rare-earth strip caster delivered, producing, or only ordered?; Share of the  |
 
 ### Private makers to watch
@@ -4540,34 +4557,34 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 
 ### Rejected
 
-- MP Materials (NYSE:MP): Well known, large cap, already mapped in other chains. Facts are strong (DoW price floor [withheld]/kg NdPr to 2035, Apple, GM, 10X plant) but it is no discovery. Dy/Tb separation is only a forecast for end 2026. Not selected as a new small-cap candidate.
-- USA Rare Earth (Nasdaq:USAR): Already in engine and mid or large cap. It does not own separation capacity (10-Q: relies on third parties until about early 2028). Stillwater is just starting (600 t/y nameplate). Serra Verde is the real asset, but it is not a newly discovered idea here; flagged as a key name to check next.
-- Lynas Rare Earths (ASX:LYC): Large cap and already known. Only commercial ex-China Dy/Tb source, but evidence here is trade press and its own ASX filings were not read. Meteoric takeover is a binding scheme not yet completed.
+- MP Materials (NYSE:MP): [note kept private]
+- USA Rare Earth (Nasdaq:USAR): [note kept private]
+- Lynas Rare Earths (ASX:LYC): [note kept private]
 - Neo Performance Materials (TSX:NEO): Known to the engine. Ownership-change risk was not resolved, its filings are not on SEC, and Narva volume and the Schaeffler and Bosch deals are unverified press.
 - Daido Steel: Verifier dropped it from the sintered node: it makes hot-deformed Dy-free magnets, a different grade.
 - Iluka, Arafura, Aclara, Ucore, Mkango/Crown PropTech, NioCorp, Rare Element, Ramaco, IMC Rare Earths, Rare Earths Americas, IperionX, Idaho Strategic: Planned, exploration or demo scale. They produce no separated product or concentrate today. Verifier dropped or refuted them as makers.
-- Critical Metals Corp (CRML): Tanbreez has no production before late 2028, so it is not a maker. Market cap was not stated.
-- Elmet Group (ELMT): A real tungsten and molybdenum maker, but no source ties it to rare-earth electrolysis cells. Exchange and market cap are unconfirmed; it is a tungsten story, not a magnet one.
+- Critical Metals Corp (CRML): [note kept private]
+- Elmet Group (ELMT): [note kept private]
 - ALD/AMG, SECO/WARWICK, PVA TePla, Centorr/AMETEK, Atlas Copco, Ebara, Chugai Ro: No primary evidence of a rare-earth order. SECO/WARWICK's Retech strip-casting for US magnet plants is trade press with no customer named, so it is the only one worth a later look. Pumps are not a bottleneck.
-- Fluor, Tetra Tech, Metso, UBE, Perimeter Solutions, Almonty, Masan, Lifezone, Chilean Cobalt, Electra: Verifier refuted or dropped them: contractors, commodity chemicals, miners or developers, not makers of the node products. Perimeter's [withheld] figure was not a stated market cap.
+- Fluor, Tetra Tech, Metso, UBE, Perimeter Solutions, Almonty, Masan, Lifezone, Chilean Cobalt, Electra: [note kept private]
 - Chinese makers (China Northern Rare Earth, JL Mag, Ningbo Yunsheng, Zhong Ke San Huan, Shenghe, Xiamen Tungsten, China Rare Earth Resources, Galaxy, Zhenghai): They dominate the chain, but evidence is a knowledge-based hypothesis, SEC tools cannot reach their filings, and no primary source was read. JL Mag has the best support (dual SZSE and HKEX listing, trade-press capacity figures). Needs the cninfo and HKEX annual reports. Not for this pass.
 - Shin-Etsu, TDK, Proterial: Large diversified or private. Magnets are not material to Shin-Etsu or TDK earnings, and the diffusion and SmCo claims are unverified.
 - Cobalt refiners (Vale, Glencore, Umicore, Sumitomo Metal Mining, Sherritt, CMOC, Huayou): SmCo is a tiny share of cobalt demand, and it is a by-product so it cannot move their earnings. The constraint is DRC quotas, a different story.
 - ULVAC, Inc. (TSE:6728): Already on the earlier shortlist for this chain. Magnet furnaces are also a small part of a semiconductor-equipment group.
 - Evolution Metals & Technologies, REalloys, Compass Diversified (Arnold), Hosokawa Micron, Energy Fuels: All already on the earlier shortlist for this chain. Note: the Compass Diversified 10-Q of 4 Nov 2026 says Arnold's backlog continued to grow but export-control delays triggered an impairment test; no Arnold backlog figure is stated.
 - Park-Ohio Holdings (Ajax Tocco), inTEST (Ambrell), Neturen, Electrotherm: Induction power supplies are a generic, fragmented market and no evidence they supply rare-earth melting. Park-Ohio's industrial equipment is about 22 percent of revenue and includes non-induction products. inTEST discloses a backlog but its induction products serve silicon-carbide and wafer uses.
-- Technip Energies, Metso, FLSmidth, Andritz, Alfa Laval: Large caps in which solvent extraction, filtration or kilns are immaterial, and no rare-earth plant reference confirmed.
+- Technip Energies, Metso, FLSmidth, Andritz, Alfa Laval: [note kept private]
 - Toyo Tanso, Tokai Carbon, SGL Carbon, Mersen, Ibiden, Entegris, Fangda Carbon: Graphite suppliers: no magnet-furnace use confirmed and the task itself reports weak industrial graphite demand, the opposite of a constraint. Mostly large or diversified.
 - Atlas Copco, Ingersoll Rand, Ebara, Shimadzu, Agilent: Vacuum pumps are broad, not scarce, and magnet use is a tiny share of group sales.
-- Masan High-Tech Materials: The [withheld] value is my derived implication from Elmet's purchase price, not a stated market cap, so recorded as null. Tungsten concentrate and chemicals, not APT or powder for magnets, and Vietnamese listing.
+- Masan High-Tech Materials: [note kept private]
 - Chinese motor, wind and magnet makers (BYD, Inovance, Goldwind, Mingyang, JL Mag, Yunsheng, Zhong Ke San Huan, Galaxy, Zhenghai, Estun, Leadshine, etc.): Not checked with primary sources and no SEC-searchable evidence or backlog data in this pass; large and in several cases captive.
 - Ucore Rare Metals (TSXV:UCU): Already in the engine for this chain but not producing: the commercial machine is a plan slipped to H1 2027. Evidence is a plan, so it fails the maker test for now.
 - Rainbow Rare Earths (AIM:RBW): Pilot plant only, no production confirmed, and no backlog; only evidence is a search snippet.
-- Servo and motor makers (Yaskawa, Fanuc, Nidec, Regal Rexnord, Moog, Woodward, Curtiss-Wright, TransDigm, Eaton, Parker) and EV motor makers (BorgWarner, Magna, Aisin, Denso, Valeo, Hyundai Mobis): Buyers of magnets, not makers of the constrained part; large caps where the part is immaterial.
+- [note kept private]
 - Allient Inc. (ALNT): Makes permanent-magnet motors but is a magnet buyer; traction or servo share not confirmed and no backlog figure was read.
 - Sims, Iron Mountain, Envela, Sibanye-Stillwater (Reldan): E-scrap and drive-recycling businesses where magnet recovery is not confirmed and immaterial to revenue.
 - Yellow phosphorus and PCl3 makers (ICL, Hubei Xingfa, Yuntianhua, Xin'an, LANXESS): The task found no shortage, a PCl3 surplus in early 2026, and no confirmation that they supply rare-earth extractants.
-- Tronox, Iluka, Kenmare, Lynas (for residue licensing): Feed suppliers or licence holders where the part is not confirmed; Lynas is a large cap and Iluka's refinery is under construction.
+- Tronox, Iluka, Kenmare, Lynas (for residue licensing): [note kept private]
 - Taniobis (JX Advanced Metals), Ningxia Orient Tantalum: Tantalum is a minor input (crucibles) with no shortage evidence.
 
 ### Chain findings
@@ -4580,7 +4597,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Not a bottleneck: ferro-boron and iron, commodity HCl and caustic, and cobalt for SmCo (DRC quota to 96,600 t/y in 2026-27 raises price but SmCo is a small share of cobalt demand). Recycling is below 1% of supply and feed is the limit: HyProMag's first revenue was 4.1 t of powder against 100 to 300 t/y plant ratings. Rare-earth-free alternatives (Niron, 1,500 t/y from 2027) are pre-commercial.
 - Extractants (P507, P204, N235, C272) were reported in China's controls; Western circuits are qualified around Chinese-made reagents. Status after the suspension and Syensqo Cyanex and Daihachi PC88A capacity are unconfirmed, so this is a watch item, not proven.
 - Cross-chain: the same heavy-rare-earth separation plants make yttrium for jet-engine and gas-turbine thermal-barrier coatings, and terbium for optical isolators. Samarium-cobalt competes with superalloy for cobalt. Strip casters and vacuum melt furnaces share builders with superalloy melting. The nodes record these as cross_links (mostly hypothesis class), with same_product links to the cooling chain.
-- Evidence gaps: no web search was used in this pass and no market caps were found. Most Dy/Tb prices, Lynas volumes and the ULVAC order trend are press or snippets, so they stay hypothesis. Next checks: the Lynas Sep 2026 quarterly ASX release, USAR 10-Q business section on Serra Verde, MP 10-Q on the Dec 2026 Dy/Tb start, and Chinese annual reports for JL Mag.
+- [note kept private]
 - Backlog evidence is thin across the whole pass. Only MP Materials (remaining performance obligations USD 179.5M at 30 Sep 2026) and Elmet (backlog up USD 260.1M, 297.8%, to 2 Oct 2026, including a USD 2.0B DLA tungsten offtake with USD 161.9M funded) state order-book figures from primary sources. Neo, SECO/WARWICK, Arnold and the Chinese names state none I could verify; Compass says only that Arnold's backlog 'continued to grow'.
 - Elmet is the best backlog find: a small tungsten and molybdenum powder maker whose order book is mostly government-driven (defence, DLA offtake, Department of War capital). Magnets are a minor link, so it is a tungsten-security-of-supply story that touches this chain at the electrolysis cathodes and furnace hot zones, not a magnet story.
 - Furnace and equipment makers are the real queue: EM&T ordered 13 more ULVAC machines on an accelerated schedule within six months of the first 8, and SECO/WARWICK reports group backlog of about PLN 714M with a US rare-earth strip caster named. But no price rise, allocation or lead-time extension was found, so 'few builders' is a concentration fact and not a documented shortage.
@@ -4588,7 +4605,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Generic suppliers are not constrained: vacuum pumps, induction power supplies, calciners, mixer-settler tanks, graphite hot zones and yellow phosphorus all show weak demand, surpluses or broad supplier bases. Do not spend research time on them.
 - Motor makers (EV, wind, servo, defence actuators) are magnet buyers exposed to the constraint, not beneficiaries; GM's arbitration with a traction-motor component supplier signals cancelled demand, not shortage.
 - Many 'public makers' in the input are tagged keep_flagged or not_checked and rest on the map record or the model's own knowledge. Only ULVAC Korea, EM&T, REalloys and Arnold have confirmed product evidence, and all but Arnold's SmCo melting are on the earlier shortlist. Arnold's 10-K does not say it melts its own SmCo alloy.
-- Market caps are unknown for almost every candidate. No stated market-cap figure was found, so all are null; the Masan [withheld] value is a derived implication, not a stated figure.
+- [note kept private]
 
 ## Customer investments in suppliers
 
@@ -4629,14 +4646,14 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Masan High-Tech Materials (H.C. Starck Solutions) (refractory-metal-crucibles-cathodes): Drop from this node: no cell-part evidence. Masan may belong on a tungsten node. 4.99% is an Elmet stake, not a supply link.
 - Almonty Industries (refractory-metal-crucibles-cathodes): Drop: it is a miner of concentrate, not a maker of crucibles or cathodes.
 - Centorr Vacuum Industries (AMETEK) (magnet-furnace-makers-strip-caster): Drop: only an aggregator mention, and no strip-casting or rare-earth evidence.
-- Aclara Resources / Ucore Rare Metals / Arafura / Meteoric / Lindian / Mkango (via Crown PropTech SPAC) (heavy-rare-earths-dy-tb): Bundled row of six companies sourced only to a SPAC investor presentation peer table (enterprise values, not market caps). No primary source per company for a Dy/Tb product. Split and re-research indi
+- Aclara Resources / Ucore Rare Metals / Arafura / Meteoric / Lindian / Mkango (via Crown PropTech SPAC) (heavy-rare-earths-dy-tb): [note kept private]
 - IperionX Ltd (heavy-rare-earths-dy-tb): Titanium metal and heavy mineral sands developer. The release says Atlas-Titan has mineralization containing monazite and xenotime that gives exposure to Dy, Tb and Y, and that it has potential to add
 - Mkango Rare Earths (Maginito) / Crown PropTech SPAC (rare-earth-separation): The company's own investor deck says the Pulawy separation plant is 'in early stages of development and has not been constructed'. It makes nothing today. Songwe Hill is also only at development stage
 - NioCorp Developments (rare-earth-separation): Not producing; Elk Creek is a development project. The filing is an offtake agreement between Elk Creek Resources Corp (seller, a NioCorp subsidiary) and a buyer I could not identify from the text I r
 - Fluor Corporation (rare-earth-solvent-extraction-reagents): An EPCM contractor is not a maker of SX reagents or equipment. The only evidence is a trade-press headline. Project-engineering parent link at most.
 - Tetra Tech (Tetra Tech Coffey) (rare-earth-solvent-extraction-reagents): A consulting engineer on a feasibility study, not a maker. The only source is a search snippet.
 - UBE Corporation (oxalic acid) (rare-earth-extractants-acids): The evidence cited is a Rare Element Resources patent statement that never names UBE. No source ties UBE to rare-earth oxalic acid supply. Oxalic acid is also a commodity chemical.
-- Perimeter Solutions, Inc. (organophosphorus-extractant-precursors): Phosphorus Derivatives makes P2S5 for lubricant additives; the filing does not link it to rare-earth extractants. The [withheld] market cap comes from a third party's press-release exhibit ('about a [
+- Perimeter Solutions, Inc. (organophosphorus-extractant-precursors): [note kept private]
 - USA Rare Earth, Inc. (with Less Common Metals, UK) (rare-earth-separation): Its 10-Q says it does not own or operate commercial-scale separation capacity. For this node it is a buyer, not a maker. The agreement entry is wrong: the filing shows USAR acquired Serra Verde on 3 S
 - Iluka Resources (Eneabba refinery) (rare-earth-separation): Refinery is under construction, not producing. Search results (Australian Industry Dept and press) say about 50% complete in June 2026, commissioning 2027, capital estimate A$1.7-1.8B, and a governmen
 - Arafura Rare Earths (rare-earth-separation): Not producing. Search results report final investment decision on Nolans on 21 May 2026 with government equity and debt support, first production early to mid 2029. I did not confirm that construction
@@ -4675,7 +4692,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Heraeus Remloy (owned by Mkango's German subsidiary) (magnet-swarf-recycling-feed): Confirmation 2026-12-11: makes Recycled NdFeB alloy powder for bonded and hot-deformed magnets (from end-of-life magnets, by melting), not this part; listed under magnet-recycling-alternatives instead
 - Evolution Metals & Technologies Corp. (ndpr-metal-alloy): Not a maker today on the evidence found. It is a buyer and a planned producer, so keep_flagged and list it as a customer of SRE Vietnam rather than a producer. Confirmation 2026-12-11: The 10-Q I open
 - MP Materials (in-house chlor-alkali, HCl and NaOH) (rare-earth-extractants-acids): The filing says the idle chlor-alkali plant is to be recommissioned and ties it to a DoW financing covenant. It is a plan, not current production. The 2026-02-26 FY2025 10-K is the cited source and wa
-- Critical Metals Corp. (rare-earth-mining-concentrate): Pre-production: owns Tanbreez but no concentrate is made today, so it is a project, not a producer. The Nov 2026 release says shares outstanding are [withheld] and warns that data providers may show a
+- Critical Metals Corp. (rare-earth-mining-concentrate): [note kept private]
 - IMC Rare Earths Ltd (rare-earth-mining-concentrate): Resource-stage only (1.93 bn t, first indicated resource 125.8 Mt, 2026-12-03). It produces nothing. The listing field 'unknown' should stay unknown, and the other node's 'NYSE American:IMC' is not co
 - Ramaco Resources, Inc. (rare-earth-mining-concentrate): Primarily a metallurgical coal producer. The Brook Mine rare earth project is pre-commercial: the 10-Q only says it is identifying extraction processes and pilot facilities. It does not make a concent
 - USA Rare Earth, Inc. (rare-earth-mining-concentrate): Round Top is a development project in Texas and no concentrate is made there. Its real current feed is the Serra Verde Pela Ema ionic clay mine in Brazil (see the next entry). The node's claim that it
@@ -4706,7 +4723,7 @@ Every node from end demand down; researched nodes are marked, terminal ones give
 - Garrett Motion Inc. (datacenter-cooling-motors-fans): Not a current maker of this part: product is pre-production, per the submitter's own quote. Keep as a watch item only (announced, not producing).
 - Trane Technologies plc (Trane, Thermo King) (datacenter-cooling-motors-fans): Trane is a buyer or system integrator of compressors and motors, not shown as a maker of this part. Drop from the maker list. If used as a backlog lead, the dollar figure and date must be pulled from 
 - Modine Manufacturing Co (Airedale by Modine) (datacenter-cooling-motors-fans): Systems maker that buys compressors and motors; not shown to make this part. Drop for this node.
-- Tecogen Inc. (datacenter-cooling-motors-fans): Engine-driven chillers and cogeneration, not shown to use magnetic-bearing PM motors. Not a maker of this part; the small-cap backlog is a valid backlog data point for the user's separate backlog scre
+- Tecogen Inc. (datacenter-cooling-motors-fans): [note kept private]
 - Carrier, Johnson Controls, Daikin, Mitsubishi Heavy, Hitachi, Hanbell Precise Machinery, Magnetic Valley Technology, Delta Electronics, Nidec, Sanyo Denki, Regal Rexnord, Franklin Electric, Xylem, SKF (datacenter-cooling-motors-fans): A list of 14 companies with no per-company evidence is not usable. Resubmit one company per row with its own source. Hanbell and Magnetic Valley are the only plausible lead names and remain unverified
 - MP Materials (magnet-finishing-coating-machining): No evidence that MP finishes (coats/machines) magnets today. Drop for this node; MP remains a candidate on the sintered-magnet node only, pending its filing.
 - Iluka Resources (heavy-ree-feedstock-ionic-clay-monazite): By the submitter's own account not producing. Move to the announced-not-producing list. Monazite or xenotime by-product feed not shown.

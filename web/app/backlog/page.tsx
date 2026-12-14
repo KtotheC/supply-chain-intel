@@ -1,4 +1,5 @@
-import { getBacklog, getChains, getDeepDives, getMomentum, chainColor, money, BacklogCompany, BacklogQuote } from "@/lib/data";
+import { getBacklog, getChains, getDeepDives, getMomentum, chainColor, money, cikKey, BacklogCompany, BacklogQuote, DeepDive } from "@/lib/data";
+import { identityText, notInvestable, tickerLabels, type IdentityFields } from "@/lib/companies";
 import { MomentumSection } from "@/components/Momentum";
 import DataTable from "@/components/DataTable";
 import { flatQuery, hrefWith, tableView, type Col, type Row } from "@/lib/table";
@@ -10,7 +11,7 @@ const SCREEN_LABEL: Record<string, string> = { pass: "Pass", watch: "Watch", fai
 const SCREEN_HELP: Record<string, string> = {
   pass: "Confirmed supplier, backlog disclosed and growing, covers a real share of a year of sales, no blocking flags. Cancellable orders, a few big customers or dilution can remain and are shown as flags.",
   watch: "Backlog is growing but something needs a closer look (see the reasons and flags).",
-  fail: "Does not meet the screen: backlog not disclosed, not growing, or too small next to sales.",
+  fail: "Does not meet the screen: not an investable equity (not reporting to the SEC, reports not current, or the equity class delisted, pending, unresolved or not listed; checked first), or backlog not disclosed, not growing, or too small next to sales.",
 };
 const FLAG_HELP: Record<string, string> = {
   acquisition_driven: "Part of the growth may come from buying another company, not from more orders.",
@@ -18,7 +19,8 @@ const FLAG_HELP: Record<string, string> = {
   cancellable: "Customers can cancel or reschedule orders, so backlog is softer than it looks.",
   customer_concentration: "A few customers make up most of the orders.",
   going_concern: "The filing doubts the company can keep operating.",
-  dilution: "The share count grew more than 10% in a year, so each share owns less.",
+  dilution: "Shares outstanding, from two filing cover pages about a year apart, grew more than 10%, so each share owns less.",
+  no_current_filings: "The latest annual or quarterly report (10-K, 10-Q, 20-F or 40-F) was filed more than 15 months ago.",
   jump_suspect: "Growth above 200% in a year is more often a definition change or a deal than real demand. Check it.",
   stale: "The latest backlog figure is more than 9 months old.",
   non_usd: "Backlog is not in US dollars, so no ratios are shown.",
@@ -30,11 +32,32 @@ const FLAG_HELP: Record<string, string> = {
 const FLAG_NAME: Record<string, string> = {
   acquisition_driven: "Bought growth", services_heavy: "Services heavy", cancellable: "Cancellable", customer_concentration: "Few customers", going_concern: "Going concern doubt",
   dilution: "Dilution", jump_suspect: "Jump to check", stale: "Old figure", non_usd: "Not USD", unchecked: "Unchecked", growth_basis_mismatch: "Growth mismatch", growth_other_measure: "Growth on other figure", stale_float: "Old float",
+  no_current_filings: "No recent report",
 };
-const WARN = new Set(["going_concern", "jump_suspect", "dilution", "acquisition_driven", "cancellable", "growth_basis_mismatch", "growth_other_measure"]);
+const WARN = new Set(["going_concern", "jump_suspect", "dilution", "acquisition_driven", "cancellable", "growth_basis_mismatch", "growth_other_measure", "no_current_filings"]);
 const pct = (v: number | null, d = 0) => (v == null ? "" : `${(v * 100).toFixed(d)}%`);
 const times = (v: number | null) => (v == null ? "" : `${v.toFixed(2)}x`);
 const nm = (s: string) => s.replace(/_/g, " ");
+
+/** Who the company is on the market (SEC's ticker file, verified): its US tickers, each with its security type when it is not
+ *  the equity line ("GOOGM (preferred)", "KYOCF (ADR; delisted)"), other listings, or "no US ticker" and the
+ *  parent's listing for a subsidiary or acquired company. */
+function idText(c: BacklogCompany): string {
+  const other = c.listings.filter((l) => !c.tickers.includes(l.split(":").pop() || ""));
+  // a venue the research names with no symbol recorded there is said as such, never given the US symbol
+  const venues = (c.other_venues || []).length ? `; also listed on ${c.other_venues.join(", ")} (symbol there not recorded)` : "";
+  if (c.tickers.length) return tickerLabels(c.tickers, c.security_types, c.equity_ticker || "", c.security_listings, c.equity_reason).join(", ") + (other.length ? ` (also ${other.join(", ")})` : "") + venues;
+  return ["no US ticker", ...other, c.parent_listing ? `parent ${c.parent_listing}` : ""].filter(Boolean).join("; ") + venues;
+}
+/** "Not an investable equity: reporting: terminated 2025-02-03 (15-12G ...); equity: delisted 2025-01-23 (25-NSE ...)": SEC
+ *  reporting and the equity listing side by side, each from the filing that shows it; "" for an investable equity. */
+const delistText = (c: IdentityFields) => (notInvestable(c) ? `Not an investable equity: ${identityText(c) || "SEC identity"}` : "");
+/** The share change and its basis: cover-page counts at two dates with their filings. */
+function sharesText(c: BacklogCompany): string {
+  if (c.shares_yoy == null || !c.shares_basis) return "";
+  const accn = [c.shares_from_accn, c.shares_to_accn].filter(Boolean).join(" and ");
+  return `${c.shares_yoy > 0 ? "+" : ""}${pct(c.shares_yoy, 1)} in a year: ${c.shares_basis}${accn ? `; filings ${accn}` : ""}.`;
+}
 
 /** Backlog as a share of market cap, when we hold (licensed) market data. Shown only in the private copy. */
 function capLens(c: BacklogCompany): { v: number | null; t: string; sub?: string; title?: string } {
@@ -75,7 +98,8 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
   const { chains } = getChains();
   const dives = getDeepDives().companies;
   const momentum = getMomentum();
-  const diveOf = (c: BacklogCompany) => dives.find((d) => c.tickers.includes(d.ticker));
+  // matched on CIK first: a delisted company keeps its deep dive but has no US ticker left
+  const diveOf = (c: BacklogCompany): DeepDive | undefined => dives.find((d) => (!!d.cik && cikKey(d.cik) === cikKey(c.cik)) || c.tickers.includes(d.ticker));
   const cn = (id: string) => chains.find((c) => c.chain === id)?.short || id;
   const chainIds = [...new Set(data.companies.flatMap((c) => c.parts.map((p) => p.chain)))];
   const chain = sp.chain && chainIds.includes(sp.chain) ? sp.chain : "";
@@ -91,7 +115,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
     const foreign = !!b && !!b.currency && b.currency !== "USD";
     const bt = b?.value != null ? (foreign ? `${b.currency} ${b.value.toLocaleString("en-US", { notation: "compact" })}` : money(b.value)) : "";
     return { id: c.cik || c.name, cells: {
-      name: { v: c.name, t: c.name, sub: [c.tickers.join(", "), diveOf(c) ? "deep dive" : ""].filter(Boolean).join(" · ") || undefined, href: diveOf(c) ? `/backlog/${encodeURIComponent(diveOf(c)!.ticker)}` : undefined },
+      name: { v: c.name, t: c.name, sub: [idText(c), delistText(c), diveOf(c) ? "deep dive" : ""].filter(Boolean).join(" · ") || undefined, href: diveOf(c) ? `/backlog/${encodeURIComponent(diveOf(c)!.ticker)}` : undefined },
       parts: { v: c.parts.map((p) => p.part).join("; "), t: c.parts.map((p) => p.part).join("; "), links: c.parts.map((p) => ({ t: `${p.part} (${cn(p.chain)})`, href: `/chains/${encodeURIComponent(p.chain)}/${encodeURIComponent(p.node_id)}`, title: p.level === "filing" ? "Confirmed by a filing" : "Confirmed by the company" })) },
       backlog: { v: b?.value != null && !foreign ? b.value : null, t: bt, sub: b ? `${nm(b.measure)}, ${b.scope}, as of ${b.as_of || "unknown date"}` : undefined },
       growth: { v: c.yoy_growth, t: c.yoy_growth != null ? `${c.yoy_growth > 0 ? "+" : ""}${pct(c.yoy_growth)}` : "", title: c.yoy_basis || undefined },
@@ -139,7 +163,7 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
       <StatGrid>
         <StatTile label="Pass" value={data.counts.pass} note="meets the rules, flags may remain" />
         <StatTile label="Watch" value={data.counts.watch} note="growing, but check first" />
-        <StatTile label="Not passing" value={data.counts.fail} note="not disclosed, flat, or too small" />
+        <StatTile label="Not passing" value={data.counts.fail} note="not disclosed, flat, too small, or not listed" />
         <StatTile label="Rules used" value={`${minGrowth != null ? pct(minGrowth) : "n/a"} / ${minCover != null ? minCover + "x" : "n/a"}`} note="minimum growth / minimum backlog cover" />
       </StatGrid>
 
@@ -147,9 +171,10 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {dives.map((d) => (
             <Card key={d.ticker}>
-              <div className="flex flex-wrap items-baseline gap-2"><a href={`/backlog/${encodeURIComponent(d.ticker)}`} className="lnk text-lg font-semibold">{d.name}</a><span className="text-base text-ink-2">{d.ticker}</span></div>
+              <div className="flex flex-wrap items-baseline gap-2"><a href={`/backlog/${encodeURIComponent(d.ticker)}`} className="lnk text-lg font-semibold">{d.name}</a><span className="text-base text-ink-2">{notInvestable(d) ? `not an investable equity; formerly ${d.ticker}` : d.ticker}</span></div>
+              {delistText(d) && <p className="mt-1 text-sm text-muted">{delistText(d)}. Kept for the record; it fails the screen.</p>}
               <p className="mt-1 text-base text-ink-2">Backlog {money(d.backlog.value)}{d.backlog.growth != null ? `, ${d.backlog.growth > 0 ? "+" : ""}${(d.backlog.growth * 100).toFixed(0)}% on a year` : ""}. Part relevance: {d.relevance.relevance}.</p>
-              <div className="mt-2 flex flex-wrap gap-1.5"><Badge>{d.review.status === "confirmed" ? "Review confirmed" : d.review.status === "corrected" ? "Review found issues" : "Not reviewed"}</Badge>
+              <div className="mt-2 flex flex-wrap gap-1.5">{delistText(d) && <Badge title="SEC shows the company not reporting, or its equity class delisted, pending, unresolved or not listed">Not an investable equity</Badge>}<Badge>{d.review.status === "confirmed" ? "Review confirmed" : d.review.status === "corrected" ? "Review found issues" : "Not reviewed"}</Badge>
                 {d.valuation && <Badge title="After review; private copy only">{({ looks_undervalued: "Looks undervalued", fair: "Fairly valued", looks_expensive: "Looks expensive", cannot_tell: "Cannot tell" } as Record<string, string>)[d.valuation.final_view] || "Cannot tell"}</Badge>}</div>
             </Card>))}
         </div>
@@ -181,12 +206,14 @@ export default async function BacklogPage({ searchParams }: { searchParams: Prom
         <div className="space-y-4">
           {detail.map((c) => (
             <Card key={c.cik || c.name}>
-              <div className="flex flex-wrap items-center gap-2"><h3 className="!text-xl">{c.name}</h3>{c.tickers.length > 0 && <span className="text-base text-ink-2">{c.tickers.join(", ")}</span>}
+              <div className="flex flex-wrap items-center gap-2"><h3 className="!text-xl">{c.name}</h3>{idText(c) && <span className="text-base text-ink-2">{idText(c)}</span>}
                 <Badge title={SCREEN_HELP[c.screen]}>{SCREEN_LABEL[c.screen]}</Badge>
                 {c.flags.map((f) => <Badge key={f} title={FLAG_HELP[f]}>{FLAG_NAME[f] || nm(f)}</Badge>)}</div>
               {c.summary && <p className="prose-measure mt-2 text-lg">{c.summary}</p>}
               {c.screen_reasons.length > 0 && <ul className="mt-3 list-disc space-y-1 pl-5 text-base text-ink-2 marker:text-muted">{c.screen_reasons.map((r, i) => <li key={i}>{r}</li>)}</ul>}
+              {delistText(c) && <p className="prose-measure mt-2 text-base text-ink-2"><Badge tone="verified">verified</Badge> {delistText(c)}.</p>}
               {c.yoy_basis && <p className="prose-measure mt-3 text-base text-ink-2"><span className="font-medium text-ink">How growth was worked out </span><Badge tone="calculated">calculated</Badge> {c.yoy_basis}</p>}
+              {sharesText(c) && <p className="prose-measure mt-2 text-base text-ink-2"><span className="font-medium text-ink">Shares outstanding </span><Badge tone="calculated">calculated</Badge> {sharesText(c)}</p>}
               <Quotes cls="verified" label="Backlog figures" items={c.measures.map((m) => ({ kind: `${nm(m.measure)}, ${m.scope}, ${m.currency} ${m.value != null ? m.value.toLocaleString("en-US") : "n/a"}, as of ${m.as_of || "unknown date"}`, quote: m.quote, url: m.url, date: "" }))} />
               <Quotes cls="verified" label="Capacity signals" items={c.capacity_signals} />
               <Quotes cls="verified" label="Risks" items={c.risks} />

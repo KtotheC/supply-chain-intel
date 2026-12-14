@@ -481,6 +481,10 @@ async function openRv(page, t) {
         await page.close();
       }
     }
+    // ---------------------------------------------------------------- /companies merge (web/lib/companies.ts, D1)
+    require('./companies_check.cjs')(SITE, check);
+    // ---------------------------------------------------------------- private twin merge (web/lib/data.ts, R2-I F4)
+    require('./data_check.cjs')(SITE, check);
   } catch (e) {
     failures++; console.log('FAIL exception: ' + (e.stack || e));
   } finally {

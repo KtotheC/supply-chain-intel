@@ -1,0 +1,252 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "rare-earth-extractants-acids": {
+   "makers": [
+    {
+     "name": "Olin",
+     "label": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "split_from": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "74303",
+     "ticker": "OLN",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 74303 (OLIN Corp) NYSE:OLN [verified]"
+    },
+    {
+     "name": "OxyChem",
+     "label": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "split_from": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "why": "[note kept private]",
+     "status": "subsidiary",
+     "parent": "[note kept private]",
+     "country": "US"
+    },
+    {
+     "name": "Westlake",
+     "label": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "split_from": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1262823",
+     "ticker": "WLK",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1262823 (WESTLAKE CORP) NYSE:WLK [verified]"
+    },
+    {
+     "name": "Dow",
+     "label": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "split_from": "Chlor-alkali majors: Olin, OxyChem, Westlake, Dow (HCl and caustic)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1751788",
+     "ticker": "DOW",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1751788 (DOW INC.) NYSE:DOW [verified]"
+    }
+   ]
+  },
+  "wind-turbine-generators": {
+   "makers": [
+    {
+     "name": "Dongfang Electric",
+     "label": "Dongfang Electric / Harbin Electric / XEMC",
+     "split_from": "Dongfang Electric / Harbin Electric / XEMC",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600875 / 1072",
+     "exchange": "SSE / HKEX",
+     "listing_check": "Dongfang Electric 600875 and HKEX:1072 as the composite research row gave them; 600875 is on SSE as the gas-turbines verifier gave it [hypothesis]"
+    },
+    {
+     "name": "Harbin Electric",
+     "label": "Dongfang Electric / Harbin Electric / XEMC",
+     "split_from": "Dongfang Electric / Harbin Electric / XEMC",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "1133",
+     "exchange": "HKEX",
+     "listing_check": "HKEX:1133 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "XEMC",
+     "label": "Dongfang Electric / Harbin Electric / XEMC",
+     "split_from": "Dongfang Electric / Harbin Electric / XEMC",
+     "why": "[note kept private]",
+     "status": "unknown",
+     "country": "China"
+    }
+   ]
+  },
+  "defense-aerospace-actuators": {
+   "makers": [
+    {
+     "name": "Honeywell",
+     "label": "Honeywell, RTX (Collins), Safran",
+     "split_from": "Honeywell, RTX (Collins), Safran",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "773840",
+     "ticker": "HON",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 773840 (HONEYWELL INTERNATIONAL INC) Nasdaq:HON [verified]"
+    },
+    {
+     "name": "RTX (Collins Aerospace)",
+     "label": "Honeywell, RTX (Collins), Safran",
+     "split_from": "Honeywell, RTX (Collins), Safran",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "101829",
+     "ticker": "RTX",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 101829 (RTX Corp) NYSE:RTX [verified]"
+    },
+    {
+     "name": "Safran",
+     "label": "Honeywell, RTX (Collins), Safran",
+     "split_from": "Honeywell, RTX (Collins), Safran",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "France",
+     "ticker": "SAF",
+     "exchange": "Euronext Paris",
+     "listing_check": "Euronext Paris:SAF as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "rare-earth-separation": {
+   "makers": [
+    {
+     "name": "China Northern Rare Earth (Group) High-Tech",
+     "label": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "split_from": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "Shenghe Resources",
+     "label": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "split_from": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600392",
+     "exchange": "SSE",
+     "listing_check": "SSE:600392 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "China Rare Earth Group",
+     "label": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "split_from": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "why": "[note kept private]",
+     "status": "state_owned",
+     "country": "China"
+    },
+    {
+     "name": "Xiamen Tungsten",
+     "label": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "split_from": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600549",
+     "exchange": "SSE",
+     "listing_check": "SSE:600549 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Guangsheng and other Chinese separators",
+     "label": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "split_from": "Chinese separators (China Northern Rare Earth SSE:600111, Shenghe Resources SSE:600392, China Rare Earth Group, Xiamen Tungsten SSE:600549, Guangsheng and others)",
+     "why": "[note kept private]",
+     "status": "group",
+     "country": "China"
+    }
+   ]
+  },
+  "bonded-hot-deformed-ndfeb": {
+   "makers": [
+    {
+     "name": "Arnold Magnetic Technologies",
+     "cik": "0001345126",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Arnold Magnetic Technologies (Compass Diversified)' (cooling/ndfeb-magnets), which carries CIK 1345126"
+    }
+   ]
+  },
+  "heavy-rare-earth-separation-ex-china": {
+   "makers": [
+    {
+     "name": "Ucore Rare Metals (Louisiana SMC)",
+     "cik": "0001495651",
+     "cik_basis": "same issuer as another row: its research listing TSXV:UCU is a home listing of CIK 1495651 named on another row of the issuer"
+    }
+   ]
+  },
+  "hydrogen-sintering-swaging-rolling-wm": {
+   "makers": [
+    {
+     "name": "Elmet Group (in-house lines)",
+     "cik": "0002101698",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Elmet Group Co. (CMC division, isothermal forging dies)' (aero-engines/forging-presses), which carries CIK 2101698"
+    }
+   ]
+  },
+  "magnet-finishing-coating-machining": {
+   "makers": [
+    {
+     "name": "Arnold Magnetic Technologies (Compass Diversified)",
+     "cik": "0001345126",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Arnold Magnetic Technologies (Compass Diversified)' (cooling/ndfeb-magnets), which carries CIK 1345126"
+    }
+   ]
+  },
+  "magnet-swarf-and-end-of-life-recycled-feed": {
+   "makers": [
+    {
+     "name": "Mkango Rare Earths (HyProMag, Remloy) via Crown PropTech Acquisitions merger",
+     "cik": "0002052373",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions)' (rare-earth-magnets/magnet-recycling-alternatives), which carries CIK 2052373"
+    }
+   ]
+  },
+  "rare-earth-mining-concentrate": {
+   "makers": [
+    {
+     "name": "Mkango Rare Earths (via Crown PropTech SPAC, pending)",
+     "cik": "0002052373",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions)' (rare-earth-magnets/magnet-recycling-alternatives), which carries CIK 2052373"
+    }
+   ]
+  },
+  "recycling-hydromet-reagents-equipment": {
+   "makers": [
+    {
+     "name": "Mkango Rare Earths (HyProMag, Maginito, Heraeus Remloy)",
+     "cik": "0002052373",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Mkango Rare Earths Ltd (HyProMag owner; combining with Crown PropTech Acquisitions)' (rare-earth-magnets/magnet-recycling-alternatives), which carries CIK 2052373"
+    }
+   ]
+  },
+  "samarium-cobalt-alloy-melting": {
+   "makers": [
+    {
+     "name": "Arnold Magnetic Technologies (RECOMA SmCo)",
+     "cik": "0001345126",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Arnold Magnetic Technologies (RECOMA SmCo)' (cooling/samarium-cobalt), which carries CIK 1345126"
+    }
+   ]
+  }
+ }
+}

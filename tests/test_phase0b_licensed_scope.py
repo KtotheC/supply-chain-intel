@@ -190,7 +190,8 @@ class TestScoresMain(TempRoot):
         # no positive earnings: the points and the tallies are public and agree with the private copy
         for rows in (pub, pj):
             v = rows["LLL"]["parts"]["valuation"]
-            self.assertEqual(v["points"], 0); self.assertTrue(v["why"].startswith("earnings not positive"))
+            # R5 (stricter): the private reason names the price-based cap, so its public copy is withheld whole
+            self.assertEqual(v["points"], 0); self.assertEqual(v["why"], L.STUB)
             self.assertNotIn("valuation", rows["LLL"]["scores"]["investment"]["unknown"])
             self.assertEqual(rows["LLL"]["scores"], full["LLL"]["scores"]); self.assertEqual(rows["LLL"]["situation"], full["LLL"]["situation"])
             self.assertIsNone(rows["LLL"].get("market_cap"))
@@ -198,7 +199,7 @@ class TestScoresMain(TempRoot):
         self.assertEqual(full["LLL"]["parts"]["valuation"]["licensed"], ["why"])
         self.assertIn("$123M", full["LLL"]["parts"]["valuation"]["why"]); self.assertEqual(full["LLL"]["market_cap"], CAP)
         self.assertNotIn("scores_public", full["LLL"]); self.assertNotIn("scores", full["LLL"]["licensed"])
-        self.assertIn("valuation 0/30 (earnings not positive", md)
+        self.assertIn("valuation 0/30 (" + L.STUB, md); self.assertNotIn("$123M", md)
         # a multiple of positive earnings: unassessed in the tracked files, scored in the private copy
         for rows in (pub, pj):
             self.assertIsNone(rows["PPP"]["parts"]["valuation"]["points"])
@@ -209,16 +210,17 @@ class TestScoresMain(TempRoot):
 # ---------------------------------------------------------------------------------------------------- backlog report
 class TestBacklogPrivateReport(unittest.TestCase):
     def test_private_report_shows_the_market_cap_and_the_tracked_one_withholds_it(self):
-        from tests.test_backlog import TestBuildAndLicensing as T, rec, SUP, TODAY
+        from tests.test_backlog import TestBuildAndLicensing as T, rec, SUP, TODAY, IDENT
         from engine.valuation import backlog as B
         d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
         os.makedirs(os.path.join(d, "sectors", "datacenter", "site"))
         with mock.patch.object(config, "ROOT", d), mock.patch.object(config, "PRIVATE_DIR", os.path.join(d, "private")), \
-             mock.patch.object(B, "get_provider", return_value=T.provider(None, True, True)):
+             mock.patch.object(B, "get_provider", return_value=T.provider(None, True, True)), mock.patch.object(B.ID, "default", return_value=IDENT):
             B.run_build(private=True, today=TODAY, records=dict(date="2026-12-11", companies=[rec()]), suppliers={"100": SUP},
                         fetch=lambda url: T.facts(None))
             tracked, priv = read(B.report_path()), read(L.private_twin(B.report_path(), create=False))
-        self.assertIn("- Market cap: withheld (price data private)", tracked); self.assertNotIn("2.0B", tracked)
+        # R5 (stricter): every line in market vocabulary goes whole, its value with it
+        self.assertIn("- " + L.STUB, tracked); self.assertNotIn("2.0B", tracked); self.assertNotIn("Market cap", tracked)
         self.assertIn("- Market cap 2.0B on 2026-12-02", priv); self.assertIn("backlog / market cap 0.50x", priv)
         self.assertNotIn("withheld (price data private)", priv)
 

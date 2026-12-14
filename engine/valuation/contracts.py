@@ -305,7 +305,8 @@ def build(sector, private=False):
     rv = load_reviewed()
     disc = LIC.read_json(os.path.join(config.data_dir(sector), "discovered.json"))["companies"]
     prof = {c["cik"]: c for c in disc}
-    cik_of = {c["cik"]: (c.get("tickers") or [None])[0] for c in disc}
+    from engine.ingestion.sec import identity as ID
+    cik_of = {c["cik"]: ID.quote_ticker(c) for c in disc}   # the equity line only: a debt or preferred line names no company here
     auto_p = os.path.join(config.data_dir(sector), "commitments.json")
     auto = json.load(open(auto_p)) if os.path.exists(auto_p) else {}
     contracts = [dict(c) for c in rv["contracts"]]
@@ -380,8 +381,12 @@ def write_md(sector, out, private=False):
         L.append("")
     L += ["## Unreviewed automatic mentions", "", "Contract values found in filings that match no reviewed record. Not summed anywhere.", "",
           "| Company | Kind | Value | Counterparty | Date | Passage |", "|---|---|---|---|---|---|"]
+    dp = os.path.join(config.ROOT, "sectors", sector, "data", "discovered.json")     # read only: no sector folder is made here
+    try: names = {c["cik"]: c.get("name") for c in (LIC.read_json(dp) or {}).get("companies") or []}
+    except (OSError, TypeError, KeyError, ValueError, AttributeError): names = {}
     for m in out["unreviewed_mentions"][:80]:
-        L.append(f"| {cell(m.get('ticker') or m['cik'])} | {cell(m['kind'])} | {money(m.get('value_usd'))} | {cell(m.get('counterparty'))} | {cell(m.get('date'))} | {cell(m.get('passage'), 140)} |")
+        who = m.get("ticker") or names.get(m["cik"]) or f"CIK {str(m['cik']).lstrip('0')}"     # never a zero-padded CIK alone
+        L.append(f"| {cell(who)} | {cell(m['kind'])} | {money(m.get('value_usd'))} | {cell(m.get('counterparty'))} | {cell(m.get('date'))} | {cell(m.get('passage'), 140)} |")
     p = os.path.join(config.ROOT, "research", "contracts", "contracts.md")
     text = "\n".join(L) + "\n"
     if private: LIC.write_text(LIC.private_twin(p), text)

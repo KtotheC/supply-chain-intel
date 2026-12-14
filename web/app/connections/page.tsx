@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getChains, chainName, chainColor, relationText } from "@/lib/data";
+import { pairListingText } from "@/lib/companies";
 import Graph, { GEdge, GNode } from "@/components/Graph";
 import DataTable from "@/components/DataTable";
 import { flatQuery, hrefWith, tableView, type Col, type Row } from "@/lib/table";
@@ -68,10 +69,18 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   const shared = [...reach.values()].filter((r) => r.chains.size >= 2 || r.same).sort((x, y) => y.chains.size - x.chains.size);
 
   // Companies in several chains, as a paged table.
+  // A subsidiary or acquired company that is its own SEC registrant (Universal Stainless & Alloy Products in Aperam's group)
+  // has a row of its own under the group's: its own name, CIK and listing text (a delisting and Form 15 with their filings),
+  // never the group's listing.
   const multi = companies.filter((c) => c.chains.length >= 2);
-  const coRows: Row[] = multi.map((c, i) => ({ id: String(i), cells: {
-    name: { v: c.name }, listing: { v: c.listing || "", t: c.listing || "n/a" },
-    chains: { v: c.chains.map((x) => name(x.chain)).join(", ") }, n: { v: c.chains.length } } }));
+  const coRows: Row[] = multi.flatMap((c, i) => {
+    const ms = c.members || [];
+    const row = (id: string, nm: string, listing: string | undefined, ch: typeof c.chains, sub?: string): Row => ({ id, cells: {
+      name: { v: nm, sub }, listing: { v: pairListingText(listing), t: pairListingText(listing) || "n/a" },
+      chains: { v: ch.map((x) => name(x.chain)).join(", ") }, n: { v: ch.length } } });
+    return [row(String(i), c.name, c.listing, c.chains, ms.length ? `includes ${ms.map((m) => m.name).join(", ")}` : undefined),
+      ...ms.map((m, j) => row(`${i}.${j}`, m.name, m.listing, m.chains, `in the ${c.name} group; its own SEC registrant, CIK ${m.cik}`))];
+  });
   const coCols: Col[] = [{ key: "name", label: "Company", sticky: true }, { key: "listing", label: "Listing" }, { key: "chains", label: "Chains" },
     { key: "n", label: "How many chains", num: true, hint: "In how many of our chains this company is named as a maker" }];
 

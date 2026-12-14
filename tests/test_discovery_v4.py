@@ -6,11 +6,17 @@ from unittest import mock
 from engine import config
 from engine.discovery import recursive as R, candidates as CD
 from engine.ingestion.market_data import licensing as LIC
+from engine.ingestion.sec import identity as ID
 from engine.valuation import scenarios as SC
 
 FIX = os.path.join(config.ROOT, "tests", "fixtures", "discovery")
 RESEARCH = os.path.join(FIX, "research_discovery.json")
 
+
+def offline_identity():
+    """An SEC identity with no ticker rows and no submissions, that refuses any fetch: the tests never reach SEC."""
+    def no_fetch(url): raise AssertionError(f"test tried to fetch {url}")
+    return ID.Identity(rows=[], submissions={}, fetch=no_fetch)
 
 class Temp(unittest.TestCase):
     def setUp(self):
@@ -19,7 +25,8 @@ class Temp(unittest.TestCase):
         os.makedirs(os.path.join(self.tmp.name, "sectors", "t", "site"))
         for p in (mock.patch.object(config, "ROOT", self.tmp.name),
                   mock.patch.object(config, "sector_dir", lambda s: os.path.join(self.tmp.name, "sectors", s)),
-                  mock.patch.object(R, "sec_tickers", lambda: ({}, {}))):
+                  mock.patch.object(R, "sec_tickers", lambda: ({}, {})),
+                  mock.patch.object(ID, "_DEFAULT", offline_identity())):
             p.start(); self.addCleanup(p.stop)
 
     def write(self, name, obj):
@@ -163,7 +170,7 @@ class TestImportDiscovery(Temp):
         self.assertEqual((a["market_cap_usd"], a["market_cap_date"], a["market_cap_source"]), (450000000, "2026-12-01", "https://example.com/mc1"))
         self.assertEqual(a["product_check"], "confirmed"); self.assertEqual(a["product_evidence"]["class"], "verified"); self.assertIn("still listed", a["listing_check"])
         self.assertEqual(a["agreement_checks"][0]["status"], "confirmed"); self.assertEqual(a["class_corrections"], ["Capacity claim is an industry report, not verified"])
-        self.assertEqual(a["corrections"], "Capacity was overstated"); self.assertEqual(a["cik"], "0001234567")
+        self.assertEqual(a["corrections"], "Capacity was overstated"); self.assertEqual(a["cik"], "0009876543")
         self.assertEqual(by["Beta Lasers KK"]["verdict"], "drop"); self.assertEqual(by["Gamma Optics GmbH"]["verdict"], "not_checked")
         self.assertEqual(by["Example Wafer Co"]["verdict"], "keep_flagged"); self.assertIsNone(by["Example Wafer Co"].get("market_cap_usd"))
         self.assertEqual([d["name"] for d in c["dropped"]], ["Beta Lasers KK"]); self.assertEqual(c["dropped"][0]["product_check"], "refuted")

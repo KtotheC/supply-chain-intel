@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "[note kept private]",
  "rules": [
   "Each record is one unique contract; mentions in later filings are attached to it, never added again.",
   "Aggregates (backlog, RPO, ACV) are never added to individual contracts or to each other.",
@@ -872,7 +872,7 @@
      "instrument": "common stock (part of a litigation settlement)",
      "principal_usd": 1000000.0,
      "date": "2026-10-05",
-     "purpose": "bought with the settlement and patent licence; [withheld] shares for [withheld], locked up and released [withheld] a year; not a supply investment",
+     "purpose": "bought with the settlement and patent licence; 10M shares for $1M, locked up and released 20% a year; not a supply investment",
      "debt_usd": 0,
      "liability_usd": 0,
      "issued_shares": 10000000,
@@ -1430,7 +1430,7 @@
    "accession": "0001002910-26-000009",
    "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm",
    "cik": "0000018654",
-   "ticker": "AILIH"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1477,7 +1477,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1494,7 +1494,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1511,7 +1511,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1528,7 +1528,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1545,7 +1545,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -1620,7 +1620,7 @@
    "accession": "0000827052-26-000012",
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705226000012/eix-20251231.htm",
    "cik": "0000092103",
-   "ticker": "SCE-PG"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1725,7 +1725,7 @@
    "accession": "0000827052-26-000012",
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705226000012/eix-20251231.htm",
    "cik": "0000092103",
-   "ticker": "SCE-PG"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1740,7 +1740,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1755,7 +1755,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1770,7 +1770,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1785,7 +1785,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1800,7 +1800,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -1890,7 +1890,7 @@
    "accession": "0001002910-26-000009",
    "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm",
    "cik": "0000018654",
-   "ticker": "AILIH"
+   "ticker": null
   },
   {
    "kind": "colocation / lease",
@@ -1905,7 +1905,7 @@
    "accession": "0001406234-26-000002",
    "url": "https://www.sec.gov/Archives/edgar/data/1406234/000140623426000002/bip-20251231.htm",
    "cik": "0001406234",
-   "ticker": "BILPF"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -1997,7 +1997,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2014,7 +2014,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2031,7 +2031,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2048,7 +2048,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2065,7 +2065,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "backlog",
@@ -2110,7 +2110,7 @@
    "accession": "0001002910-26-000009",
    "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm",
    "cik": "0000018654",
-   "ticker": "AILIH"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -2262,7 +2262,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -2279,7 +2279,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -2296,7 +2296,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -2313,7 +2313,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -2330,7 +2330,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2587,7 +2587,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2604,7 +2604,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2621,7 +2621,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2638,7 +2638,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -2655,7 +2655,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3137,7 +3137,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3154,7 +3154,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3171,7 +3171,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3188,7 +3188,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3205,7 +3205,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "award",
@@ -3580,7 +3580,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3595,7 +3595,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3610,7 +3610,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3625,7 +3625,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3640,7 +3640,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3715,7 +3715,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3730,7 +3730,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3745,7 +3745,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3760,7 +3760,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3775,7 +3775,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -3850,7 +3850,7 @@
    "accession": "0000827052-25-000022",
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705225000022/eix-20241231.htm",
    "cik": "0000092103",
-   "ticker": "SCE-PG"
+   "ticker": null
   },
   {
    "kind": "backlog",
@@ -3927,7 +3927,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3944,7 +3944,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3961,7 +3961,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3978,7 +3978,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -3995,7 +3995,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4025,7 +4025,7 @@
    "accession": "0001437749-26-020545",
    "url": "https://www.sec.gov/Archives/edgar/data/1883984/000143774926020545/alce20241231_10k.htm",
    "cik": "0001883984",
-   "ticker": "ALCE"
+   "ticker": "ADIS"
   },
   {
    "kind": "ceiling",
@@ -4040,7 +4040,7 @@
    "accession": "0000827052-25-000022",
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705225000022/eix-20241231.htm",
    "cik": "0000092103",
-   "ticker": "SCE-PG"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -4130,7 +4130,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4145,7 +4145,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4160,7 +4160,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4175,7 +4175,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4190,7 +4190,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4220,7 +4220,7 @@
    "accession": "0001002910-26-000009",
    "url": "https://www.sec.gov/Archives/edgar/data/18654/000100291026000009/aee-20251231.htm",
    "cik": "0000018654",
-   "ticker": "AILIH"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4312,7 +4312,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4329,7 +4329,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4346,7 +4346,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4363,7 +4363,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4380,7 +4380,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4560,7 +4560,7 @@
    "accession": "0001829126-25-009258",
    "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912625009258/adventtech_10q.htm",
    "cik": "0001744494",
-   "ticker": "ADNH"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4605,7 +4605,7 @@
    "accession": "0001628280-26-009531",
    "url": "https://www.sec.gov/Archives/edgar/data/887028/000162828026009531/rio-20251231.htm",
    "cik": "0000887028",
-   "ticker": "RTNTF"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4665,7 +4665,7 @@
    "accession": "0001829126-25-004289",
    "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912625004289/adventtech_10k.htm",
    "cik": "0001744494",
-   "ticker": "ADNH"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4757,7 +4757,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000174/etr-20251231.htm",
    "cik": "0000007323",
-   "ticker": "EAI"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4774,7 +4774,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1348952/000006598426000174/etr-20251231.htm",
    "cik": "0001348952",
-   "ticker": "ELC"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4791,7 +4791,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000174/etr-20251231.htm",
    "cik": "0000066901",
-   "ticker": "EMP"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4808,7 +4808,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/71508/000006598426000174/etr-20251231.htm",
    "cik": "0000071508",
-   "ticker": "ENJ"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -4825,7 +4825,7 @@
    "accession": "0000065984-26-000174",
    "url": "https://www.sec.gov/Archives/edgar/data/1427437/000006598426000174/etr-20251231.htm",
    "cik": "0001427437",
-   "ticker": "ETI-P"
+   "ticker": null
   },
   {
    "kind": "contract",
@@ -5005,7 +5005,7 @@
    "accession": "0000827052-26-000012",
    "url": "https://www.sec.gov/Archives/edgar/data/92103/000082705226000012/eix-20251231.htm",
    "cik": "0000092103",
-   "ticker": "SCE-PG"
+   "ticker": null
   },
   {
    "kind": "order",
@@ -5215,7 +5215,7 @@
    "accession": "0001829126-24-005453",
    "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912624005453/adventtech_10k.htm",
    "cik": "0001744494",
-   "ticker": "ADNH"
+   "ticker": null
   },
   {
    "kind": "contract",

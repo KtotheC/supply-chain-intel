@@ -1,0 +1,921 @@
+{
+"source": "SEC companyfacts CIK0000103730.json (share tags only) and the filings' cover pages R1.htm (rows kept: headers, class members, dei:DocumentType, dei:EntityCommonStockSharesOutstanding); SEC submissions CIK##########.json (recent rows kept: the filings used; accession, form, date, primary document) and, for each filing whose text states how the share classes compare, that sentence only",
+"facts": {
+"dei": {
+"EntityCommonStockSharesOutstanding": {
+"units": {
+"shares": [
+{
+"end": "2010-11-09",
+"val": 150572990,
+"accn": "0001206774-10-002341",
+"fy": 2010,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2010-11-09",
+"frame": "CY2010Q3I"
+},
+{
+"end": "2011-02-24",
+"val": 150916175,
+"accn": "0001206774-11-000309",
+"fy": 2010,
+"fp": "FY",
+"form": "10-K",
+"filed": "2011-02-25"
+},
+{
+"end": "2011-04-29",
+"val": 152043447,
+"accn": "0001206774-11-001117",
+"fy": 2011,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2011-05-03",
+"frame": "CY2011Q1I"
+},
+{
+"end": "2011-07-29",
+"val": 143709508,
+"accn": "0001206774-11-001711",
+"fy": 2011,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2011-08-02",
+"frame": "CY2011Q2I"
+},
+{
+"end": "2011-10-28",
+"val": 143727946,
+"accn": "0000103730-11-000005",
+"fy": 2011,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2011-11-01",
+"frame": "CY2011Q3I"
+},
+{
+"end": "2012-04-27",
+"val": 145080898,
+"accn": "0000103730-12-000020",
+"fy": 2012,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2012-05-02",
+"frame": "CY2012Q1I"
+},
+{
+"end": "2012-07-27",
+"val": 131143534,
+"accn": "0000103730-12-000045",
+"fy": 2012,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2012-07-31",
+"frame": "CY2012Q2I"
+}
+]
+}
+}
+},
+"us-gaap": {
+"CommonStockSharesOutstanding": {
+"units": {
+"shares": []
+}
+},
+"WeightedAverageNumberOfSharesOutstandingBasic": {
+"units": {
+"shares": [
+{
+"start": "2021-01-01",
+"end": "2021-12-31",
+"val": 145005000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16",
+"frame": "CY2021"
+},
+{
+"start": "2022-01-01",
+"end": "2022-12-31",
+"val": 143399000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16"
+},
+{
+"start": "2022-01-01",
+"end": "2022-12-31",
+"val": 143399000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14",
+"frame": "CY2022"
+},
+{
+"start": "2023-01-01",
+"end": "2023-04-01",
+"val": 140636000,
+"accn": "0000103730-24-000084",
+"fy": 2024,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2024-05-08",
+"frame": "CY2023Q1"
+},
+{
+"start": "2023-01-01",
+"end": "2023-07-01",
+"val": 140201000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2023-04-02",
+"end": "2023-07-01",
+"val": 139764000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07",
+"frame": "CY2023Q2"
+},
+{
+"start": "2023-01-01",
+"end": "2023-09-30",
+"val": 139828000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2023-07-02",
+"end": "2023-09-30",
+"val": 139083000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06",
+"frame": "CY2023Q3"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 139447000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 139447000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 139447000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2023"
+},
+{
+"start": "2024-01-01",
+"end": "2024-03-30",
+"val": 137726000,
+"accn": "0000103730-24-000084",
+"fy": 2024,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2024-05-08"
+},
+{
+"start": "2024-01-01",
+"end": "2024-03-30",
+"val": 137726000,
+"accn": "0000103730-25-000037",
+"fy": 2025,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-05-07",
+"frame": "CY2024Q1"
+},
+{
+"start": "2024-01-01",
+"end": "2024-06-29",
+"val": 137525000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2024-01-01",
+"end": "2024-06-29",
+"val": 137525000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2024-03-31",
+"end": "2024-06-29",
+"val": 137326000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2024-03-31",
+"end": "2024-06-29",
+"val": 137326000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06",
+"frame": "CY2024Q2"
+},
+{
+"start": "2024-01-01",
+"end": "2024-09-28",
+"val": 137281000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2024-01-01",
+"end": "2024-09-28",
+"val": 137281000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2024-06-30",
+"end": "2024-09-28",
+"val": 136793000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2024-06-30",
+"end": "2024-09-28",
+"val": 136793000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05",
+"frame": "CY2024Q3"
+},
+{
+"start": "2024-01-01",
+"end": "2024-12-31",
+"val": 136964000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14"
+},
+{
+"start": "2024-01-01",
+"end": "2024-12-31",
+"val": 136964000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2024"
+},
+{
+"start": "2025-01-01",
+"end": "2025-03-29",
+"val": 135799000,
+"accn": "0000103730-25-000037",
+"fy": 2025,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-05-07"
+},
+{
+"start": "2025-01-01",
+"end": "2025-03-29",
+"val": 135799000,
+"accn": "0000103730-26-000038",
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-05-13",
+"frame": "CY2025Q1"
+},
+{
+"start": "2025-01-01",
+"end": "2025-06-28",
+"val": 135750000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2025-01-01",
+"end": "2025-06-28",
+"val": 135750000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05"
+},
+{
+"start": "2025-03-30",
+"end": "2025-06-28",
+"val": 135702000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2025-03-30",
+"end": "2025-06-28",
+"val": 135702000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05",
+"frame": "CY2025Q2"
+},
+{
+"start": "2025-01-01",
+"end": "2025-09-27",
+"val": 135739000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2025-01-01",
+"end": "2025-09-27",
+"val": 135739000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04"
+},
+{
+"start": "2025-06-29",
+"end": "2025-09-27",
+"val": 135720000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2025-06-29",
+"end": "2025-09-27",
+"val": 135720000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04",
+"frame": "CY2025Q3"
+},
+{
+"start": "2025-01-01",
+"end": "2025-12-31",
+"val": 135737000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2025"
+},
+{
+"start": "2026-01-01",
+"end": "2026-04-04",
+"val": 136045000,
+"accn": "0000103730-26-000038",
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-05-13",
+"frame": "CY2026Q1"
+},
+{
+"start": "2026-01-01",
+"end": "2026-07-04",
+"val": 136428000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05"
+},
+{
+"start": "2026-04-05",
+"end": "2026-07-04",
+"val": 136824000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05",
+"frame": "CY2026Q2"
+},
+{
+"start": "2026-01-01",
+"end": "2026-10-03",
+"val": 142065000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04"
+},
+{
+"start": "2026-07-05",
+"end": "2026-10-03",
+"val": 153523000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04",
+"frame": "CY2026Q3"
+}
+]
+}
+},
+"WeightedAverageNumberOfDilutedSharesOutstanding": {
+"units": {
+"shares": [
+{
+"start": "2021-01-01",
+"end": "2021-12-31",
+"val": 145495000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16",
+"frame": "CY2021"
+},
+{
+"start": "2022-01-01",
+"end": "2022-12-31",
+"val": 143915000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16"
+},
+{
+"start": "2022-01-01",
+"end": "2022-12-31",
+"val": 143915000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14",
+"frame": "CY2022"
+},
+{
+"start": "2023-01-01",
+"end": "2023-04-01",
+"val": 141251000,
+"accn": "0000103730-24-000084",
+"fy": 2024,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2024-05-08",
+"frame": "CY2023Q1"
+},
+{
+"start": "2023-01-01",
+"end": "2023-07-01",
+"val": 140865000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2023-04-02",
+"end": "2023-07-01",
+"val": 140478000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07",
+"frame": "CY2023Q2"
+},
+{
+"start": "2023-01-01",
+"end": "2023-09-30",
+"val": 140577000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2023-07-02",
+"end": "2023-09-30",
+"val": 140001000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06",
+"frame": "CY2023Q3"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 140246000,
+"accn": "0000103730-24-000034",
+"fy": 2023,
+"fp": "FY",
+"form": "10-K",
+"filed": "2024-02-16"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 140246000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14"
+},
+{
+"start": "2023-01-01",
+"end": "2023-12-31",
+"val": 140246000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2023"
+},
+{
+"start": "2024-01-01",
+"end": "2024-03-30",
+"val": 138476000,
+"accn": "0000103730-24-000084",
+"fy": 2024,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2024-05-08"
+},
+{
+"start": "2024-01-01",
+"end": "2024-03-30",
+"val": 138476000,
+"accn": "0000103730-25-000037",
+"fy": 2025,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-05-07",
+"frame": "CY2024Q1"
+},
+{
+"start": "2024-01-01",
+"end": "2024-06-29",
+"val": 138279000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2024-01-01",
+"end": "2024-06-29",
+"val": 138279000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2024-03-31",
+"end": "2024-06-29",
+"val": 138084000,
+"accn": "0000103730-24-000102",
+"fy": 2024,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2024-08-07"
+},
+{
+"start": "2024-03-31",
+"end": "2024-06-29",
+"val": 138084000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06",
+"frame": "CY2024Q2"
+},
+{
+"start": "2024-01-01",
+"end": "2024-09-28",
+"val": 138039000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2024-01-01",
+"end": "2024-09-28",
+"val": 138039000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2024-06-30",
+"end": "2024-09-28",
+"val": 136793000,
+"accn": "0000103730-24-000122",
+"fy": 2024,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2024-11-06"
+},
+{
+"start": "2024-06-30",
+"end": "2024-09-28",
+"val": 136793000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05",
+"frame": "CY2024Q3"
+},
+{
+"start": "2024-01-01",
+"end": "2024-12-31",
+"val": 136964000,
+"accn": "0000103730-25-000017",
+"fy": 2024,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-02-14"
+},
+{
+"start": "2024-01-01",
+"end": "2024-12-31",
+"val": 136964000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2024"
+},
+{
+"start": "2025-01-01",
+"end": "2025-03-29",
+"val": 135799000,
+"accn": "0000103730-25-000037",
+"fy": 2025,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-05-07"
+},
+{
+"start": "2025-01-01",
+"end": "2025-03-29",
+"val": 135799000,
+"accn": "0000103730-26-000038",
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-05-13",
+"frame": "CY2025Q1"
+},
+{
+"start": "2025-01-01",
+"end": "2025-06-28",
+"val": 135750000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2025-01-01",
+"end": "2025-06-28",
+"val": 135750000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05"
+},
+{
+"start": "2025-03-30",
+"end": "2025-06-28",
+"val": 136167000,
+"accn": "0000103730-25-000055",
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-08-06"
+},
+{
+"start": "2025-03-30",
+"end": "2025-06-28",
+"val": 136167000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05",
+"frame": "CY2025Q2"
+},
+{
+"start": "2025-01-01",
+"end": "2025-09-27",
+"val": 135739000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2025-01-01",
+"end": "2025-09-27",
+"val": 135739000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04"
+},
+{
+"start": "2025-06-29",
+"end": "2025-09-27",
+"val": 135720000,
+"accn": "0000103730-25-000067",
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-11-05"
+},
+{
+"start": "2025-06-29",
+"end": "2025-09-27",
+"val": 135720000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04",
+"frame": "CY2025Q3"
+},
+{
+"start": "2025-01-01",
+"end": "2025-12-31",
+"val": 135737000,
+"accn": "0000103730-26-000019",
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-02-13",
+"frame": "CY2025"
+},
+{
+"start": "2026-01-01",
+"end": "2026-04-04",
+"val": 137471000,
+"accn": "0000103730-26-000038",
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2026-05-13",
+"frame": "CY2026Q1"
+},
+{
+"start": "2026-01-01",
+"end": "2026-07-04",
+"val": 142680000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05"
+},
+{
+"start": "2026-04-05",
+"end": "2026-07-04",
+"val": 147901000,
+"accn": "0000103730-26-000065",
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-08-05",
+"frame": "CY2026Q2"
+},
+{
+"start": "2026-01-01",
+"end": "2026-10-03",
+"val": 148664000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04"
+},
+{
+"start": "2026-07-05",
+"end": "2026-10-03",
+"val": 160819000,
+"accn": "0000103730-26-000080",
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-11-04",
+"frame": "CY2026Q3"
+}
+]
+}
+}
+}
+},
+"pages": {
+"https://www.sec.gov/Archives/edgar/data/103730/000010373026000080/R1.htm": "<table class=\"report\">\n<tr>\n<th class=\"tl\" colspan=\"1\" rowspan=\"2\"><div style=\"width: 200px;\"><strong>Document And Entity Information - shares<br></strong></div></th>\n<th class=\"th\" colspan=\"1\">9 Months Ended</th>\n<th class=\"th\" colspan=\"1\"></th>\n</tr>\n<tr>\n<th class=\"th\"><div>Oct. 03, 2026</div></th>\n<th class=\"th\"><div>Nov. 02, 2026</div></th>\n</tr>\n<tr class=\"re\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_DocumentType', window );\\\">Document Type</a></td>\n<td class=\"text\">10-Q<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"rh\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_us-gaap_StatementClassOfStockAxis=us-gaap_CommonStockMember', window );\\\">Common Stock [Member]</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"ro\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_EntityCommonStockSharesOutstanding', window );\\\">Entity Common Stock, Shares Outstanding</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"nump\">141,287,327<span></span>\n</td>\n</tr>\n<tr class=\"rh\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_us-gaap_StatementClassOfStockAxis=vsh_ClassBConvertibleCommonStockMember', window );\\\">Class B Common Stock [Member]</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"re\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_EntityCommonStockSharesOutstanding', window );\\\">Entity Common Stock, Shares Outstanding</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"nump\">12,097,148<span></span>\n</td>\n</tr>\n</table>\n",
+"https://www.sec.gov/Archives/edgar/data/103730/000010373025000067/R1.htm": "<table class=\"report\">\n<tr>\n<th class=\"tl\" colspan=\"1\" rowspan=\"2\"><div style=\"width: 200px;\"><strong>Document and Entity Information - shares<br></strong></div></th>\n<th class=\"th\" colspan=\"1\">9 Months Ended</th>\n<th class=\"th\" colspan=\"1\"></th>\n</tr>\n<tr>\n<th class=\"th\"><div>Sep. 27, 2025</div></th>\n<th class=\"th\"><div>Nov. 03, 2025</div></th>\n</tr>\n<tr class=\"ro\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_DocumentType', window );\\\">Document Type</a></td>\n<td class=\"text\">10-Q<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"rh\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_us-gaap_StatementClassOfStockAxis=vsh_CommonStockParValue010PerShareMember', window );\\\">Common stock, par value $0.10 per share [Member]</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"ro\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_EntityCommonStockSharesOutstanding', window );\\\">Entity Common Stock, Shares Outstanding</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"nump\">123,491,247<span></span>\n</td>\n</tr>\n<tr class=\"rh\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_us-gaap_StatementClassOfStockAxis=vsh_ClassBConvertibleCommonStockMember', window );\\\">Class B Common Stock [Member]</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"text\">&#160;<span></span>\n</td>\n</tr>\n<tr class=\"re\">\n<td class=\"pl\" style=\"border-bottom: 0px;\" valign=\"top\"><a onclick=\\\"Show.showAR( this, 'defref_dei_EntityCommonStockSharesOutstanding', window );\\\">Entity Common Stock, Shares Outstanding</a></td>\n<td class=\"text\">&#160;<span></span>\n</td>\n<td class=\"nump\">12,097,148<span></span>\n</td>\n</tr>\n</table>\n",
+"https://data.sec.gov/submissions/CIK0000103730.json": "{\"filings\": {\"recent\": {\"accessionNumber\": [\"0000103730-26-000080\", \"0000103730-26-000019\", \"0000103730-25-000067\"], \"form\": [\"10-Q\", \"10-K\", \"10-Q\"], \"filingDate\": [\"2026-11-04\", \"2026-02-13\", \"2025-11-05\"], \"primaryDocument\": [\"form10q.htm\", \"form10k.htm\", \"vishayintertech_10q.htm\"]}}}",
+"https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/form10k.htm": "<html><body><p>The Class B common stock is convertible, at the option of the holder, into common stock on a share for share basis.</p><p>Class B shares are convertible on a one-for-one basis at any time into shares of common stock.</p></body></html>"
+}
+}

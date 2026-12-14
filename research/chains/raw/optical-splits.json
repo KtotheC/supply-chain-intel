@@ -1,0 +1,219 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "die-bonders-active-alignment": {
+   "makers": [
+    {
+     "name": "Aerotech",
+     "label": "Aerotech, Santec and Senko (PICAlign)",
+     "split_from": "Aerotech, Santec and Senko (PICAlign)",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "Santec Holdings",
+     "label": "Aerotech, Santec and Senko (PICAlign)",
+     "split_from": "Aerotech, Santec and Senko (PICAlign)",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "SENKO Advanced Components",
+     "label": "Aerotech, Santec and Senko (PICAlign)",
+     "split_from": "Aerotech, Santec and Senko (PICAlign)",
+     "why": "[note kept private]",
+     "status": "private"
+    }
+   ]
+  },
+  "optical-dsps": {
+   "makers": [
+    {
+     "name": "Zhongji Innolight",
+     "label": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "split_from": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "300308",
+     "exchange": "SZSE",
+     "listing_check": "SZSE:300308 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Eoptolink",
+     "label": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "split_from": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "300502",
+     "exchange": "SZSE",
+     "listing_check": "SZSE:300502 as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "pluggable-transceivers": {
+   "makers": [
+    {
+     "name": "Zhongji Innolight",
+     "label": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "split_from": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "Eoptolink",
+     "label": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "split_from": "Innolight (中际旭创) and Eoptolink (新易盛)",
+     "why": "[note kept private]"
+    }
+   ]
+  },
+  "siph-pics": {
+   "makers": [
+    {
+     "name": "Marvell Technology",
+     "label": "Marvell Technology / Lumentum (announced combination)",
+     "split_from": "Marvell Technology / Lumentum (announced combination)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1835632",
+     "ticker": "MRVL",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1835632 (Marvell Technology, Inc.) Nasdaq:MRVL [verified]"
+    },
+    {
+     "name": "Lumentum",
+     "label": "Marvell Technology / Lumentum (announced combination)",
+     "split_from": "Marvell Technology / Lumentum (announced combination)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "corrections": "[note kept private]",
+     "cik": "1633978",
+     "ticker": "LITE",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1633978 (Lumentum Holdings Inc.) Nasdaq:LITE [verified]"
+    },
+    {
+     "name": "TSMC",
+     "cik": "0001046179",
+     "cik_basis": "same issuer as another row: its research listing TWSE:2330 is a home listing of CIK 1046179 named on another row of the issuer"
+    }
+   ]
+  },
+  "laser-submounts-ceramic-packages": {
+   "makers": [
+    {
+     "name": "Broadcom",
+     "label": "Broadcom, MACOM (buyers only)",
+     "split_from": "Broadcom, MACOM (buyers only)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1730168",
+     "ticker": "AVGO",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1730168 (Broadcom Inc.) Nasdaq:AVGO [verified]"
+    },
+    {
+     "name": "MACOM Technology Solutions",
+     "label": "Broadcom, MACOM (buyers only)",
+     "split_from": "Broadcom, MACOM (buyers only)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1493594",
+     "ticker": "MTSI",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1493594 (MACOM Technology Solutions Holdings, Inc.) Nasdaq:MTSI [verified]"
+    }
+   ]
+  },
+  "mo-synthesis-alkyl-feedstock": {
+   "makers": [
+    {
+     "name": "Lanxess (Chemtura legacy aluminium alkyls)",
+     "cik": "0001311307",
+     "cik_basis": "same issuer as another row: its research listing XETRA:LXS is a home listing of CIK 1311307 named on another row of the issuer"
+    },
+    {
+     "name": "Mitsui Chemicals (Nippon Aluminum Alkyls JV, Albemarle sold its stake)",
+     "cik": "0001446420",
+     "cik_basis": "same issuer as another row: its research listing TSE:4183 is a home listing of CIK 1446420 named on another row of the issuer"
+    }
+   ]
+  },
+  "mocvd-quartzware-showerheads": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu Quartz)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "optical-circuit-switches": {
+   "makers": [
+    {
+     "name": "Google (in-house OCS)",
+     "cik": "0001652044",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Google (Alphabet)' (optical/ocs-mems-mirror-arrays), which carries CIK 1652044"
+    }
+   ]
+  },
+  "optical-fiber-preform": {
+   "makers": [
+    {
+     "name": "Prysmian (incl. Draka)",
+     "cik": "0001437672",
+     "cik_basis": "same issuer as another row: its research listing Borsa Italiana:PRY is a home listing of CIK 1437672 named on another row of the issuer"
+    }
+   ]
+  },
+  "pbn-crucibles": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu MicroSi)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "pbn-crucibles-b2o3": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu MicroSi / boron nitride products)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing TSE:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    }
+   ]
+  },
+  "photonics-soi-wafers": {
+   "makers": [
+    {
+     "name": "Shin-Etsu Chemical (Shin-Etsu Handotai)",
+     "cik": "0001442651",
+     "cik_basis": "same issuer as another row: its research listing Tokyo Stock Exchange:4063 is a home listing of CIK 1442651 named on another row of the issuer"
+    },
+    {
+     "name": "Soitec",
+     "label": "Soitec S.A.",
+     "split_from": "Soitec S.A."
+    }
+   ]
+  },
+  "inp-etch-tools": {
+   "makers": [
+    {
+     "name": "KLA (SPTS Technologies)",
+     "label": "SPTS Technologies (KLA)",
+     "split_from": "SPTS Technologies (KLA)",
+     "verdict": "keep_flagged"
+    }
+   ]
+  }
+ }
+}

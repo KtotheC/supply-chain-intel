@@ -1,0 +1,2462 @@
+{
+ "date": "2026-12-12",
+ "changes": [
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "superalloy-melt-stock",
+   "company": "Universal Stainless",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000931584",
+    "ticker": "APAM",
+    "exchange": "Euronext Amsterdam",
+    "status": "subsidiary",
+    "parent": "Aperam (acquired 2025, per my knowledge)",
+    "listing_check": "Delisted from Nasdaq. Acquisition by Aperam S.A. completed 2025-01-23 (SEC 8-K). Parent is Aperam (Euronext Amsterdam APAM, also Luxembourg)."
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "former_tickers": [
+     "USAP"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-01-23",
+     "form": "25-NSE",
+     "accession": "0001354457-25-000037",
+     "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-02-03",
+       "accession": "0001193125-25-018936",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-01-23",
+       "accession": "0001193125-25-011290",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525011290/d861507d8k.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-01-23",
+       "accession": "0001354457-25-000037",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 931584 no ticker; delisted 2025-01-23 (25-NSE 0001354457-25-000037). Filings: 25-NSE 0001354457-25-000037 (2025-01-23); 8-K 0001193125-25-011290 (2025-01-23); 15-12G 0001193125-25-018936 (2025-02-03). Merger completed 2025-01-23 (8-K items 2.01, 3.01, 5.01); now a subsidiary of Aperam S.A. (Euronext Amsterdam:APAM). In SEC's US ticker file APAM is Artisan Partners Asset Management (CIK 1517302), not this company."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "superalloy-melt-stock",
+   "company": "Universal Stainless",
+   "file": "research/chains/raw/aero-engines-discovery.json",
+   "before": {
+    "cik": "0000931584",
+    "ticker": "APAM",
+    "exchange": "Euronext Amsterdam",
+    "status": "subsidiary",
+    "parent": "Aperam (acquired 2025, per my knowledge)"
+   },
+   "after": {
+    "cik": "0000931584",
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "former_tickers": [
+     "USAP"
+    ],
+    "ticker": null,
+    "status": "subsidiary",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "h13-die-steel",
+   "company": "Universal Stainless",
+   "file": "[note kept private]",
+   "before": {
+    "status": "subsidiary",
+    "parent": "Euronext Amsterdam:APAM",
+    "listing_check": "Wrong listing. USAP was acquired by Aperam in January 2025 and delisted from NASDAQ. Correct parent is Aperam (Euronext Amsterdam: APAM), per my knowledge. The engine's known.txt also lists USAP on NASDAQ and should be fixed."
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "former_tickers": [
+     "USAP"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-01-23",
+     "form": "25-NSE",
+     "accession": "0001354457-25-000037",
+     "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-02-03",
+       "accession": "0001193125-25-018936",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-01-23",
+       "accession": "0001193125-25-011290",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525011290/d861507d8k.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-01-23",
+       "accession": "0001354457-25-000037",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 931584 no ticker; delisted 2025-01-23 (25-NSE 0001354457-25-000037). Filings: 25-NSE 0001354457-25-000037 (2025-01-23); 8-K 0001193125-25-011290 (2025-01-23); 15-12G 0001193125-25-018936 (2025-02-03). Merger completed 2025-01-23 (8-K items 2.01, 3.01, 5.01); now a subsidiary of Aperam S.A. (Euronext Amsterdam:APAM). In SEC's US ticker file APAM is Artisan Partners Asset Management (CIK 1517302), not this company."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "h13-die-steel",
+   "company": "Universal Stainless",
+   "file": "research/chains/raw/cooling-deepen-1.json",
+   "before": {
+    "status": "subsidiary",
+    "parent": "Euronext Amsterdam:APAM"
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "cik": "0000931584",
+    "former_tickers": [
+     "USAP"
+    ],
+    "ticker": null,
+    "status": "subsidiary",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "superalloy-master-alloy",
+   "company": "Universal Stainless",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "parent": "Aperam (Euronext Amsterdam:APAM)"
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "former_tickers": [
+     "USAP"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-01-23",
+     "form": "25-NSE",
+     "accession": "0001354457-25-000037",
+     "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-02-03",
+       "accession": "0001193125-25-018936",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-01-23",
+       "accession": "0001193125-25-011290",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525011290/d861507d8k.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-01-23",
+       "accession": "0001354457-25-000037",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 931584 no ticker; delisted 2025-01-23 (25-NSE 0001354457-25-000037). Filings: 25-NSE 0001354457-25-000037 (2025-01-23); 8-K 0001193125-25-011290 (2025-01-23); 15-12G 0001193125-25-018936 (2025-02-03). Merger completed 2025-01-23 (8-K items 2.01, 3.01, 5.01); now a subsidiary of Aperam S.A. (Euronext Amsterdam:APAM). In SEC's US ticker file APAM is Artisan Partners Asset Management (CIK 1517302), not this company."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "superalloy-master-alloy",
+   "company": "Universal Stainless",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "parent": "Aperam (Euronext Amsterdam:APAM)"
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "cik": "0000931584",
+    "former_tickers": [
+     "USAP"
+    ],
+    "ticker": null,
+    "status": "subsidiary",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "combustor-sheet-alloys",
+   "company": "Universal Stainless",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "USAP",
+    "exchange": "NASDAQ",
+    "status": "public",
+    "listing_check": "NASDAQ:USAP delisting risk; engine known.txt lists the company under Euronext Amsterdam:APAM (Aperam), implying acquisition"
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "former_tickers": [
+     "USAP"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-01-23",
+     "form": "25-NSE",
+     "accession": "0001354457-25-000037",
+     "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-02-03",
+       "accession": "0001193125-25-018936",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-01-23",
+       "accession": "0001193125-25-011290",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525011290/d861507d8k.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-01-23",
+       "accession": "0001354457-25-000037",
+       "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000931584",
+    "status": "subsidiary",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 931584 no ticker; delisted 2025-01-23 (25-NSE 0001354457-25-000037). Filings: 25-NSE 0001354457-25-000037 (2025-01-23); 8-K 0001193125-25-011290 (2025-01-23); 15-12G 0001193125-25-018936 (2025-02-03). Merger completed 2025-01-23 (8-K items 2.01, 3.01, 5.01); now a subsidiary of Aperam S.A. (Euronext Amsterdam:APAM). In SEC's US ticker file APAM is Artisan Partners Asset Management (CIK 1517302), not this company."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "combustor-sheet-alloys",
+   "company": "Universal Stainless",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "USAP",
+    "exchange": "NASDAQ",
+    "status": "public"
+   },
+   "after": {
+    "parent": "Aperam S.A.",
+    "parent_listing": "Euronext Amsterdam:APAM",
+    "cik": "0000931584",
+    "former_tickers": [
+     "USAP"
+    ],
+    "ticker": null,
+    "status": "subsidiary",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Chart Industries",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000892553",
+    "ticker": "GTLS",
+    "exchange": "NYSE",
+    "status": "public",
+    "listing_check": "NYSE:GTLS. Check: Chart was announced to be acquired by Baker Hughes in 2025, so listing status in Dec 2026 needs checking."
+   },
+   "after": {
+    "parent": "Baker Hughes Company",
+    "parent_listing": "Nasdaq:BKR",
+    "former_tickers": [
+     "GTLS"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2026-07-16",
+     "form": "25-NSE",
+     "accession": "0000876661-26-000623",
+     "url": "https://www.sec.gov/Archives/edgar/data/892553/000087666126000623/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-07-29",
+       "accession": "0001193125-26-322203",
+       "url": "https://www.sec.gov/Archives/edgar/data/892553/000119312526322203/d135037d1512g.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2026-07-16",
+       "accession": "0000876661-26-000623",
+       "url": "https://www.sec.gov/Archives/edgar/data/892553/000087666126000623/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-07-16",
+       "accession": "0001193125-26-305482",
+       "url": "https://www.sec.gov/Archives/edgar/data/892553/000119312526305482/d10289d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000892553",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 892553 no ticker; delisted 2026-07-16 (25-NSE 0000876661-26-000623). Filings: 8-K 0001193125-26-305482 (2026-07-16); 25-NSE 0000876661-26-000623 (2026-07-16); 15-12G 0001193125-26-322203 (2026-07-29). Acquired: Baker Hughes Company (Nasdaq:BKR), 8-K 0001193125-26-305482."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "ec-fans",
+   "company": "Chart Industries",
+   "file": "research/chains/raw/cooling-deepen-1.json",
+   "before": {
+    "cik": "0000892553",
+    "ticker": "GTLS",
+    "exchange": "NYSE",
+    "status": "public"
+   },
+   "after": {
+    "parent": "Baker Hughes Company",
+    "parent_listing": "Nasdaq:BKR",
+    "cik": "0000892553",
+    "former_tickers": [
+     "GTLS"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "rotor-wheels-discs-shafts",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000047307",
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public",
+    "listing_check": "OTC:CRAWA"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "reporting_status": {
+     "status": "terminated",
+     "date": "2026-02-26",
+     "form": "15-12G",
+     "accession": "0001437749-26-005837",
+     "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-02-26",
+       "accession": "0001437749-26-005837",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-02-06",
+       "accession": "0001437749-26-003270",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926003270/crawa20260205_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000047307",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 47307 no ticker; deregistered 2026-02-26 (15-12G 0001437749-26-005837). Filings: 8-K 0001437749-26-003270 (2026-02-06); 15-12G 0001437749-26-005837 (2026-02-26). Acquired: SPX Enterprises, LLC, 8-K 0001437749-26-003270.",
+    "superseded_by": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "rotor-wheels-discs-shafts",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "cik": "0000047307",
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "cik": "0000047307",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "large-forgings",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "reporting_status": {
+     "status": "terminated",
+     "date": "2026-02-26",
+     "form": "15-12G",
+     "accession": "0001437749-26-005837",
+     "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-02-26",
+       "accession": "0001437749-26-005837",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-02-06",
+       "accession": "0001437749-26-003270",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926003270/crawa20260205_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000047307",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 47307 no ticker; deregistered 2026-02-26 (15-12G 0001437749-26-005837). Filings: 8-K 0001437749-26-003270 (2026-02-06); 15-12G 0001437749-26-005837 (2026-02-26). Acquired: SPX Enterprises, LLC, 8-K 0001437749-26-003270.",
+    "superseded_by": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "large-forgings",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "cik": "0000047307",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "compressor-airfoils",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000047307",
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public",
+    "listing_check": "OTC:CRAWA"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "reporting_status": {
+     "status": "terminated",
+     "date": "2026-02-26",
+     "form": "15-12G",
+     "accession": "0001437749-26-005837",
+     "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-02-26",
+       "accession": "0001437749-26-005837",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-02-06",
+       "accession": "0001437749-26-003270",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926003270/crawa20260205_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000047307",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 47307 no ticker; deregistered 2026-02-26 (15-12G 0001437749-26-005837). Filings: 8-K 0001437749-26-003270 (2026-02-06); 15-12G 0001437749-26-005837 (2026-02-26). Acquired: SPX Enterprises, LLC, 8-K 0001437749-26-003270.",
+    "superseded_by": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "compressor-airfoils",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "cik": "0000047307",
+    "ticker": "CRAWA",
+    "exchange": "OTC",
+    "status": "public"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "cik": "0000047307",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "ndt-ct-inspection",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "CRAWA",
+    "exchange": "OTC/US",
+    "status": "public",
+    "listing_check": "OTC:CRAWA (not re-verified)"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "reporting_status": {
+     "status": "terminated",
+     "date": "2026-02-26",
+     "form": "15-12G",
+     "accession": "0001437749-26-005837",
+     "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-02-26",
+       "accession": "0001437749-26-005837",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926005837/crawa20260205_1512g.htm"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-02-06",
+       "accession": "0001437749-26-003270",
+       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774926003270/crawa20260205_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000047307",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 47307 no ticker; deregistered 2026-02-26 (15-12G 0001437749-26-005837). Filings: 8-K 0001437749-26-003270 (2026-02-06); 15-12G 0001437749-26-005837 (2026-02-26). Acquired: SPX Enterprises, LLC, 8-K 0001437749-26-003270.",
+    "superseded_by": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "ndt-ct-inspection",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CRAWA",
+    "exchange": "OTC/US",
+    "status": "public"
+   },
+   "after": {
+    "parent": "SPX Enterprises, LLC",
+    "cik": "0000047307",
+    "former_tickers": [
+     "CRAWA"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "tfln-modulators",
+   "company": "[note kept private]",
+   "file": "sectors/datacenter/chains/optical.json",
+   "before": {
+    "cik": "0000808326",
+    "ticker": "EMKR",
+    "exchange": "Nasdaq",
+    "status": "public",
+    "listing_check": "Nasdaq:EMKR; no 2025-2026 filing in search confirms it is still listed or still fabricating lithium niobate (only 2026 mentions as a past acquirer or director affiliation)."
+   },
+   "after": {
+    "former_tickers": [
+     "EMKR"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-02-28",
+     "form": "25-NSE",
+     "accession": "0001354457-25-000150",
+     "url": "https://www.sec.gov/Archives/edgar/data/808326/000135445725000150/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-03-11",
+       "accession": "0001104659-25-022547",
+       "url": "https://www.sec.gov/Archives/edgar/data/808326/000110465925022547/tm257509d3_1512g.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-02-28",
+       "accession": "0001354457-25-000150",
+       "url": "https://www.sec.gov/Archives/edgar/data/808326/000135445725000150/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-02-28",
+       "accession": "0001104659-25-019002",
+       "url": "https://www.sec.gov/Archives/edgar/data/808326/000110465925019002/tm257509d2_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000808326",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 808326 no ticker; delisted 2025-02-28 (25-NSE 0001354457-25-000150). Filings: 8-K 0001104659-25-019002 (2025-02-28); 25-NSE 0001354457-25-000150 (2025-02-28); 15-12G 0001104659-25-022547 (2025-03-11). Acquired (8-K items 2.01 and 5.01); the acquirer is not recorded here."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "tfln-modulators",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/optical-deepen-1.json",
+   "before": {
+    "cik": "0000808326",
+    "ticker": "EMKR",
+    "exchange": "Nasdaq",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0000808326",
+    "former_tickers": [
+     "EMKR"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "mod-controls-fuel",
+   "company": "Servotronics",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "TDG",
+    "exchange": "NYSE",
+    "status": "subsidiary",
+    "parent": "NYSE:TDG (TransDigm Group)",
+    "listing_check": "Delisted July 2025; acquired by TransDigm (NYSE:TDG). Listing field SVT/TDG mixed up."
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "former_tickers": [
+     "SVT"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-07-01",
+     "form": "25-NSE",
+     "accession": "0001143313-25-000040",
+     "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-07-11",
+       "accession": "0001193125-25-157860",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525157860/d90707d1512g.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-07-01",
+       "accession": "0001143313-25-000040",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-07-01",
+       "accession": "0001193125-25-153570",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525153570/d34640d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000089140",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 89140 no ticker; delisted 2025-07-01 (25-NSE 0001143313-25-000040). Filings: 8-K 0001193125-25-153570 (2025-07-01); 25-NSE 0001143313-25-000040 (2025-07-01); 15-12G 0001193125-25-157860 (2025-07-11). Acquired: TransDigm Inc., 8-K 0001193125-25-153570."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "mod-controls-fuel",
+   "company": "Servotronics",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "ticker": "TDG",
+    "exchange": "NYSE",
+    "status": "subsidiary",
+    "parent": "NYSE:TDG (TransDigm Group)"
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "cik": "0000089140",
+    "former_tickers": [
+     "SVT"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "fuel-control-sensors",
+   "company": "Servotronics",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000089140",
+    "ticker": "SVT",
+    "exchange": "NYSE American",
+    "status": "public",
+    "listing_check": "NYSE American:SVT"
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "former_tickers": [
+     "SVT"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-07-01",
+     "form": "25-NSE",
+     "accession": "0001143313-25-000040",
+     "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-07-11",
+       "accession": "0001193125-25-157860",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525157860/d90707d1512g.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-07-01",
+       "accession": "0001143313-25-000040",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-07-01",
+       "accession": "0001193125-25-153570",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525153570/d34640d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000089140",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 89140 no ticker; delisted 2025-07-01 (25-NSE 0001143313-25-000040). Filings: 8-K 0001193125-25-153570 (2025-07-01); 25-NSE 0001143313-25-000040 (2025-07-01); 15-12G 0001193125-25-157860 (2025-07-11). Acquired: TransDigm Inc., 8-K 0001193125-25-153570."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "fuel-control-sensors",
+   "company": "Servotronics",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "cik": "0000089140",
+    "ticker": "SVT",
+    "exchange": "NYSE American",
+    "status": "public"
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "cik": "0000089140",
+    "former_tickers": [
+     "SVT"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "company": "Servotronics",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0000089140",
+    "ticker": "SVT",
+    "exchange": "",
+    "status": "unknown"
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "former_tickers": [
+     "SVT"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-07-01",
+     "form": "25-NSE",
+     "accession": "0001143313-25-000040",
+     "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-07-11",
+       "accession": "0001193125-25-157860",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525157860/d90707d1512g.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-07-01",
+       "accession": "0001143313-25-000040",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-07-01",
+       "accession": "0001193125-25-153570",
+       "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525153570/d34640d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0000089140",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 89140 no ticker; delisted 2025-07-01 (25-NSE 0001143313-25-000040). Filings: 8-K 0001193125-25-153570 (2025-07-01); 25-NSE 0001143313-25-000040 (2025-07-01); 15-12G 0001193125-25-157860 (2025-07-11). Acquired: TransDigm Inc., 8-K 0001193125-25-153570."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "company": "Servotronics",
+   "file": "research/chains/raw/rare-earth-magnets-deepen-1.json",
+   "before": {
+    "cik": "0000089140",
+    "ticker": "SVT",
+    "exchange": "",
+    "status": "unknown"
+   },
+   "after": {
+    "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+    "parent_listing": "NYSE:TDG",
+    "cik": "0000089140",
+    "former_tickers": [
+     "SVT"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "SKYT",
+    "exchange": "NASDAQ",
+    "status": "public",
+    "listing_check": "NASDAQ:SKYT (not re-verified)"
+   },
+   "after": {
+    "former_tickers": [
+     "SKYT"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2026-07-31",
+     "form": "25-NSE",
+     "accession": "0001354457-26-000745",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819974/000135445726000745/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-08-10",
+       "accession": "0000950142-26-002290",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000095014226002290/eh260818332_1512g-sky.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2026-07-31",
+       "accession": "0001354457-26-000745",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000135445726000745/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-07-31",
+       "accession": "0001193125-26-327137",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000119312526327137/d49031d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0001819974",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1819974 no ticker; delisted 2026-07-31 (25-NSE 0001354457-26-000745). Filings: 8-K 0001193125-26-327137 (2026-07-31); 25-NSE 0001354457-26-000745 (2026-07-31); 15-12G 0000950142-26-002290 (2026-08-10). Acquired (8-K items 2.01 and 5.01); the acquirer is not recorded here."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "ai-chips",
+   "node": "silicon-interposer",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/ai-chips-discovery.json",
+   "before": {
+    "ticker": "SKYT",
+    "exchange": "NASDAQ",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0001819974",
+    "former_tickers": [
+     "SKYT"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "[note kept private]",
+   "file": "sectors/datacenter/chains/optical.json",
+   "before": {
+    "cik": "0001819974",
+    "ticker": "SKYT",
+    "exchange": "Nasdaq",
+    "status": "public",
+    "listing_check": "NASDAQ:SKYT (CIK 1819974; listing not re-verified)"
+   },
+   "after": {
+    "former_tickers": [
+     "SKYT"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2026-07-31",
+     "form": "25-NSE",
+     "accession": "0001354457-26-000745",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819974/000135445726000745/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-08-10",
+       "accession": "0000950142-26-002290",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000095014226002290/eh260818332_1512g-sky.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2026-07-31",
+       "accession": "0001354457-26-000745",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000135445726000745/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-07-31",
+       "accession": "0001193125-26-327137",
+       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000119312526327137/d49031d8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0001819974",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1819974 no ticker; delisted 2026-07-31 (25-NSE 0001354457-26-000745). Filings: 8-K 0001193125-26-327137 (2026-07-31); 25-NSE 0001354457-26-000745 (2026-07-31); 15-12G 0000950142-26-002290 (2026-08-10). Acquired (8-K items 2.01 and 5.01); the acquirer is not recorded here."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/optical-deepen-1.json",
+   "before": {
+    "cik": "0001819974",
+    "ticker": "SKYT",
+    "exchange": "Nasdaq",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0001819974",
+    "former_tickers": [
+     "SKYT"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "core-am-printers",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001754820",
+    "ticker": "DM",
+    "exchange": "NYSE",
+    "status": "public",
+    "listing_check": "Was NYSE:DM; no longer independently listed. Search shows Nano Dimension carries Desktop Metal litigation and transaction items in its Nov 2026 8-K; Desktop Metal's last 8-K in the search is 2025-04-02."
+   },
+   "after": {
+    "parent": "Nano Dimension Ltd.",
+    "parent_listing": "Nasdaq:NNDM",
+    "former_tickers": [
+     "DM"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2025-04-02",
+     "form": "25-NSE",
+     "accession": "0000876661-25-000253",
+     "url": "https://www.sec.gov/Archives/edgar/data/1754820/000087666125000253/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2025-04-14",
+       "accession": "0001213900-25-031294",
+       "url": "https://www.sec.gov/Archives/edgar/data/1754820/000121390025031294/ea023789501-1512g_desktop.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2025-04-02",
+       "accession": "0000876661-25-000253",
+       "url": "https://www.sec.gov/Archives/edgar/data/1754820/000087666125000253/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2025-04-02",
+       "accession": "0001104659-25-030938",
+       "url": "https://www.sec.gov/Archives/edgar/data/1754820/000110465925030938/tm2511129d1_8k.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0001754820",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1754820 no ticker; delisted 2025-04-02 (25-NSE 0000876661-25-000253). Filings: 8-K 0001104659-25-030938 (2025-04-02); 25-NSE 0000876661-25-000253 (2025-04-02); 15-12G 0001213900-25-031294 (2025-04-14). Acquired: Nano Dimension Ltd. (Nasdaq:NNDM), 8-K 0001104659-25-030938."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "core-am-printers",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "cik": "0001754820",
+    "ticker": "DM",
+    "exchange": "NYSE",
+    "status": "public"
+   },
+   "after": {
+    "parent": "Nano Dimension Ltd.",
+    "parent_listing": "Nasdaq:NNDM",
+    "cik": "0001754820",
+    "former_tickers": [
+     "DM"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "zircon-flour-aero",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001096056",
+    "ticker": "LXFR",
+    "exchange": "NYSE",
+    "status": "public",
+    "listing_check": "NYSE: LXFR"
+   },
+   "after": {
+    "former_tickers": [
+     "LXFR"
+    ],
+    "listing_status": {
+     "status": "delisted",
+     "date": "2026-11-19",
+     "form": "25-NSE",
+     "accession": "0000876661-26-000936",
+     "url": "https://www.sec.gov/Archives/edgar/data/1096056/000087666126000936/xslF25X02/primary_doc.xml",
+     "evidence": [
+      {
+       "form": "15-12G",
+       "date": "2026-11-30",
+       "accession": "0002077096-26-000369",
+       "url": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000369/ea0313423-1512g_luxfer.htm"
+      },
+      {
+       "form": "25-NSE",
+       "date": "2026-11-19",
+       "accession": "0000876661-26-000936",
+       "url": "https://www.sec.gov/Archives/edgar/data/1096056/000087666126000936/xslF25X02/primary_doc.xml"
+      },
+      {
+       "form": "8-K",
+       "date": "2026-11-19",
+       "accession": "0002077096-26-000316",
+       "url": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000316/ea0312801-8k_luxfer.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "exchange": null,
+    "cik": "0001096056",
+    "status": "acquired",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1096056 no ticker; delisted 2026-11-19 (25-NSE 0000876661-26-000936). Filings: 8-K 0002077096-26-000316 (2026-11-19); 25-NSE 0000876661-26-000936 (2026-11-19); 15-12G 0002077096-26-000369 (2026-11-30). Acquired (8-K items 2.01 and 5.01); the acquirer is not recorded here."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "zircon-flour-aero",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "cik": "0001096056",
+    "ticker": "LXFR",
+    "exchange": "NYSE",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0001096056",
+    "former_tickers": [
+     "LXFR"
+    ],
+    "ticker": null,
+    "status": "acquired",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "electrical-distribution",
+   "node": "copper-bar",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001875994",
+    "ticker": "XXC",
+    "exchange": "Nasdaq",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0001875994",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1875994 no ticker; registration withdrawn 2026-05-06 (RW 0001213900-26-052849). Filings: RW 0001213900-26-007637 (2026-01-26); RW 0001213900-26-052849 (2026-05-06). It filed Form 8-A12B in 2025 for a Nasdaq listing as XXC, then withdrew its F-1 registration, so that listing is unconfirmed.",
+    "reporting_status": {
+     "status": "not_registered",
+     "date": "2026-05-06",
+     "form": "RW",
+     "accession": "0001213900-26-052849",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390026052849/ea0289309-rw_xinxu.htm",
+     "evidence": [
+      {
+       "form": "RW",
+       "date": "2026-05-06",
+       "accession": "0001213900-26-052849",
+       "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390026052849/ea0289309-rw_xinxu.htm"
+      },
+      {
+       "form": "RW",
+       "date": "2026-01-26",
+       "accession": "0001213900-26-007637",
+       "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390026007637/ea0273878-rw_xinxu.htm"
+      }
+     ],
+     "source": "SEC company_tickers_exchange.json (no ticker for this CIK) and data.sec.gov submissions",
+     "class": "verified"
+    },
+    "ticker": null,
+    "status": "unknown",
+    "listing_unconfirmed": "Nasdaq:XXC",
+    "exchange": null,
+    "superseded_by": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "electrical-distribution",
+   "node": "copper-bar",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/electrical-distribution-deepen-1.json",
+   "before": {
+    "cik": "0001875994",
+    "ticker": "XXC",
+    "exchange": "Nasdaq",
+    "status": "public"
+   },
+   "after": {
+    "cik": "0001875994",
+    "ticker": null,
+    "status": "unknown",
+    "listing_unconfirmed": "Nasdaq:XXC",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "sx-alloy-elements",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "TSX:CG; NYSE ticker unverified. The SEC lists the filer as CGAU (Centerra Gold Inc., CIK 1854640)."
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1854640 (Centerra Gold Inc.) NYSE:CGAU. Its home listing is TSX:CG. In SEC's US ticker file CG is Carlyle Group (CIK 1527166), so CG is never a US ticker for Centerra."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "sx-alloy-elements",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-discovery.json",
+   "before": {
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "rhenium-moly-roaster-recovery",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX/NYSE",
+    "listing_check": "TSX:CG; NYSE:CGAU - not re-checked"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1854640 (Centerra Gold Inc.) NYSE:CGAU. Its home listing is TSX:CG. In SEC's US ticker file CG is Carlyle Group (CIK 1527166), so CG is never a US ticker for Centerra."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "rhenium-moly-roaster-recovery",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "ticker": "CG / CGAU",
+    "exchange": "TSX/NYSE"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "rhenium-hafnium-refining-equipment",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "TSX:CG; NYSE:CGAU"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1854640 (Centerra Gold Inc.) NYSE:CGAU. Its home listing is TSX:CG. In SEC's US ticker file CG is Carlyle Group (CIK 1527166), so CG is never a US ticker for Centerra."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "rhenium-hafnium-refining-equipment",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "rhenium",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "TSX: CG / NYSE: CGAU. Listed and filing; 6-K dated 2026-11-05."
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1854640 (Centerra Gold Inc.) NYSE:CGAU. Its home listing is TSX:CG. In SEC's US ticker file CG is Carlyle Group (CIK 1527166), so CG is never a US ticker for Centerra."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "rhenium",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "rhenium",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/gas-turbines.json",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "TSX: CG / NYSE: CGAU. Listed and filing; 6-K dated 2026-11-05."
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "listing_check": "TSX: CG / NYSE: CGAU. Listed and filing; 6-K dated 2026-11-05.",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "molybdenum-oxide-powder-rare-earth",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CGAU",
+    "exchange": "TSX/NYSE (per its 40-F, exchange not independently checked)",
+    "listing_check": "TSX:CG / NYSE:CGAU (matches engine records in other chains; not re-checked against an exchange page)"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1854640 (Centerra Gold Inc.) NYSE:CGAU. Its home listing is TSX:CG. In SEC's US ticker file CG is Carlyle Group (CIK 1527166), so CG is never a US ticker for Centerra."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "molybdenum-oxide-powder-rare-earth",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/rare-earth-magnets-deepen-1.json",
+   "before": {
+    "cik": "0001854640",
+    "ticker": "CGAU",
+    "exchange": "TSX/NYSE (per its 40-F, exchange not independently checked)"
+   },
+   "after": {
+    "cik": "0001854640",
+    "ticker": "CG / CGAU",
+    "exchange": "TSX / NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "Dauch Corp",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "AXL",
+    "exchange": "NYSE",
+    "listing_check": "NYSE; the new 10-K file name is dch-20251231, so the ticker is probably DCH, not AXL. Verify before use."
+   },
+   "after": {
+    "former_tickers": [
+     "AXL"
+    ],
+    "ticker": "DCH",
+    "exchange": "NYSE",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1062231 (Dauch Corp) NYSE:DCH. AXL is the former symbol (American Axle & Manufacturing)."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "ev-traction-motors",
+   "company": "Dauch Corp",
+   "file": "research/chains/raw/rare-earth-magnets-deepen-1.json",
+   "before": {
+    "ticker": "AXL",
+    "exchange": "NYSE"
+   },
+   "after": {
+    "ticker": "DCH",
+    "former_tickers": [
+     "AXL"
+    ],
+    "exchange": "NYSE"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001009759",
+    "ticker": "CGEH",
+    "exchange": "OTCQX"
+   },
+   "after": {
+    "cik": "0001009759",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1009759 (Capstone Energy Plus, Inc.) Nasdaq:CEPL. CGEH is a former symbol (Capstone Green Energy Holdings).",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "ticker": "CEPL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "cooling",
+   "node": "dry-coolers",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/cooling-deepen-1.json",
+   "before": {
+    "cik": "0001009759",
+    "ticker": "CGEH",
+    "exchange": "OTCQX"
+   },
+   "after": {
+    "cik": "0001009759",
+    "ticker": "CEPL",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "gt-industrial-midsize",
+   "company": "Capstone Green Energy",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001009759",
+    "ticker": "CGEH",
+    "exchange": "OTC/Nasdaq (confirm)",
+    "listing_check": "Now Capstone Energy Plus, Inc. (SEC ticker CEPL); exchange or OTC status not confirmed"
+   },
+   "after": {
+    "cik": "0001009759",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1009759 (Capstone Energy Plus, Inc.) Nasdaq:CEPL. CGEH is a former symbol (Capstone Green Energy Holdings).",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "ticker": "CEPL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "gt-industrial-midsize",
+   "company": "Capstone Green Energy",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "cik": "0001009759",
+    "ticker": "CGEH",
+    "exchange": "OTC/Nasdaq (confirm)"
+   },
+   "after": {
+    "cik": "0001009759",
+    "ticker": "CEPL",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "turbogenerator",
+   "company": "Capstone Green Energy",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "CGEH",
+    "exchange": "OTC"
+   },
+   "after": {
+    "cik": "0001009759",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1009759 (Capstone Energy Plus, Inc.) Nasdaq:CEPL. CGEH is a former symbol (Capstone Green Energy Holdings).",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "ticker": "CEPL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "turbogenerator",
+   "company": "Capstone Green Energy",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CGEH",
+    "exchange": "OTC"
+   },
+   "after": {
+    "cik": "0001009759",
+    "ticker": "CEPL",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "bearings-seals",
+   "company": "Capstone Green Energy",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "CGEH",
+    "exchange": "OTC",
+    "listing_check": "Company is now named Capstone Energy Plus, Inc. (per the FY2026 10-K XBRL header); trades OTC, not exchange listed"
+   },
+   "after": {
+    "cik": "0001009759",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1009759 (Capstone Energy Plus, Inc.) Nasdaq:CEPL. CGEH is a former symbol (Capstone Green Energy Holdings).",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "ticker": "CEPL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "bearings-seals",
+   "company": "Capstone Green Energy",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CGEH",
+    "exchange": "OTC"
+   },
+   "after": {
+    "cik": "0001009759",
+    "ticker": "CEPL",
+    "former_tickers": [
+     "CGEH"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "ytterbium-oxide",
+   "company": "Atlas Critical Minerals",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001684688",
+    "ticker": "JUPGF",
+    "exchange": "OTC (20-F filer)",
+    "listing_check": "OTC (20-F filer):JUPGF"
+   },
+   "after": {
+    "cik": "0001684688",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1684688 (ATLAS CRITICAL MINERALS Corp) Nasdaq:ATCX. JUPGF is a former OTC symbol.",
+    "former_tickers": [
+     "JUPGF"
+    ],
+    "ticker": "ATCX",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "ytterbium-oxide",
+   "company": "Atlas Critical Minerals",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "ticker": "JUPGF",
+    "exchange": "OTC (20-F filer)"
+   },
+   "after": {
+    "cik": "0001684688",
+    "ticker": "ATCX",
+    "former_tickers": [
+     "JUPGF"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Atlas Critical Minerals",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001684688",
+    "ticker": "ATCX / JUPGF",
+    "exchange": "unverified",
+    "listing_check": "Nasdaq:ATCX (SEC record shows ATCX, JUPGD and JUPGF; the earlier 'unverified' label can be replaced with Nasdaq:ATCX). This is a different company from Atlas Lithium Corp (ATLX)."
+   },
+   "after": {
+    "cik": "0001684688",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1684688 (ATLAS CRITICAL MINERALS Corp) Nasdaq:ATCX. JUPGF is a former OTC symbol.",
+    "former_tickers": [
+     "JUPGF"
+    ],
+    "ticker": "ATCX",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "ionic-clay-heavy-rare-earth-feed",
+   "company": "Atlas Critical Minerals",
+   "file": "research/chains/raw/rare-earth-magnets-discovery.json",
+   "before": {
+    "cik": "0001684688",
+    "ticker": "ATCX / JUPGF",
+    "exchange": "unverified"
+   },
+   "after": {
+    "cik": "0001684688",
+    "ticker": "ATCX",
+    "former_tickers": [
+     "JUPGF"
+    ],
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "pm-superalloy-powder",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "3DA",
+    "exchange": "ASX",
+    "listing_check": "Nasdaq:AMRO plus ASX:3DA. Amaero Inc. (CIK 2141616) is the US filer, and its Nasdaq IPO was in October 2026. The entry's ASX-only listing is outdated."
+   },
+   "after": {
+    "cik": "0002141616",
+    "ticker": "3DA / AMRO",
+    "exchange": "ASX / Nasdaq",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 2141616 (Amaero Inc.) Nasdaq:AMRO. Its home listing is ASX:3DA."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "pm-superalloy-powder",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-discovery.json",
+   "before": {
+    "ticker": "3DA",
+    "exchange": "ASX"
+   },
+   "after": {
+    "cik": "0002141616",
+    "ticker": "3DA / AMRO",
+    "exchange": "ASX / Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "powder-screening-inspection",
+   "company": "Amaero Inc.",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "AMRO",
+    "exchange": "NASDAQ (also ASX)",
+    "listing_check": "NASDAQ (also ASX):AMRO"
+   },
+   "after": {
+    "ticker": "AMRO / 3DA",
+    "exchange": "Nasdaq / ASX",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 2141616 (Amaero Inc.) Nasdaq:AMRO. Its home listing is ASX:3DA."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "powder-screening-inspection",
+   "company": "Amaero Inc.",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "ticker": "AMRO",
+    "exchange": "NASDAQ (also ASX)"
+   },
+   "after": {
+    "ticker": "AMRO / 3DA",
+    "exchange": "Nasdaq / ASX"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-recycling-alternatives",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001827899",
+    "ticker": "MKAR proposed",
+    "exchange": "Nasdaq proposed via SPAC (F-4 effective Nov 4, 2026)",
+    "status": "private"
+   },
+   "after": {
+    "cik": "0002052373",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 2052373 (Mkango Rare Earths Ltd) exchange not stated:MKAR. CIK 1827899 is the SPAC Crown PropTech Acquisitions (OTC:CPTKW), not Mkango.",
+    "ticker": "MKAR",
+    "status": "public",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "magnet-recycling-alternatives",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/rare-earth-magnets-discovery.json",
+   "before": {
+    "cik": "0001827899",
+    "ticker": "MKAR proposed",
+    "exchange": "Nasdaq proposed via SPAC (F-4 effective Nov 4, 2026)",
+    "status": "private"
+   },
+   "after": {
+    "cik": "0002052373",
+    "ticker": "MKAR",
+    "status": "public",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "cik": "0001827899",
+    "ticker": "CPTKW / MKAR (proposed)",
+    "exchange": "NASDAQ (SPAC Crown PropTech Acquisitions, CPTKW) and pending Mkango listing",
+    "listing_check": "Not listed yet. The SPAC is Crown PropTech Acquisitions; Mkango (MKAR) listing is pending, F-4 effective 4 Nov 2026. Maginito will not be part of the Nasdaq listing."
+   },
+   "after": {
+    "cik": "0002052373",
+    "ticker": "MKAR",
+    "exchange": null,
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 2052373 (Mkango Rare Earths Ltd) exchange not stated:MKAR. CIK 1827899 is the SPAC Crown PropTech Acquisitions (OTC:CPTKW), not Mkango."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-separation",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/rare-earth-magnets-discovery.json",
+   "before": {
+    "cik": "0001827899",
+    "ticker": "CPTKW / MKAR (proposed)",
+    "exchange": "NASDAQ (SPAC Crown PropTech Acquisitions, CPTKW) and pending Mkango listing"
+   },
+   "after": {
+    "cik": "0002052373",
+    "ticker": "MKAR",
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "process-control-mfc-cvi",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "name": "Ichor Holdings and Ultra Clean Holdings",
+    "ticker": "ICHR, UCTT",
+    "exchange": "Nasdaq",
+    "listing_check": "Ichor Nasdaq:ICHR; Ultra Clean Nasdaq:UCTT"
+   },
+   "after": {
+    "name": "Ichor Holdings",
+    "ticker": "ICHR",
+    "exchange": "Nasdaq",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1652535 (ICHOR HOLDINGS, LTD.) Nasdaq:ICHR."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "process-control-mfc-cvi",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/aero-engines-deepen-1.json",
+   "before": {
+    "name": "Ichor Holdings and Ultra Clean Holdings",
+    "ticker": "ICHR, UCTT",
+    "exchange": "Nasdaq"
+   },
+   "after": {
+    "name": "Ichor Holdings",
+    "ticker": "ICHR",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "electrical-distribution",
+   "node": "hydrogen-atmosphere-and-refractories",
+   "company": "Linde plc / Air Liquide / Air Products",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "LIN / AI / APD",
+    "exchange": "NYSE/Euronext Paris",
+    "listing_check": "Linde is listed on Nasdaq (LIN), not NYSE; Air Liquide Euronext Paris:AI; Air Products NYSE:APD (knowledge)"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Air Liquide",
+      "listing": "Euronext Paris:AI",
+      "cik": null
+     },
+     {
+      "name": "Air Products and Chemicals",
+      "listing": "NYSE:APD",
+      "cik": "0000002969"
+     }
+    ],
+    "ticker": "LIN",
+    "exchange": "Nasdaq",
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1707925 (LINDE PLC) Nasdaq:LIN. Air Liquide (Euronext Paris:AI) and Air Products (NYSE:APD, CIK 2969) are other companies, kept in other_listings."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "electrical-distribution",
+   "node": "hydrogen-atmosphere-and-refractories",
+   "company": "Linde plc / Air Liquide / Air Products",
+   "file": "research/chains/raw/electrical-distribution-deepen-1.json",
+   "before": {
+    "ticker": "LIN / AI / APD",
+    "exchange": "NYSE/Euronext Paris"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Air Liquide",
+      "listing": "Euronext Paris:AI",
+      "cik": null
+     },
+     {
+      "name": "Air Products and Chemicals",
+      "listing": "NYSE:APD",
+      "cik": "0000002969"
+     }
+    ],
+    "ticker": "LIN",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "[note kept private]",
+   "file": "sectors/datacenter/chains/optical.json",
+   "before": {
+    "ticker": "MRVL / LITE",
+    "exchange": "Nasdaq"
+   },
+   "after": {
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1835632 (Marvell Technology, Inc.) Nasdaq:MRVL. Lumentum (Nasdaq:LITE, CIK 1633978) is another company, kept in other_listings.",
+    "other_listings": [
+     {
+      "name": "Lumentum Holdings",
+      "listing": "Nasdaq:LITE",
+      "cik": "0001633978",
+      "role": "announced combination partner; the source check found its cited asset is InP fab capacity, not silicon photonics PICs"
+     }
+    ],
+    "ticker": "MRVL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "siph-pics",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/optical-deepen-1.json",
+   "before": {
+    "ticker": "MRVL / LITE",
+    "exchange": "Nasdaq"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Lumentum Holdings",
+      "listing": "Nasdaq:LITE",
+      "cik": "0001633978",
+      "role": "announced combination partner; the source check found its cited asset is InP fab capacity, not silicon photonics PICs"
+     }
+    ],
+    "ticker": "MRVL",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "laser-submounts-ceramic-packages",
+   "company": "[note kept private]",
+   "file": "sectors/datacenter/chains/optical.json",
+   "before": {
+    "ticker": "AVGO, MTSI",
+    "exchange": "NASDAQ"
+   },
+   "after": {
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 1730168 (Broadcom Inc.) Nasdaq:AVGO. MACOM (Nasdaq:MTSI, CIK 1493594) is another company, kept in other_listings.",
+    "other_listings": [
+     {
+      "name": "MACOM Technology Solutions",
+      "listing": "Nasdaq:MTSI",
+      "cik": "0001493594",
+      "role": "buyer of ceramic packages (its 10-K)"
+     }
+    ],
+    "ticker": "AVGO",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "optical",
+   "node": "laser-submounts-ceramic-packages",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/optical-deepen-1.json",
+   "before": {
+    "ticker": "AVGO, MTSI",
+    "exchange": "NASDAQ"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "MACOM Technology Solutions",
+      "listing": "Nasdaq:MTSI",
+      "cik": "0001493594",
+      "role": "buyer of ceramic packages (its 10-K)"
+     }
+    ],
+    "ticker": "AVGO",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-extractants-acids",
+   "company": "[note kept private]",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "OLN / WLK / DOW",
+    "exchange": "NYSE",
+    "listing_check": "NYSE:OLN, WLK, DOW. OxyChem is a subsidiary of Occidental (OXY); from my recollection it was agreed to be sold to Berkshire Hathaway in 2025, so the parent may have changed (hypothesis, not checked)."
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Olin",
+      "listing": "NYSE:OLN",
+      "cik": "0000074303"
+     },
+     {
+      "name": "Westlake",
+      "listing": "NYSE:WLK",
+      "cik": "0001262823"
+     },
+     {
+      "name": "Dow",
+      "listing": "NYSE:DOW",
+      "cik": "0001751788"
+     }
+    ],
+    "ticker": null,
+    "exchange": null,
+    "listing_check": "A group of companies, not one: no ticker. Olin (NYSE:OLN, CIK 74303), Westlake (NYSE:WLK, CIK 1262823) and Dow (NYSE:DOW, CIK 1751788) are in other_listings (SEC company_tickers_exchange.json, read 2026-12-12)."
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "rare-earth-extractants-acids",
+   "company": "[note kept private]",
+   "file": "research/chains/raw/rare-earth-magnets-discovery.json",
+   "before": {
+    "ticker": "OLN / WLK / DOW",
+    "exchange": "NYSE"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Olin",
+      "listing": "NYSE:OLN",
+      "cik": "0000074303"
+     },
+     {
+      "name": "Westlake",
+      "listing": "NYSE:WLK",
+      "cik": "0001262823"
+     },
+     {
+      "name": "Dow",
+      "listing": "NYSE:DOW",
+      "cik": "0001751788"
+     }
+    ],
+    "ticker": null,
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "company": "Honeywell, RTX (Collins), Safran",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "HON / RTX / SAF",
+    "exchange": "NASDAQ/NYSE/Euronext Paris"
+   },
+   "after": {
+    "listing_check": "SEC (read 2026-12-12): company_tickers_exchange.json gives CIK 773840 (HONEYWELL INTERNATIONAL INC) Nasdaq:HON. RTX (NYSE:RTX, CIK 101829) and Safran (Euronext Paris:SAF) are other companies, kept in other_listings.",
+    "other_listings": [
+     {
+      "name": "RTX (Collins Aerospace)",
+      "listing": "NYSE:RTX",
+      "cik": "0000101829"
+     },
+     {
+      "name": "Safran",
+      "listing": "Euronext Paris:SAF",
+      "cik": null
+     }
+    ],
+    "ticker": "HON",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "rare-earth-magnets",
+   "node": "defense-aerospace-actuators",
+   "company": "Honeywell, RTX (Collins), Safran",
+   "file": "research/chains/raw/rare-earth-magnets-deepen-1.json",
+   "before": {
+    "ticker": "HON / RTX / SAF",
+    "exchange": "NASDAQ/NYSE/Euronext Paris"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "RTX (Collins Aerospace)",
+      "listing": "NYSE:RTX",
+      "cik": "0000101829"
+     },
+     {
+      "name": "Safran",
+      "listing": "Euronext Paris:SAF",
+      "cik": null
+     }
+    ],
+    "ticker": "HON",
+    "exchange": "Nasdaq"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "recip-gas-gensets",
+   "company": "Capstone Energy Plus; Tecogen",
+   "file": "[note kept private]",
+   "before": {
+    "ticker": "CGEH / TGEN",
+    "listing_check": "OTC:CGEH (Capstone Green Energy) and NASDAQ:TGEN (Tecogen) are separate companies"
+   },
+   "after": {
+    "listing_check": "Two separate companies in one row with no CIK: no ticker. Capstone Energy Plus (Nasdaq:CEPL, CIK 1009759) and Tecogen (NYSE:TGEN, CIK 1537435) are in other_listings (SEC company_tickers_exchange.json, read 2026-12-12).",
+    "other_listings": [
+     {
+      "name": "Capstone Energy Plus",
+      "listing": "Nasdaq:CEPL",
+      "cik": "0001009759"
+     },
+     {
+      "name": "Tecogen",
+      "listing": "NYSE:TGEN",
+      "cik": "0001537435"
+     }
+    ],
+    "ticker": null,
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "recip-gas-gensets",
+   "company": "Capstone Energy Plus; Tecogen",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "ticker": "CGEH / TGEN"
+   },
+   "after": {
+    "other_listings": [
+     {
+      "name": "Capstone Energy Plus",
+      "listing": "Nasdaq:CEPL",
+      "cik": "0001009759"
+     },
+     {
+      "name": "Tecogen",
+      "listing": "NYSE:TGEN",
+      "cik": "0001537435"
+     }
+    ],
+    "ticker": null,
+    "exchange": null
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "aero-engines",
+   "node": "process-control-mfc-cvi",
+   "company": "Ultra Clean Holdings",
+   "file": "[note kept private]",
+   "before": null,
+   "after": {
+    "dropped": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "superalloy-master-alloy",
+   "company": "Universal Stainless",
+   "file": "[note kept private]",
+   "before": {
+    "position": "Small VIM shop; acquisition status unverified"
+   },
+   "after": {
+    "position": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  },
+  {
+   "fix": "[note kept private]",
+   "chain": "gas-turbines",
+   "node": "superalloy-master-alloy",
+   "company": "Universal Stainless",
+   "file": "research/chains/raw/gas-turbines-deepen-1.json",
+   "before": {
+    "position": "Small VIM shop; acquisition status unverified"
+   },
+   "after": {
+    "position": "[note kept private]"
+   },
+   "why": "[note kept private]"
+  }
+ ],
+ "notes": [
+  "[note kept private]",
+  "[note kept private]",
+  "[note kept private]"
+ ]
+}

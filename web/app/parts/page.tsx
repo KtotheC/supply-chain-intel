@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getPartsDatasets, getChains, getCapLookup, normName, money, fx, safeUrl, chainColor } from "@/lib/data";
 import type { Supplier } from "@/lib/data";
+import { partsHasListing, partsTickerText } from "@/lib/companies";
 import PartsExplorer from "@/components/PartsExplorer";
 import { flatQuery, type Row } from "@/lib/table";
 import { Callout, Empty, PageHeader, PillTabs, StatGrid, StatTile } from "@/components/ui";
@@ -31,20 +32,27 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
   const nameOf = new Map(d.parts.map((p) => [p.node_id, p.name]));
   const research = new Map<string, number>();
   for (const c of chains) if (c.chain === d.chain) for (const m of c.makers) research.set(m.node_id, (research.get(m.node_id) || 0) + 1);
+  // a part links to its node page only when the chain map has that node (a parts-dataset part the map no longer has has no page)
+  const onMap = new Set(chains.filter((c) => c.chain === d.chain).flatMap((c) => c.nodes.map((n) => n.id)));
   const partRows: Row[] = d.parts.map((p) => ({
     id: p.node_id,
-    cells: { name: { v: p.name, href: `/chains/${d.chain}/${p.node_id}` }, level: { v: p.level },
+    cells: { name: { v: p.name, href: onMap.has(p.node_id) ? `/chains/${d.chain}/${p.node_id}` : undefined }, level: { v: p.level },
       edgar: { v: p.suppliers.filter((s) => s.source === "edgar").length }, research: { v: research.get(p.node_id) ?? p.suppliers.filter((s) => s.source === "research" || s.also_research_maker).length } },
   }));
   const allSup: (Supplier & { node_id: string; i: number })[] = d.parts.flatMap((p) => p.suppliers.map((s) => ({ ...s, node_id: p.node_id }))).map((s, i) => ({ ...s, i }));
   // Suppliers indexed by CIK, ticker and name, so each company finds its rows without scanning every supplier (same matches, same order).
   const idx = { cik: new Map<string, typeof allSup>(), tk: new Map<string, typeof allSup>(), nm: new Map<string, typeof allSup>() };
   const put = (m: Map<string, typeof allSup>, k: string, s: (typeof allSup)[number]) => { const a = m.get(k); if (a) a.push(s); else m.set(k, [s]); };
-  for (const s of allSup) { if (s.cik) put(idx.cik, s.cik, s); for (const t of s.tickers) put(idx.tk, t.toUpperCase(), s); put(idx.nm, normName(s.name), s); }
+  for (const s of allSup) { if (s.cik) { put(idx.cik, s.cik, s); for (const t of s.tickers) put(idx.tk, t.toUpperCase(), s); } put(idx.nm, normName(s.name), s); }
   let capsKnown = 0;
   const companyRows: Row[] = d.companies.map((c) => {
     const names = c.parts.map((id) => nameOf.get(id) || id);
-    const tk = c.tickers.map((t) => t.toUpperCase());
+    // a row with a CIK carries only the US tickers SEC gives that CIK; any other listing, and a research row's symbols, are
+    // written EXCHANGE:SYMBOL and never matched as a bare ticker (Air Liquide's Euronext Paris AI is not C3.ai's AI). A company
+    // that is not an investable equity says so, SEC reporting and the equity listing side by side, each with its filing
+    // ("reporting: terminated <date> (15-12G ...); equity: delisted <date> (25-NSE ...)"; lib/companies.ts identityText).
+    const tk = c.cik ? c.tickers.map((t) => t.toUpperCase()) : [];
+    const shown = partsTickerText(c);
     const mine = [...new Set([...(c.cik ? idx.cik.get(c.cik) || [] : []), ...tk.flatMap((t) => idx.tk.get(t) || []), ...(idx.nm.get(normName(c.name)) || [])])].sort((a, b) => a.i - b.i);
     const rank = (s: Supplier) => Number(CONFIRMED.has(s.triage || "")) * 2 + Number(s.source === "edgar");
     const best = [...mine].sort((a, b) => rank(b) - rank(a) || b.hits - a.hits)[0];
@@ -61,9 +69,9 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
     const filing = safeUrl(best?.doc_url) || undefined;
     const noCap = "Not loaded. Prices from our data provider are left out of the public files; the number appears on a machine with the private price files.";
     return {
-      id: c.key, f: { ticker: c.tickers.length > 0, isNew: c.new_to_engine, cap, edgar, confirmed: confirmed.length > 0 },
+      id: c.key, f: { ticker: partsHasListing(c), isNew: c.new_to_engine, cap, edgar, confirmed: confirmed.length > 0 },
       cells: {
-        name: { v: c.name, what: best?.triage_what || undefined, says: typeof ev?.says === "string" && ev.says ? ev.says.slice(0, 240) : undefined, saysHref: evUrl }, tickers: { v: c.tickers.join(", ") },
+        name: { v: c.name, what: best?.triage_what || undefined, says: typeof ev?.says === "string" && ev.says ? ev.says.slice(0, 240) : undefined, saysHref: evUrl }, tickers: { v: shown },
         cap: cap != null ? { v: cap, t: money(cap) + (known?.date ? ` (${known.date})` : ""), title: known?.note } : { v: null, t: "not loaded", title: noCap },
         evrev: c.ev_revenue != null ? { v: c.ev_revenue, t: fx(c.ev_revenue, 1, "x") } : { v: null, t: "not loaded", title: noCap },
         pe: c.pe != null ? { v: c.pe, t: fx(c.pe, 1) } : { v: null, t: "n/a", title: "Needs a market cap and positive profit" },
@@ -80,7 +88,7 @@ export default async function PartsPage({ searchParams }: { searchParams: Promis
     };
   });
   const rejected = d.parts.flatMap((p) => p.rejected.map((r) => ({ name: r.name, part: p.name, note: r.triage_note || r.triage_what || "" })));
-  const withTk = d.companies.filter((c) => c.tickers.length).length;
+  const withTk = d.companies.filter(partsHasListing).length;
   const edgarNamed = companyRows.filter((r) => r.f?.edgar).length;
   return (
     <div>

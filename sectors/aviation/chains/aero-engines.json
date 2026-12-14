@@ -1,7 +1,7 @@
 {
  "chain": "aero-engines",
  "title": "Large commercial jet engines (GE90 and GE9X on the Boeing 777 and 777X, with the CF6-80 and CFM LEAP for context) from the engine down to superalloys, titanium, carbon fibre, ceramics, coatings and their equipment, including the aftermarket (overhauls and life-limited parts)",
- "updated": "2026-12-11",
+ "updated": "[note kept private]",
  "end_demand": [
   {
    "metric": "GE Aerospace commercial engine unit sales, first nine months 2026",
@@ -812,15 +812,7 @@
     "value": "Unknown. No primary source gives blades per year. Qualitatively constrained: Howmet and PCC about 80% of critical casting capacity (hypothesis); Howmet over 50% global share of industrial-gas-turbine blades (CEO, Q2 2026 call, secondary).",
     "class": "unknown",
     "basis": "No capacity figure found within search limits.",
-    "sources": [
-     {
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-      "says": "Howmet market share above 50% globally for turbine blades in industrial gas turbines; supply chain still stretched.",
-      "class": "hypothesis",
-      "date": "2026-08-13",
-      "source_type": "news"
-     }
-    ]
+    "sources": []
    },
    "expansions": [
     {
@@ -1764,20 +1756,6 @@
      },
      "status": "announced",
      "capex": "about $300M (press)",
-     "class": "hypothesis"
-    },
-    {
-     "company": "Ga Telesis",
-     "what": "Expanded GE90 repair capability",
-     "source": {
-      "url": "https://avitrader.com/2026/06/10/ga-telesis-expands-ge90-repair-capability/",
-      "says": "Ga Telesis expands GE90 repair capability (headline only).",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026-06-10"
-     },
-     "status": "announced",
-     "timing": "2026-06",
      "class": "hypothesis"
     },
     {
@@ -3240,13 +3218,6 @@
       "class": "verified",
       "source_type": "sec_filing",
       "date": "2026-02-27"
-     },
-     {
-      "url": "https://www.barchart.com/story/news/1482241/hxl-q1-deep-dive-commercial-aerospace-recovery-drives-operating-leverage-guidance-held-amid-mixed-oem-trends",
-      "says": "Hexcel has 14 carbon-fibre lines in Salt Lake City, four idled; two restarted, a third early, and another to be ready for 2027 rate increases.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
      }
     ]
    },
@@ -3254,33 +3225,9 @@
     "value": "Unknown. No source gives fan blade or fan case units per year. The only capacity figures found relate to carbon fibre: Hexcel's 14 lines at Salt Lake City, with four idle at the time of its 2026 reports.",
     "class": "unknown",
     "basis": "Not disclosed in filings found. GE, Safran and Albany do not publish blade output. The LEAP production rate is the effective demand and is not stated here.",
-    "sources": [
-     {
-      "url": "https://www.barchart.com/story/news/1482241/hxl-q1-deep-dive-commercial-aerospace-recovery-drives-operating-leverage-guidance-held-amid-mixed-oem-trends",
-      "says": "Salt Lake City: 14 carbon-fibre lines, four idled, restarting in 2026.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     }
-    ]
+    "sources": []
    },
    "expansions": [
-    {
-     "company": "Hexcel",
-     "what": "Restarting idled carbon-fibre lines at Salt Lake City (14 lines in total, four idle), plus one more line for 2027 rates",
-     "capacity_added": "Not stated",
-     "capex": "Described as minimal capex and included in 2026 guidance (news summary)",
-     "timing": "2026-2027",
-     "status": "under_construction",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://www.barchart.com/story/news/1482241/hxl-q1-deep-dive-commercial-aerospace-recovery-drives-operating-leverage-guidance-held-amid-mixed-oem-trends",
-      "says": "Two lines restarted, third early, another ready for 2027 rate increases.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     }
-    },
     {
      "company": "Mitsubishi Chemical",
      "what": "Roughly doubling high-end carbon-fibre capacity at Tokai (Japan) and Sacramento (California), phased 2025-2027, using existing facilities",
@@ -3373,18 +3320,6 @@
       "class": "verified",
       "source_type": "sec_filing",
       "date": "2026-10-29"
-     }
-    },
-    {
-     "claim": "Hexcel carbon-fibre lines had been idled and were being brought back ahead of 2027 rate increases, which suggests fibre supply is not tight today but would tighten at higher rates.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source": {
-      "url": "https://www.barchart.com/story/news/1482241/hxl-q1-deep-dive-commercial-aerospace-recovery-drives-operating-leverage-guidance-held-amid-mixed-oem-trends",
-      "says": "Idled carbon-fibre lines in Salt Lake City being restarted for 2026-2027 rate increases.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
      }
     }
    ],
@@ -4713,7 +4648,7 @@
     ]
    },
    "capacity": {
-    "value": "Global aerospace-grade VIM capacity not found. Known: Carpenter operates 7 VIM furnaces today (8-K investor deck); ATI VIM sites at Monroe/Bakers NC, Richland WA and Lockport NY; ATI's new melt assets target a $350M revenue run rate by mid-2028.",
+    "value": "[note kept private]",
     "class": "unknown",
     "basis": "Only company-level figures; no independent total and no per-maker tonnage except planned additions of ~9,000 t each at ATI and Carpenter.",
     "sources": [
@@ -4803,15 +4738,7 @@
     "requirements": "Each melter and each alloy is approved by the engine OEM (GE, Rolls-Royce, Pratt & Whitney, Safran) and by the foundry or forge that buys it. New furnaces require melt-practice approval and test heats on each alloy; each alloy is qualified separately. Carpenter summaries say most qualifications on its new furnace are achieved by about 2030, i.e. 2-3 years after commissioning.",
     "lead_time": "Furnace order to production roughly 2-3 years (ATI furnace start-up 2H 2027; Carpenter commissioning early fiscal 2028), then 1-3 years for customer approvals.",
     "class": "hypothesis",
-    "sources": [
-     {
-      "url": "https://www.zacks.com/stock/news/2873699/can-crss-brownfield-expansion-project-fuel-long-term-growth",
-      "says": "Carpenter commissioning early fiscal 2028; most qualifications achieved by 2030 (secondary summary)",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026"
-     }
-    ]
+    "sources": []
    },
    "substitutes": [
     {
@@ -4831,18 +4758,6 @@
     }
    ],
    "shortage_evidence": [
-    {
-     "claim": "ATI said specialty nickel and related materials demand rose sharply, with new melting assets about 80% under contract before start-up; long-term agreements in place with most major aerospace OEMs.",
-     "class": "management_projection",
-     "date": "2026-02-03",
-     "source": {
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/03/ati-ati-q4-2025-earnings-call-transcript",
-      "says": "Q4 2025 call: VIM fleet +25%, $350M run rate by mid-2028, ~80% contracted (as summarised in search results)",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-02-03"
-     }
-    },
     {
      "claim": "ATI states it has long-term agreements with most major aerospace OEMs.",
      "class": "verified",
@@ -4880,20 +4795,7 @@
      }
     }
    ],
-   "pricing_power": [
-    {
-     "claim": "Capacity is being pre-sold under long-term agreements before new furnaces start, which indicates suppliers can secure volume and price commitments; no explicit price-increase figures found.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source": {
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/03/ati-ati-q4-2025-earnings-call-transcript",
-      "says": "~80% of new melt output under contract (search summary)",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-02-03"
-     }
-    }
-   ],
+   "pricing_power": [],
    "terminal": {
     "is_terminal": false
    },
@@ -6251,13 +6153,6 @@
       "date": "2026-10-21",
       "says": "Commercial Aerospace sales increased $44.5 million or 19.3% in Q3 2026; nine-month net sales $1,210.6 million, up 7.9%.",
       "class": "verified"
-     },
-     {
-      "url": "https://www.nasdaq.com/articles/hexcel-q2-earnings-call-highlights",
-      "source_type": "news",
-      "date": "2026",
-      "says": "Hexcel to restart an additional idle carbon-fibre line in Salt Lake City to be ready for 2027 rate increases.",
-      "class": "hypothesis"
      }
     ]
    },
@@ -6266,13 +6161,6 @@
     "class": "hypothesis",
     "basis": "All figures from search snippets, not opened primary documents.",
     "sources": [
-     {
-      "url": "https://www.nasdaq.com/articles/hexcel-q2-earnings-call-highlights",
-      "source_type": "news",
-      "date": "2026",
-      "says": "Of 14 lines in Salt Lake City, four were idled; two restarted.",
-      "class": "hypothesis"
-     },
      {
       "url": "https://www.mordorintelligence.com/industry-reports/aerospace-carbon-fiber-market",
       "source_type": "industry_report",
@@ -6283,22 +6171,6 @@
     ]
    },
    "expansions": [
-    {
-     "company": "Hexcel",
-     "what": "Restart of idled carbon-fibre lines at Salt Lake City (4 of 14 idled; 2 restarted, 1 more early, 1 more for 2027)",
-     "capex": "Minimal per company; costs in 2026 guidance",
-     "timing": "2026-2027",
-     "status": "under_construction",
-     "capacity_added": "unknown",
-     "class": "hypothesis",
-     "source": {
-      "url": "https://www.nasdaq.com/articles/hexcel-q2-earnings-call-highlights",
-      "source_type": "news",
-      "date": "2026",
-      "says": "Restart idle lines, minimal capex.",
-      "class": "hypothesis"
-     }
-    },
     {
      "company": "Mitsubishi Chemical",
      "what": "Phased carbon-fibre capacity increase in Japan and US, Dec 2025 decision, 2025-2027 (doubling figure unverified)",
@@ -6364,18 +6236,6 @@
     }
    ],
    "shortage_evidence": [
-    {
-     "claim": "Hexcel is restarting mothballed carbon-fibre lines and hiring to meet widebody demand and 2027 rate increases; says higher A350 rates could require extra investment.",
-     "class": "hypothesis",
-     "date": "2026",
-     "source": {
-      "url": "https://www.nasdaq.com/articles/hexcel-q2-earnings-call-highlights",
-      "source_type": "news",
-      "date": "2026",
-      "says": "Restart carbon-fibre line idle since pandemic; hire in H2 for 2027 rate increases.",
-      "class": "hypothesis"
-     }
-    },
     {
      "claim": "Teijin temporarily shut its Greenwood, South Carolina carbon-fibre plant in early 2026 on weak aerospace demand and Chinese competition, i.e. not an overall shortage: non-Hexcel capacity is partly idle.",
      "class": "hypothesis",
@@ -6695,15 +6555,7 @@
     "requirements": "Cores are qualified as part of the blade casting process with the engine OEM (GE, Pratt & Whitney, Rolls-Royce, Safran) via process specifications, first-article inspection and often CT scanning; a change of core supplier, material or die usually triggers casting requalification. Merchant core vendors need OEM or caster approval plus precision tooling. Timelines below are hypothesis.",
     "lead_time": "Hypothesis: 12-24 months to qualify a new core source for a flight-critical blade; die and equipment lead times commonly many months. Howmet management said new capacity commitments made in Aug 2026 would produce capacity around Aug 2028 because of equipment lead times (search snippet).",
     "class": "hypothesis",
-    "sources": [
-     {
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-      "says": "Howmet Q2 2026 call; search summary says commitments made in Aug 2026 produce capacity around Aug 2028 due to equipment lead times (not opened).",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-08-13"
-     }
-    ]
+    "sources": []
    },
    "substitutes": [
     {
@@ -9340,39 +9192,14 @@
    "demand_growth_2030": {
     "value": "Unknown for aero CMC use. It follows CMC furnace builds (GE LEAP and GE9X CMC ramp). The wider isotropic graphite market is driven by semiconductor and SiC wafer demand.",
     "class": "unknown",
-    "basis": "No primary source found. Search snippets from market-research aggregators gave conflicting market sizes, so they were not used."
+    "basis": "[note kept private]"
    },
    "capacity": {
     "value": "Unknown. No maker capacity figures were found in primary sources.",
     "class": "unknown",
     "basis": "SEC full-text search returned no maker filings. The web search returned only aggregator reports."
    },
-   "expansions": [
-    {
-     "company": "Mersen",
-     "what": "Isostatic graphite production at Columbia, Tennessee, aimed at semiconductor uses, plus extruded capacity",
-     "status": "unknown",
-     "source": {
-      "url": "https://www.mordorintelligence.com/industry-reports/special-graphite-market",
-      "says": "Aggregator snippet says Mersen started isostatic graphite production in Columbia, Tennessee. Not confirmed against a Mersen release.",
-      "class": "hypothesis",
-      "source_type": "industry_report"
-     },
-     "class": "hypothesis"
-    },
-    {
-     "company": "Toyo Tanso",
-     "what": "Expansion of SiC and TaC coated graphite and high-purity processing in the US, Italy and China",
-     "status": "unknown",
-     "source": {
-      "url": "https://www.marketresearch.com/APO-Research-Inc-v4273/Global-Semiconductor-Isotropic-Graphite-Outlook-41356992",
-      "says": "Aggregator snippet. Not confirmed against a company release.",
-      "class": "hypothesis",
-      "source_type": "industry_report"
-     },
-     "class": "hypothesis"
-    }
-   ],
+   "expansions": [],
    "qualification": {
     "requirements": "Ash and metal impurity limits, density, grain size and thermal expansion set by the furnace builder and CMC producer. Hot-zone changes are controlled inside the CMC process qualification, so a new graphite grade requires furnace run requalification (hypothesis).",
     "class": "hypothesis",
@@ -10500,17 +10327,6 @@
    ],
    "pricing_power": [
     {
-     "claim": "Zircon sand prices in China rose about 4.3% month on month in July 2026 amid reduced Iluka output (Iluka Q2 zircon sand output down 30% year on year per the article).",
-     "source": {
-      "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-zircon-sand-prices-continue-to-rise-amid-tightening-supply-43929",
-      "says": "Chinese zircon sand prices up on tightening supply; Iluka output down sharply in Q2 2026 (search summary).",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026-08"
-     },
-     "class": "hypothesis"
-    },
-    {
      "claim": "Weakening demand in China ceramics and rising Chinese domestic zircon production are adding to global supply, per Tronox 10-K.",
      "source": {
       "url": "https://www.sec.gov/Archives/edgar/data/1530804/000153080426000006/trox-20251231.htm",
@@ -11632,7 +11448,7 @@
    ],
    "pricing_power": [
     {
-     "claim": "Producers benefit from price rises of [withheld] in 2025 with output flat, but Chinese small-producer discounting in 2026 shows pricing power is uneven.",
+     "claim": "[note kept private]",
      "source": {
       "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
       "says": "Prices up 78-90% in 2025 with output up 1%.",
@@ -12787,15 +12603,7 @@
     "value": "Unknown. No verified aggregate or by-maker isostatic graphite capacity found in this pass. Dongfang Tanso states a 10,000 t/yr isostatic ultra-fine graphite line (search snippet).",
     "class": "hypothesis",
     "basis": "Only snippet-level figures; SEC full-text search returned zero hits for isostatic graphite, hot zone and graphite felt in 10-K/20-F/10-Q, since these makers file in Japan, France, Germany and China.",
-    "sources": [
-     {
-      "url": "https://wap.eastmoney.com/a/202609173877208538.html",
-      "says": "Fangda Carbon says its 6N-grade graphite is in batch supply to leading SiC semiconductor companies.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-09-17"
-     }
-    ]
+    "sources": []
    },
    "expansions": [
     {
@@ -13882,28 +13690,6 @@
     }
    ],
    "shortage_evidence": [
-    {
-     "claim": "Reported yttrium oxide price of about $1,150/kg outside China against about $9/kg inside China, a gap of about 128 times. Benchmark reportedly put North American yttrium oxide at about 196 times the Chinese price at the end of September 2026.",
-     "source": {
-      "url": "https://theoregongroup.com/latest-news/yttrium-oxide-x125-europe-china-heavy-rare-earth-curbs/",
-      "says": "Yttrium oxide trading at a large multiple in Europe versus China because of Chinese heavy rare earth curbs (search snippet)",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026"
-     },
-     "class": "hypothesis"
-    },
-    {
-     "claim": "China exported 934 t of yttrium oxide in Jan-Sep 2026, down 26% year on year (Kyodo customs data). Yttrium licensing from April 2025 is not covered by the suspension of the Oct 2025 measures.",
-     "source": {
-      "url": "https://www.cruxinvestor.com/posts/japans-shrinking-yttrium-stockpiles-put-a-premium-on-non-chinese-processors",
-      "says": "Japan's yttrium stockpiles are shrinking and non-Chinese processors command a premium (search snippet)",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     },
-     "class": "hypothesis"
-    },
     {
      "claim": "Exclusive report that yttrium shortages are spreading to coatings and ceramics users",
      "source": {
@@ -16942,20 +16728,6 @@
       "date": "2026-02-25"
      },
      "class": "verified"
-    },
-    {
-     "company": "Baowu Magnesium (SZSE:002182)",
-     "what": "Primary magnesium capacity rose from 100 kt (2023) to about 300 kt (end 2024) per a broker note; Anhui Qingyang about 150 kt/yr. Broker figures, not company filings; the 300 kt may include alloys.",
-     "status": "under_construction",
-     "timing": "2024-2025",
-     "source": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202503281648718666_1.PDF",
-      "says": "Dongxing Securities note via search summary: primary magnesium capacity grew from 100 kt to 300 kt.",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2025-03"
-     },
-     "class": "hypothesis"
     }
    ],
    "qualification": {
@@ -21976,7 +21748,7 @@
     "date": "2026-02-12"
    },
    "listing_check": "NYSE:HWM",
-   "corrections": "The earlier cite was a 10-Q dated 2026-10-29 for the quarter ended 2026-09-30. I did not re-open that filing. The FY2025 10-K confirms airfoils and castings. The $75B is a mid-2025 non-affiliate float figure, not a current market cap, so market_cap_usd stays null (no current stated figure found). Competitors named in the 10-K include Doncasters and Consolidated Precision Products, and I found no PCC mention in the quote."
+   "corrections": "[note kept private]"
   },
   {
    "name": "PCC Airfoils / Precision Castparts (Berkshire Hathaway)",
@@ -22011,7 +21783,7 @@
     "date": "2026-03-02"
    },
    "listing_check": "Subsidiary, not separately listed. Parent Berkshire Hathaway NYSE:BRK.A / BRK.B.",
-   "corrections": "Confirmed in the Berkshire FY2025 10-K. The 10-K does not name 'airfoils' or single-crystal. That detail stays hypothesis. Berkshire's market cap is not applicable to this node."
+   "corrections": "[note kept private]"
   },
   {
    "name": "DPC Holdings PLC (Doncasters)",
@@ -22143,19 +21915,7 @@
    },
    "listing_check": "SSE:603308 (not verified)",
    "corrections": "The source does not support the claim. Aero single-crystal qualification is unconfirmed. It is probably a gas-turbine casting maker only.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "Chinese-language search results (aggregator/forum) say Yingliu is among few firms with overseas commercial-engine single-crystal blade orders and makes directionally solidified single-crystal blades. I could not open the annual report on cninfo, so this is not confirmed, and the source on file is irrelevant.",
-    "source": {
-     "url": "https://basic.10jqka.com.cn/603308/operate.html",
-     "says": "Main products include superalloy products used in aerospace and gas turbines (aggregator snippet).",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "PTC Industries / Aerolloy",
@@ -22539,7 +22299,7 @@
     "date": "2026-03-02"
    },
    "listing_check": "Parent Berkshire Hathaway NYSE:BRK-A/BRK-B (SEC full-text search shows both tickers on the filing); PCC itself is unlisted. Not checked for any delisting.",
-   "corrections": "PCC is a wholly owned Berkshire subsidiary, so a Berkshire market cap would not describe PCC; leave null."
+   "corrections": "[note kept private]"
   },
   {
    "name": "CVD Equipment Corporation",
@@ -22550,10 +22310,10 @@
    "sec_filer": true,
    "country": "US",
    "makes": "Equipment, not CMC: sells chemical vapour infiltration (CVI) systems used by customers to make CMC for gas turbine jet engines.",
-   "position": "Small-cap supplier of CVI furnaces. The 10-K says a CVI system order came in 2022 and that aerospace CMC is a named target market.",
+   "position": "[note kept private]",
    "product_revenue_share": "unknown. The 10-K names aerospace CMC as one target market; share not found.",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover market value at 2025-06-30 exists but was not extracted",
+   "market_cap_source": "[note kept private]",
    "new_to_engine": false,
    "confidence": "high",
    "mentions_ai": "no",
@@ -22704,7 +22464,7 @@
     "source_type": "sec_filing"
    },
    "listing_check": "NYSE:HWM (confirmed by the 10-K filer record)",
-   "corrections": "The 10-K says Howmet can produce more than 90% of structural and rotating aero engine components, and that Engine Products produces rotating parts as well as structural parts. The 10-K gives about $75B as aggregate market value held by non-affiliates at the June 2025 fiscal Q2 end. That is not a stated market capitalization, so the field stays null."
+   "corrections": "[note kept private]"
   },
   {
    "name": "ATI Inc. (Allvac, ATI Forged Products incl. former Ladish)",
@@ -22776,7 +22536,7 @@
     "source_type": "sec_filing"
    },
    "listing_check": "Berkshire Hathaway (NYSE:BRK.B / BRK.A). PCC is a wholly owned subsidiary and has no listing of its own.",
-   "corrections": "The Berkshire 10-K confirms PCC makes forgings and nickel, titanium and cobalt alloys in mill forms for aerospace. The 10-K text I read does not name Wyman-Gordon, so the disk and shaft role is knowledge-based (hypothesis). Do not give a market cap for PCC. Berkshire's would be misleading.",
+   "corrections": "[note kept private]",
    "audit": {
     "date": "2026-12-11",
     "qid": "q003",
@@ -23000,7 +22760,7 @@
    "position": "Sole supplier of LEAP composite fan blades and cases; GE9X fan case supplier",
    "product_revenue_share": "Sales to Safran (primarily LEAP fan blades and cases) were about 15% of Albany's consolidated net revenue in 2025 (10-K). The GE9X case share was not found.",
    "market_cap_usd": null,
-   "market_cap_source": "Not found. No source stating market capitalization was retrieved.",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": "",
    "mentions_ai": "unknown",
    "new_to_engine": true,
@@ -23078,7 +22838,7 @@
    "position": "One of the few aerospace-grade carbon-fibre sources, with a large installed base on Airbus and Boeing programmes. Its role in specific fan blades is not confirmed.",
    "product_revenue_share": "Not isolated. Engine composites are not broken out. Commercial Aerospace sales fell 4.0% in 2025.",
    "market_cap_usd": null,
-   "market_cap_source": "Not found as a stated market capitalization. The 10-K states non-affiliate market value of [withheld] at 2025-06-30, which is a different measure.",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": "",
    "mentions_ai": "no",
    "new_to_engine": true,
@@ -23571,15 +23331,9 @@
    "corrections": "Listing wrong in this entry (shows TSE:5727 as live). Treat as subsidiary of JX Advanced Metals TSE:5016. Evidence is a trade-press snippet only (class hypothesis, correct). Only primary support found: Tronox 10-Q (2026-11-05) states ATTM, the Saudi titanium sponge plant, is a JV between AMIC and Toho Titanium; this shows sponge involvement via the JV, not Toho's own aerospace-grade output. Duplicate of the titanium-sponge entry for Toho; merge them. Confirmation 2026-12-11: makes Kroll titanium sponge and TiCl4, not this part; listed under titanium-sponge instead.",
    "class_corrections": [
     "Argus trade-press claim stays hypothesis",
-    "Delisting snippet (envalith) was hypothesis; web search of marketscreener/JPX/JX disclosures corroborates deal dated 2026-02-25, EGM approval 2026-04-24, effective 2026-06-01 (still hypothesis: pages not opened)"
+    "[note kept private]"
    ],
    "agreement_checks": [
-    {
-     "counterparty": "JX Advanced Metals (share exchange, 0.70 JX share per Toho share, effective 2026-06-01)",
-     "status": "unverified",
-     "note": "Seen only in search snippets (marketscreener, JPX delisting list, japanir.jp); not read from a primary filing here.",
-     "url": "https://www.marketscreener.com/news/jx-advanced-metals-corporation-agreed-to-acquire-remaining-50-stake-in-toho-titanium-company-limit-ce7e5fd9d989ff25"
-    },
     {
      "counterparty": "ATTM JV (AMIC, Saudi)",
      "status": "confirmed",
@@ -23739,7 +23493,7 @@
    "market_cap_usd": null,
    "mentions_ai": "unknown",
    "new_to_engine": false,
-   "position": "Large cap, one line: one of two big US aero titanium melt/forge houses.",
+   "position": "[note kept private]",
    "node_id": "titanium-mill-products",
    "found_by": [
     "research"
@@ -23982,7 +23736,7 @@
     "date": "2026-05-15"
    },
    "listing_check": "NASDAQ:RBC (10-K cover shows registrant; listing not rechecked)",
-   "corrections": "Aerospace bearing maker confirmed, but the filing does not say main shaft or GE90/GE9X; RBC's strength is airframe and engine-accessory bearings, so main shaft role is hypothesis. Market cap not stated in the filing; cover gives only the non-affiliate float at an earlier date (about $12.2 billion at Sept 26, 2025 is the filer's float figure, not market cap).",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "main shaft position: hypothesis"
    ]
@@ -24377,7 +24131,7 @@
     "date": "2026-01-29"
    },
    "listing_check": "NYSE:GE (General Electric Co, CIK 40545, still filing 10-K as of 2026-01-29)",
-   "corrections": "The 10-K confirms GE90 and CF6 as mature engines and the GE9X on the 777X. The quote 'internal shop visits, spare part sales' comes from the 10-K, though GE90-specific shop-visit revenue is not stated. Market cap not found from a stated source, so null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Keep verified for 'GE owns and services GE90, GE9X'. Do not treat 'GE90 shop visits under OEM control' as verified beyond the LATAM contract."
    ],
@@ -24397,7 +24151,7 @@
    "exchange": "NYSE",
    "cik": "0000046619",
    "sec_filer": true,
-   "makes": "FAA-approved PMA replacement parts and repairs for jet engines and components, about 20,000 PMA parts",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
@@ -24426,9 +24180,9 @@
     "date": "2025-12-22"
    },
    "listing_check": "NYSE:HEI and HEI-A (not re-verified; 10-K filed FY2025 shows it still reporting)",
-   "corrections": "Confirmed as maker of FAA-approved jet engine and aircraft component replacement parts. The 10-K text found says 'world's largest manufacturer of FAA-approved jet engine and aircraft component replacement parts, other than the original manufacturers'. The '20,000 PMA parts' and '400-550 a year' figures were not retrieved in my quotes, so mark them unverified. A GE90-specific PMA part was not shown; the claim is generic to jet engines. Market cap null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
-    "20,000 PMA parts and 400-550 PMAs per year: downgrade to hypothesis until quoted. Generic PMA maker status stays verified; GE90 relevance is hypothesis."
+    "[note kept private]"
    ],
    "audit": {
     "date": "2026-12-11",
@@ -24440,7 +24194,7 @@
      "class": "hypothesis",
      "source_type": "own_knowledge",
      "date": "2026-12-11",
-     "says": "HEICO FSG designs and makes FAA-approved PMA replacement parts and does repairs; roughly 20,000 PMA parts."
+     "says": "[note kept private]"
     }
    }
   },
@@ -24559,7 +24313,7 @@
     "date": "2026-06"
    },
    "listing_check": "Subsidiary of Deutsche Lufthansa AG, XETRA:LHA (parent listing from own knowledge, not verified). Lufthansa Technik itself is unlisted.",
-   "corrections": "Evidence is an IATA single-aisle MRO report, which is irrelevant to GE90 (a widebody engine). No GE90 capability source was found. Lufthansa Technik is a known engine MRO and Lufthansa flies GE90-powered 777Fs, but this is unsupported here. Parent market cap is not Lufthansa Technik's own value and is not stated by any source, so null.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "GE90 overhaul claim stays hypothesis; the cited IATA URL does not support it."
    ],
@@ -25197,14 +24951,7 @@
    "exchange": "NYSE",
    "country": "US",
    "makes": "By-product rhenium from molybdenum at Arizona/Chile copper operations (index entry; no SEC hit for rhenium)",
-   "evidence": [
-    {
-     "url": "https://www.finanztrends.de/rohstoff/freeport-mcmoran/news/rhenium-eines-seltensten-metalle-als-gewinnturbo-fuer-bergbau-konzerne/",
-     "says": "Promotional article linking Freeport to rhenium profit upside (snippet)",
-     "class": "hypothesis",
-     "source_type": "news"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "new_to_engine": true,
    "market_cap_usd": null,
@@ -25218,12 +24965,7 @@
    "cik": "0000831259",
    "sec_filer": true,
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.finanztrends.de/rohstoff/freeport-mcmoran/news/rhenium-eines-seltensten-metalle-als-gewinnturbo-fuer-bergbau-konzerne/",
-    "says": "Promotional article linking Freeport to rhenium (snippet only). The SEC full-text search found no Freeport rhenium sale. My knowledge: Freeport's Arizona moly roasting historically produced some rhenium, but this is not currently confirmed.",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "NYSE:FCX",
    "corrections": "No primary source. Drop as a rhenium maker until an SEC or company document shows rhenium output. Rhenium is mainly recovered from moly roasters, and Molymet and Centerra's Langeloth are the documented routes."
   },
@@ -25263,7 +25005,7 @@
     "source_type": "sec_filing",
     "date": "2026-03-23"
    },
-   "listing_check": "TSX:CG; NYSE ticker unverified. The SEC lists the filer as CGAU (Centerra Gold Inc., CIK 1854640).",
+   "listing_check": "[note kept private]",
    "corrections": "The earlier 'verified' class is too generous. The quote could not be found in either exhibit. Langeloth is confirmed as a moly facility, and rhenium is not.",
    "confirmation": {
     "date": "2026-12-11",
@@ -25277,7 +25019,44 @@
      "class": "hypothesis",
      "date": "2026-12-11"
     }
-   }
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/R1.htm",
+    "ticker": "CGAU",
+    "exchange": "NYSE",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_40f.htm"
+   },
+   "securities": [
+    {
+     "ticker": "CGAU",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Shares, no par value",
+     "source": {
+      "form": "40-F",
+      "accession": "0001104659-26-033394",
+      "date": "2026-03-23"
+     }
+    }
+   ],
+   "equity_ticker": "CGAU",
+   "equity_reason": null
   },
   {
    "name": "KGHM Polska Miedz",
@@ -25364,7 +25143,7 @@
     "date": "2026-02-20"
    },
    "listing_check": "NYSE:ATI",
-   "corrections": "Quote confirmed. The 10-K gives non-affiliate market value of $12.0B at 2025-06-29, which is a stale float figure and not a market cap, so market_cap_usd stays null. The 10-K does not say hafnium is sold for superalloys."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Framatome (EDF group)",
@@ -25804,9 +25583,9 @@
   {
    "name": "Universal Stainless & Alloy Products",
    "status": "subsidiary",
-   "exchange": "Euronext Amsterdam",
-   "ticker": "APAM",
-   "parent": "Aperam (acquired 2025, per my knowledge)",
+   "exchange": null,
+   "ticker": null,
+   "parent": "Aperam S.A.",
    "cik": "0000931584",
    "sec_filer": true,
    "country": "US",
@@ -25847,8 +25626,53 @@
     "source_type": "sec_filing",
     "date": "2025-01-23"
    },
-   "listing_check": "Delisted from Nasdaq. Acquisition by Aperam S.A. completed 2025-01-23 (SEC 8-K). Parent is Aperam (Euronext Amsterdam APAM, also Luxembourg).",
-   "corrections": "Ownership claim confirmed by the 8-K. The old evidence (10-Q 2024-10-30 and 10-K 2024-03-29) predates the acquisition, so it is stale but still shows VIM/VAR melting. The listing must be corrected: the company is no longer separately listed, and it is a subsidiary of Aperam. Its product is bar and billet of premium alloys, not single-crystal master alloy."
+   "listing_check": "SEC: CIK 931584 (UNIVERSAL STAINLESS & ALLOY PRODUCTS INC); reporting: terminated 2025-02-03 (15-12G 0001193125-25-018936); equity: delisted 2025-01-23 (25-NSE 0001354457-25-000037); former ticker USAP. Merger completed 2025-01-23 (8-K items 2.01, 3.01, 5.01); now a subsidiary of Aperam S.A. (Euronext Amsterdam:APAM). In SEC's US ticker file APAM is Artisan Partners Asset Management (CIK 1517302), not this company.",
+   "corrections": "Ownership claim confirmed by the 8-K. The old evidence (10-Q 2024-10-30 and 10-K 2024-03-29) predates the acquisition, so it is stale but still shows VIM/VAR melting. The listing must be corrected: the company is no longer separately listed, and it is a subsidiary of Aperam. Its product is bar and billet of premium alloys, not single-crystal master alloy.",
+   "parent_listing": "Euronext Amsterdam:APAM",
+   "former_tickers": [
+    "USAP"
+   ],
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2025-01-23",
+    "form": "25-NSE",
+    "accession": "0001354457-25-000037",
+    "knowable_at": "2025-01-23T14:34:41.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/931584/000135445725000037/xslF25X02/primary_doc.xml",
+    "former_ticker": "USAP",
+    "security_type": "common"
+   },
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2025-02-03",
+    "form": "15-12G",
+    "accession": "0001193125-25-018936",
+    "knowable_at": "2025-02-03T14:18:13.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/931584/000119312525018936/d899690d1512g.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2024-10-30",
+     "accession": "0001437749-24-032576"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2024-10-30)"
+   },
+   "securities": [
+    {
+     "ticker": "USAP",
+     "exchange": "NASDAQ",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001354457-25-000037",
+      "date": "2025-01-23"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED"
   },
   {
    "name": "Howmet Aerospace (captive melting; main buyer)",
@@ -26080,7 +25904,7 @@
    "mentions_ai": "unknown",
    "new_to_engine": true,
    "sec_filer": false,
-   "position": "Fibre inventor and licensor; small-cap with a rare aerospace-ceramics exposure overlooked by US investors",
+   "position": "[note kept private]",
    "confidence": "medium",
    "evidence": [
     {
@@ -26359,7 +26183,7 @@
    "capacity": "Unknown",
    "market_cap_usd": null,
    "market_cap_date": null,
-   "market_cap_source": "Not a stated market capitalization. The 10-K gives only non-affiliate float value of [withheld] at 2025-06-30, so market cap stays null. Shares outstanding were 6,937,338 on 2026-03-27.",
+   "market_cap_source": "[note kept private]",
    "mentions_ai": "no",
    "qualified_with": [
     "Unnamed aerospace company (CMC for jet engines); GE not confirmed"
@@ -26868,7 +26692,7 @@
    "new_to_engine": false,
    "market_cap_usd": null,
    "product_revenue_share": "Not found; aerospace CMC is a stated growth area",
-   "position": "Small-cap equipment supplier to the EBC and CMC step (a supplier of tools, not coating)",
+   "position": "[note kept private]",
    "confidence": "high",
    "evidence": [
     {
@@ -27081,13 +26905,7 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.mordorintelligence.com/industry-reports/aerospace-carbon-fiber-market",
-    "says": "Aggregator snippet that the Greenwood SC plant was temporarily shut. It is not a primary source.",
-    "class": "hypothesis",
-    "source_type": "industry_report",
-    "date": "2026"
-   },
+   "product_evidence": null,
    "listing_check": "TSE:3401, not independently checked.",
    "corrections": "The Greenwood shutdown is unconfirmed and could mean Teijin makes less than the finder assumed.",
    "confirmation": {
@@ -27330,7 +27148,7 @@
    "makes": "Runs its own 3D weaving looms, RTM presses and cure equipment to make LEAP fan blades and cases and GE9X fan cases (user of the equipment, not a vendor).",
    "position": "Exclusive LEAP fan blade and case supplier; uses in-house 3D weaving expertise.",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": null,
    "product_revenue_share": "Sales to Safran (mainly LEAP fan blades and cases) about 15% of consolidated net revenue in 2025.",
    "mentions_ai": "unknown",
@@ -27629,7 +27447,7 @@
    "sec_filer": true,
    "new_to_engine": false,
    "makes": "Superalloy powder and VIM ingot; PCC Wyman-Gordon forges powder disks; Special Metals Corp makes alloys including powder-adjacent grades (hypothesis, my knowledge).",
-   "position": "Major forger and alloy house; owner Berkshire large cap, immaterial per-product.",
+   "position": "[note kept private]",
    "product_revenue_share": "negligible versus Berkshire",
    "evidence": [
     {
@@ -27861,8 +27679,8 @@
   {
    "name": "Amaero International (ASX:3DA)",
    "status": "public",
-   "ticker": "3DA",
-   "exchange": "ASX",
+   "ticker": "3DA / AMRO",
+   "exchange": "ASX / Nasdaq",
    "country": "Australia/US",
    "sec_filer": false,
    "new_to_engine": true,
@@ -27893,11 +27711,49 @@
     "date": "2026-11-09",
     "source_type": "sec_filing"
    },
-   "listing_check": "Nasdaq:AMRO plus ASX:3DA. Amaero Inc. (CIK 2141616) is the US filer, and its Nasdaq IPO was in October 2026. The entry's ASX-only listing is outdated.",
+   "listing_check": "[note kept private]",
    "corrections": "Amaero's own Q3 2026 release (8-K, 2026-11-09) calls it a producer of refractory and titanium alloy spherical powders for additive manufacturing and PM-HIP. It runs three EIGA atomizers with about 480 t/yr titanium and about 200 t/yr refractory capacity. The release never mentions nickel or superalloy disk powder. Wrong grade for this node. Its titanium and refractory powder may fit other nodes instead.",
    "class_corrections": [
     "The 480 t and 200 t capacity figures were hypothesis (trade-press snippet). Now verified from the company's 8-K."
-   ]
+   ],
+   "cik": "0002141616",
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453527",
+    "knowable_at": "2026-11-09T21:01:37.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/R1.htm",
+    "ticker": "AMRO",
+    "exchange": "Nasdaq",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453527",
+    "knowable_at": "2026-11-09T21:01:37.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm"
+   },
+   "securities": [
+    {
+     "ticker": "AMRO",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001193125-26-453527",
+      "date": "2026-11-09"
+     }
+    }
+   ],
+   "equity_ticker": "AMRO",
+   "equity_reason": null
   },
   {
    "name": "Park-Ohio Holdings (Erie Press Systems, Ajax/CECO/Erie Press, Ajax Tocco Magnethermic)",
@@ -28603,7 +28459,7 @@
    "new_to_engine": false,
    "mentions_ai": "no",
    "market_cap_usd": null,
-   "market_cap_source": "Gas-turbines chain index lists [withheld] around 2026-11-07; not re-verified, and USD conversion not done",
+   "market_cap_source": "[note kept private]",
    "position": "Smaller Western builder; Retech is titanium-focused",
    "product_revenue_share": "unknown; Retech is one of several divisions",
    "node_id": "vim-var-esr-furnaces",
@@ -28770,7 +28626,7 @@
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
-   "market_cap_source": "Index: [withheld] (May 2026), not re-verified",
+   "market_cap_source": "[note kept private]",
    "product_revenue_share": "unknown",
    "node_id": "vim-var-esr-furnaces",
    "found_by": [
@@ -28973,7 +28829,7 @@
     "date": "2015"
    },
    "listing_check": "TSE:5471",
-   "corrections": "Plausible aerospace special-melt steel maker; M50NiL supply today unverified. Not an SEC filer, so no filing check possible. Market cap not found.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "VAR furnace expansion from trade press (monoist, 2024-12-24) stays hypothesis"
    ],
@@ -29256,7 +29112,7 @@
     "source_type": "sec_filing",
     "date": "2026-03-20"
    },
-   "listing_check": "NASDAQ:SINT (micro-cap)",
+   "listing_check": "[note kept private]",
    "corrections": "Does not supply aerospace bearing balls; medical-focused. Drop from this node."
   },
   {
@@ -29414,7 +29270,7 @@
    "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "TSE:6924",
-   "corrections": "The vendor behind the ipros listing was never confirmed to be Iwasaki. Aggregator page only. Drop."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Ushio Inc.",
@@ -29809,19 +29665,7 @@
    "product_check": "unverified",
    "listing_check": "SZSE:000831 - not re-checked",
    "corrections": "Aggregator list only. Plausible: a southern ionic-clay separator, so yttrium is likely. No primary or SEC source.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "One profile page lists yttrium oxide among its rare-earth oxides and calls it a rare earth smelting and separation company, and a market report says China Rare Earth Group dominates yttrium separation. These are aggregator or secondary sources, not a company or filing source, and nothing confirms the [withheld]+ grade or the ionic-clay feed.",
-    "source": {
-     "url": "https://stockanalysis.com/quote/she/000831/company/",
-     "says": "Engaged in smelting, separation and processing of rare earth and trading of rare earth products (aggregator profile; yttrium oxide listed among products).",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Shenghe Resources Holding",
@@ -29889,19 +29733,7 @@
    "product_check": "unverified",
    "listing_check": "SSE:600549 - not re-checked",
    "corrections": "Knowledge only. Yttrium share unknown. Weakest of the Chinese candidates.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "Its subsidiary Golden Dragon (Jinlong) Rare Earth has about 2,000 t of high-purity rare earth oxide capacity. A weak commentary source claims 5N yttrium oxide capacity, but I found no annual report or product page naming yttrium oxide, and the cninfo filing could not be opened.",
-    "source": {
-     "url": "https://caifuhao.eastmoney.com/news/20260301110647010793380",
-     "says": "Golden Dragon has scale 5N yttrium oxide capacity for military/aerospace thermal barrier coatings (secondary commentary, not verified)",
-     "source_type": "aggregator",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
+   "confirmation": null
   },
   {
    "name": "Shin-Etsu Chemical",
@@ -30124,42 +29956,6 @@
      "url": "https://www.engineeringnews.co.za/article/neo-successfully-produces-first-heavy-rare-earths-in-estonia-2026-04-10",
      "says": "Neo commissioned a small-scale heavy rare earth solvent extraction line at Silmet producing first batches of terbium oxide and dysprosium oxide (search summary).",
      "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   }
-  },
-  {
-   "name": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
-   "status": "public",
-   "exchange": "Euronext",
-   "ticker": "SOLB or SYENS (entity holding La Rochelle not verified)",
-   "country": "France",
-   "makes": "Rare-earth separation and formulations at La Rochelle. Yttrium oxide possible.",
-   "evidence": [
-    {
-     "url": "https://rare-earth-mining.com/yttrium-producers/",
-     "says": "Not confirmed",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "heavy-rare-earth-separation-yttrium",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "not_checked",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "cannot_tell",
-    "match": "cannot_tell",
-    "reason": "Solvay lists a high-purity yttrium oxide product aimed at glass, optic and ceramic uses, but the page could not be opened here and it does not say that La Rochelle makes it. La Rochelle news is about NdPr and planned Dy/Tb separation. Solvay may be selling oxide made elsewhere or bought in.",
-    "source": {
-     "url": "https://www.solvay.com/en/product/yttrium-oxide",
-     "says": "High purity Yttrium Oxide for glass, optic and ceramic applications (from search snippet; page not opened)",
-     "source_type": "company_site",
      "class": "hypothesis",
      "date": "2026-12-11"
     }
@@ -30514,7 +30310,7 @@
   {
    "name": "Centerra Gold (Langeloth Metallurgical Facility, Pennsylvania)",
    "status": "public",
-   "exchange": "TSX/NYSE",
+   "exchange": "TSX / NYSE",
    "ticker": "CG / CGAU",
    "country": "Canada/US",
    "makes": "Ammonium perrhenate and rhenium pellets as by-product of molybdenum roasting; says it has the ability to produce and sell",
@@ -30539,7 +30335,7 @@
    "verdict": "keep_flagged",
    "cik": "0001854640",
    "product_check": "unverified",
-   "listing_check": "TSX:CG; NYSE:CGAU - not re-checked",
+   "listing_check": "[note kept private]",
    "corrections": "The source (March 2026 exhibit) says the facility has the ABILITY to produce and sell ammonium perrhenate and rhenium pellets as molybdenum by-products. That is capability language, not proof of current sales. Class verified applies to the capability statement only. I did not re-read it this pass, so flag it.",
    "confirmation": {
     "date": "2026-12-11",
@@ -30554,7 +30350,44 @@
      "date": "2026-12-11"
     },
     "recheck": "The 40-F text matches the quote. Langeloth roasts moly concentrate. It 'has the ability to produce and sell ammonium perrhenate and rhenium metal pellets' as by-products. That wording is a capability statement. It does not show rhenium is actually recovered or sold today, and the filing is for FY2023. A second search for current production was blocked by the search budget, so I could not confirm current output. The 'exact' verdict needs evidence of current production, so I give 'related' (capability only)."
-   }
+   },
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/R1.htm",
+    "ticker": "CGAU",
+    "exchange": "NYSE",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_40f.htm"
+   },
+   "securities": [
+    {
+     "ticker": "CGAU",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Shares, no par value",
+     "source": {
+      "form": "40-F",
+      "accession": "0001104659-26-033394",
+      "date": "2026-03-23"
+     }
+    }
+   ],
+   "equity_ticker": "CGAU",
+   "equity_reason": null
   },
   {
    "name": "KGHM Polska Miedz",
@@ -31075,32 +30908,6 @@
    "corrections": "Silmet produces separated rare earth oxides; Yb not confirmed. The cited evidence URL is an unrelated MP Materials-like 10-K (reemf CIK 1419806 is Rare Element Resources), wrong source for Neo."
   },
   {
-   "name": "Solvay / Syensqo (rare earth systems, La Rochelle)",
-   "status": "public",
-   "ticker": "SOLB / SYENS",
-   "exchange": "Euronext Brussels / Paris",
-   "country": "France/Belgium",
-   "makes": "Rare earth oxides and formulations; Yb2O3 unconfirmed",
-   "evidence": [
-    {
-     "url": "https://www.chemicalbook.com/Manufacturers/YTTERBIUM.htm",
-     "says": "Generic",
-     "class": "hypothesis"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "market_cap_usd": null,
-   "node_id": "ytterbium-oxide",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep_flagged",
-   "product_check": "unverified",
-   "listing_check": "Euronext Brussels:SYENS",
-   "corrections": "Rare earth business sits in Syensqo (SYENS), not Solvay (SOLB); listing field should be SYENS only. Yb2O3 unconfirmed."
-  },
-  {
    "name": "Oerlikon Metco (Oerlikon)",
    "status": "subsidiary",
    "parent": "SIX:OERL",
@@ -31148,7 +30955,9 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "Linde plc (parent) - US listing is Nasdaq:LIN since 2023, not NYSE",
-   "corrections": "Parent exchange corrected to Nasdaq (also Frankfurt). Powder maker; Yb silicate unconfirmed and likely a buyer of Yb2O3."
+   "corrections": "Parent exchange corrected to Nasdaq (also Frankfurt). Powder maker; Yb silicate unconfirmed and likely a buyer of Yb2O3.",
+   "cik": "0001707925",
+   "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
   },
   {
    "name": "Saint-Gobain Coating Solutions",
@@ -31316,8 +31125,8 @@
   {
    "name": "Atlas Critical Minerals",
    "status": "public",
-   "ticker": "JUPGF",
-   "exchange": "OTC (20-F filer)",
+   "ticker": "ATCX",
+   "exchange": "Nasdaq",
    "country": "Brazil",
    "makes": "Exploration project with Yb in resource tables; not a producer",
    "evidence": [
@@ -31339,8 +31148,48 @@
    "verdict": "drop",
    "cik": "0001684688",
    "product_check": "refuted",
-   "listing_check": "OTC (20-F filer):JUPGF",
-   "corrections": "Exploration company; a resource table entry is not production. Not a maker."
+   "listing_check": "[note kept private]",
+   "corrections": "Exploration company; a resource table entry is not production. Not a maker.",
+   "former_tickers": [
+    "JUPGF"
+   ],
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-02-20",
+    "form": "20-F",
+    "accession": "0001493152-26-007592",
+    "knowable_at": "2026-02-20T21:06:21.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1684688/000149315226007592/R1.htm",
+    "ticker": "ATCX",
+    "exchange": "Nasdaq",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-02-20",
+    "form": "20-F",
+    "accession": "0001493152-26-007592",
+    "knowable_at": "2026-02-20T21:06:21.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1684688/000149315226007592/form20-f.htm"
+   },
+   "securities": [
+    {
+     "ticker": "ATCX",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "20-F",
+      "accession": "0001493152-26-007592",
+      "date": "2026-02-20"
+     }
+    }
+   ],
+   "equity_ticker": "ATCX",
+   "equity_reason": null
   },
   {
    "name": "Energy Fuels / Lynas / Iluka / MP Materials / Ucore / USA Rare Earth",
@@ -31378,8 +31227,8 @@
    "new_to_engine": false,
    "market_cap_usd": null,
    "position": "Only confirmed CVI equipment seller in SEC filings. Very small.",
-   "product_revenue_share": "Aerospace was $1.1M of $1.84M total Q1 2026 revenue (about 60%); CVI is a part of that, not split out.",
-   "capacity": "Backlog $4.7M at Mar 31 2026 (down from $19.4M earlier per map record)",
+   "product_revenue_share": "[note kept private]",
+   "capacity": "[note kept private]",
    "confidence": "high",
    "evidence": [
     {
@@ -31411,7 +31260,7 @@
     "date": "2026-03-30"
    },
    "listing_check": "Nasdaq:CVV",
-   "corrections": "10-K (filed 2026-03-30) states an aerospace order for a production CVI system to make CMCs for gas turbine jet engine parts; 10-Q says SiC CVI systems for nuclear cladding. The 14.6M figure is non-affiliate market value at 2025-06-30, not market cap; 6.94M shares x price not found, so null. Small company (revenue about 1.8M per quarter).",
+   "corrections": "[note kept private]",
    "audit": {
     "date": "2026-12-11",
     "qid": "q006",
@@ -31463,7 +31312,7 @@
     "date": "2026"
    },
    "listing_check": "Xetra:TPE",
-   "corrections": "Company product page states a CVI system for C/SiC and SiC/SiC. Listing Xetra TPE (Prime Standard) is as I know it; not re-verified for 2025-2026 events. Market cap not found."
+   "corrections": "[note kept private]"
   },
   {
    "name": "SECO/WARWICK S.A.",
@@ -32688,7 +32537,7 @@
    "country": "US",
    "makes": "Makes its own PAN precursor from acrylonitrile and spins it into carbon fibre for aerospace prepreg (in-house, not merchant).",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover gives non-affiliate market value USD 4.49bn at 2025-06-30, which is not total market cap",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": null,
    "mentions_ai": "no",
    "new_to_engine": false,
@@ -32867,22 +32716,7 @@
    "mentions_ai": "no",
    "product_revenue_share": "Unknown; carbon fibre likely small versus tyre cord, aramid, steel cord (hypothesis)",
    "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.hankyung.com/article/2025051909501",
-     "says": "HS Hyosung Advanced Materials invested in Trillium, which developed eco-friendly carbon fibre; bio-acrylonitrile polymerised into 100% bio PAN (search snippet)",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025-05-19"
-    },
-    {
-     "url": "https://www.inews24.com/view/1540471",
-     "says": "Carbon fibre capacity 6,500 t to 14,000 t by end 2025; 24,000 t by 2028 (search snippet)",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2025"
-    }
-   ],
+   "evidence": [],
    "node_id": "pan-precursor-acrylonitrile",
    "found_by": [
     "research"
@@ -33599,15 +33433,7 @@
    "makes": "Isostatic graphite incl. 6N-grade; C/C composites via Chengdu Fangda Carbon-Carbon subsidiary",
    "new_to_engine": false,
    "mentions_ai": "unknown",
-   "evidence": [
-    {
-     "url": "https://wap.eastmoney.com/a/202609173877208538.html",
-     "says": "6N-grade graphite in batch supply to leading SiC semiconductor companies (H1 2026 results call).",
-     "class": "hypothesis",
-     "source_type": "news",
-     "date": "2026-09-17"
-    }
-   ],
+   "evidence": [],
    "confidence": "medium",
    "node_id": "graphite-hot-zones-cvi",
    "found_by": [
@@ -33615,13 +33441,7 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://wap.eastmoney.com/a/202609173877208538.html",
-    "says": "News on 6N graphite supply to SiC makers; not hot-zone or aero specific",
-    "class": "hypothesis",
-    "source_type": "news",
-    "date": "2026-09-17"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:600516"
   },
   {
@@ -33797,7 +33617,7 @@
    "makes": "Isothermal forging dies of molybdenum and TZM for aerospace jet-engine disk presses, plus TZM plate, molybdenum and tungsten products (CMC division). Fully integrated in Maine.",
    "new_to_engine": true,
    "market_cap_usd": null,
-   "market_cap_source": "Not found. IPO 2026-04-23 at [withheld] per share ([withheld] shares); share count for market cap not read.",
+   "market_cap_source": "[note kept private]",
    "product_revenue_share": "Not disclosed. CMC division grew 30.2% in H1 2026 with dies named as a driver. Dies are a part of CMC, not a stated percentage.",
    "mentions_ai": "no",
    "position": "Only U.S.-owned and U.S.-based maker of tungsten and molybdenum products; named in the map as the die supplier.",
@@ -33989,7 +33809,7 @@
    "status": "public",
    "ticker": "6217",
    "exchange": "TSE",
-   "makes": "Air-jet and water-jet looms. Small-cap loom maker, with weaving machines as its core business. Not confirmed for aerospace.",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://compositesworld.com/articles/albany-engineered-composites-weaving-the-future-in-3-d",
@@ -34171,15 +33991,7 @@
    "exchange": "SZSE",
    "country": "China",
    "makes": "Primary magnesium by Pidgeon process (integrated from dolomite to alloy)",
-   "evidence": [
-    {
-     "url": "https://pdf.dfcfw.com/pdf/H3_AP202503281648718666_1.PDF",
-     "says": "Broker note: primary magnesium capacity 100 kt (2023) to 300 kt (end 2024); Qingyang 150 kt/yr; 2025 revenue about CNY 9.9bn, small net loss.",
-     "class": "hypothesis",
-     "source_type": "industry_report",
-     "date": "2025-03"
-    }
-   ],
+   "evidence": [],
    "confidence": "medium",
    "new_to_engine": true,
    "mentions_ai": "no",
@@ -34709,7 +34521,7 @@
     "date": "2026-03-02"
    },
    "listing_check": "Not separately listed; subsidiary of Berkshire Hathaway (NYSE:BRK.A/BRK.B)",
-   "corrections": "Quote is general (castings, forgings); single-crystal airfoils and CMC claims need a PCC source. Do not attribute Berkshire market cap to PCC.",
+   "corrections": "[note kept private]",
    "audit": {
     "date": "2026-12-11",
     "qid": "q001",
@@ -34723,7 +34535,9 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
      "says": "Berkshire 10-Q: industrial products group includes complex metal components for aerospace, power and industrial markets (Precision Castparts Corp.)."
     }
-   }
+   },
+   "cik": "0001067983",
+   "cik_basis": "same issuer as another row: its name is that of the row 'Precision Castparts Corp. (PCC Airfoils)' (aero-engines/ceramic-cores-aero), which carries CIK 1067983"
   },
   {
    "name": "DPC Holdings PLC (Doncasters)",
@@ -34760,51 +34574,6 @@
     "date": "2026-11-12"
    },
    "listing_check": "NYSE:DPC per the 10-Q filer record; IPO details not re-checked"
-  },
-  {
-   "name": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
-   "status": "public",
-   "ticker": "GE",
-   "exchange": "NYSE",
-   "makes": "Captive HPT components; CPP (private) makes castings and sub-assemblies, GE signed to buy for $11.75B",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
-     "says": "signed an agreement to acquire CPP, a leading manufacturer of highly engineered castings",
-     "class": "verified",
-     "date": "2026-10-20",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "high",
-   "new_to_engine": false,
-   "node_id": "mod-hpt",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "correct",
-    "match": "exact",
-    "reason": "The GE 10-K shows GE designs, develops and manufactures jet engines and turbines and works on the GE9X and GEnx HPT blade. GE makes HPT hardware in-house for its own engines. CPP is only a pending acquisition, so the claim holds for GE itself, not CPP.",
-    "source": {
-     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-     "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
-     "source_type": "sec_filing",
-     "class": "verified",
-     "date": "2026-12-11"
-    },
-    "recheck": "I opened the GE 10-K (FY2025) and it contains the quoted GEnx HPT blade text: the blade improved time-on-wing over 2.5 times and passed 4,000 cycles in Nov 2025. It also describes next-gen HPT blade dust testing for RISE. GE describes itself as designing, developing and manufacturing jet engines, and Avio Aero as making turbines for its P&AT business. GE-branded HPT blades are GE's own product, so the claim holds for GE itself. CPP is a pending acquisition and I did not verify it, so that part adds nothing. The filing does not explicitly say HPT blades are made in-house; that rests on GE's own-product framing."
-   },
-   "product_check": "confirmed",
-   "product_evidence": {
-    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
-    "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
-    "source_type": "sec_filing",
-    "class": "verified",
-    "date": "2026-12-11"
-   }
   },
   {
    "name": "Chromalloy",
@@ -35171,13 +34940,7 @@
    "exchange": "SSE",
    "country": "China",
    "makes": "Single-crystal/DS blades for gas turbines (Siemens Energy F/H-class); aero not confirmed",
-   "evidence": [
-    {
-     "url": "https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o",
-     "says": "2026 Chinese comparative review of gas turbine blade suppliers (snippet only)",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "medium",
    "new_to_engine": false,
    "node_id": "mod-hpt",
@@ -35186,29 +34949,10 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.cls.cn/detail/2468982",
-    "says": "Ample gas turbine orders; participates in domestic gas turbine blade development.",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "SSE:603308",
    "corrections": "Duplicate entry (two records, same company); merge. Aero engine blades only from snippets.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Yingliu casts directionally solidified and single-crystal turbine blades for heavy gas turbines (Siemens Energy F/H class, Baker Hughes) and supplies aero casings and blades for domestic commercial engines. No source shows an HPT module for GE90/GE9X; it makes blades only, not the module.",
-    "source": {
-     "url": "https://stock.10jqka.com.cn/20260909/c679742777.shtml",
-     "says": "Annual report: sole China supplier of Siemens Energy F/H-class heavy gas turbine turbine blades; aero casings and blades delivered for domestic large-aircraft engines (search summary, not opened)",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Single-crystal/DS turbine blades for gas turbines and some aero blades and casings",
-    "better_node": "sx-turbine-blades-aero"
-   }
+   "confirmation": null
   },
   {
    "name": "Wanze Co (Wanze Shares) / 万泽股份",
@@ -35217,13 +34961,7 @@
    "exchange": "SZSE",
    "country": "China",
    "makes": "High-temperature alloys and precision-cast blades (Chinese secondary listing, from search snippet)",
-   "evidence": [
-    {
-     "url": "https://xueqiu.com/1407092006/361775339",
-     "says": "Listed as superalloy and precision-cast blade supplier among domestic gas-turbine companies; secondary compilation, not verified",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "new_to_engine": true,
    "node_id": "mod-hpt",
@@ -35255,34 +34993,14 @@
    "exchange": "SSE",
    "country": "China",
    "makes": "Gas turbine and aero engine blades, per Cailian snippet",
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2468982",
-     "says": "Yingliu has ample gas turbine orders and takes part in several domestic gas turbine blade developments",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "medium",
    "node_id": "mod-hpt",
    "found_by": [
     "research"
    ],
    "verdict": "keep_flagged",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Yingliu makes superalloy blades and casings for aero engines and gas turbines, and reportedly won overseas single-crystal blade orders. That is the blade casting part, not the HPT module of GE90/GE9X. Evidence is secondary (research notes, news).",
-    "source": {
-     "url": "https://www.cls.cn/detail/2468982",
-     "says": "Yingliu has ample gas turbine orders and takes part in several domestic gas turbine blade developments.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Superalloy turbine blades (including single-crystal for overseas engines) and casings for aero engines and gas turbines",
-    "better_node": "sx-turbine-blades-aero"
-   },
+   "confirmation": null,
    "corrections": "Confirmation 2026-12-11: makes Superalloy turbine blades (including single-crystal for overseas engines) and casings for aero engines and gas turbines, not this part; listed under sx-turbine-blades-aero instead."
   },
   {
@@ -35292,13 +35010,7 @@
    "exchange": "SZSE",
    "country": "China",
    "makes": "Superalloy materials (mainly wrought) and castings for aero engines and gas turbines",
-   "evidence": [
-    {
-     "url": "https://xueqiu.com/1407092006/361775339",
-     "says": "Listed as specialty-metals maker whose products can serve gas turbine blades; secondary compilation",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "new_to_engine": true,
    "node_id": "mod-hpt",
@@ -35307,29 +35019,10 @@
    ],
    "verdict": "keep_flagged",
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://xueqiu.com/1407092006/361775339",
-    "says": "Compilation only.",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
+   "product_evidence": null,
    "listing_check": "SZSE:300855",
    "corrections": "Mainly wrought and cast superalloy material; HPT blade role unverified.",
-   "confirmation": {
-    "date": "2026-12-11",
-    "verdict": "partly",
-    "match": "related",
-    "reason": "Reports describe Tunan as a maker of wrought and cast superalloy (master alloy, bar, tube, wire) and large thin-wall investment-cast casings. Its flagship is the casing. Searches found no clear single-crystal HPT blade, vane or disk product, so the HPT module claim is not supported.",
-    "source": {
-     "url": "https://cj.sina.com.cn/articles/view/1698921891/65437da30010216ba",
-     "says": "Core product is precision-cast casings; full chain from melting to bar/tube/wire and castings. No single-crystal blade product found.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    },
-    "related_product": "Wrought and cast superalloy materials and large precision-cast engine casings",
-    "better_node": "superalloy-melt-stock"
-   }
+   "confirmation": null
   },
   {
    "name": "AECC Aero Science & Technology / AECC Aviation Power (Chinese state aero-engine group)",
@@ -35773,29 +35466,6 @@
    }
   },
   {
-   "name": "Rolls-Royce / Pratt & Whitney (RTX)",
-   "status": "public",
-   "makes": "Own compressors for competing engines; not GE90/GE9X; RTX disclosed HPC part retirements.",
-   "exchange": "NYSE",
-   "ticker": "RTX",
-   "evidence": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
-     "says": "HPC parts from affected raw material to be inspected or retired.",
-     "class": "verified",
-     "date": "2026-02-06",
-     "source_type": "sec_filing"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "node_id": "mod-compressor",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "not_checked"
-  },
-  {
    "name": "Woodward, Inc.",
    "status": "public",
    "exchange": "NASDAQ",
@@ -35808,7 +35478,7 @@
    "position": "Dominant fuel-system supplier for GE large engines",
    "confidence": "high",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover states non-affiliate market value $18.8B at 2026-03-31 (not stated as market capitalization)",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": null,
    "mentions_ai": "unknown",
    "agreements": [
@@ -36025,7 +35695,7 @@
    "sec_filer": true,
    "makes": "Pressure sensors for aircraft engine control (Crane Aerospace & Electronics, incl. Crane Electronics)",
    "market_cap_usd": null,
-   "market_cap_source": "10-K states non-affiliate market value $9.27B at 2025-06-30 at $189.89/share (not stated as market cap)",
+   "market_cap_source": "[note kept private]",
    "market_cap_date": null,
    "mentions_ai": "unknown",
    "product_revenue_share": "Unknown; aerospace and electronics is a segment, engine pressure sensors a part",
@@ -36082,10 +35752,10 @@
   },
   {
    "name": "Servotronics, Inc. (acquired by TransDigm July 2025)",
-   "status": "subsidiary",
-   "parent": "NYSE:TDG (TransDigm Group)",
-   "exchange": "NYSE",
-   "ticker": "TDG",
+   "status": "acquired",
+   "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+   "exchange": null,
+   "ticker": null,
    "country": "US",
    "new_to_engine": true,
    "makes": "Servo valves for aircraft fuel and flight control systems; ex-Nasdaq/NYSE American SVT, now delisted",
@@ -36114,7 +35784,7 @@
     "source_type": "sec_filing",
     "date": "2025-07-01"
    },
-   "listing_check": "Delisted July 2025; acquired by TransDigm (NYSE:TDG). Listing field SVT/TDG mixed up.",
+   "listing_check": "SEC: CIK 89140 (SERVOTRONICS INC /DE/); reporting: terminated 2025-07-11 (15-12G 0001193125-25-157860); equity: delisted 2025-07-01 (25-NSE 0001143313-25-000040); former ticker SVT. Acquired: TransDigm Inc., 8-K 0001193125-25-153570.",
    "corrections": "Not an independent public company. Also an 8-K dated 2025-07-01 is described as the merger agreement; the agreement is dated 2025-05-18.",
    "agreement_checks": [
     {
@@ -36123,7 +35793,53 @@
      "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525153570/d34640d8k.htm",
      "note": "Binding merger agreement; completed July 2025."
     }
-   ]
+   ],
+   "cik": "0000089140",
+   "former_tickers": [
+    "SVT"
+   ],
+   "parent_listing": "NYSE:TDG",
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2025-07-01",
+    "form": "25-NSE",
+    "accession": "0001143313-25-000040",
+    "knowable_at": "2025-07-01T16:54:05.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml",
+    "former_ticker": "SVT",
+    "security_type": "common"
+   },
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2025-07-11",
+    "form": "15-12G",
+    "accession": "0001193125-25-157860",
+    "knowable_at": "2025-07-11T12:19:28.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525157860/d90707d1512g.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2025-05-09",
+     "accession": "0001437749-25-015641"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2025-05-09)"
+   },
+   "securities": [
+    {
+     "ticker": "SVT",
+     "exchange": "NYSEAMER",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001143313-25-000040",
+      "date": "2025-07-01"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED"
   },
   {
    "name": "Triumph Group (Triumph Integrated Systems / Aerospace Systems)",
@@ -36737,7 +36453,7 @@
     "date": "2026-02-12"
    },
    "listing_check": "NYSE:BRK.B parent (correct); PCC itself private",
-   "corrections": "Parent listing right; maker is a private subsidiary; Howmet's 10-K confirms Consolidated Precision Products as an aerospace casting competitor. Market cap of Berkshire irrelevant to this part.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "verified only for CPP being a competing caster"
    ]
@@ -36884,7 +36600,7 @@
    "status": "public",
    "exchange": "NYSE American",
    "ticker": "SIF",
-   "makes": "Closed-die forgings and machined rotating and structural engine parts, small-cap.",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/ex107shultz_sifcoxofferxle.htm",
@@ -37762,9 +37478,9 @@
   },
   {
    "name": "Servotronics Inc",
-   "status": "public",
-   "ticker": "SVT",
-   "exchange": "NYSE American",
+   "status": "acquired",
+   "ticker": null,
+   "exchange": null,
    "country": "US",
    "cik": "0000089140",
    "sec_filer": true,
@@ -37787,11 +37503,57 @@
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "listing_check": "NYSE American:SVT",
+   "listing_check": "SEC: CIK 89140 (SERVOTRONICS INC /DE/); reporting: terminated 2025-07-11 (15-12G 0001193125-25-157860); equity: delisted 2025-07-01 (25-NSE 0001143313-25-000040); former ticker SVT. Acquired: TransDigm Inc., 8-K 0001193125-25-153570.",
    "corrections": "The cited sentence is generic ('technology and expertise in applications for its servo valves') and says nothing about jet engine fuel control; SEC search found no engine link.",
    "class_corrections": [
     "verified -> hypothesis for any engine claim"
-   ]
+   ],
+   "former_tickers": [
+    "SVT"
+   ],
+   "parent": "TransDigm Inc. (TransDigm Group, NYSE:TDG)",
+   "parent_listing": "NYSE:TDG",
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2025-07-01",
+    "form": "25-NSE",
+    "accession": "0001143313-25-000040",
+    "knowable_at": "2025-07-01T16:54:05.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/89140/000114331325000040/xslF25X02/primary_doc.xml",
+    "former_ticker": "SVT",
+    "security_type": "common"
+   },
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2025-07-11",
+    "form": "15-12G",
+    "accession": "0001193125-25-157860",
+    "knowable_at": "2025-07-11T12:19:28.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/89140/000119312525157860/d90707d1512g.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2025-05-09",
+     "accession": "0001437749-25-015641"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2025-05-09)"
+   },
+   "securities": [
+    {
+     "ticker": "SVT",
+     "exchange": "NYSEAMER",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0001143313-25-000040",
+      "date": "2025-07-01"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED"
   },
   {
    "name": "Kulite Semiconductor",
@@ -37884,7 +37646,9 @@
    "found_by": [
     "research"
    ],
-   "verdict": "not_checked"
+   "verdict": "not_checked",
+   "cik": "0001707925",
+   "cik_basis": "same issuer as another row: its name is that of the row 'Linde Advanced Material Technologies (Praxair Surface Technologies)' (gas-turbines/thermal-spray-equipment), which carries CIK 1707925"
   },
   {
    "name": "ALD Vacuum Technologies (AMG Critical Materials)",
@@ -39602,7 +39366,7 @@
     "date": "2026-02-18"
    },
    "listing_check": "NYSE:HUN",
-   "corrections": "Read the 10-K: Advanced Materials epoxy formulations serve aerospace and industrial adhesives and composites. Confirms aerospace-related epoxy systems; market cap not found."
+   "corrections": "[note kept private]"
   },
   {
    "name": "Hexcel Corporation",
@@ -39863,7 +39627,7 @@
     "class": "hypothesis",
     "source_type": "company_site"
    },
-   "listing_check": "Parent Nippon Steel TSE:5401 (own knowledge); the maker is a subsidiary, so market cap of the parent does not describe this business",
+   "listing_check": "[note kept private]",
    "corrections": "Epotohto is a real specialty epoxy line, but aerospace-grade use is not sourced; no page opened."
   },
   {
@@ -40356,61 +40120,6 @@
    "corrections": "Colloidal silica maker is plausible; use as an investment casting binder is unverified."
   },
   {
-   "name": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
-   "status": "public",
-   "exchange": "TSE",
-   "ticker": "JGC Holdings 1963",
-   "makes": "Cataloid silica sol (catalyst/abrasive focus); foundry use unverified",
-   "evidence": [
-    {
-     "url": "https://www.jgccc.com",
-     "says": "Not verified; candidate from own knowledge",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": true,
-   "mentions_ai": "unknown",
-   "node_id": "colloidal-silica-binders",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "keep_flagged",
-   "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.jgccc.com",
-    "says": "Unverified candidate",
-    "class": "hypothesis",
-    "source_type": "web_snippet"
-   },
-   "listing_check": "JGC Holdings TSE:1963 (parent; the maker JGC Catalysts and Chemicals is a subsidiary)",
-   "corrections": "Name is wrong: Nippon Shokubai is a separate company. Cataloid belongs to JGC Catalysts and Chemicals. Foundry use unverified. Ecolab (NYSE:ECL) 10-Q 2026-10-29 states it sells colloidal silica products, but it is a water-treatment line, no casting link."
-  },
-  {
-   "name": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
-   "status": "public",
-   "exchange": "XETRA",
-   "ticker": "EVK / MRK / WCH",
-   "makes": "Large-cap silica sol producers; investment-casting grades unverified",
-   "evidence": [
-    {
-     "url": "https://www.grace.com",
-     "says": "Not verified; own knowledge",
-     "class": "hypothesis",
-     "source_type": "web_snippet"
-    }
-   ],
-   "confidence": "low",
-   "new_to_engine": false,
-   "mentions_ai": "unknown",
-   "node_id": "colloidal-silica-binders",
-   "found_by": [
-    "research"
-   ],
-   "verdict": "not_checked"
-  },
-  {
    "name": "Lithoz GmbH",
    "status": "private",
    "country": "Austria",
@@ -40574,10 +40283,10 @@
   },
   {
    "name": "Desktop Metal, Inc.",
-   "status": "public",
+   "status": "acquired",
    "country": "US",
-   "exchange": "NYSE",
-   "ticker": "DM",
+   "exchange": null,
+   "ticker": null,
    "cik": "0001754820",
    "sec_filer": true,
    "makes": "Binder-jet and other 3D printers. It appeared in a 'ceramic 3D printing' hit. A ceramic core printer role is unverified, and its later corporate status (the Nano Dimension acquisition) is unchecked.",
@@ -40599,8 +40308,54 @@
    ],
    "verdict": "drop",
    "product_check": "unverified",
-   "listing_check": "Was NYSE:DM; no longer independently listed. Search shows Nano Dimension carries Desktop Metal litigation and transaction items in its Nov 2026 8-K; Desktop Metal's last 8-K in the search is 2025-04-02.",
-   "corrections": "Acquired by Nano Dimension and delisted. Ceramic core printer role was never read. Attribute any binder-jet capability to Nano Dimension."
+   "listing_check": "[note kept private]",
+   "corrections": "Acquired by Nano Dimension and delisted. Ceramic core printer role was never read. Attribute any binder-jet capability to Nano Dimension.",
+   "former_tickers": [
+    "DM"
+   ],
+   "parent": "Nano Dimension Ltd.",
+   "parent_listing": "Nasdaq:NNDM",
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2025-04-02",
+    "form": "25-NSE",
+    "accession": "0000876661-25-000253",
+    "knowable_at": "2025-04-02T13:27:19.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000087666125000253/xslF25X02/primary_doc.xml",
+    "former_ticker": "DM",
+    "security_type": "common"
+   },
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2025-04-14",
+    "form": "15-12G",
+    "accession": "0001213900-25-031294",
+    "knowable_at": "2025-04-14T11:32:00.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754820/000121390025031294/ea023789501-1512g_desktop.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2024-10-31",
+     "accession": "0001558370-24-013999"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2024-10-31)"
+   },
+   "securities": [
+    {
+     "ticker": "DM",
+     "exchange": "NYSE",
+     "listing": "delisted",
+     "security_type": "common",
+     "title": "Class A Common Stock",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000253",
+      "date": "2025-04-02"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED"
   },
   {
    "name": "Tethon 3D",
@@ -41459,7 +41214,9 @@
      "source_type": "own_knowledge",
      "says": "Praxair Surface Technologies (now Linde AMT) sells MCrAlY powders and coatings; Linde plc is listed on Nasdaq since 2023. Not checked in a primary source this session."
     }
-   }
+   },
+   "cik": "0001707925",
+   "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
   },
   {
    "name": "Hoganas",
@@ -41552,7 +41309,9 @@
    "verdict": "keep_flagged",
    "product_check": "unverified",
    "listing_check": "NYSE:CW (parent)",
-   "corrections": "Coater, not powder maker; source is a Linde exhibit and irrelevant."
+   "corrections": "Coater, not powder maker; source is a Linde exhibit and irrelevant.",
+   "cik": "0000026324",
+   "cik_basis": "same issuer as another row: its name is that of the row 'Curtiss-Wright Surface Technologies' (gas-turbines/thermal-spray-equipment), which carries CIK 26324"
   },
   {
    "name": "Bodycote",
@@ -41847,7 +41606,9 @@
    "corrections": "Parent listing is NASDAQ:LIN, not NYSE (Linde plc moved to Nasdaq in 2023, from my knowledge). Check whether the surface-technology business was divested.",
    "class_corrections": [
     "The evidence cited is the wrong company's page."
-   ]
+   ],
+   "cik": "0001707925",
+   "cik_basis": "same issuer as another row: it names the company of the row 'Linde Advanced Material Technologies (formerly Praxair Surface Technologies)' (aero-engines/tbc-bond-coatings-aero), which carries CIK 1707925"
   },
   {
    "name": "SCI Engineered Materials",
@@ -41933,8 +41694,8 @@
   {
    "name": "Amaero Inc.",
    "status": "public",
-   "ticker": "AMRO",
-   "exchange": "NASDAQ (also ASX)",
+   "ticker": "AMRO / 3DA",
+   "exchange": "Nasdaq / ASX",
    "makes": "In-house titanium and refractory powder sieving system; atomized powder producer (titanium and refractory, not nickel disk alloy). Captive process.",
    "evidence": [
     {
@@ -41963,8 +41724,45 @@
     "source_type": "sec_filing",
     "date": "2026-11-09"
    },
-   "listing_check": "NASDAQ (also ASX):AMRO",
-   "corrections": "Buyer or user of sieving equipment, not a maker. Wrong alloy family."
+   "listing_check": "[note kept private]",
+   "corrections": "Buyer or user of sieving equipment, not a maker. Wrong alloy family.",
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453527",
+    "knowable_at": "2026-11-09T21:01:37.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/R1.htm",
+    "ticker": "AMRO",
+    "exchange": "Nasdaq",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-09",
+    "form": "10-Q",
+    "accession": "0001193125-26-453527",
+    "knowable_at": "2026-11-09T21:01:37.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526453527/ck0002141616-20260930.htm"
+   },
+   "securities": [
+    {
+     "ticker": "AMRO",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001193125-26-453527",
+      "date": "2026-11-09"
+     }
+    }
+   ],
+   "equity_ticker": "AMRO",
+   "equity_reason": null
   },
   {
    "name": "AMETEK (specialty metal powders; also instruments)",
@@ -42149,11 +41947,48 @@
     "date": "2026-03-23",
     "class_before": "verified"
    },
-   "listing_check": "TSX:CG; NYSE:CGAU",
+   "listing_check": "[note kept private]",
    "corrections": "Ammonium perrhenate producer, not an equipment maker. NYSE ticker CGAU is from my knowledge.",
    "class_corrections": [
     "Verified as a rhenium product capability. It does not show equipment sales; Centerra is a user of its own plant."
-   ]
+   ],
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/R1.htm",
+    "ticker": "CGAU",
+    "exchange": "NYSE",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-03-23",
+    "form": "40-F",
+    "accession": "0001104659-26-033394",
+    "knowable_at": "2026-03-23T21:04:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1854640/000110465926033394/tm261243d1_40f.htm"
+   },
+   "securities": [
+    {
+     "ticker": "CGAU",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "Common Shares, no par value",
+     "source": {
+      "form": "40-F",
+      "accession": "0001104659-26-033394",
+      "date": "2026-03-23"
+     }
+    }
+   ],
+   "equity_ticker": "CGAU",
+   "equity_reason": null
   },
   {
    "name": "ATI Inc (hafnium sponge and metal processing)",
@@ -42286,7 +42121,9 @@
     "class": "hypothesis"
    },
    "listing_check": "XETRA:LXS",
-   "corrections": "This is a consumable resin supplier, not an equipment maker."
+   "corrections": "This is a consumable resin supplier, not an equipment maker.",
+   "cik": "0001311307",
+   "cik_basis": "same issuer as another row: its research listing XETRA:LXS is a home listing of CIK 1311307 named on another row of the issuer"
   },
   {
    "name": "Ecolab (Purolite ion-exchange resins)",
@@ -42903,13 +42740,7 @@
    "country": "France",
    "makes": "Fused and sintered zirconia/alumina ceramics (ZIRPRO, Coating Solutions); VIM crucibles unverified",
    "new_to_engine": false,
-   "evidence": [
-    {
-     "url": "https://www.saint-gobain.com",
-     "says": "Large cap, one-line.",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "node_id": "vim-crucibles-refractories",
    "found_by": [
@@ -42944,13 +42775,7 @@
    "country": "Japan",
    "makes": "Alumina and zirconia fine-ceramic parts; crucibles for melting (unverified)",
    "new_to_engine": false,
-   "evidence": [
-    {
-     "url": "https://www.kyocera.com",
-     "says": "Large cap, one-line.",
-     "class": "hypothesis"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "node_id": "vim-crucibles-refractories",
    "found_by": [
@@ -43679,9 +43504,9 @@
   },
   {
    "name": "Luxfer Holdings (buyer, not a flour maker)",
-   "status": "public",
-   "ticker": "LXFR",
-   "exchange": "NYSE",
+   "status": "acquired",
+   "ticker": null,
+   "exchange": null,
    "cik": "0001096056",
    "sec_filer": true,
    "country": "UK",
@@ -43712,8 +43537,52 @@
     "source_type": "sec_filing",
     "date": "2026-02-24"
    },
-   "listing_check": "NYSE: LXFR",
-   "corrections": "Buyer of zircon sand, not a flour maker; remove from the zircon flour node."
+   "listing_check": "[note kept private]",
+   "corrections": "Buyer of zircon sand, not a flour maker; remove from the zircon flour node.",
+   "former_tickers": [
+    "LXFR"
+   ],
+   "listing_status": {
+    "status": "delisted",
+    "scope": "equity class",
+    "date": "2026-11-19",
+    "form": "25-NSE",
+    "accession": "0000876661-26-000936",
+    "knowable_at": "2026-11-19T15:47:20.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1096056/000087666126000936/xslF25X02/primary_doc.xml",
+    "former_ticker": "LXFR",
+    "security_type": "ordinary"
+   },
+   "reporting_status": {
+    "status": "terminated",
+    "date": "2026-11-30",
+    "form": "15-12G",
+    "accession": "0002077096-26-000369",
+    "knowable_at": "2026-11-30T14:39:22.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000369/ea0313423-1512g_luxfer.htm",
+    "latest_periodic": {
+     "form": "10-Q",
+     "date": "2026-10-28",
+     "accession": "0001437749-26-033797"
+    },
+    "note": "15-12G filed after the latest periodic report (10-Q 2026-10-28)"
+   },
+   "securities": [
+    {
+     "ticker": "LXFR",
+     "exchange": "NYSE",
+     "listing": "delisted",
+     "security_type": "ordinary",
+     "title": "Ordinary Shares",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-26-000936",
+      "date": "2026-11-19"
+     }
+    }
+   ],
+   "equity_ticker": null,
+   "equity_reason": "EQUITY_DELISTED"
   },
   {
    "name": "Chinese and Indian zircon processors and flour millers (e.g. Lianyungang Chemsize); IREL (India, state-owned); Sibelco (Belgium, private); Doral, Strandline (ASX:STA), Mineral Commodities (ASX:MRC), Image Resources (ASX:IMA) small Australian/African miners",
@@ -45092,7 +44961,7 @@
    "market_cap_usd": null,
    "new_to_engine": false,
    "confidence": "low",
-   "position": "Large cap.",
+   "position": "[note kept private]",
    "evidence": [
     {
      "url": "https://www.danieli.com",
@@ -45309,7 +45178,7 @@
     "source_type": "web_snippet"
    },
    "listing_check": "Warsaw: SWG",
-   "corrections": "Aggregator page only. Default to unverified.",
+   "corrections": "[note kept private]",
    "class_corrections": [
     "Hypothesis."
    ]
@@ -46045,10 +45914,10 @@
    "verdict": "not_checked"
   },
   {
-   "name": "Ichor Holdings and Ultra Clean Holdings",
+   "name": "Ichor Holdings",
    "status": "public",
    "exchange": "Nasdaq",
-   "ticker": "ICHR, UCTT",
+   "ticker": "ICHR",
    "makes": "Gas delivery systems with MFCs. Ichor makes its own Advanced Flow Controller, patented, and also integrates bought-in MFCs. Ultra Clean mainly buys MFCs, so it is an integrator and not an MFC maker.",
    "country": "US",
    "sec_filer": true,
@@ -46078,11 +45947,48 @@
     "source_type": "sec_filing",
     "date": "2026-02-20"
    },
-   "listing_check": "Ichor Nasdaq:ICHR; Ultra Clean Nasdaq:UCTT",
+   "listing_check": "[note kept private]",
    "corrections": "Split the entry. Keep Ichor (maker of its own flow controller). Drop Ultra Clean: its 10-K says its gas delivery systems are made of weldments, filters, mass flow controllers and other parts, so it integrates bought-in MFCs and is a buyer, not a maker.",
    "class_corrections": [
     "Ichor verified. UCTT drop as a buyer."
-   ]
+   ],
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001652535-26-000078",
+    "knowable_at": "2026-11-03T14:01:15.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000078/R1.htm",
+    "ticker": "ICHR",
+    "exchange": "Nasdaq",
+    "security_type": "ordinary",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-11-03",
+    "form": "10-Q",
+    "accession": "0001652535-26-000078",
+    "knowable_at": "2026-11-03T14:01:15.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000078/ichr-20260925.htm"
+   },
+   "securities": [
+    {
+     "ticker": "ICHR",
+     "exchange": "Nasdaq",
+     "listing": "exchange_listed",
+     "security_type": "ordinary",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0001652535-26-000078",
+      "date": "2026-11-03"
+     }
+    }
+   ],
+   "equity_ticker": "ICHR",
+   "equity_reason": null
   },
   {
    "name": "Dieffenbacher",
@@ -47270,15 +47176,7 @@
    "found_by": [
     "confirmation"
    ],
-   "evidence": [
-    {
-     "url": "https://cj.sina.com.cn/articles/view/1698921891/65437da30010216ba",
-     "says": "Core product is precision-cast casings; full chain from melting to bar/tube/wire and castings. No single-crystal blade product found.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   ],
+   "evidence": [],
    "moved_from": "mod-hpt"
   },
   {
@@ -47316,15 +47214,7 @@
    "found_by": [
     "confirmation"
    ],
-   "evidence": [
-    {
-     "url": "https://www.cls.cn/detail/2468982",
-     "says": "Yingliu has ample gas turbine orders and takes part in several domestic gas turbine blade developments.",
-     "source_type": "trade_press",
-     "class": "hypothesis",
-     "date": "2026-12-11"
-    }
-   ],
+   "evidence": [],
    "moved_from": "mod-hpt"
   },
   {
@@ -47372,6 +47262,449 @@
     }
    ],
    "moved_from": "rhenium-moly-roaster-recovery"
+  },
+  {
+   "name": "GE Aerospace (in-house, Avio Aero)",
+   "label": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+   "split_from": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "US",
+   "cik": "0000040545",
+   "ticker": "GE",
+   "exchange": "NYSE",
+   "sec_filer": true,
+   "listing_check": "SEC: CIK 40545 (GENERAL ELECTRIC CO); reporting: current (10-Q 2026-10-20, 0000040545-26-000064); equity: NYSE:GE (common; cover page 10-Q 0000040545-26-000064).",
+   "node_id": "mod-hpt",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Captive HPT components; CPP (private) makes castings and sub-assemblies, GE signed to buy for $11.75B",
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+    "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   },
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "The GE 10-K shows GE designs, develops and manufactures jet engines and turbines and works on the GE9X and GEnx HPT blade. GE makes HPT hardware in-house for its own engines. CPP is only a pending acquisition, so the claim holds for GE itself, not CPP.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+     "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "I opened the GE 10-K (FY2025) and it contains the quoted GEnx HPT blade text: the blade improved time-on-wing over 2.5 times and passed 4,000 cycles in Nov 2025. It also describes next-gen HPT blade dust testing for RISE. GE describes itself as designing, developing and manufacturing jet engines, and Avio Aero as making turbines for its P&AT business. GE-branded HPT blades are GE's own product, so the claim holds for GE itself. CPP is a pending acquisition and I did not verify it, so that part adds nothing. The filing does not explicitly say HPT blades are made in-house; that rests on GE's own-product framing."
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+     "says": "signed an agreement to acquire CPP, a leading manufacturer of highly engineered castings",
+     "class": "verified",
+     "date": "2026-10-20",
+     "source_type": "sec_filing"
+    }
+   ],
+   "verdict": "keep",
+   "listing_status": {
+    "status": "exchange_listed",
+    "scope": "equity class",
+    "date": "2026-10-20",
+    "form": "10-Q",
+    "accession": "0000040545-26-000064",
+    "knowable_at": "2026-10-20T10:33:36.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/R1.htm",
+    "ticker": "GE",
+    "exchange": "NYSE",
+    "security_type": "common",
+    "listing_url": "https://www.sec.gov/files/company_tickers_exchange.json"
+   },
+   "reporting_status": {
+    "status": "reporting",
+    "date": "2026-10-20",
+    "form": "10-Q",
+    "accession": "0000040545-26-000064",
+    "knowable_at": "2026-10-20T10:33:36.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm"
+   },
+   "securities": [
+    {
+     "ticker": "GE",
+     "exchange": "NYSE",
+     "listing": "exchange_listed",
+     "security_type": "common",
+     "title": "[note kept private]",
+     "source": {
+      "form": "10-Q",
+      "accession": "0000040545-26-000064",
+      "date": "2026-10-20"
+     }
+    },
+    {
+     "ticker": null,
+     "exchange": null,
+     "listing": "delisted",
+     "security_type": "debt",
+     "title": "[note kept private]",
+     "source": {
+      "form": "25-NSE",
+      "accession": "0000876661-25-000348",
+      "date": "2025-05-19"
+     }
+    }
+   ],
+   "equity_ticker": "GE",
+   "equity_reason": null
+  },
+  {
+   "name": "Consolidated Precision Products (acquisition pending)",
+   "label": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+   "split_from": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+   "why": "[note kept private]",
+   "status": "private",
+   "country": "US",
+   "node_id": "mod-hpt",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Captive HPT components; CPP (private) makes castings and sub-assemblies, GE signed to buy for $11.75B",
+   "product_check": "confirmed",
+   "product_evidence": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+    "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
+    "source_type": "sec_filing",
+    "class": "verified",
+    "date": "2026-12-11"
+   },
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "correct",
+    "match": "exact",
+    "reason": "The GE 10-K shows GE designs, develops and manufactures jet engines and turbines and works on the GE9X and GEnx HPT blade. GE makes HPT hardware in-house for its own engines. CPP is only a pending acquisition, so the claim holds for GE itself, not CPP.",
+    "source": {
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+     "says": "the GEnx high-pressure turbine (HPT) blade, which has improved time-on-wing over 2.5 times ... surpassed 4,000 cycles; Defense & Systems designs, develops, manufactures and services jet engines",
+     "source_type": "sec_filing",
+     "class": "verified",
+     "date": "2026-12-11"
+    },
+    "recheck": "I opened the GE 10-K (FY2025) and it contains the quoted GEnx HPT blade text: the blade improved time-on-wing over 2.5 times and passed 4,000 cycles in Nov 2025. It also describes next-gen HPT blade dust testing for RISE. GE describes itself as designing, developing and manufacturing jet engines, and Avio Aero as making turbines for its P&AT business. GE-branded HPT blades are GE's own product, so the claim holds for GE itself. CPP is a pending acquisition and I did not verify it, so that part adds nothing. The filing does not explicitly say HPT blades are made in-house; that rests on GE's own-product framing."
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+     "says": "signed an agreement to acquire CPP, a leading manufacturer of highly engineered castings",
+     "class": "verified",
+     "date": "2026-10-20",
+     "source_type": "sec_filing"
+    }
+   ],
+   "verdict": "keep"
+  },
+  {
+   "name": "Rolls-Royce",
+   "label": "Rolls-Royce / Pratt & Whitney (RTX)",
+   "split_from": "Rolls-Royce / Pratt & Whitney (RTX)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "UK",
+   "node_id": "mod-compressor",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Own compressors for competing engines; not GE90/GE9X; RTX disclosed HPC part retirements.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+     "says": "HPC parts from affected raw material to be inspected or retired.",
+     "class": "verified",
+     "date": "2026-02-06",
+     "source_type": "sec_filing"
+    }
+   ],
+   "verdict": "not_checked",
+   "ticker": "RR.",
+   "exchange": "LSE"
+  },
+  {
+   "name": "Pratt & Whitney (RTX)",
+   "label": "Rolls-Royce / Pratt & Whitney (RTX)",
+   "split_from": "Rolls-Royce / Pratt & Whitney (RTX)",
+   "why": "[note kept private]",
+   "status": "subsidiary",
+   "parent": "RTX Corporation (NYSE:RTX)",
+   "country": "US",
+   "ticker": "RTX",
+   "exchange": "NYSE",
+   "listing_check": "SEC company_tickers_exchange.json gives CIK 101829 (RTX Corp) NYSE:RTX [verified]",
+   "node_id": "mod-compressor",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Own compressors for competing engines; not GE90/GE9X; RTX disclosed HPC part retirements.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+     "says": "HPC parts from affected raw material to be inspected or retired.",
+     "class": "verified",
+     "date": "2026-02-06",
+     "source_type": "sec_filing"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Evonik",
+   "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Germany",
+   "ticker": "EVK",
+   "exchange": "XETRA",
+   "listing_check": "XETRA:EVK as the composite research row gave it [hypothesis]",
+   "node_id": "colloidal-silica-binders",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.grace.com",
+     "says": "Not verified; own knowledge",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Merck KGaA",
+   "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Germany",
+   "ticker": "MRK",
+   "exchange": "XETRA",
+   "listing_check": "XETRA:MRK as the composite research row gave it [hypothesis]",
+   "node_id": "colloidal-silica-binders",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.grace.com",
+     "says": "Not verified; own knowledge",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Wacker Chemie",
+   "label": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "split_from": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Germany",
+   "ticker": "WCH",
+   "exchange": "XETRA",
+   "listing_check": "XETRA:WCH as the composite research row gave it [hypothesis]",
+   "node_id": "colloidal-silica-binders",
+   "found_by": [
+    "research"
+   ],
+   "makes": "[note kept private]",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.grace.com",
+     "says": "Not verified; own knowledge",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "JGC Catalysts and Chemicals (Cataloid)",
+   "label": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
+   "split_from": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
+   "why": "[note kept private]",
+   "status": "subsidiary",
+   "parent": "JGC Holdings (TSE:1963)",
+   "country": "Japan",
+   "ticker": "1963",
+   "exchange": "TSE",
+   "listing_check": "JGC Holdings TSE:1963 (parent; the maker JGC Catalysts and Chemicals is a subsidiary), as the verifier gave it [hypothesis]",
+   "node_id": "colloidal-silica-binders",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Cataloid silica sol (catalyst/abrasive focus); foundry use unverified",
+   "product_check": "unverified",
+   "product_evidence": {
+    "url": "https://www.jgccc.com",
+    "says": "Unverified candidate",
+    "class": "hypothesis",
+    "source_type": "web_snippet"
+   },
+   "corrections": "Name is wrong: Nippon Shokubai is a separate company. Cataloid belongs to JGC Catalysts and Chemicals. Foundry use unverified. Ecolab (NYSE:ECL) 10-Q 2026-10-29 states it sells colloidal silica products, but it is a water-treatment line, no casting link.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.jgccc.com",
+     "says": "Not verified; candidate from own knowledge",
+     "class": "hypothesis",
+     "source_type": "web_snippet"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Solvay",
+   "label": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+   "split_from": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Belgium",
+   "ticker": "SOLB",
+   "exchange": "Euronext Brussels",
+   "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]",
+   "node_id": "ytterbium-oxide",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Rare earth oxides and formulations; Yb2O3 unconfirmed",
+   "product_check": "unverified",
+   "corrections": "Rare earth business sits in Syensqo (SYENS), not Solvay (SOLB); listing field should be SYENS only. Yb2O3 unconfirmed.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.chemicalbook.com/Manufacturers/YTTERBIUM.htm",
+     "says": "Generic",
+     "class": "hypothesis"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Syensqo",
+   "label": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+   "split_from": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Belgium",
+   "ticker": "SYENS",
+   "exchange": "Euronext Brussels",
+   "listing_check": "Euronext Brussels:SYENS as the composite research row gave it [hypothesis]",
+   "node_id": "ytterbium-oxide",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Rare earth oxides and formulations; Yb2O3 unconfirmed",
+   "product_check": "unverified",
+   "corrections": "Rare earth business sits in Syensqo (SYENS), not Solvay (SOLB); listing field should be SYENS only. Yb2O3 unconfirmed.",
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.chemicalbook.com/Manufacturers/YTTERBIUM.htm",
+     "says": "Generic",
+     "class": "hypothesis"
+    }
+   ],
+   "verdict": "keep_flagged"
+  },
+  {
+   "name": "Solvay",
+   "label": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+   "split_from": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Belgium",
+   "ticker": "SOLB",
+   "exchange": "Euronext Brussels",
+   "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]",
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Rare-earth separation and formulations at La Rochelle. Yttrium oxide possible.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Solvay lists a high-purity yttrium oxide product aimed at glass, optic and ceramic uses, but the page could not be opened here and it does not say that La Rochelle makes it. La Rochelle news is about NdPr and planned Dy/Tb separation. Solvay may be selling oxide made elsewhere or bought in.",
+    "source": {
+     "url": "https://www.solvay.com/en/product/yttrium-oxide",
+     "says": "High purity Yttrium Oxide for glass, optic and ceramic applications (from search snippet; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   },
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://rare-earth-mining.com/yttrium-producers/",
+     "says": "Not confirmed",
+     "class": "hypothesis"
+    }
+   ],
+   "verdict": "not_checked"
+  },
+  {
+   "name": "Syensqo",
+   "label": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+   "split_from": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+   "why": "[note kept private]",
+   "status": "public",
+   "country": "Belgium",
+   "ticker": "SYENS",
+   "exchange": "Euronext Brussels",
+   "listing_check": "Euronext Brussels:SYENS as the composite research row gave it [hypothesis]",
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "found_by": [
+    "research"
+   ],
+   "makes": "Rare-earth separation and formulations at La Rochelle. Yttrium oxide possible.",
+   "confirmation": {
+    "date": "2026-12-11",
+    "verdict": "cannot_tell",
+    "match": "cannot_tell",
+    "reason": "Solvay lists a high-purity yttrium oxide product aimed at glass, optic and ceramic uses, but the page could not be opened here and it does not say that La Rochelle makes it. La Rochelle news is about NdPr and planned Dy/Tb separation. Solvay may be selling oxide made elsewhere or bought in.",
+    "source": {
+     "url": "https://www.solvay.com/en/product/yttrium-oxide",
+     "says": "High purity Yttrium Oxide for glass, optic and ceramic applications (from search snippet; page not opened)",
+     "source_type": "company_site",
+     "class": "hypothesis",
+     "date": "2026-12-11"
+    }
+   },
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://rare-earth-mining.com/yttrium-producers/",
+     "says": "Not confirmed",
+     "class": "hypothesis"
+    }
+   ],
+   "verdict": "not_checked"
   }
  ],
  "buyers": [],
@@ -47384,14 +47717,7 @@
    "exchange": "NYSE",
    "country": "US",
    "makes": "By-product rhenium from molybdenum at Arizona/Chile copper operations (index entry; no SEC hit for rhenium)",
-   "evidence": [
-    {
-     "url": "https://www.finanztrends.de/rohstoff/freeport-mcmoran/news/rhenium-eines-seltensten-metalle-als-gewinnturbo-fuer-bergbau-konzerne/",
-     "says": "Promotional article linking Freeport to rhenium profit upside (snippet)",
-     "class": "hypothesis",
-     "source_type": "news"
-    }
-   ],
+   "evidence": [],
    "confidence": "low",
    "new_to_engine": true,
    "market_cap_usd": null,
@@ -47405,12 +47731,7 @@
    "cik": "0000831259",
    "sec_filer": true,
    "product_check": "unverified",
-   "product_evidence": {
-    "url": "https://www.finanztrends.de/rohstoff/freeport-mcmoran/news/rhenium-eines-seltensten-metalle-als-gewinnturbo-fuer-bergbau-konzerne/",
-    "says": "Promotional article linking Freeport to rhenium (snippet only). The SEC full-text search found no Freeport rhenium sale. My knowledge: Freeport's Arizona moly roasting historically produced some rhenium, but this is not currently confirmed.",
-    "class": "hypothesis",
-    "source_type": "news"
-   },
+   "product_evidence": null,
    "listing_check": "NYSE:FCX",
    "corrections": "No primary source. Drop as a rhenium maker until an SEC or company document shows rhenium output. Rhenium is mainly recovered from moly roasters, and Molymet and Centerra's Langeloth are the documented routes."
   },
@@ -47568,10 +47889,10 @@
    "sec_filer": true,
    "country": "US",
    "makes": "Equipment, not CMC: sells chemical vapour infiltration (CVI) systems used by customers to make CMC for gas turbine jet engines.",
-   "position": "Small-cap supplier of CVI furnaces. The 10-K says a CVI system order came in 2022 and that aerospace CMC is a named target market.",
+   "position": "[note kept private]",
    "product_revenue_share": "unknown. The 10-K names aerospace CMC as one target market; share not found.",
    "market_cap_usd": null,
-   "market_cap_source": "10-K cover market value at 2025-06-30 exists but was not extracted",
+   "market_cap_source": "[note kept private]",
    "new_to_engine": false,
    "confidence": "high",
    "mentions_ai": "no",
@@ -47991,7 +48312,7 @@
    "new_to_engine": false,
    "mentions_ai": "yes",
    "market_cap_usd": null,
-   "market_cap_source": "Index: [withheld] (May 2026), not re-verified",
+   "market_cap_source": "[note kept private]",
    "product_revenue_share": "unknown",
    "node_id": "vim-var-esr-furnaces",
    "found_by": [
@@ -48081,7 +48402,7 @@
     "source_type": "sec_filing",
     "date": "2026-03-20"
    },
-   "listing_check": "NASDAQ:SINT (micro-cap)",
+   "listing_check": "[note kept private]",
    "corrections": "Does not supply aerospace bearing balls; medical-focused. Drop from this node."
   },
   {
@@ -48510,7 +48831,7 @@
    "verdict": "drop",
    "product_check": "unverified",
    "listing_check": "TSE:6924",
-   "corrections": "The vendor behind the ipros listing was never confirmed to be Iwasaki. Aggregator page only. Drop."
+   "corrections": "[note kept private]"
   },
   {
    "name": "IBA (Ion Beam Applications)",
@@ -49471,7 +49792,7 @@
    "status": "public",
    "ticker": "6217",
    "exchange": "TSE",
-   "makes": "Air-jet and water-jet looms. Small-cap loom maker, with weaving machines as its core business. Not confirmed for aerospace.",
+   "makes": "[note kept private]",
    "evidence": [
     {
      "url": "https://compositesworld.com/articles/albany-engineered-composites-weaving-the-future-in-3-d",
@@ -51630,15 +51951,9 @@
    "corrections": "Listing wrong in this entry (shows TSE:5727 as live). Treat as subsidiary of JX Advanced Metals TSE:5016. Evidence is a trade-press snippet only (class hypothesis, correct). Only primary support found: Tronox 10-Q (2026-11-05) states ATTM, the Saudi titanium sponge plant, is a JV between AMIC and Toho Titanium; this shows sponge involvement via the JV, not Toho's own aerospace-grade output. Duplicate of the titanium-sponge entry for Toho; merge them. Confirmation 2026-12-11: makes Kroll titanium sponge and TiCl4, not this part; listed under titanium-sponge instead.",
    "class_corrections": [
     "Argus trade-press claim stays hypothesis",
-    "Delisting snippet (envalith) was hypothesis; web search of marketscreener/JPX/JX disclosures corroborates deal dated 2026-02-25, EGM approval 2026-04-24, effective 2026-06-01 (still hypothesis: pages not opened)"
+    "[note kept private]"
    ],
    "agreement_checks": [
-    {
-     "counterparty": "JX Advanced Metals (share exchange, 0.70 JX share per Toho share, effective 2026-06-01)",
-     "status": "unverified",
-     "note": "Seen only in search snippets (marketscreener, JPX delisting list, japanir.jp); not read from a primary filing here.",
-     "url": "https://www.marketscreener.com/news/jx-advanced-metals-corporation-agreed-to-acquire-remaining-50-stake-in-toho-titanium-company-limit-ce7e5fd9d989ff25"
-    },
     {
      "counterparty": "ATTM JV (AMIC, Saudi)",
      "status": "confirmed",
@@ -51661,6 +51976,21 @@
     "related_product": "Kroll titanium sponge and TiCl4",
     "better_node": "titanium-sponge"
    }
+  },
+  {
+   "name": "Ultra Clean Holdings",
+   "status": "public",
+   "ticker": "UCTT",
+   "exchange": "Nasdaq",
+   "cik": "0001275014",
+   "country": "US",
+   "node_id": "process-control-mfc-cvi",
+   "found_by": [
+    "research"
+   ],
+   "verdict": "drop",
+   "makes": "[note kept private]",
+   "why": "[note kept private]"
   }
  ],
  "customer_investments": [
@@ -51673,29 +52003,11 @@
    "date": "2012 onward"
   },
   {
-   "supplier": "GE Huntsville fibre and tape plants",
-   "customer": "GE Aerospace (in-house)",
-   "instrument": "capex of more than $200M for two plants (2015-2018 announcement); fibre plant described as a JV with 50% GE-owned entity in one snippet",
-   "url": "https://www.geaerospace.com/press-release/other-news-information/ge-aviation-build-unique-materials-factories",
-   "value": "more than $200M",
-   "terms": "Snippet only",
-   "date": "2015-2018"
-  },
-  {
    "supplier": "Albany Safran Composites, LLC (Albany International)",
    "customer": "Safran",
    "instrument": "10% equity stake in ASC with a purchase-price formula that rises as LEAP production rises",
    "terms": "Safran owns a 10% noncontrolling interest. The purchase price is based on the same valuation of ASC used to set Safran's interest and increases over time as LEAP production increases.",
    "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026012906/ain-20251231.htm"
-  },
-  {
-   "supplier": "Advanced Silicon Carbide Fiber (GE Huntsville)",
-   "customer": "GE Aerospace",
-   "instrument": "captive capital investment",
-   "value": "over 200M USD for fibre and CMC tape plants",
-   "date": "2016",
-   "terms": "GE-funded; fibre sold also to DoD, Safran and others",
-   "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-build-unique-materials-factories"
   }
  ],
  "hypotheses": null,
@@ -51705,7 +52017,7 @@
    "kind": "discovery",
    "date": "2026-12-11",
    "source": "research/chains/raw/aero-engines-discovery.json",
-   "digest": "87bb1979013b",
+   "digest": "45d3e786c013",
    "new_chain": true,
    "start": "GE Aerospace, Safran, CFM International, Howmet Aerospace, Precision Castparts (Berkshire Hathaway), ATI, Carpenter Technology, Hexcel, MTU Aero Engines, IHI, Woodward, StandardAero, HEICO, Timken",
    "node_agents": 20,
@@ -51777,7 +52089,7 @@
    "kind": "discovery",
    "date": "2026-12-11",
    "source": "research/chains/raw/aero-engines-deepen-1.json",
-   "digest": "33959f599d5f",
+   "digest": "baf74a8055aa",
    "new_chain": false,
    "start": "deepen pass: parts on the map not yet researched",
    "node_agents": 62,
@@ -51917,6 +52229,21 @@
     "rtm-presses-moulds.Hexcel Corp: class correction 'Material verified. Press or mould maker status not supported' names no claim; kept as text only",
     "verifier check for Atlas Copco AB (Edwards Vacuum, Leybold, CS Clean Solutions) at vacuum-pumps-exhaust-scrubbers-cvi matched no maker"
    ]
+  },
+  {
+   "kind": "research",
+   "date": "2026-12-12",
+   "source": "[note kept private]"
+  },
+  {
+   "kind": "research",
+   "date": "[note kept private]",
+   "source": "[note kept private]"
+  },
+  {
+   "kind": "research",
+   "date": "[note kept private]",
+   "source": "[note kept private]"
   }
  ],
  "context": [
@@ -51959,7 +52286,7 @@
      "composite-tooling-looms"
     ],
     "new_to_engine": true,
-    "why": "What it is: the fan is the large front propeller of a jet engine. On the LEAP, and the fan case on the GE9X, the blades or case are carbon fibre woven in 3D on custom looms, injected with resin and cured. Albany, through Albany Safran Composites (Safran owns 10%), is the exclusive supplier of LEAP composite fan blades and cases and also supplies the GE9X fan case. It is a single-source part, so any outage stops the engine. Earnings drivers: LEAP rate ramp, GE9X/777X ramp, and any extension to next-generation engines. The contract is cost-plus-fee, which limits pricing upside; the gain is volume. Sales to Safran were about [withheld] of 2025 revenue, so engines are material to a small-cap.",
+    "why": "[note kept private]",
     "constraint_evidence": "Single-source at part level (verified in 10-Q). Bespoke looms and moulds tied to certified processes that take years to qualify. Albany flags equipment delays as a risk, but no actual equipment shortage found. Hexcel is restarting idle fibre lines, so fibre is not tight today.",
     "evidence_strength": "strong",
     "primary_sources": [
@@ -51972,7 +52299,7 @@
      "GE9X case share of revenue and GE9X rate",
      "Contract end date and what the fee is",
      "Whether Albany is on the next-generation (RISE) fan and case",
-     "Current market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -51999,9 +52326,9 @@
     "market_cap_date": null,
     "open_questions": [
      "Engine share of Hexcel sales",
-     "Verify market cap and date",
+     "[note kept private]",
      "Whether pricing is rising or only volume",
-     "Large cap-ish, so earnings impact from engines alone is likely modest"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -52017,7 +52344,7 @@
      "sic-fibre"
     ],
     "new_to_engine": false,
-    "why": "What it is: ceramic matrix composite (CMC) hot-section parts are made by growing silicon carbide between fibres from gas inside a vacuum furnace (chemical vapour infiltration, CVI), over days to weeks. Each furnace holds few parts, so furnace count caps CMC output. CVD Equipment sells these production CVI and fibre tow-coating systems. It shipped one CVI system on a 2022 order, three on 2023 orders and one on a 2024 order, all to the same unnamed aerospace customer (probably GE or a partner, not confirmed). Earnings drivers: it is a micro-cap with lumpy orders; one more CMC furnace order would be material. Weakness: backlog fell to about [withheld] at end-2025 from [withheld], so it is currently shrinking. It is an equipment maker, not a CMC maker (verifier dropped it from the CMC and fibre nodes).",
+    "why": "[note kept private]",
     "constraint_evidence": "Few builders of production CVI furnaces; GE's process knowledge is the real gate. One apparent anchor customer. No furnace lead times or capacity counts found.",
     "evidence_strength": "strong",
     "primary_sources": [
@@ -52029,7 +52356,7 @@
     "open_questions": [
      "Who the anchor customer is and whether more orders are coming",
      "Whether GE builds furnaces in-house instead",
-     "Market cap and liquidity",
+     "[note kept private]",
      "Whether the 27.6% customer is the CMC customer"
     ],
     "verifier_dropped": true
@@ -52059,7 +52386,7 @@
      "Any commercial widebody parts",
      "Customer concentration",
      "Capacity additions",
-     "Market cap"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -52114,7 +52441,7 @@
      "Exchange and listing status",
      "Customer concentration and whether it supplies Wyman-Gordon, ATI, Howmet",
      "Competing die makers",
-     "Valuation at the offering"
+     "[note kept private]"
     ],
     "verifier_dropped": false
    },
@@ -52194,7 +52521,7 @@
     "market_cap_date": "",
     "open_questions": [
      "Share of sales that is aerospace-grade",
-     "Market cap",
+     "[note kept private]",
      "Primary company document"
     ],
     "verifier_dropped": false
@@ -52212,7 +52539,7 @@
     ],
     "new_to_engine": false,
     "why": "What it is: a vacuum melter of specialty alloys, with 7 VIM furnaces and about 9,000 t of new high-purity melt capacity planned (management projection, commissioning early fiscal 2028). Aerospace and defense is over 60% of revenue. Management says the supply-demand imbalance will widen. Earnings drivers: melt-stock pricing and volumes for engines and power turbines. Product fit for single-crystal stock, disk powder and bearing steel is unverified in filings.",
-    "constraint_evidence": "Few OEM-approved vacuum melters; furnaces take 2-3 years plus approvals; ATI new melt about 80% under contract before start-up. Aerospace is a large part of Carpenter, so it is a large-cap candidate whose earnings could move.",
+    "constraint_evidence": "[note kept private]",
     "evidence_strength": "moderate",
     "primary_sources": [
      "Carpenter 8-K investor deck (7 VIM furnaces)",
@@ -52223,7 +52550,7 @@
     "market_cap_date": "",
     "open_questions": [
      "Exactly which engine grades",
-     "Market cap and valuation after the rerating",
+     "[note kept private]",
      "Engine versus power turbine split"
     ],
     "verifier_dropped": false
@@ -52238,7 +52565,7 @@
      "hip-gps-ceramic-sintering"
     ],
     "new_to_engine": false,
-    "why": "Ceramic matrix composite (CMC) engine parts, such as the GE9X combustor and turbine shrouds, are built by growing silicon carbide inside a woven fibre shape in a hot, corrosive vacuum furnace (chemical vapor infiltration, CVI). Only a few firms sell dedicated CVI furnaces. The verifier confirmed PVA TePla sells CVI systems for C/SiC and SiC/SiC composites, plus high-pressure sintering furnaces for silicon nitride. As a small or mid-cap German equipment maker it gives investors a way to own CMC capacity growth, which also feeds gas-turbine hot sections. I did not independently read the filing, so confirmation rests on the verifier's finding.",
+    "why": "[note kept private]",
     "constraint_evidence": "Two confirmed dedicated CVI vendors worldwide (CVD Equipment and PVA TePla). Furnace qualification is tied to the CMC maker's process. No CVI-specific shortage found. General aerospace vacuum-furnace demand is strong (Ipsen reported record orders in Jan 2026).",
     "evidence_strength": "moderate",
     "primary_sources": [
@@ -52250,7 +52577,7 @@
     "open_questions": [
      "Share of revenue from CVI and ceramics systems",
      "Named CMC customers and order backlog",
-     "Current market capitalization from a primary source",
+     "[note kept private]",
      "Is the CVI line sold to GE or Safran?"
     ],
     "cross_links": [
@@ -52272,11 +52599,11 @@
     ],
     "new_to_engine": false,
     "why": "Yttria is the key ingredient of the ceramic heat-shield coatings on turbine blades, and of the CMC environmental barrier coatings. Almost all separated yttrium comes from China, and its oxide price outside China is reported at 125 to about 196 times the Chinese price. USA Rare Earth is one of few listed companies with a Western route: its UK subsidiary Less Common Metals makes yttrium metal, and it reported first yttrium oxide samples in Oct 2026 at a Colorado plant. It is pre-commercial for oxide, so this is an option on ex-China supply, not a current earnings driver.",
-    "constraint_evidence": "China exported 934 t of yttrium oxide in Jan-Sep 2026 (down 26% y/y) and licenses yttrium exports. Search results (mining.com, Mining Weekly/Reuters column 2026-09-14) describe first commercial-grade yttrium production and the price gap; Lynas yttrium is not due until 2028 (hypothesis, press).",
+    "constraint_evidence": "[note kept private]",
     "evidence_strength": "moderate",
     "primary_sources": [
      "https://www.mining.com/usa-rare-earth-produces-first-commercial-grade-yttrium/ (trade_press, search snippet, hypothesis)",
-     "https://www.miningweekly.com/article/how-obscure-yttrium-became-a-global-flashpoint---reuters-column-2026-09-14 (news, snippet)",
+     "[note kept private]",
      "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-yttrium.pdf (government, not opened)"
     ],
     "market_cap_usd": null,
@@ -52286,7 +52613,7 @@
      "Is Colorado oxide output commercial and at what tonnage",
      "Any offtake from a coater or powder maker",
      "Dilution and funding needs",
-     "Current market cap"
+     "[note kept private]"
     ],
     "cross_links": [
      {
@@ -52305,11 +52632,11 @@
      "mcraly-bond-coats"
     ],
     "new_to_engine": true,
-    "why": "Turbine blades are coated with aluminide layers so they survive hot gas. TAT's Turbochrome unit in Kiryat Gat, Israel makes coating powders and masking materials for pack-cementation aluminide coatings and also applies coatings and repairs. TAT is a small-cap aviation parts and repair group, so a growing overhaul market is material to it. Evidence of the powder product comes from the verifier; my SEC search confirmed Turbochrome as one of three TAT sites (659 employees at 31 Dec 2025) but did not return a quote on powders.",
+    "why": "[note kept private]",
     "constraint_evidence": "Coating and repair processes are qualified per engine program, which slows substitution. No shortage found. Share of revenue from Turbochrome not found.",
     "evidence_strength": "moderate",
     "primary_sources": [
-     "https://www.sec.gov/Archives/edgar/data/808439/000117891326001363/zk2634525.htm (sec_filing, 20-F filed 2026-03-18: Turbochrome site in Kiryat Gat; 659 employees)"
+     "[note kept private]"
     ],
     "market_cap_usd": null,
     "market_cap_source": "not found from a stated source",
@@ -52318,7 +52645,7 @@
      "Turbochrome revenue share",
      "Whether it coats or repairs GE90/CF6-80 hardware",
      "Powder sales versus services",
-     "Current market cap"
+     "[note kept private]"
     ],
     "cross_links": [],
     "verifier_dropped": false
@@ -52333,7 +52660,7 @@
      "ytterbium-oxide"
     ],
     "new_to_engine": false,
-    "why": "Silmet in Estonia is one of the few non-Chinese plants that separates individual rare-earth oxides, and yttrium is among them (my knowledge, not verified in this pass). If China keeps rationing yttrium and ytterbium, a Western separator with existing capacity could gain. It is mid-cap, and yttrium may be a small share of sales.",
+    "why": "[note kept private]",
     "constraint_evidence": "China licensing of yttrium since April 2025 and of ytterbium from Oct 2025 (from node map). Silmet yttrium capacity not verified.",
     "evidence_strength": "weak",
     "primary_sources": [],
@@ -52363,7 +52690,7 @@
      "compressor-airfoils-cases"
     ],
     "new_to_engine": false,
-    "why": "Makes rotating and static airfoils and hot-section nozzle vane segments for GE, Siemens Energy and Mitsubishi Power gas turbines. A small-cap with qualified airfoil machining is a way to own the airfoil capacity squeeze at Howmet and PCC. Link to GE90/GE9X specifically is not verified.",
+    "why": "[note kept private]",
     "constraint_evidence": "Airfoil casting and machining is concentrated (Howmet plus PCC reportedly about 80% of critical castings, hypothesis); GE agreed to buy CPP for $11.75B.",
     "evidence_strength": "weak",
     "primary_sources": [],
@@ -52454,7 +52781,7 @@
   "rejected": [
    {
     "name": "Howmet Aerospace (HWM)",
-    "why": "Large cap; castings and rings are the bottleneck and it is the key node, but it is already known to the engine and too large for a small-mid screen. Verifier: [withheld] is a float figure, not market cap. Treat as the reference name, not a new candidate."
+    "why": "[note kept private]"
    },
    {
     "name": "ATI Inc. (ATI)",
@@ -52502,11 +52829,11 @@
    },
    {
     "name": "RBC Bearings, Timken, Schaeffler, SKF",
-    "why": "Aerospace bearings confirmed but no main-shaft role or shortage evidence; large caps."
+    "why": "[note kept private]"
    },
    {
     "name": "MTU Aero Engines",
-    "why": "GE90 overhaul contract with Garuda is press-only; large cap; not a small-cap candidate."
+    "why": "[note kept private]"
    },
    {
     "name": "Crane Co",
@@ -52525,8 +52852,8 @@
     "why": "No longer an independent US listing in the engine's known list (Euronext Amsterdam APAM entry); premium-melt demand is real but not a new name."
    },
    {
-    "name": "Large caps (Atlas Copco, Linde, Oerlikon, Saint-Gobain, Toray, Shin-Etsu, Woodward, Parker, Eaton, RTX, Safran, MTU, IHI, MHI, BAE, Kobe Steel)",
-    "why": "Part is immaterial to group revenue or captive, with no small-cap exposure."
+    "name": "[note kept private]",
+    "why": "[note kept private]"
    },
    {
     "name": "Chinese rare-earth and graphite listings (China Northern Rare Earth, Shenghe, Xiamen Tungsten, Fangda, Jinbo)",
@@ -52551,13 +52878,13 @@
    "Aftermarket: GE keeps IP and parts for the GE90; about 70% of the fleet has yet to have its second shop visit, which pulls on disks and blades. Independents (MTU, Lufthansa Technik, HAECO) are licensed. Only GE and LATAM (six-year agreement from 2021, to about mid-2027) are verified GE90 agreements.",
    "Likely links to the AI chips chain (not yet indexed): CVD/CVI furnaces and SiC-coated graphite hot zones, high-purity graphite and vacuum furnace builders are shared with wafer-processing equipment.",
    "Yttrium is the sharpest verified-by-press constraint in this pass: oxide outside China is reported at 125x to about 196x Chinese prices, China exports fell 26% y/y in Jan-Sep 2026, and Lynas yttrium is not due until 2028 (press, hypothesis).",
-   "The equipment and tooling layer (CVI furnaces, HIPs, atomizers, VIM/VAR, test cells, autoclaves) shows no shortage; names are few but mostly private, captive, or large-cap subsidiaries, so little investable small-cap exposure exists.",
+   "[note kept private]",
    "Dedicated CVI furnace supply is just two confirmed vendors, CVD Equipment and PVA TePla. CVD is already shortlisted; PVA TePla is the new, German-listed way to own CMC capacity growth.",
    "Most precursor and feedstock parts (polycarbosilane, PAN precursor, TiCl4, colloidal silica, epoxy) are captive inside Japanese or US integrated makers, so the listed 'maker' is the fibre or sponge company rather than a separate supplier.",
    "Surprise: many shortage signals sit in raw materials (hafnium, rhenium, yttrium, ytterbium) driven by Chinese export controls, not in engine hardware; hafnium has risen from about $4-5k/kg to about $12-13k/kg.",
-   "Casting capacity remains the key hardware constraint: GE agreed to buy CPP for $11.75B, and DPC reports $199.1M of customer capacity-reservation fees. Few small caps are exposed.",
+   "[note kept private]",
    "Cross-chain overlap is strong: yttria coatings, airfoil castings and MCrAlY/aluminide coatings serve jet and power turbines alike (gas-turbines chain).",
-   "Search budget: used 1 of 2 web searches; most node-level checks could not be completed and rest on verifier output or hypothesis. Market caps were not found from stated primary sources."
+   "[note kept private]"
   ],
   "source": "research/chains/raw/aero-engines-deepen-1.json"
  },
@@ -52665,9 +52992,9 @@
    "name": "Engine aftermarket: GE90 shop visits, life-limited part replacement, repairs and PMA parts"
   }
  ],
- "map_notes": "Web budget (6 searches) fully used. SEC full-text phrase search returned no hits for Carpenter, Woodward, Timken, HEICO, StandardAero, MTU, IHI, so their roles are hypothesis. Not found: GE order backlog (RPO), GE90 installed-base figure from a primary source, current SiC fibre output, any market cap (all null). Most useful finds: GE signed to acquire CPP for [withheld] (castings are the limit); GE credits improved material availability for +23% shop visit growth; Albany is exclusive supplier of LEAP composite blades and cases and also makes the GE9X case; ATI and Howmet name titanium sponge as sole/limited source; AAR, FTAI Aviation and TransDigm are PMA makers (new relative to the repo's list). New_to_engine: Safran, Hexcel, MTU, Timken, Albany, Toray, Nippon Carbon, Toho, Osaka Titanium, Willis Lease, Magellan, Ube. Likely AI-chip chain links: hafnium and tantalum (semiconductor dielectrics and barriers), high-purity titanium and cobalt, vacuum pumps and furnaces, SiC. Also GE Vernova power-turbine demand and engines compete for the same Howmet/PCC/CPP castings and forgings. Not every L3/L4 node has an independent source; those with 'Cross-link from gas-turbines chain' rely on that chain's evidence.",
+ "map_notes": "[note kept private]",
  "connections": {
-  "walkthrough": "Start with the product. A large jet engine such as the GE90 (777) or GE9X (777X) is built from a handful of modules: a huge carbon-fibre fan [mod-fan], a compressor that squeezes air about 27 to 1 [mod-compressor], a combustor [mod-combustor], a high-pressure turbine (HPT) [mod-hpt] that runs in gas hotter than its own metal can survive, and a low-pressure turbine [mod-lpt]. GE earns most of its money after the sale, through the aftermarket [engine-aftermarket-mro]: shop visits every few years, life-limited parts (disks and shafts with a legal cycle count that must be scrapped on schedule), blade repairs and approved copy parts. GE has a six-year GE90-115BL services contract with LATAM (verified, from LATAM's 20-F), and MTU has reportedly won GE90 work from Garuda (press, unverified). Every shop visit pulls on the same castings and forgings as new-engine production.\n\nThe hottest layer is single-crystal turbine blades [sx-turbine-blades-aero]. A wax blade is wrapped around a fragile ceramic core [ceramic-cores-aero] that forms the internal cooling passages. It is dipped in ceramic shell, and nickel alloy is poured in a vacuum furnace and withdrawn slowly so the whole blade grows as one crystal. The blade then gets a bond coat and a ceramic thermal barrier coat [tbc-bond-coatings-aero]. Howmet and PCC (Berkshire Hathaway) dominate, followed by Doncasters (NYSE:DPC), Consolidated Precision Products (which GE has agreed to buy, per trade press) and Chromalloy. This is the most visibly tight layer. Doncasters reports Q3 2026 revenue up 39%, and Howmet's CEO says 2031 industrial-turbine capacity is sold out (hypothesis, not read from a filing). Casters pour for jet engines and for land power turbines from the same furnaces, so a data-center turbine order competes with a jet-engine order for the same slots.\n\nDisks and shafts [rotating-disks-llp] are forged from nickel superalloy and titanium. The hottest disks use powder metal [pm-superalloy-powder], made by atomising molten alloy into dust. Forgers are Howmet, ATI, PCC Wyman-Gordon and Pratt's in-house operation. The pacing equipment is presses [forging-presses]. Pratt's roughly $200M press expansion and ATI's customer co-funded capex show that engine makers are paying to secure capacity. The 2023 Pratt powder-metal contamination recall shows what a quality escape costs.\n\nBelow the parts sits melt stock. Superalloy ingot [superalloy-melt-stock] comes from vacuum furnaces [vim-var-esr-furnaces] at ATI, Carpenter, PCC Special Metals, Doncasters and others. ATI is adding a fifth vacuum induction furnace and Carpenter about 9,000 t, but neither is expected before late 2027 (management projections). The alloying elements [sx-alloy-elements] are the deepest chokepoint. Rhenium comes from copper-moly roasters (Molymet, Langeloth), and hafnium is a by-product of nuclear zirconium (Framatome, ATI, Westinghouse). Both are tens of tonnes a year and cannot be scaled to jet-engine demand. Price rises of about [withheld] for rhenium in 2025 and a large multiple for hafnium are reported only by secondary sources, so they are hypothesis.\n\nCold-section parts follow a different path. Titanium [titanium-mill-products] starts as Kroll sponge [titanium-sponge]. Few sponge sources are approved for rotating parts: Toho (now part of JX Advanced Metals), Osaka Titanium, Kazakhstan's UKTMP and Saudi Arabia's ATTM. There has been no US sponge since 2020, and ATI and Howmet both say in their 10-Ks that they depend on limited-source sponge. The fan is carbon fibre [composite-fan-blades, carbon-fibre-prepreg]. Albany is the sole supplier of LEAP fan blades and cases (cost-plus-fee, about 15% of its 2025 revenue came from Safran), and Hexcel supplies much of the fibre. Hexcel is restarting idle lines ahead of 2027 rate increases.\n\nThe newest layer is ceramic matrix composites [cmc-components]. Silicon carbide fibre [sic-fibre] is a near-monopoly: NGS Advanced Fibers in Japan (Nippon Carbon, GE and Safran, 50/25/25 per a 2012 snippet) plus GE's own Huntsville plant. The parts are grown in slow vacuum furnaces [cvi-furnaces-cmc]. CVD Equipment (CVV) says in its 10-K that it sold at least five CVI systems to one unnamed aerospace customer in 2022 to 2024. Main shaft bearings [main-shaft-bearings, bearing-steels-si3n4] are flight-critical but show no shortage evidence.\n\nOverall: the genuine squeeze is in castings, melt capacity, rhenium and hafnium, and sponge qualification. The same suppliers and furnaces serve the aeroderivative turbines (LM6000 from the CF6-80, LM9000 from the GE90) that power data centers. That makes this chain a competitor for capacity with the gas-turbine chain, not just a neighbour.",
+  "walkthrough": "[note kept private]",
   "links": [
    {
     "node_id": "sx-turbine-blades-aero",
@@ -53441,7 +53768,7 @@
    {
     "node_id": "rotating-disks-llp",
     "class": "management_projection",
-    "why": "A few forgers (Howmet, ATI, PCC) and a limited number of presses set output. Pratt's roughly $200M Columbus press (about +30% disk output by 2028) and ATI's co-funded capex are company plans. Each source is qualified per engine programme, and the 2023 powder-metal recall shows the quality risk."
+    "why": "[note kept private]"
    },
    {
     "node_id": "titanium-sponge",
@@ -53459,5 +53786,55 @@
     "why": "Production CVI furnaces are custom and slow, and one small listed vendor, CVD Equipment, is the only confirmed seller. Its 10-K shows at least five systems ordered by one unnamed aerospace customer in 2022 to 2024. Its backlog fell to about $6.6M, so the constraint is process know-how rather than furnace orders today."
    }
   ]
- }
+ },
+ "splits": [
+  {
+   "node_id": "mod-hpt",
+   "name": "GE Aerospace (in-house, Avio Aero) and Consolidated Precision Products (acquisition pending)",
+   "into": [
+    "GE Aerospace (in-house, Avio Aero)",
+    "Consolidated Precision Products (acquisition pending)"
+   ]
+  },
+  {
+   "node_id": "mod-compressor",
+   "name": "Rolls-Royce / Pratt & Whitney (RTX)",
+   "into": [
+    "Rolls-Royce",
+    "Pratt & Whitney (RTX)"
+   ]
+  },
+  {
+   "node_id": "colloidal-silica-binders",
+   "name": "Evonik, Merck KGaA, Wacker (silica sols, other regional makers)",
+   "into": [
+    "Evonik",
+    "Merck KGaA",
+    "Wacker Chemie"
+   ]
+  },
+  {
+   "node_id": "colloidal-silica-binders",
+   "name": "Nippon Shokubai / JGC Catalysts and Chemicals (Cataloid)",
+   "into": [
+    "JGC Catalysts and Chemicals (Cataloid)"
+   ]
+  },
+  {
+   "node_id": "ytterbium-oxide",
+   "name": "Solvay / Syensqo (rare earth systems, La Rochelle)",
+   "into": [
+    "Solvay",
+    "Syensqo"
+   ]
+  },
+  {
+   "node_id": "heavy-rare-earth-separation-yttrium",
+   "name": "Solvay / Syensqo rare earth unit (La Rochelle, France)",
+   "into": [
+    "Solvay",
+    "Syensqo"
+   ]
+  }
+ ]
 }

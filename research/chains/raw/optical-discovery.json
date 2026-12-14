@@ -112,16 +112,6 @@
     "priority": "medium",
     "shortage_evidence": [
      {
-      "claim": "AXT CEO says InP demand continues to exceed supply; Q3-2026 revenue $73.4M vs $28.0M a year earlier; InP $54.3M. About $90M of Q4 revenue is supported by existing export permits.",
-      "source": {
-       "url": "https://finviz.com/news/412101/axt-inc-announces-third-quarter-2026-financial-results",
-       "says": "Q3 2026 results via search summary; Zacks and Semiconductor Today carry the same figures",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11"
-      }
-     },
-     {
       "claim": "AXT sells pBN crucibles on the open market and says raw-materials revenue rose on stronger pBN crucible demand (Q3 2026 vs Q3 2025).",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
@@ -136,7 +126,7 @@
     "expansions": [
      {
       "company": "AXT Inc (Tongmei)",
-      "what": "InP capacity doubling target for 2026 surpassed in August; now about [withheld] year-end 2025 by end-2026; another doubling targeted in 2027. 10-Q also mentions an acquisition to support future manufacturing capacity expansion in China, and a Dingxing government agreement covering equipment that might be used for InP and germanium substrates.",
+      "what": "[note kept private]",
       "status": "under_construction",
       "timing": "2026-2027",
       "capex": "Not found",
@@ -168,13 +158,6 @@
        "says": "Search listing: InP can be grown at pressures up to 40 bar in a special version of the VGF system",
        "class": "hypothesis",
        "source_type": "company_site",
-       "date": "2026"
-      },
-      {
-       "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
-       "says": "Search snippet: first systems for InP synthesis were in the order book as of Q1 2026",
-       "class": "hypothesis",
-       "source_type": "industry_report",
        "date": "2026"
       },
       {
@@ -352,10 +335,10 @@
    "customer_investments": [],
    "not_checked": [
     "Linton Crystal, Cyberstar/ECM and Chinese furnace builders: no sources found in the 5 searches/SEC queries I ran",
-    "PVA TePla market cap, revenue share for InP, and 2026 InP order values",
+    "[note kept private]",
     "Sumitomo Electric and JX furnace sourcing",
     "Furnace lead times and unit capacity",
-    "AXT capex amounts and market cap",
+    "[note kept private]",
     "Whether substrate capacity is gated by furnaces versus export permits, polycrystal, or yield: not established",
     "Search summaries (PVA TePla, AXT results) were not opened and are hypothesis-class"
    ],
@@ -369,45 +352,24 @@
     "name": "InP epitaxial deposition equipment (MOCVD and MBE reactors) and their critical parts",
     "product": "Production MOCVD reactors able to handle arsenide-phosphide chemistry (AsH3/PH3, TMIn/TMGa/TMAl) on 3-inch to 6-inch InP and GaAs wafers: Aixtron G10-AsP (planetary/close-coupled showerhead, tool of record for laser epi), Veeco Lumina/Lumina+ (TurboDisc). Production MBE for InP/GaAs and quantum-dot lasers (Riber, Veeco). Critical consumable parts: SiC-coated graphite susceptors/satellite discs, showerheads, quartzware, gas panels with MFCs, in-situ reflectance/curvature metrology, pBN crucibles and MBE effusion cells.",
     "demand_growth_2030": {
-     "value": "No 2030 tool-unit forecast found. Near-term: Aixtron equipment backlog EUR549.4M at 2026-09-30 (vs EUR257.8M end-2025), Q3 orders EUR274.9M (+122% y/y), optoelectronics about 68% of Q3 orders, mostly InP optical. Veeco says deliveries of its $250M+ InP laser orders begin 2026 and accelerate significantly in 2027; Veeco compound-semi revenue +268% y/y in Q3 2026 (19% of revenue). A Jiwei report says optical comms/lasers are about 15% of global MOCVD applications.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Aixtron figures come from search-result summaries (Quartr, Semiconductor Today), not the primary release, which I could not open. Veeco Q3 revenue growth and 19% share are from the 10-Q (verified, see sources). No 2030 equipment forecast located.",
      "sources": [
-      {
-       "url": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-111126.shtml",
-       "says": "Search summary: Q3 2026 order intake about EUR274.9M, backlog EUR549.4M, optoelectronics about 68% of orders",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-11-11"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
        "says": "Compound Semiconductor revenue increased by 268% in Q3 vs prior year, 19% of total revenue; demand tied to AI infrastructure via silicon photonics and InP lasers",
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-04"
-      },
-      {
-       "url": "https://finance.sina.cn/stock/jdts/2026-09-29/detail-initnmvz7788966.d.html",
-       "says": "Jiwei Consulting 2026 MOCVD report: optical comms and lasers about 15% of global MOCVD applications (search snippet)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-09-29"
       }
      ]
     },
     "capacity": {
-     "value": "Aixtron roughly 120 MOCVD tools/yr (all applications) per a Taiwan financial article; orders reportedly exceed this. Veeco says it is executing a manufacturing expansion plan; no unit figure found. Riber delivered 12 MBE machines in 2025.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Aixtron 120/yr is a press figure (cnyes) I could not verify against a primary source. Riber 12 machines and EUR30.9M MBE sales are from Riber results as seen in search snippets. Veeco expansion statement is from its Q3 2026 earnings deck (SEC exhibit 99.2).",
+     "basis": "[note kept private]",
      "sources": [
-      {
-       "url": "https://hao.cnyes.com/post/256393",
-       "says": "Aixtron annual capacity about 120 units; AIXTRON about 70% and Veeco about 20% of InP optical MOCVD; new orders deliver Q2 2027 (search snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122689/veco-ex99d2.htm",
        "says": "Executing manufacturing expansion plan; deliberate investments to support higher demand",
@@ -491,43 +453,10 @@
       "status": "announced",
       "timing": "deliveries 2026-2027",
       "capex": "customer order value, not supplier capex"
-     },
-     {
-      "company": "Riber",
-      "what": "MBE order book EUR26.8M at 2026-06-30; ROSIE platform",
-      "source": {
-       "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-22-riber.html",
-       "says": "H1 2026 revenue EUR12.8M, +19%; order book EUR26.8M (search summary)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-22"
-      },
-      "status": "announced"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Aixtron backlog more than doubled in 2026 with visibility into 2027; capacity reservations and contract structures reported to shift delivery timing",
-      "source": {
-       "url": "https://quartr.com/events/aixtron-se-aixa-q3-2026_oqrHH8Cp",
-       "says": "Q3 2026 summary: backlog EUR549.4M, lead times about 12 months",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11"
-      }
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [
-     {
-      "claim": "Lead times about 12 months and new orders deliver Q2 2027; demand exceeds Aixtron's roughly 120 tool/yr capacity",
-      "source": {
-       "url": "https://hao.cnyes.com/post/256393",
-       "says": "Orders far exceed annual capacity (search snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
      {
       "claim": "No evidence found of a shortage of susceptors, showerheads or MFCs limiting reactor output; the SiC-coated graphite search returned only market-research pages",
       "source": {
@@ -644,25 +573,10 @@
      "new_to_engine": false,
      "mentions_ai": "yes",
      "sec_filer": false,
-     "capacity": "12 MBE machines delivered 2025; revenue EUR40.3M, MBE EUR30.9M",
-     "product_revenue_share": "MBE systems about 77% of 2025 revenue (30.9/40.3, calculated)",
+     "capacity": "[note kept private]",
+     "product_revenue_share": "[note kept private]",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.abcbourse.com/marches/riber-stable-en-2025-avec-un-chiffre-daffaires-de-40-3-m-et-un-carnet-de-comma_696344",
-       "says": "2025 revenue EUR40.3M, order book EUR26.9M incl. 6 MBE systems; EUR4M of opportunities hit export-licence refusals",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02"
-      },
-      {
-       "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-22-riber.html",
-       "says": "H1 2026 revenue EUR12.8M +19%, order book EUR26.8M",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-22"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Advanced Micro-Fabrication Equipment (AMEC)",
@@ -675,15 +589,7 @@
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/stock/jdts/2026-09-29/detail-initnmvz7788966.d.html",
-       "says": "Domestic tools 78% of new China MOCVD installs (mostly LED); no InP-specific order located",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-09-29"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Taiyo Nippon Sanso (Nippon Sanso Holdings)",
@@ -859,8 +765,8 @@
    "qualified_count": "Two Western production MOCVD suppliers shown to be qualified for InP optical laser production (Aixtron, Veeco). MBE: Riber and Veeco. No confirmed InP optical order for AMEC or Taiyo Nippon Sanso.",
    "web_searches_used": 5,
    "not_checked": [
-    "Aixtron primary release and market cap (only search summaries read); engine's existing Aixtron cap not re-verified",
-    "Market caps for Veeco, Riber, AMEC, Axcelis, CVD Equipment, Nippon Sanso",
+    "[note kept private]",
+    "[note kept private]",
     "Veeco 10-K supplier concentration and sole-source language (search tool returned no usable passage)",
     "Veeco's customer identity for Lumina orders",
     "Susceptor, quartzware, MFC and metrology maker evidence beyond SGL's site and UCTT 10-K; no shortage or price evidence",
@@ -906,18 +812,10 @@
      ]
     },
     "capacity": {
-     "value": "Only one maker-level figure found: Jiangsu Nata (300346.SZ) TMIn nameplate 5 t/yr, of which high-purity (laser-grade) about 2 t/yr (up from earlier figure, raised per company reply); a third-party article claims 1.5 t/yr of 7N optical-chip TMIn, full, with orders booked to 2027, and >80% domestic share (unconfirmed by company). Nata phosphine ~140 t/yr from existing engine map (not re-verified here). World total electronic-grade TMIn, TMGa, arsine and phosphine capacity not found.",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "Company interactive-platform reply (secondary retelling via web-search summary, not opened). Global capacity by maker not published; Nouryon, Merck/EMD, JX, UP Chemical, Adeka/Tosoh do not disclose.",
-     "sources": [
-      {
-       "url": "https://wap.stockstar.com/detail/RB2026072500006368",
-       "says": "Search summary: Nata told investors on Shenzhen interactive platform that TMIn capacity totals 5 t/yr, high-purity about 2 t/yr (raised according to market); a third-party piece says 7N optical-grade 1.5 t/yr full, orders into 2027.",
-       "class": "hypothesis",
-       "date": "2026-07-25",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Laser-grade epi requires per-lot certificates (ICP-MS metals, GC/FTIR impurities, O/H2O), then growth of test structures (PL, SIMS, mobility, laser threshold/lifetime) on the customer's own MOCVD reactor; any change of precursor source or bubbler fill process normally triggers requalification. Solid TMIn needs delivery-rate stability testing. Telecom/datacom laser reliability testing (burn-in, Telcordia-type lifetime) extends this.",
@@ -952,22 +850,6 @@
     },
     "priority": "high",
     "expansions": [
-     {
-      "company": "Jiangsu Nata Opto-electronic (300346.SZ)",
-      "what": "Raised high-purity TMIn capacity to ~2 t/yr within 5 t/yr total, per company reply on investor platform",
-      "status": "completed",
-      "timing": "2026",
-      "capacity_added": "high-purity share raised to about 2 t/yr",
-      "capex": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wap.stockstar.com/detail/RB2026072500006368",
-       "says": "Company reply: TMIn 5 t/yr, high-purity about 2 t/yr raised per market demand.",
-       "class": "hypothesis",
-       "date": "2026-07-25",
-       "source_type": "news"
-      }
-     },
      {
       "company": "Nippon Chemical Industrial (4092.T)",
       "what": "Expand high-purity red phosphorus production at Fukushima No.2 plant (phosphorus feed for InP polycrystal/dopants), about +60% capacity",
@@ -1019,17 +901,6 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "Indium refined prices at decade highs: Rotterdam benchmark $500-600/kg Feb 2026; SMM refined indium about +80% cumulative in 2026 (date unclear). Engine map: 6N indium ~$388/kg (Dec 2025) to ~$600/kg (Feb 2026).",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://news.metal.com/newscontent/MEYHICMJFQ7INA4FCWCMUFSH47B4E3DUMRVOEWI-indium-prices-continue-to-rise-smm-indium-spot-weekly-review",
-       "says": "Average SMM refined indium price up about 80% cumulatively since start of year.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
-      }
-     },
-     {
       "claim": "China's Feb-2025 export controls on indium compounds (InP, TMIn, TEIn and production technology) were left out of the Nov-2025 trade truce that paused gallium/germanium/antimony controls; precursor makers outside China depend on non-Chinese indium refining.",
       "class": "hypothesis",
       "source": {
@@ -1048,17 +919,6 @@
        "says": "Gallium price jumps as buyers lock in supply before China export controls (search summary figures via Fastmarkets).",
        "class": "hypothesis",
        "date": "2026-04",
-       "source_type": "news"
-      }
-     },
-     {
-      "claim": "Nata high-purity TMIn reported full with orders booked to 2027 (third-party, unconfirmed).",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wap.stockstar.com/detail/RB2026072500006368",
-       "says": "Third-party article: 7N optical TMIn capacity 1.5 t/yr full, orders to 2027.",
-       "class": "hypothesis",
-       "date": "2026-07-25",
        "source_type": "news"
       }
      }
@@ -1107,15 +967,7 @@
      "sec_filer": false,
      "product_revenue_share": "unknown",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://wap.stockstar.com/detail/RB2026072500006368",
-       "says": "Company interactive-platform reply: TMIn 5 t/yr, high-purity about 2 t/yr; Feiyuan Gas operates 7N phosphine.",
-       "class": "hypothesis",
-       "date": "2026-07-25",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "JX Advanced Metals",
@@ -1171,7 +1023,7 @@
      "country": "Germany",
      "makes": "High-purity metalorganics and hydride gases (phosphine, arsine) via Versum/Sigma-Aldrich legacy",
      "capacity": "unknown",
-     "position": "Large cap, one line only; MO sources and specialty gases are a small share of group",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "yes",
@@ -1196,7 +1048,7 @@
      "country": "Japan",
      "makes": "High-purity red phosphorus (feed for InP polycrystal and phosphine/dopant uses); not phosphine itself",
      "capacity": "about +60% by FY2027",
-     "position": "Small-cap Japanese chemical firm feeding the P side of InP; announced expansion Aug 2026 citing InP optical devices",
+     "position": "[note kept private]",
      "new_to_engine": true,
      "market_cap_usd": null,
      "mentions_ai": "yes",
@@ -1221,7 +1073,7 @@
      "country": "US",
      "makes": "SDS sub-atmospheric cylinders for arsine, phosphine and other hydrides; purification/filtration (gas purifiers)",
      "capacity": "unknown",
-     "position": "Safe delivery and purification; large cap, one line",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "market_cap_usd": null,
      "mentions_ai": "yes",
@@ -1266,7 +1118,7 @@
      "country": "France/Germany-US/Japan",
      "makes": "Electronic-grade phosphine and arsine and some MO sources (Air Liquide named as a leading TMIn competitor in a market report)",
      "capacity": "unknown",
-     "position": "Large caps, one line; Nippon Sanso Holdings (Matheson) is not in the engine's known list",
+     "position": "[note kept private]",
      "new_to_engine": true,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -1424,11 +1276,11 @@
    "customer_investments": [],
    "not_checked": [
     "Global capacity by maker (Nouryon, Merck/EMD, UP Chemical, Dockweiler, Adeka, Tosoh Finechem, Sumitomo Seika, Taiyo Nippon Sanso)",
-    "Market caps for all public makers (none found; left null)",
+    "[note kept private]",
     "Customer qualification times (no primary source)",
     "Whether Adeka, Tosoh Finechem, Soulbrain make MOCVD-grade TMIn/TMGa",
     "Chinese makers beyond Nata (Sinocera, Hunan/Zhejiang MO makers)",
-    "Nata market cap and TMIn revenue share",
+    "[note kept private]",
     "Arsine specific suppliers and arsenic feed",
     "Any prepayments, LTAs or customer investments in precursor makers",
     "Search results opened only as snippets; none of the web pages were read in full; only 5 searches available and all 5 used"
@@ -1554,7 +1406,7 @@
      "position": "Both a user and a merchant seller. As a substrate maker it is a competitor to buyers of its crucibles; export-permit risk applies to Chinese output.",
      "product_revenue_share": "Raw materials (gallium, pBN, B2O3 combined) were $9.7M of $73.4M Q3 2026 revenue, about 13%, and $27.3M for nine months. pBN alone is not broken out.",
      "market_cap_usd": null,
-     "market_cap_source": "engine context lists about [withheld], not re-verified from a source stating market cap",
+     "market_cap_source": "[note kept private]",
      "mentions_ai": "yes",
      "new_to_engine": false,
      "evidence": [
@@ -1582,7 +1434,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "PBN products listed among major manufacturers in a vendor report; engine context lists Shin-Etsu MicroSi. Not confirmed from a primary source in this run.",
-     "position": "Large cap, one line only.",
+     "position": "[note kept private]",
      "product_revenue_share": "unknown, almost certainly immaterial",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -1605,7 +1457,7 @@
      "exchange": "LSE",
      "country": "UK",
      "makes": "Listed among major PBN producers in a vendor report. Unverified.",
-     "position": "Mid cap UK advanced ceramics and carbon group; PBN would be a very small part of revenue.",
+     "position": "[note kept private]",
      "product_revenue_share": "unknown",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -1769,7 +1621,7 @@
     "Whether Shin-Etsu, Morgan, Momentive and Kennametal actually sell InP-grade crucibles",
     "Who builds pBN CVD furnaces",
     "Japanese and Korean pBN makers (Japanese-language search not run)",
-    "AXT market cap from a source that states it",
+    "[note kept private]",
     "Qualification and lead-time figures from a primary source",
     "Price changes for pBN crucibles",
     "Substrate makers' (Sumitomo Electric, JX) in-house pBN supply",
@@ -1799,32 +1651,16 @@
      ]
     },
     "capacity": {
-     "value": "Independent (merchant) polycrystal in China reported at about 250 t/yr for Shaanxi Indium Jie (50 t existing plus 200 t phase 2 targeted for end-2026) and Beijing Mingjia about 23 t/yr target. Sumitomo Electric and AXT are mainly captive. Global total unknown.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Single Chinese-language investment article reposted on Eastmoney via search snippet; not opened, figures unverified.",
-     "sources": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Shaanxi Indium Jie 50 t/yr plus 200 t/yr phase 2 by end-2026; Beijing Mingjia 3 t to 20 t/yr by end-2026 (as summarised by search tool).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "qualification": {
      "requirements": "Polycrystal is qualified inside the substrate maker's own process (boule yield, EPD, carrier concentration). Merchant polycrystal buyers must pass wafer-level yield trials. Indium and phosphorus lots need ICP-MS/GDMS certification at 6N+. Chinese media state that purification, yield and certification are the weak links for domestic chains.",
      "lead_time": "Unknown; no sourced figure. Synthesis furnaces are custom high-pressure builds (not found quoted).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c302001vrk6",
-       "says": "Chinese InP chain: resources strong, manufacturing weak; purification, yield and certification still to be broken through (title/snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -1861,30 +1697,6 @@
       "date": "2026-06"
      },
      {
-      "claim": "SMM: average refined indium price up about 80% since start of 2026, decade high (refined indium, not 6N-specific).",
-      "source": {
-       "url": "https://news.metal.com/newscontent/104102348-indium-prices-continue-to-rise-smm-indium-spot-weekly-review",
-       "says": "Refined indium price up about 80% year to date.",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      },
-      "class": "hypothesis",
-      "date": "2026"
-     },
-     {
-      "claim": "Yunnan Germanium (002428.SZ) says existing and under-construction InP wafer capacity is locked by customers through end-2027 and it has contracted 2027 InP raw material supply (Nov 10 2026 investor record).",
-      "source": {
-       "url": "https://m.cls.cn/detail/2530539",
-       "says": "Existing and under-construction InP wafer capacity locked by customers to end-2027.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11-10"
-      },
-      "class": "hypothesis",
-      "date": "2026-11-10"
-     },
-     {
       "claim": "Coherent 10-Q: expanding InP capacity in Sherman TX and Sweden to address increased demand and industry-wide shortage.",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
@@ -1909,49 +1721,8 @@
       "date": "2026-11-12"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Refined indium price roughly [withheld] YTD 2026 (SMM); 6N-specific price not found.",
-      "source": {
-       "url": "https://news.metal.com/newscontent/104102348-indium-prices-continue-to-rise-smm-indium-spot-weekly-review",
-       "says": "Average refined indium price up about 80% since start of year.",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      },
-      "class": "hypothesis",
-      "date": "2026"
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
-     {
-      "company": "Shaanxi Indium Jie (private, China)",
-      "what": "InP polycrystal phase 2, +200 t/yr",
-      "status": "announced",
-      "timing": "target end-2026",
-      "capacity_added": "200 t/yr",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Phase 2 200 t/yr targeted to reach production end-2026 (search snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     },
-     {
-      "company": "Beijing Mingjia (private, China)",
-      "what": "InP polycrystal from 3 t to 20 t/yr",
-      "status": "announced",
-      "timing": "end-2026",
-      "capacity_added": "17 t/yr",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Expansion 3 t to 20 t/yr by end-2026 (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     },
      {
       "company": "PVA TePla (XETRA:TPE)",
       "what": "InP synthesis systems entered order book Q1 2026 per engine context (Edison); I could not confirm a PVA synthesis product page, only the Kronos VGF growth system brochure.",
@@ -1980,43 +1751,27 @@
      "country": "China",
      "makes": "Germanium and InP substrates; reportedly integrated into InP raw material supply and says it has contracted 2027 InP raw material. Polycrystal synthesis in-house is not confirmed.",
      "market_cap_usd": null,
-     "market_cap_source": "Chinese media: total market cap about [withheld] at close [withheld] (price [withheld]). Not converted: no FX rate source read.",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": null,
      "product_revenue_share": "unknown",
      "mentions_ai": "unknown",
      "new_to_engine": false,
-     "position": "Chinese InP substrate maker (about 1.3 \u4e07 6-inch wafers, about CNY 300m order book); relevant here as polycrystal and indium buyer.",
+     "position": "Chinese InP substrate maker (about 1.3 万 6-inch wafers, about CNY 300m order book); relevant here as polycrystal and indium buyer.",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://m.cls.cn/detail/2530539",
-       "says": "InP wafer capacity locked by customers to end-2027; 2027 raw material contracted.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11-10"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Shaanxi Indium Jie",
      "status": "private",
      "ticker": "",
      "country": "China",
-     "makes": "Independent merchant 6N InP polycrystal, reported 50 t/yr plus 200 t/yr phase 2.",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
      "position": "Reported leading independent polycrystal supplier in China (single unverified source).",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Listed as independent polycrystal leader, 50 t/yr, phase 2 200 t/yr.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Beijing Mingjia",
@@ -2029,15 +1784,7 @@
      "new_to_engine": true,
      "position": "Small Chinese merchant polycrystal maker.",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Total capacity target 23 t/yr.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "AXT Inc (Tongmei and raw-material affiliates)",
@@ -2073,17 +1820,9 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": false,
-     "position": "Large cap; one line only.",
+     "position": "[note kept private]",
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-       "says": "Sumitomo Electric and AXT mainly self-use polycrystal.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "PVA TePla AG (synthesis and VGF systems)",
@@ -2141,7 +1880,7 @@
      "kind": "material",
      "relation": "input",
      "constrained": "yes",
-     "constraint_basis": "Indium is a by-product of zinc smelting; China about [withheld] of supply; refined indium price up about [withheld] YTD 2026 (SMM, hypothesis); China export scrutiny tightened June 2026 and InP and indium compounds controlled since Feb 2025.",
+     "constraint_basis": "[note kept private]",
      "why": "Main mass input of InP polycrystal; purity sets boule yield.",
      "known_makers": [
       "Indium Corporation",
@@ -2214,7 +1953,7 @@
     "6N indium price and individual refiner capacities",
     "Phosphorus supply",
     "Polycrystal tonnage demand forecast",
-    "USD conversion of Yunnan Germanium market cap",
+    "[note kept private]",
     "Sumitomo Electric, Dowa, JX, Umicore, 5N Plus, Vital polycrystal or 6N indium volumes",
     "Shaanxi Indium Jie parent and ownership",
     "SEC full-text search returned zero hits for polycrystal, 6N indium, red phosphorus phrases"
@@ -2394,13 +2133,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2023-12"
-      },
-      {
-       "url": "https://japanir.jp/en/?p=30577",
-       "says": "Market cap about [withheld] ([withheld])",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-03"
       }
      ]
     },
@@ -2488,7 +2220,7 @@
      "ticker": "ENTG",
      "country": "United States",
      "makes": "Poco graphite and SiC-coated graphite components for semiconductor (unverified in this run)",
-     "product_revenue_share": "Unknown; small for a large cap",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": false,
@@ -2670,7 +2402,7 @@
    "not_checked": [
     "No SEC filer hits for susceptor or SiC-coated graphite phrases (zero results across several queries), so US filings could not confirm purchases or sole sources",
     "Veeco/Aixtron susceptor sourcing not found",
-    "Market caps for Tokai Carbon, SGL Carbon, Mersen not searched",
+    "[note kept private]",
     "Toyo Tanso filings (yuho, mid-term plan) not opened; 3x capacity and JPY 76.5bn capex are press summaries",
     "No Korean/Taiwanese/Indian makers searched",
     "Lead times and pricing not found",
@@ -2915,23 +2647,15 @@
      "ticker": "000670",
      "exchange": "KRX",
      "country": "South Korea",
-     "makes": "Indium from zinc smelting at Seokpo. Index Mundi table gives 110 t capacity (undated); market cap not found.",
-     "capacity": "About 110 t/yr (undated, low confidence)",
+     "makes": "[note kept private]",
+     "capacity": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
      "sec_filer": false,
      "confidence": "low",
      "product_revenue_share": "Unknown",
-     "evidence": [
-      {
-       "url": "https://www.indexmundi.com/en/commodities/minerals/indium/indium_t2.html",
-       "says": "Korea Zinc and Young Poong capacities of 200 and 110 metric tons (snippet, undated)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "undated"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -2949,7 +2673,7 @@
      "sec_filer": true,
      "cik": "0000886986",
      "confidence": "high",
-     "product_revenue_share": "Immaterial. Indium is a by-product beside copper, zinc and coal-equivalent revenue. Large cap, so one line only.",
+     "product_revenue_share": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002897/eh260849343_ex9902.htm",
@@ -2984,15 +2708,7 @@
      "sec_filer": false,
      "confidence": "low",
      "product_revenue_share": "Unknown",
-     "evidence": [
-      {
-       "url": "https://ycharts.com/companies/DWMNF/market_cap",
-       "says": "Market cap [withheld] (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-05-29"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -3083,7 +2799,7 @@
      "ticker": "UMI",
      "exchange": "Euronext Brussels",
      "country": "Belgium",
-     "makes": "Listed in the chain map as an indium maker; no document found confirming current production. Large cap, one line.",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": false,
@@ -3164,7 +2880,7 @@
     "Primary-source reading of USGS MCS 2026 indium PDF (figures taken from search summary)",
     "Which refiners are qualified at TMIn makers (Nouryon, JX, Nata, Dow)",
     "Dowa, Umicore, Sumitomo Metal Mining, Mitsui Kinzoku actual indium production and capacity",
-    "Young Poong market cap and Korea Zinc market cap on a single dated source",
+    "[note kept private]",
     "Hindustan Zinc, Vedanta and other Indian or Peruvian/Kazakh indium output",
     "Teck Trail indium expansion plans",
     "Customer prepayments or equity investments into indium refiners (none found)",
@@ -3259,18 +2975,6 @@
       "date": "2026-08-10"
      },
      {
-      "claim": "A Chinese brokerage report (July 2026) calls high-purity red phosphorus a bottleneck with supply-disruption risk (snippet only, not opened)",
-      "source": {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202607231827274688_1.pdf",
-       "says": "Search snippet describes high-purity red phosphorus as bottleneck with supply risk",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-07-23"
-      },
-      "class": "hypothesis",
-      "date": "2026-07-23"
-     },
-     {
       "claim": "AXT stockpiles arsenic/gallium during Chinese export restriction periods; China export permits are a risk to the arsenic/GaAs/InP chain",
       "source": {
        "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm",
@@ -3345,7 +3049,7 @@
      "country": "Japan",
      "makes": "6N (99.9999%) high-purity red phosphorus, from Fukushima plants, for InP optical compound semiconductors and semiconductor dopants",
      "market_cap_usd": null,
-     "market_cap_source": "Monex states [withheld] at 2026-08-04; kabuyoho [withheld] at 2026-09-15 (search snippets, not opened; no FX rate source so USD not computed)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "product_revenue_share": "unknown; FY2025 revenue JPY 40.18bn per EDINET DB snippet, red phosphorus share not found",
      "position": "Only non-Chinese maker identified with a stated 6N red phosphorus expansion, +60% by FY2027",
@@ -3361,13 +3065,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-08-10"
-      },
-      {
-       "url": "https://scouter.monex.co.jp/report/zaimu/4092",
-       "says": "Market cap [withheld]",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-08-04"
       },
       {
        "url": "https://edinetdb.jp/company/E00784/earnings/FY2025",
@@ -3537,7 +3234,7 @@
     "Qualification times",
     "Equipment makers",
     "Capex of NCI expansion",
-    "FX conversion of JPY market cap to USD"
+    "[note kept private]"
    ],
    "web_searches_used": 5,
    "depth": 1,
@@ -3711,7 +3408,7 @@
    "not_checked": [
     "Primary-source furnace builder identity for any pBN maker (Shin-Etsu, Momentive, Denka, CG Material, Innovacera)",
     "Shin-Etsu MicroSi/Momentive/Kennametal-Sintec disclosures about in-house furnace design",
-    "Market cap of Hakuto (7433.T)",
+    "[note kept private]",
     "Graphite supplier shortage and price evidence",
     "BCl3 supply",
     "Any pBN demand or capacity forecast",
@@ -3813,17 +3510,6 @@
     ],
     "pricing_power": [
      {
-      "claim": "Refined indium started 2026 at $383/kg and peaked at $408/kg in June (USGS price series, per search summary). Other series differ: SMM and Expert Market Research show roughly $680-775/kg. The engine context's 'about [withheld] YTD' remains hypothesis.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf",
-       "says": "Price began 2026 at $383/kg, peak $408/kg in June (snippet)",
-       "class": "hypothesis",
-       "source_type": "government",
-       "date": "2026"
-      }
-     },
-     {
       "claim": "China indium-related exports in July 2026 were about 20.3 t, down 66.8% YoY, under export controls (SMM, customs data).",
       "class": "hypothesis",
       "source": {
@@ -3902,19 +3588,8 @@
      "ticker": "010130",
      "country": "South Korea",
      "makes": "Refined indium up to 99.999% (5N) at Onsan; described as the world's largest refined indium producer",
-     "capacity": "About 150 t/yr indium (press, hypothesis)",
-     "evidence": [
-      {
-       "url": "https://www.asiae.co.kr/en/article/2025021808373763372",
-       "says": "About 150 t of indium a year, about 11% of global demand (snippet only)",
-       "class": "hypothesis"
-      },
-      {
-       "url": "https://uk.marketscreener.com/quote/stock/KOREA-ZINC-COMPANY-LTD-6494931/news/Korea-Zinc-Solidifies-Critical-Role-in-U-S-Korea-Economic-Security-Amid-Chinese-Export-Controls-as-49077576/",
-       "says": "Largest producer of refined indium (snippet only)",
-       "class": "hypothesis"
-      }
-     ],
+     "capacity": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -4061,7 +3736,7 @@
    "not_checked": [
     "Indium lot qualification times for InP substrate makers",
     "6N-7N capacity by maker",
-    "Market caps for Korea Zinc, DOWA, JX Advanced Metals, 5N Plus",
+    "[note kept private]",
     "Nyrstar, Young Poong, Mitsui Kinzoku, Sumitomo Metal Mining indium capacities",
     "Purification equipment makers",
     "Primary-source (non-snippet) verification of most listed makers"
@@ -4076,18 +3751,10 @@
     "name": "High-pressure InP synthesis furnaces",
     "product": "High-pressure (tens of bar) in-situ or injection InP synthesis systems that react 6N-7N indium with red or white phosphorus in a pressure vessel to produce stoichiometric polycrystalline InP charge for VGF/VB/LEC growth. Specific pressure, charge size and grade specifications were not found in any primary source.",
     "demand_growth_2030": {
-     "value": "Unknown for synthesis furnaces specifically. Only a PVA TePla estimate of 510-580 InP growth furnaces (a different product), relayed by an analyst note.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Edison Research summary seen only as a search snippet and not opened. Synthesis-system demand is not quantified anywhere I found.",
-     "sources": [
-      {
-       "url": "https://www.edisongroup.com/research/q2-the-trough-long-term-drivers-expand/BM-3675/",
-       "says": "Search snippet: PVA now conservatively sees demand for 510-580 furnaces.",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. No merchant capacity figure for InP synthesis furnaces, or for the polycrystal they produce, was found.",
@@ -4113,19 +3780,7 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "PVA TePla InP synthesis systems are in the order book (Q1 2026) and first systems are being delivered in 2026. Customer and value are not named.",
-      "source": {
-       "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
-       "says": "Search snippet: the first systems for InP synthesis were in the order book. A separate Edison note says first InP synthesis systems are being delivered this year.",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
     "expansions": [
      {
       "company": "PVA TePla",
@@ -4157,25 +3812,10 @@
      "exchange": "XETRA",
      "ticker": "TPE.DE",
      "country": "Germany",
-     "makes": "KRONOS VGF crystal growth systems (100-150 mm InP) and, per analyst notes, InP synthesis systems.",
+     "makes": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
-     "evidence": [
-      {
-       "url": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/brochures/PVA_KronosVGF.pdf",
-       "says": "Search snippet: KRONOS VGF system for InP crystals, diameters from 100 mm to 150 mm.",
-       "class": "hypothesis",
-       "source_type": "company_site",
-       "date": "n/a"
-      },
-      {
-       "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
-       "says": "Search snippet: first InP synthesis systems in the order book.",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "product_revenue_share": "unknown",
      "market_cap_usd": null
@@ -4212,7 +3852,7 @@
     "Only 1 of the 5 allowed web searches was used; its results were snippets and the Edison notes were not opened",
     "Japanese, Chinese and Korean makers (Kobelco, Ferrotec, Chinese furnace makers) not searched",
     "Lead times, prices, capacity, capex and customer agreements not found",
-    "PVA TePla market cap not looked up because it is already known to the engine"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "qualified_count": "unknown",
@@ -4226,17 +3866,10 @@
     "name": "High-purity fine-grain isostatic graphite blocks (CIP-molded, halogen-purified)",
     "product": "Isotropic graphite blocks, CIP-molded from fine coke/pitch powder (grain about 5-20 um), baked, graphitized and halogen-purified to very low ash (semiconductor grade is low-ppm; some Chinese makers claim 6N). Supplied as blocks/discs, then machined and SiC CVD-coated into MOCVD/MBE susceptors and satellite discs.",
     "demand_growth_2030": {
-     "value": "No quantified InP/MOCVD figure found. Toyo Tanso targets SiC-semiconductor sales about [withheld] FY2023 by FY2028; China special-graphite demand 115kt (2019) to 250kt (2024). Toyo Tanso also reports SiC demand declining in FY2026 Q1. InP epi is a small slice.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Search snippets only; pages not opened.",
      "sources": [
-      {
-       "url": "https://marketscreener.com/quote/stock/TOYO-TANSO-CO-LTD-6498714/news/Toyo-Tanso-Medium-Term-Management-Plan-2024-2028-46114412",
-       "says": "Medium-term plan 2024-2028 with SiC sales growth target",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2024"
-      },
       {
        "url": "https://envalith.com/en/companies/5310/overview",
        "says": "SiC demand significantly declining as of 1Q FY2026; construction in progress JPY7,595m",
@@ -4458,15 +4091,7 @@
      "exchange": "SSE",
      "country": "China",
      "makes": "Ultra-high-purity isostatic graphite; claims 6N batch supply to SiC/Si semiconductor makers, substituting imports",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260917/c680008865.shtml",
-       "says": "Sept 2026 results call: 6N graphite in batch supply to fiber, Si and SiC semiconductor leaders",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-17"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null,
      "new_to_engine": true,
@@ -4582,7 +4207,7 @@
    ],
    "not_checked": [
     "Primary-source verification of all capacity and expansion figures (only snippets read)",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Revenue share of semiconductor graphite per maker",
     "Qualification lead times",
     "Korean, Taiwanese, Indian makers",
@@ -4695,7 +4320,7 @@
      "position": "Western specialist for graphite purification and CVD furnaces; lists SiC CVD for graphite suppliers to semiconductor industry",
      "product_revenue_share": "unknown; company-wide metrology/semiconductor/industrial mix, graphite/CVD share not found",
      "market_cap_usd": null,
-     "market_cap_source": "Edison Research page via search snippet: [withheld] at [withheld] on 14 Nov 2026 (EUR; not converted, FX not sourced; stated by snippet, class hypothesis)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
@@ -4714,13 +4339,6 @@
        "says": "CVD technology; SiC CVD relevant to graphite suppliers for semiconductor industry",
        "class": "verified",
        "source_type": "company_site",
-       "date": "2026"
-      },
-      {
-       "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
-       "says": "Order intake [withheld] in Q1 2026; market cap about [withheld] mid-Nov 2026 per Edison snippet",
-       "class": "hypothesis",
-       "source_type": "industry_report",
        "date": "2026"
       }
      ]
@@ -4875,7 +4493,7 @@
     "Furnace lead times beyond one vendor marketing claim",
     "Korean, Taiwanese, Indian furnace makers",
     "Whether Toyo Tanso furnaces actually started in 2024/2025",
-    "Revenue share of graphite/CVD furnaces at PVA TePla and Chugai Ro; Chugai Ro market cap",
+    "[note kept private]",
     "Listing status of Centorr and Ipsen",
     "Whether in-house builds at Toyo Tanso, SGL, Mersen, Tokai Carbon replace third-party furnace makers"
    ],
@@ -4910,18 +4528,10 @@
      ]
     },
     "capacity": {
-     "value": "Unknown. No ITO-scrap recycling capacity tonnage found for any maker. Only data points: Indium Target New Materials' Guizhou Hongtai unit processed 3,181.87 t solid/hazardous waste and made 6.63 t crude indium in 2025 (zinc-residue based, not ITO scrap); planned 500 t/yr high-purity indium recycling project in Chuxiong (community post, low reliability).",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "Searched English, Japanese, Korean, Chinese; no company or government capacity figure surfaced.",
-     "sources": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260724085156138469860",
-       "says": "Community post: ITO target project of Indium Target New Materials (ST Jinglan, 000711.SZ) in trial operation 2026-07-23, phase 1 50 t/yr, density 99.93%; plans 500 t high-purity indium recycling in Chuxiong.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-07-24"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Scrap must be segregated by target type (ITO vs IGZO vs AZO) and Sn content; reclaimed indium must reach 4N then be refined to 6N-7N, and trace metals (Fe, Cu, Pb, Sn, Zn) controlled before use in TMIn or InP. Photonics customers requalify any new indium source or process. Specific timelines not found.",
@@ -4973,23 +4583,7 @@
      }
     ],
     "pricing_power": [],
-    "expansions": [
-     {
-      "company": "Indium Target New Materials (Harbin) Co., 000711.SZ (formerly ST Jinglan)",
-      "what": "Hongling subsidiary ITO target project reported in trial operation, phase 1 50 t/yr; planned 500 t/yr high-purity indium recycling project",
-      "capacity_added": "50 t/yr ITO targets (phase 1); 500 t/yr indium recycling (planned)",
-      "capex": "unknown",
-      "timing": "2026-07 trial run",
-      "status": "announced",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260724085156138469860",
-       "says": "Community post on ITO target project start and recycling plan; March 2026 announcement said target line still in repair/restart and no revenue.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-07-24"
-      }
-     }
-    ],
+    "expansions": [],
     "parents": [
      "indium-and-inp-polycrystal"
     ]
@@ -5023,7 +4617,7 @@
      "evidence": [
       {
        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-05-27/19ae335c-3aa9-412e-88a9-d7a7e1788ea5.PDF",
-       "says": "Per search summary of 2025 annual report: Guizhou Hongtai recycled [withheld] t solid/hazardous waste and produced [withheld] t crude indium; target business not yet producing as of March 2026; share price flagged as detached from results.",
+       "says": "[note kept private]",
        "class": "hypothesis",
        "source_type": "exchange_filing",
        "date": "2026-05-27"
@@ -5034,7 +4628,7 @@
      "new_to_engine": true,
      "product_revenue_share": "unknown; loss-making, target business had no revenue as of March 2026",
      "mentions_ai": "unknown",
-     "position": "Speculative small cap; not yet a proven ITO scrap recycler"
+     "position": "[note kept private]"
     },
     {
      "name": "JX Advanced Metals",
@@ -5193,7 +4787,7 @@
    ],
    "not_checked": [
     "Capacity/tonnage of ITO-scrap recycling for any maker",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Whether JX, Mitsui Mining, Sumitomo Metal Mining, DOWA actually process ITO scrap (only seed list and USGS generic statement)",
     "USGS MCS 2026 indium full text",
     "Customer investments, prepayments, long-term agreements",
@@ -5277,9 +4871,9 @@
      "product": "unverified",
      "listing": "XETRA:TPE (German listing, no SEC filings, not independently re-checked)",
      "market_cap_usd": null,
-     "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ : [withheld] at [withheld] close on 14/11/2026 (Edison, secondary, from search summary). No FX rate found, so USD left null. Older figure: [withheld] on 05/08/2026.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "corrections": "Product pages and brochure were never opened. InP synthesis systems rest on an Edison snippet (order book Q1 2026). Share price fell sharply Aug to Nov 2026 (52-week range [withheld]), so any older cap is stale.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.pvatepla.com/products-technologies/crystal-growth/vertical-gradient-freeze/",
       "says": "InP can be grown up to 40 bar in a special VGF version (search listing, not opened)",
@@ -5299,7 +4893,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:AXTI",
      "market_cap_usd": null,
-     "corrections": "I re-read the 10-K quote: 'furnaces built using Tongmei proprietary designs'. This is captive use. AXT does not sell furnaces, so it is not a merchant supplier of this product; keep only as a captive-capacity note. No market cap found in the filings I searched.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm",
       "says": "The growth process occurs in high temperature furnaces built using Tongmei proprietary designs.",
@@ -5370,7 +4964,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:AXTI",
      "market_cap_usd": null,
-     "corrections": "Re-read quotes in the 10-Q: 'We use these pBN crucibles in our own ingot growth processes and they are also sold in the open market to other companies.' and raw materials revenue up on 'refined gallium and pBN crucibles'. The claim that the subsidiary is named BoYu and the 44.3% / $9.7M figures were not reproduced in my quotes. Verify the name separately. No market cap stated in filings I searched.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
       "says": "pBN crucibles used in own ingot growth and sold in the open market; revenue growth from refined gallium and pBN crucibles",
@@ -5381,7 +4975,7 @@
      "agreements": [],
      "class_corrections": [
       "The 'Q3 revenue $73,410K' item marked calculated is a reported figure (verified), not a calculation",
-      "44.3% growth and $9.7M: not re-confirmed by me"
+      "[note kept private]"
      ]
     },
     {
@@ -5426,13 +5020,7 @@
      "listing": "SZSE:002428",
      "market_cap_usd": null,
      "corrections": "Single Chinese news item (CLS), not opened. In-house polycrystal synthesis is not confirmed.",
-     "product_evidence": {
-      "url": "https://m.cls.cn/detail/2530539",
-      "says": "InP wafer capacity locked by customers to end-2027; 2027 raw material contracted",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-11-10"
-     },
+     "product_evidence": null,
      "agreements": [
       {
        "counterparty": "unnamed customers",
@@ -5469,13 +5057,7 @@
      "listing": "TSE:5802",
      "market_cap_usd": null,
      "corrections": "Captive use per a Chinese web snippet only. If captive, not a supplier of the product.",
-     "product_evidence": {
-      "url": "https://caifuhao.eastmoney.com/news/20260409130542420422060",
-      "says": "Sumitomo Electric and AXT mainly self-use polycrystal (snippet)",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-04"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -5485,7 +5067,7 @@
      "product": "unverified",
      "listing": "XETRA:TPE",
      "market_cap_usd": null,
-     "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ [withheld] on 14/11/2026 (secondary)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "corrections": "Brochure URL was a snippet, not read. Class downgraded.",
      "product_evidence": {
@@ -5625,16 +5207,10 @@
      "product": "unverified",
      "listing": "XETRA:TPE (the .DE suffix is a data-vendor form, not a different listing)",
      "market_cap_usd": null,
-     "market_cap_source": "https://www.edisongroup.com/equity/pva-tepla/ [withheld] on 14/11/2026 (secondary; no FX found)",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "corrections": "Duplicate of the PVA TePla entries above. InP synthesis systems are supported only by an Edison snippet.",
-     "product_evidence": {
-      "url": "https://www.edisongroup.com/research/strong-order-momentum-continues/bm-3035",
-      "says": "First InP synthesis systems in the order book (snippet)",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     }
    ]
@@ -5667,21 +5243,8 @@
      "listing": "Xetra:AIXA (ticker is AIXA; '.DE' is only a data-vendor suffix). Still listed; no delisting evidence.",
      "market_cap_usd": null,
      "market_cap_source": "no stated figure found",
-     "agreements": [
-      {
-       "counterparty": "Lumentum",
-       "status": "unverified",
-       "note": "Order announced 2026-05-19 for multiple G10-AsP systems for InP lasers and detectors. Value and delivery not disclosed. Press-release copy is on Deutsche Boerse's news feed (primary copy), but I only saw it as a search result, not opened. Counts as a purchase order, not an MOU, but the value is unknown.",
-       "url": "https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139"
-      }
-     ],
-     "product_evidence": {
-      "url": "https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139",
-      "says": "AIXTRON company release (19 May 2026) via Deutsche Boerse: Lumentum placed multiple orders for G10-AsP MOCVD systems to make InP lasers and detectors.",
-      "class": "verified",
-      "date": "2026-05-19",
-      "source_type": "company_release"
-     },
+     "agreements": [],
+     "product_evidence": null,
      "class_corrections": [
       "Backlog EUR549.4M and Q3 orders EUR274.9M came from trade press (semiconductor-today): keep as hypothesis unless re-read in the Aixtron Q3 release.",
       "TrendForce Lumentum item stays hypothesis. The primary source is the company release above, which could be upgraded to verified once opened."
@@ -5721,13 +5284,7 @@
      "listing": "Euronext Growth Paris:RIB (listing unconfirmed in this run)",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-22-riber.html",
-      "says": "Only press/aggregator snippets on H1 2026 revenue and order book. No Riber filing or product page was opened. MBE systems are well known, but InP optical-laser exposure is unconfirmed.",
-      "class": "hypothesis",
-      "date": "2026-07-22",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "corrections": "Marked 'new_to_engine: false', which matches known.txt. All figures are press-derived, so hypothesis."
     },
     {
@@ -5738,13 +5295,7 @@
      "listing": "SSE STAR:688012",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://finance.sina.cn/stock/jdts/2026-09-29/detail-initnmvz7788966.d.html",
-      "says": "Industry snippet: domestic tools are 78% of new China MOCVD installs, mostly LED. No InP-specific product found.",
-      "class": "hypothesis",
-      "date": "2026-09-29",
-      "source_type": "industry_report"
-     },
+     "product_evidence": null,
      "corrections": "GaN LED/power MOCVD is a different grade from InP. Drop from the InP node unless an InP tool is shown."
     },
     {
@@ -5839,17 +5390,17 @@
      "product": "confirmed",
      "listing": "TSE:5310",
      "market_cap_usd": null,
-     "market_cap_source": "Monex Scouter page showed [withheld] at a stock price of [withheld] dated 2026-08-10. Another aggregator showed [withheld] with no date. Aggregator figures only, so the field is left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "agreements": [],
      "product_evidence": {
       "url": "https://kitaishihon.com/company/5310/story",
-      "says": "Aggregator profile: SiC/TaC-coated graphite, isotropic graphite, global top share in Si and SiC epi graphite parts; 2024-28 capex plan of [withheld].",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "date": "2026",
       "source_type": "news"
      },
      "class_corrections": [
-      "The submitted market_cap_usd of [withheld] is not supported by any stated source or date: set to null. [withheld] at roughly [withheld]/USD would be about [withheld], but I have no verified FX rate, so I did not set a value.",
+      "[note kept private]",
       "The 2018 release and the Newswitch 3x capacity plan are correctly hypothesis; the 3x capacity plan is a management_projection from press.",
       "The Toyo Tanso product claim needs a primary source (securities report or toyotanso.co.jp page) for keep to be fully verified. The industry reputation as the leading isostatic graphite maker is strong, hence keep, but the proof stays hypothesis."
      ]
@@ -5913,13 +5464,7 @@
      "listing": "SSE:600516 (not independently confirmed)",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260917/c680008865.shtml",
-      "says": "News aggregator report of a Sept 2026 results call: 6N graphite in batch supply to fiber, Si and SiC semiconductor leaders. No customers named.",
-      "class": "hypothesis",
-      "date": "2026-09-17",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "corrections": "Unnamed customers and an aggregator source. Needs the company's own announcement or annual report."
     },
     {
@@ -5980,7 +5525,7 @@
      "product": "confirmed",
      "listing": "TSE:5310",
      "market_cap_usd": null,
-     "market_cap_source": "see node semiconductor-grade-isostatic-graphite check; [withheld] is not supported",
+     "market_cap_source": "[note kept private]",
      "agreements": [],
      "product_evidence": {
       "url": "https://kitaishihon.com/company/5310/story",
@@ -5990,7 +5535,7 @@
       "source_type": "news"
      },
      "class_corrections": [
-      "Market cap [withheld] removed, unsourced.",
+      "[note kept private]",
       "Stated world-leading share is a company claim relayed by an aggregator: hypothesis."
      ]
     },
@@ -6074,7 +5619,7 @@
      "product": "unverified",
      "listing": "TSE:4092 (plausible, not independently checked)",
      "market_cap_usd": null,
-     "market_cap_source": "Search summary: traders.co.jp [withheld] (2026-08-28); monex [withheld] ([withheld]), [withheld] ([withheld]). Aggregators, mutually inconsistent, no FX; not used.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "product_evidence": {
       "url": "https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html",
@@ -6096,7 +5641,7 @@
      "product": "unverified",
      "listing": "Bundled entry is invalid. Separate: Nippon Sanso Holdings TSE:4091 (Matheson parent); Linde plc; Air Liquide Euronext Paris.",
      "market_cap_usd": null,
-     "market_cap_source": "Search snippet (kabuyoho.jp): Nippon Sanso ~[withheld] at 2026-10-30; no FX applied, aggregator, not used.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "product_evidence": {
       "url": "https://www.giiresearch.com/report/ires1950278-trimethylindium-market-by-production-process-form.html",
@@ -6120,7 +5665,7 @@
      "market_cap_date": "",
      "product_evidence": {
       "url": "https://www.indexmundi.com/en/commodities/minerals/indium/indium_t2.html",
-      "says": "Undated aggregator table listing [withheld] t capacity; not a primary source.",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "date": "undated",
       "source_type": "industry_report"
@@ -6135,7 +5680,7 @@
      "product": "unverified",
      "listing": "TSE:4092 (duplicate of the entry above)",
      "market_cap_usd": null,
-     "market_cap_source": "[withheld] at 2026-08-04 from a monex snippet conflicts with other aggregator figures ([withheld] on [withheld], [withheld] on [withheld]). Not a stated primary figure; no FX.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
      "product_evidence": {
       "url": "https://monoist.itmedia.co.jp/mn/spv/2608/13/news031.html",
@@ -6192,7 +5737,7 @@
      "product": "unverified",
      "listing": "KRX:010130",
      "market_cap_usd": null,
-     "market_cap_source": "none found; a search for a 2026 market cap returned none",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": "",
      "product_evidence": {
       "url": "https://v.daum.net/v/4JVSH4IkXb",
@@ -6231,7 +5776,7 @@
      "product": "unverified",
      "listing": "KRX:010130",
      "market_cap_usd": null,
-     "market_cap_source": "The submitted [withheld] has no source, date or FX. Rejected, set to null.",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": "",
      "product_evidence": {
       "url": "https://www.etoday.co.kr/news/view/2566351",
@@ -6241,11 +5786,11 @@
       "source_type": "news"
      },
      "agreements": [],
-     "corrections": "Unsourced market cap removed. The 97 t figure is press only."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "mocvd-precursors",
-     "name": "Jiangsu Nata Opto-electronic Material (Nata, \u5357\u5927\u5149\u7535)",
+     "name": "Jiangsu Nata Opto-electronic Material (Nata, 南大光电)",
      "verdict": "keep_flagged",
      "product": "unverified",
      "listing": "SZSE ChiNext:300346 (consistent with the stock-data pages in search results; not checked on the exchange site)",
@@ -6254,13 +5799,13 @@
      "market_cap_date": "",
      "product_evidence": {
       "url": "https://szse.io/releases/300346-jiangsu-nata-opto-electronic-material-co-ltd/1225087490-notice-of-disclosure-for-the-2025-annual-report",
-      "says": "SZSE-hosted notice that the 2025 annual report was filed (2026-04-09). Aggregator summaries say main products are TMGa, TMIn and TMAl and 2025 sales were [withheld]. I did not open the report itself.",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "date": "2026-04-09",
       "source_type": "exchange_filing"
      },
      "agreements": [],
-     "corrections": "Strongest candidate in the batch, but the TMIn tonnage (5 t / ~2 t) rests on a stock-forum interactive-platform reply. The claim that Feiyuan Gas is a subsidiary and its 7N phosphine are unchecked. Needs the annual report MD&A (search \u5357\u5927\u5149\u7535 \u4e09\u7532\u57fa\u94df \u5e74\u5ea6\u62a5\u544a).",
+     "corrections": "Strongest candidate in the batch, but the TMIn tonnage (5 t / ~2 t) rests on a stock-forum interactive-platform reply. The claim that Feiyuan Gas is a subsidiary and its 7N phosphine are unchecked. Needs the annual report MD&A (search 南大光电 三甲基铟 年度报告).",
      "class_corrections": [
       "TMIn capacity from a stock-forum news page stays hypothesis."
      ]
@@ -6304,7 +5849,7 @@
       "source_type": "industry_report"
      },
      "agreements": [],
-     "corrections": "Large cap, widely known; low discovery value. Need an EMD Electronics product page."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "mocvd-precursors",
@@ -6457,7 +6002,7 @@
       "source_type": "government"
      },
      "agreements": [],
-     "corrections": "USGS does not support the company claim. Needs a company filing. Large cap, widely known."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "indium-and-inp-polycrystal",
@@ -6466,15 +6011,9 @@
      "product": "unverified",
      "listing": "TSE:5714 (not checked)",
      "market_cap_usd": null,
-     "market_cap_source": "ycharts snippet [withheld] at 2026-05-29: aggregator, over 6 months old, so not used",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "market_cap_date": null,
-     "product_evidence": {
-      "url": "https://ycharts.com/companies/DWMNF/market_cap",
-      "says": "Snippet shows a market cap only; no indium production evidence.",
-      "class": "hypothesis",
-      "date": "2026-05-29",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "agreements": [],
      "corrections": "Product unconfirmed even by the submitter."
     }
@@ -6496,16 +6035,14 @@
      "cvd-sic-coating-furnaces"
     ],
     "new_to_engine": false,
-    "why": "Only merchant furnace builder identified for InP crystal growth (Kronos VGF, special InP version to 40 bar) and first InP synthesis systems. Constraint: the largest substrate makers build furnaces in-house, so a merchant supplier is scarce, and AXT alone guides to 5-6x InP furnace-hours versus end-2025 (inference). Earnings lever: InP synthesis and VGF orders (Edison cites a PVA estimate of 510-580 InP furnaces, a hypothesis) on top of a group with nine-month order intake of EUR273.4M (+55%, book-to-bill 1.50). Share price down about [withheld] in 6 months with Q3 revenue slipping on customer delays, so the market has not connected it to InP. Graphite purification furnace confirmed on the company site per the verifier; SiC-coating furnaces only plausible.",
+    "why": "[note kept private]",
     "constraint_evidence": "Edison snippet: InP synthesis systems in the Q1 2026 order book, first deliveries 2026, customer and value undisclosed (hypothesis). No VGF-specific order found. Substrate shortage context is verified at the customer side: Coherent 10-Q 2026-11-04 says it is expanding InP capacity in Sherman TX and Sweden 'to address our increased customer demand and industry-wide shortage'.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
-    "market_cap_source": "Edison Group page: [withheld] at close [withheld] on 2026-11-14 (hypothesis, secondary). Not converted to USD because no FX rate was sourced.",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": null,
     "primary_sources": [
-     "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
-     "https://www.edisongroup.com/research/q3-in-line-with-prelims-positive-order-outlook/BM-2415/",
-     "https://live.deutsche-boerse.com/nachrichten/EQS-News-PVA-TePla-mit-wiederholt-starkem-Auftragseingang-c6cfcc60-719d-4248-869d-fb07739083f4"
+     "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
     ],
     "open_questions": [
      "Size and customers of InP synthesis and VGF orders; share of order book",
@@ -6526,7 +6063,7 @@
     ],
     "new_to_engine": true,
     "why": "Makes 6N red phosphorus, the phosphorus feed for InP polycrystal and phosphine. Announced in Aug 2026 a roughly 60% capacity increase at Fukushima No.2, onstream within FY2027, explicitly for InP optical devices. Press says it and Rasa Industries split the world market, so qualified supply is two or three names. Company revenue is about JPY 40bn (EDINET DB snippet), so a niche line that is growing with InP could move earnings. Never mentions AI in a way the market tracks; a chemicals group priced as a chemicals group.",
-    "constraint_evidence": "Duopoly claim (Nippon Chemical and Rasa Industries) and the 60% expansion come from Japanese trade press via search (EE Times Japan, Logistics Today, NewsSwitch), which I could not open: hypothesis. A Chinese brokerage report (Jul 2026) calls high-purity red phosphorus a bottleneck (snippet only). Verifier: red phosphorus is an InP feedstock, not an epitaxy precursor; duplicate entries merged.",
+    "constraint_evidence": "[note kept private]",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
     "market_cap_source": "not found",
@@ -6541,7 +6078,7 @@
      "Red phosphorus share of sales and margin",
      "Rasa Industries (TSE 4022, not verified as listing) as a second name",
      "Any customer agreements or price rises",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -6562,10 +6099,10 @@
     "market_cap_date": "",
     "primary_sources": [],
     "open_questions": [
-     "Annual report MD&A search: \u5357\u5927\u5149\u7535 \u4e09\u7532\u57fa\u94df \u5e74\u5ea6\u62a5\u544a",
+     "Annual report MD&A search: 南大光电 三甲基铟 年度报告",
      "TMIn revenue and margin; Feiyuan Gas ownership",
      "Whether any non-Chinese InP epi house qualifies Nata",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -6578,7 +6115,7 @@
      "inp-polycrystal-synthesis"
     ],
     "new_to_engine": true,
-    "why": "Chinese germanium and InP wafer maker (Yunnan Xinyao). A Nov 10 2026 investor record, per CLS news, says existing and under-construction InP wafer capacity is locked by customers through end-2027 and 2027 InP raw material supply is contracted. That is the strongest 'sold out' statement in the batch, from a company outside the usual Western names. Earnings lever: InP wafer volume plus germanium price.",
+    "why": "[note kept private]",
     "constraint_evidence": "Single Chinese news item, not opened, no counterparties or values (hypothesis). In-house polycrystal synthesis not confirmed.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -6616,7 +6153,7 @@
      "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
     ],
     "open_questions": [
-     "Market cap",
+     "[note kept private]",
      "Export permit renewal risk",
      "pBN crucible revenue split and third-party sales",
      "Whether it is already priced as the InP play (known to engine)"
@@ -6644,7 +6181,7 @@
     "open_questions": [
      "Merger terms and what Axcelis holders get",
      "Where the $250M order statement came from",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -6663,12 +6200,10 @@
     "market_cap_usd": null,
     "market_cap_source": "not found",
     "market_cap_date": "",
-    "primary_sources": [
-     "https://live.deutsche-boerse.com/news/AIXTRON-receives-multiple-orders-for-G10-AsP-MOCVD-Systems-from-Lumentum-to-support-expansion-of-High-Speed-Optical-Solutions-for-AI-Networks-12201f09-f0ac-4b41-b535-8991bbb0f139"
-    ],
+    "primary_sources": [],
     "open_questions": [
      "Press release was not opened; confirm text",
-     "Market cap and how much is already in the price",
+     "[note kept private]",
      "Share of InP in the backlog"
     ]
    },
@@ -6692,7 +6227,7 @@
     "open_questions": [
      "Order intake and backlog from the latest results",
      "Any InP optical customer",
-     "Market cap and liquidity"
+     "[note kept private]"
     ]
    },
    {
@@ -6710,20 +6245,20 @@
     "constraint_evidence": "No shortage evidence. Management reports SiC demand declining (hypothesis).",
     "evidence_strength": "weak",
     "market_cap_usd": null,
-    "market_cap_source": "Node lists [withheld] (USD) with no source or date, so I treat it as unsourced and report null.",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "primary_sources": [],
     "open_questions": [
      "InP share of susceptor sales",
      "Securities report segment data",
-     "Market cap with a source"
+     "[note kept private]"
     ]
    }
   ],
   "rejected": [
    {
     "name": "Korea Zinc",
-    "why": "Large cap; indium is a minor by-product refined to about 5N, not the 6N-7N the chain needs; the 97 t and [withheld] t figures are press only and the market cap given earlier was unsourced."
+    "why": "[note kept private]"
    },
    {
     "name": "Hakuto",
@@ -6770,10 +6305,10 @@
    "The tightest verified constraint is InP substrates and the capacity behind them: Coherent's 10-Q (2026-11-04) cites an 'industry-wide shortage', and AXT's Q3 revenue is $73.4M vs $28.0M a year earlier. The constraint is substrates, not the equipment that makes them.",
    "Reactors are the second real queue: Aixtron backlog EUR549.4M with about 12-month lead times, and Veeco guides InP laser deliveries to accelerate in 2027. Most of this evidence is press or management commentary, not filings.",
    "Furnaces: no filing shows a merchant-furnace bottleneck. Big substrate makers build in-house; PVA TePla is the only merchant name, and its InP evidence is one Edison snippet.",
-   "Inputs: indium (+80% year to date per SMM, unverified, and USGS series differ: $383-408/kg) and China's export controls on InP and indium compounds are the likeliest cause of price pressure. The precursor market is small in dollars ($47-82M TMIn), so it matters through purity and supply security rather than revenue size.",
+   "[note kept private]",
    "Not a bottleneck on the evidence found: SiC-coated graphite susceptors and isostatic graphite (SiC-power demand weak at Toyo Tanso and SGL), and pBN crucibles (AXT raw materials only 13% of revenue, no price or allocation evidence).",
    "Red phosphorus is the most under-covered node: a duopoly per press (Nippon Chemical and Rasa Industries) with a 60% expansion announced by Nippon Chemical, yet no English-language or filing coverage.",
-   "Gaps: web budget was 2 of 3 searches used; SEC searches for trimethylindium and InP sole-source returned no foreign makers, so no new private makers were discovered. Market caps are mostly unknown; only PVA TePla has one (secondary, [withheld])."
+   "[note kept private]"
   ],
   "private_watch": [
    {

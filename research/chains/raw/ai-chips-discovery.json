@@ -59,14 +59,6 @@
     "note": "The 2025 figure is a fact. The 2026 range is guidance."
    },
    {
-    "metric": "TSMC CoWoS capacity estimates",
-    "value": "About 120,000-140,000 wafers per month by end 2026 (TSMC alone); about 170,000 in 2027; about 260,000 by end 2028. Supply-demand gap was about 20% in mid 2026, seen narrowing to about 10% by end 2026",
-    "source": "https://www.trendforce.com/news/2026-09-14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/ and https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands (Sept and June 2026, via search summaries)",
-    "class": "hypothesis",
-    "period": "end 2026 to end 2028",
-    "note": "Press and analyst estimates from supply-chain sources. TSMC does not publish CoWoS wafer counts. A figure of about 200,000 per month including OSAT partners was also reported."
-   },
-   {
     "metric": "Micron DRAM revenue (HBM is a part of this)",
     "value": "$100.68B in FY2026 (year to Sept 2026) vs $28.58B in FY2025 and $17.60B in FY2024",
     "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm (10-K filed 2026-10-09)",
@@ -104,14 +96,6 @@
     "period": "FY2025"
    },
    {
-    "metric": "ASML latest quarter and 2027-28 outlook",
-    "value": "Q3 2026 sales EUR 11.7B, net income EUR 5.0B, 113 new systems, net bookings about EUR 5.4B; Q4 guided EUR 14.2-15.2B and 2026 EUR 44-45B; ASML says planned 2027 and 2028 supply will fall short of customer demand and it is looking at adding capacity beyond the earlier +30% for 2028; High-NA moved from development to production",
-    "source": "https://seekingalpha.com/pr/20684919 and https://investinglive.com/stocks/asml-says-2027-and-2028-supply-will-fall-short-of-demand-as-q3-sales-hit-a-record/ (Oct 2026, search summaries)",
-    "class": "management_projection",
-    "period": "Q3 2026; guidance to 2028",
-    "note": "The Q3 actuals are company-reported but I only saw summaries. The bookings figure comes from Reuters only. ASML had no separate EUV order number in what I saw."
-   },
-   {
     "metric": "KLA backlog (inspection and metrology, the yield tools)",
     "value": "Backlog rose from $7.86B (30 Jun 2025) to $12.57B (30 Jun 2026) 'due to strong demand driven by the AI infrastructure buildout'",
     "source": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm (10-K filed 2026-08-06)",
@@ -135,7 +119,7 @@
    },
    {
     "metric": "ABF substrate glass cloth (T-glass) shortage",
-    "value": "Nittobo has about 90% of world T-glass supply, most 2025-26 output already allocated; Nittobo raised cloth prices up to 20% in 2025; Resonac announced a [withheld] price rise on its CCL and prepreg range from March 2026; substrate makers expected [withheld] q/q price rises in H1 2026; new greenfield substrate capacity not before 2027",
+    "value": "[note kept private]",
     "source": "https://www.yolegroup.com/strategy-insights/ai-supply-chain-at-risk-between-t-glass-shortage-and-emerging-glass-core/ and https://www.tomshardware.com/tech-industry/shortages-of-crucial-chip-packaging-material-threatens-ai-accelerator-supply-chains-nittobos-fukushima-plant-is-tripling-capacity-but-itll-take-years-before-market (2025-26, search summaries)",
     "class": "hypothesis",
     "period": "2025-2027"
@@ -413,7 +397,7 @@
     "what": "The package substrate is the multi-layer circuit board the whole CoWoS module sits on; it connects the interposer to the server board. The insulating layers are made of ABF (Ajinomoto Build-up Film, an epoxy film filled with silica), stacked with copper layers on a glass-cloth core. AI substrates are very large (over 100 mm on a side), have 20+ layers, and need a very stiff, low-expansion core cloth called T-glass so the module does not warp when heated.",
     "priority": "high",
     "content_per_parent": "1 large ABF substrate per accelerator module (area several times a CPU substrate); total ABF film area per module unknown.",
-    "constraint": "ABF film is effectively a single-source product (Ajinomoto, about 100% for high-end, per industry convention, hypothesis). T-glass cloth is also near single-source (Nittobo about 90%, mostly allocated for 2025-26). Substrate makers need capital-intensive new lines, and a high-layer-count line takes 2+ years. ASE's 20-F warns ABF 'may face a higher risk of supply shortages or extended lead times due to potential strong demand for AI'. Resonac [withheld] price rise on CCL/prepreg from March 2026 (hypothesis).",
+    "constraint": "[note kept private]",
     "substitution": "Glass-core substrates (Intel, Absolics/SKC, Samsung Electro-Mechanics) are the planned successor but are not yet in volume (hypothesis). Few alternatives to ABF film exist from Sekisui and others at lower grades (hypothesis).",
     "known_makers": [
      "Ibiden",
@@ -439,7 +423,7 @@
     "sources": [
      "[verified] https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm (ASE 20-F 2026-04-01): 'the Ajinomoto Build-up Film (ABF) substrate, a crucial component for manufacturing high-performance chips, may face a higher risk of supply shortages or extended lead times due to potential strong demand for AI, elevated manufacturing difficulty, and heavy capital requirements for capacity expansion.'",
      "[verified] https://www.sec.gov/Archives/edgar/data/1987240/000110465926062643/shmd-20251231x20f.htm (SCHMID 20-F): 'SCHMID primarily benefits from upstream PCB and substrate manufacturing technologies required to support these architectures' (equipment maker)",
-     "[hypothesis] https://www.yolegroup.com/strategy-insights/ai-supply-chain-at-risk-between-t-glass-shortage-and-emerging-glass-core/; Counterpoint 'From T-Glass Crisis to Capacity Erosion' (substrate price rises [withheld] q/q H1 2026)"
+     "[note kept private]"
     ],
     "cross_links": [
      {
@@ -687,7 +671,7 @@
     "sources": [
      "[verified] https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm (ASML 20-F 2026-02-25): 'ASML is currently the world's only manufacturer of EUV lithography systems.'",
      "[verified] same filing: 'The number of lithography systems we are able to produce is limited by the production capacity of one of our key suppliers, Carl Zeiss SMT, our sole supplier of lenses, mirrors, illuminators, collectors and other critical optical components.' and 'We have an exclusive arrangement with Carl Zeiss SMT.'",
-     "[management_projection] https://investinglive.com/stocks/asml-says-2027-and-2028-supply-will-fall-short-of-demand-as-q3-sales-hit-a-record/ (Oct 2026, search summary)",
+     "[note kept private]",
      "[hypothesis] High-NA cost about $400M: Oct 2026 press summary"
     ],
     "cross_links": [
@@ -1710,7 +1694,7 @@
     "cross_links": []
    }
   ],
-  "notes": "Build summary and caveats.\n\nWEB BUDGET: all 6 searches used (Nvidia Q3 FY27, TSMC CoWoS, T-glass, HBM market, ASML Q3 2026, SUMCO/Shin-Etsu). Web results are search summaries, not opened pages, so every figure from them is held as hypothesis (or management_projection when it is clearly the company's guidance). SEC quotes were read from filings through the quotes tool and are labelled verified.\n\nNOT CHECKED: SK hynix and Samsung HBM capacity and capex; Broadcom custom ASIC revenue and customers (SEC search for Broadcom XPU returned nothing, Broadcom 10-K not opened); Nvidia Q3 FY27 10-Q; Ajinomoto, Ibiden, Shin-Etsu, SUMCO, Nittobo, Disco, JSR, TOK, Zeiss (none file with the SEC, no web budget left, so maker roles are from my own knowledge and marked hypothesis); lead times in weeks; market capitalisations (none stated by any source I read, so all null); real unit counts of EUV tools; HBM per package counts; Lam, Applied and KLA sole-source statements (searched, no sole-source text returned). WF6 and thermo-compression SEC phrases returned zero hits.\n\nCOMPANIES NEW TO THE ENGINE (known.txt grep): Nvidia, AMD, Micron, SK hynix, ASML, Applied Materials, Lam Research, Tokyo Electron, Ajinomoto, SUMCO, Photronics, Onto Innovation, Camtek, Axcelis, Advanced Energy, ASM International, Besi, Air Products, Hemlock, Wacker, Siltronic, Unimicron, Nan Ya PCB, Nittobo, Resonac, JSR, Tokyo Ohka, Fujifilm, Hanmi, Hanwha Semitech, Disco, Lasertec, Hoya, Toppan, DNP, Edwards, Pfeiffer, Inficon, Ebara, NGK, Niterra, Cymer, Zeiss, TRUMPF (known only as generic laser maker), Qnity (DuPont electronics spin-out), SCHMID, ACM Research, Amtech, Enpro. Already known: Broadcom, TSMC, Samsung Electronics, KLA, Advantest, Ibiden (optical chain), Shin-Etsu Chemical, Entegris, MKS, Ultra Clean, Ichor, Amkor, ASE, Kulicke & Soffa, Corning, Coherent, GlobalWafers, FormFactor, Teradyne, Cohu, Aehr, Chroma, Veeco, Merck KGaA, Sumitomo Chemical, Kyocera, CoorsTek, Heraeus, Momentive, Ferrotec, PVA TePla, Toyo Tanso, Linde/Air Liquide/Nippon Sanso (named in an optical node).\n\nSURPRISES AND CROSS-CHAIN LINKS: (1) Helium is a live shock right now: an Amtech 10-K filed 2026-12-09 says Iranian strikes on Qatar (about one third of world helium) and Hormuz shipping limits have cut supply and raised prices; this hits chip fabs, helium leak testing for liquid-cooling parts (cooling chain) and any superconducting magnet user. (2) TSMC COUPE/SoIC and ASE/Amkor lines package both GPUs and co-packaged optics, so CPO growth competes with GPU growth for packaging capacity (optical chain). (3) Ibiden is both a top ABF substrate maker and a graphite supplier, linking to graphite nodes in optical and gas-turbine chains. (4) Veeco IBD is the tool behind EUV mask blanks and laser facet coatings (optical chain). (5) Kyocera, Ferrotec, NGK ceramics serve chip-tool parts, power-module substrates (gas-turbine chain) and laser submounts (optical chain): a shared ceramics bottleneck. (6) Edwards, Pfeiffer, Inficon vacuum and leak-test products appear in optical, cooling and gas-turbine chains. (7) Likely links to the jet-engine chain (not yet indexed): single-crystal casting vacuum furnaces, rhenium, high-purity graphite hot zones, thermal-barrier coating yttria, TRUMPF/IPG lasers, and vacuum pumps. (8) Memory price spike: Micron DRAM revenue went from $28.6B to $100.7B in a year, showing HBM crowds out ordinary DRAM supply for all servers and PCs.\n\nBOTTLENECK FLAGS (high): cowos-advanced-packaging, hbm-stacking, abf-substrates and low-cte-glass-cloth (Nittobo single source), euv-lithography (ASML plus Zeiss sole sources), wafer-inspection-metrology (KLA backlog +60%), tc-hybrid-bonders, euv-photoresist-chemicals, electronic-specialty-gases (helium shock), hpq-quartz-crucibles (Spruce Pine), precision ceramics. These need deeper research next: first the seven mandated ids, then low-cte-glass-cloth, helium, tc-hybrid-bonders.\n\nMandated ids all present: cowos-advanced-packaging, hbm-stacking, abf-substrates, euv-lithography, wafer-inspection-metrology, euv-photoresist-chemicals, silicon-wafers-300mm. Level labels are mine: L1 four product blocks, L2 tool and component systems, L3 materials and sub-systems, L4 enabling parts. Some nodes have several parents (shared tools)."
+  "notes": "[note kept private]"
  },
  "targets": [
   {
@@ -1757,35 +1741,21 @@
     "demand_growth_2030": {
      "value": "Reported CoWoS-class capacity roughly 70k wafers/month (wpm) end-2025 to about 120-140k wpm end-2026, with 260k wpm targeted by end-2028 (about 3.7x in three years); OSAT partners add about 50-60k wpm. Demand is reportedly still about 10-20% above supply. Nvidia alone reportedly booked about 800-850k CoWoS wafers for 2026.",
      "class": "hypothesis",
-     "basis": "Taiwanese and industry press and analyst estimates. TSMC does not publish CoWoS wafer capacity. Estimates vary (115k, 125k, 130k, 140k for end-2026), so a range is shown. The 2030 figure is an extrapolation and has no direct source.",
+     "basis": "[note kept private]",
      "sources": [
-      {
-       "url": "https://trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028",
-       "says": "TSMC reportedly targets about 130k wpm CoWoS by end-2026 and about 260k wpm by end-2028, centred on AP7 and Arizona",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09-14"
-      },
       {
        "url": "https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands",
        "says": "2026 range of 120-140k wpm; OSAT partners add 50-60k wpm; supply-demand gap seen narrowing from about 20% to about 10%",
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-06-15"
-      },
-      {
-       "url": "https://finance.technews.tw/2026/01/29/tsmcs-cowos-advanced-packaging-capacity-expansion-still-falls-short-of-market-demand/",
-       "says": "Market estimates of CoWoS capacity rising from 70k wpm at end-2025 to 115k wpm at end-2026; OSATs benefit from overflow orders",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-01-29"
       }
      ]
     },
     "capacity": {
-     "value": "TSMC in-house about 70k wpm end-2025, about 115-140k wpm end-2026 (estimates); plus about 50-60k wpm via OSAT partners; combined near 200k wpm per press. Intel EMIB-T projected at 15-20k CoWoS-equivalent wpm in 2027.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "All figures are press and analyst estimates. No primary filing states wafers per month. TSMC's 20-F confirms it offers CoWoS and SoIC services but gives no capacity number.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
@@ -1834,7 +1804,7 @@
     "substitutes": [
      {
       "what": "Intel EMIB / EMIB-T (silicon bridges embedded in the substrate instead of a full interposer), using Intel Foundry packaging",
-      "feasibility": "Real and growing; analysts project 15-20k CoWoS-equivalent wpm in 2027. Requires redesign and Intel packaging qualification; some customers reportedly evaluating.",
+      "feasibility": "[note kept private]",
       "class": "hypothesis"
      },
      {
@@ -1967,22 +1937,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-02-20"
-      }
-     },
-     {
-      "company": "Intel Foundry",
-      "what": "EMIB-T packaging scale-up as an alternative to CoWoS",
-      "capex": "unknown",
-      "capacity_added": "15-20k CoWoS-equivalent wpm in 2027, 40-45k in 2028 (analyst projection)",
-      "timing": "2027-2028",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wccftech.com/report-tsmc-to-double-cowos-capacity-by-2028-as-ai-chip-shortage-spills-over-to-rivals/",
-       "says": "Analyst projection for Intel EMIB-T capacity",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09"
       }
      }
     ],
@@ -2319,7 +2273,7 @@
      ],
      "recurse": true,
      "terminal": false,
-     "why": "Small and mid-cap Taiwanese equipment names overlooked by US investors; the equipment order timeline gates TSMC expansion."
+     "why": "[note kept private]"
     },
     {
      "id": "hbm-stacking",
@@ -2341,7 +2295,7 @@
    "concentration": "TSMC holds the large majority of CoWoS-class capacity; OSATs (ASE/SPIL, Amkor) are secondary back-end sources, Intel EMIB the only credible rival.",
    "qualified_count": "TSMC plus 2-3 OSATs (licensed for back end only); Intel EMIB-T emerging; no other volume 2.5D source for the largest interposers",
    "not_checked": [
-    "Market caps for TSMC, ASE, Amkor, UMC and Taiwanese equipment makers (none retrieved)",
+    "[note kept private]",
     "TSMC advanced-packaging revenue share",
     "Amkor Arizona expansion details and capex",
     "Besi, ASMPT, Hanmi, Disco equipment backlog and lead-time figures",
@@ -2793,7 +2747,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (not found in sources searched)",
+    "[note kept private]",
     "HBM revenue as a share of SK hynix, Samsung and Micron revenue",
     "Underfill/NCF supplier shares and Namics, Resonac, Henkel specifics",
     "Disco, Hanmi, ASMPT, Besi, Hanwha filings (non-SEC; search budget used)",
@@ -2821,17 +2775,10 @@
     "explain": "An ABF substrate is a small, thick circuit board, about the size of a postage stamp up to a playing card, that sits under the GPU or ASIC package. It fans the chip's thousands of tiny connections out to the larger connections of the board, and carries power in. It is built in layers: a glass-fiber-reinforced core, then 8 to 20 or more thin insulating layers of Ajinomoto Build-up Film (ABF, an epoxy-silica film) with copper wiring laser-drilled and plated between them. AI accelerators need very large, very high-layer-count substrates, which are hard to make at good yield. Cores increasingly use low-expansion T-glass cloth so the substrate does not warp as it heats against the silicon. Ajinomoto makes essentially all ABF film, and Nittobo makes essentially all T-glass cloth, so the two materials are the real chokepoints. Substrate makers are Ibiden and Shinko in Japan, Unimicron, Nan Ya PCB and Kinsus in Taiwan, Samsung Electro-Mechanics and LG Innotek in Korea, and AT&S in Austria. They have to add capacity against 30-month equipment lead times and a glass-cloth shortage.",
     "product": "Flip-chip BGA (FC-BGA) IC substrates for AI accelerators and CPUs: 10-20+ build-up layers, ABF dielectric on a T-glass-reinforced (low-CTE) BT or epoxy core, fine line/space of about 8-10 micron or finer, body sizes of 75 mm or more per side, with warpage control. Also substrates for the large 2.5D (CoWoS-class) package base and EMIB-type bridge packages.",
     "demand_growth_2030": {
-     "value": "Not found as a verified number. Press and analyst figures point to demand outrunning supply: an ABF supply gap of about 10% in 2H26 and about 20% in 2027 (Counterpoint, via press). Substrate makers are raising capex sharply (Ibiden about JPY 500B over FY26-28, Samsung Electro-Mechanics KRW 6.78T, Unimicron 2026 capex raised to above NT$53.7B). No 2030 unit or dollar forecast was verified.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Analyst gap figures reported by trade press, not the primary reports. Capex plans imply management expects strong growth but give no 2030 volume.",
      "sources": [
-      {
-       "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator",
-       "says": "Search snippet: ABF supply crunch and material wall beneath AI accelerators; analyst forecasts about a 10% gap in 2H26 and 20% in 2027",
-       "source_type": "trade_press",
-       "date": "2026",
-       "class": "hypothesis"
-      },
       {
        "url": "https://counterpointresearch.com/de/reports/From-T-Glass-Crisis-Capacity-Erosion-The-Multi-Year-Substrate-Shortage",
        "says": "Counterpoint report title: T-glass crisis and a multi-year substrate shortage; reported expectation of 3-5% QoQ substrate price hikes in 1H26",
@@ -2842,17 +2789,10 @@
      ]
     },
     "capacity": {
-     "value": "Unknown in total. Not found as a verified figure. Ibiden says it will take high-end substrate key-process capacity to nearly 3x its 1H FY2024 level by end FY2028 (as reported). Samsung Electro-Mechanics and LG Innotek reported near 90% utilisation in 1H26.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press-reported company plans, not read in primary filings.",
      "sources": [
-      {
-       "url": "https://uanalyze.com.tw/articles/2111553632",
-       "says": "Ibiden: about JPY 500B over FY2026-2028; high-end substrate capacity near 3x the 1H FY2024 level by end FY2028",
-       "source_type": "news",
-       "date": "2026-08",
-       "class": "hypothesis"
-      },
       {
        "url": "https://www.trendforce.com/news/2026/08/27/news-samsung-electro-mechanics-lg-innotek-ramp-up-ai-substrate-capacity-as-1h-utilization-reportedly-nears-90/",
        "says": "Title: Samsung Electro-Mechanics and LG Innotek ramp AI substrate capacity as 1H utilization reportedly nears 90%",
@@ -2927,7 +2867,7 @@
       }
      },
      {
-      "claim": "Unimicron reportedly said T-Glass delays pushed out lead times for ABF substrates used in CoWoS. Counterpoint expects [withheld] QoQ substrate price rises in 1H26. Ajinomoto reportedly rations ABF to AI and high-spec customers and raised ABF film prices (reported at about 30%).",
+      "claim": "[note kept private]",
       "class": "hypothesis",
       "date": "2026",
       "source": {
@@ -2991,22 +2931,6 @@
     ],
     "expansions": [
      {
-      "company": "Ibiden (TSE:4062)",
-      "what": "High-end CPU and GPU substrate expansions of about JPY 151B and JPY 171.5B. Three-year capex plan of about JPY 500B for FY2026-28. Reportedly weighing up to JPY 2 trillion more (unconfirmed). Most new capacity arrives around 2030.",
-      "capex": "JPY 151B + JPY 171.5B announced; about JPY 500B FY26-28 (reported); up to JPY 2T (reported)",
-      "capacity_added": "Key-process high-end capacity nearly 3x the 1H FY2024 level by end FY2028 (reported)",
-      "timing": "FY2026-FY2030",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.trendforce.com/news/2026/12/01/news-ibiden-eyes-jpy-2t-expansion-more-capacity-for-intel-emib-taiwan-firms-could-win-more-nvidia-substrate-orders/",
-       "says": "Ibiden reportedly planning expansion of up to JPY 2T; earlier JPY 151B and JPY 171.5B plans",
-       "source_type": "trade_press",
-       "date": "2026-12-01",
-       "class": "hypothesis"
-      }
-     },
-     {
       "company": "Unimicron (TWSE:3037)",
       "what": "2026 capex raised from NT$34B to above NT$53.7B, with 80-85% of the increase for ABF substrates.",
       "capex": "NT$53.7B+ (2026)",
@@ -3051,22 +2975,6 @@
        "says": "Ajinomoto plans to invest at least JPY 25B by 2030 to expand ABF production",
        "source_type": "trade_press",
        "date": "2025-04-01",
-       "class": "hypothesis"
-      }
-     },
-     {
-      "company": "Nittobo (TSE:3110) - T-glass cloth",
-      "what": "New Fukushima line, about JPY 15B with a JPY 2.4B subsidy, output from early 2027. Total capacity up to about 3x. JPY 80B across Japan and Taiwan, with Taiwan doubling by March 2028.",
-      "capex": "JPY 15B (Fukushima); JPY 80B total",
-      "capacity_added": "up to 3x T-glass capacity (company claim, reported)",
-      "timing": "2027-2028",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://udn.com/news/story/7240/8972038",
-       "says": "Nittobo to triple high-end substrate glass cloth capacity (Chinese-language report)",
-       "source_type": "news",
-       "date": "2026",
        "class": "hypothesis"
       }
      }
@@ -3392,7 +3300,7 @@
    "concentration": "Very high at the materials layer: Ajinomoto holds about 90-95% of ABF film and Nittobo about 90% of T-glass cloth (media estimates, hypothesis). At the substrate layer, ASE's 20-F says IC substrates come from a limited number of suppliers, naming Kinsus, Nan Ya PCB and Unimicron (verified).",
    "qualified_count": "Unknown. At least 6 to 8 substrate makers are active in AI-class FC-BGA (Ibiden, Unimicron, Kinsus, Nan Ya PCB, Samsung Electro-Mechanics, LG Innotek, Shinko, AT&S). Only 1 qualified ABF film maker and 1 T-glass supplier at scale.",
    "not_checked": [
-    "Market caps for all public makers (no stated-market-cap source found within budget)",
+    "[note kept private]",
     "Revenue share of substrates for each maker",
     "Primary filings of Ibiden, Unimicron, Ajinomoto and Nittobo (Japanese and Taiwan exchange filings; only press seen)",
     "Qualification time for new substrate or material suppliers",
@@ -3440,13 +3348,6 @@
        "class": "management_projection",
        "source_type": "sec_filing",
        "date": "2026-02-25"
-      },
-      {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/07/15/asml-asml-q2-2026-earnings-call-transcript/",
-       "says": "About 65 low-NA EUV units expected in 2026 and 2027 and 2028 supply as planned will fall short of demand (as summarised by search result)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07-15"
       }
      ]
     },
@@ -4120,7 +4021,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for Hoya, AGC, Lasertec, Mitsui Chemicals (no stated figure found; left null).",
+    "[note kept private]",
     "Revenue share of EUV blanks, pellicles, and inspection for Hoya, AGC, Mitsui, Lasertec.",
     "TRUMPF as CO2 laser supplier and ASML stake in Zeiss: from general knowledge, not found in a filing.",
     "ASML EUV unit shipments for 2024/2025 and 2026 count came from secondary sources.",
@@ -4147,24 +4048,10 @@
     "explain": "Inspection tools photograph or scan every wafer and mask at nanometre scale to find defects (particles, scratches, mis-printed patterns, voids in bonded stacks). Metrology tools measure things: film thickness, line widths, how well one layer lines up with the one below, bump heights, TSV depth. A leading-edge AI GPU or HBM stack passes through hundreds of steps and one undetected excursion can scrap thousands of wafers, so fabs buy these tools in large numbers and re-measure after almost every critical step. Optical tools use deep-UV or broadband light, high-speed cameras and heavy image-processing software; electron-beam tools (ASML HMI, Hitachi High-Tech, Applied Materials) see smaller defects but slowly; actinic mask inspectors (Lasertec) check EUV masks with EUV light itself. KLA dominates overall (market-research estimates range from about 50% to 74% depending on definition), with Applied Materials, ASML (HMI), Hitachi High-Tech, Lasertec, Onto, Nova and Camtek in niches. It is hard because defects must be found at sizes of a few nanometres at wafer-per-hour throughput, the algorithms are trained on decades of customer defect libraries, and every tool must be qualified inside the fab's process flow. Demand for 2.5D packaging and HBM adds new inspection steps (3D bump/TSV metrology, void and warpage inspection) that benefit Camtek, Onto and Nova.",
     "product": "Production inspection and metrology systems: brightfield/darkfield patterned-wafer defect inspectors (DUV/broadband), e-beam inspection and CD-SEM review tools, optical CD (scatterometry) and film thickness metrology, overlay metrology, actinic and non-actinic mask/blank inspectors, and advanced-packaging 2D/3D inspection and metrology (bumps, hybrid bond, TSV, void). Delivered as cleanroom tools with embedded defect-classification software and fab-wide data analytics; roughly 20-23% of vendor revenue is recurring service.",
     "demand_growth_2030": {
-     "value": "Market above $18B in 2025 after about 15% growth; KLA guides process control systems to grow more than 20% in 2026; Onto guides about 30% revenue growth in 2026; Camtek sees HBM/advanced-packaging inspection TAM above $2B in 2027. No 2030 figure found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Yole figure and company guidance came from web-search snippets, not opened documents. Direction (process-control intensity rising faster than WFE) is consistent across sources. Camtek 20-F states AI-related products (~50% of its revenue) drive its expected growth.",
      "sources": [
-      {
-       "url": "https://www.yolegroup.com/press-release/15-in-2025-metrology-inspection-accelerate-semiconductor-innovation/",
-       "says": "Metrology and inspection market exceeds $18B, +15% in 2025, driven by AI, HBM and advanced packaging",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      },
-      {
-       "url": "https://www.nasdaq.com/articles/can-rising-process-control-intensity-drive-klas-next-growth-phase",
-       "says": "KLA expects process control systems business to grow more than 20% in 2026",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
        "says": "Camtek: increased demand for inspection and metrology as customers invest in AI products including HBM and advanced packaging",
@@ -4175,7 +4062,7 @@
      ]
     },
     "capacity": {
-     "value": "No unit capacity published. Production is low-volume, build-to-order assembly of a few hundred to low thousands of tools per year across vendors. Market value is roughly $18B+ (2025).",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "Vendors do not disclose unit output. Camtek states its sole integration facility for most lines is in northern Israel (single-site concentration).",
      "sources": [
@@ -4256,20 +4143,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "KLA reported to hold dominant share and rising share as AI chip complexity raises process-control intensity (estimates 53% to 74% by definition). No explicit price increases found.",
-      "class": "hypothesis",
-      "date": "2026-05",
-      "source": {
-       "url": "https://247wallst.com/technology-3/2026/05/04/kla-is-gaining-share-as-ai-chip-complexity-drives-up-yield-costs/",
-       "says": "KLA had 73.8% share of metrology/inspection in 2025",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05-04"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Camtek",
@@ -4346,13 +4220,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-08-06"
-      },
-      {
-       "url": "https://247wallst.com/technology-3/2026/05/04/kla-is-gaining-share-as-ai-chip-complexity-drives-up-yield-costs/",
-       "says": "73.8% share of metrology/inspection in 2025",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05-04"
       }
      ]
     },
@@ -4435,13 +4302,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-02-24"
-      },
-      {
-       "url": "https://www.cmcmarkets.com/en-au/opto/camt-vs-nvmi-vs-onto-the-chip-packaging-arms-race",
-       "says": "Onto market cap [withheld]; Dragonfly G5 qualified at 2.5D logic and HBM customers",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
       }
      ],
      "agreements": [
@@ -4506,25 +4366,9 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-03-19"
-      },
-      {
-       "url": "https://en.globes.co.il/en/article-1001485409",
-       "says": "New orders from tier-1 chipmaker; HBM orders over $260M for 2026-27",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
       }
      ],
-     "agreements": [
-      {
-       "counterparty": "Two HBM manufacturers (unnamed)",
-       "kind": "purchase_order",
-       "value": ">$260M expected revenue 2026-2027",
-       "url": "https://www.cmcmarkets.com/en-au/opto/camt-vs-nvmi-vs-onto-the-chip-packaging-arms-race",
-       "binding": "unknown",
-       "terms": "order and forecast; snippet only"
-      }
-     ]
+     "agreements": []
     },
     {
      "name": "Lasertec Corporation",
@@ -4719,14 +4563,14 @@
     }
    ],
    "not_checked": [
-    "Lasertec, Hitachi High-Tech, Tokyo Electron market caps and exact revenue shares",
-    "KLA and ASML market caps (large caps, not looked up)",
+    "[note kept private]",
+    "[note kept private]",
     "Korean, Taiwanese and Chinese inspection makers not individually verified",
     "Tool unit capacity and lead times for any maker",
     "Specific customer investments or prepayments to inspection suppliers (none found)",
     "Suppliers of inspection optics, lasers, sensors and stages not named in filings; children are hypothesis",
     "Onto and Nova order sizes only from search snippets; filings not opened for those figures",
-    "Dec 2026 market caps (snippets are Aug-Sep 2026)"
+    "[note kept private]"
    ],
    "web_searches_used": 3,
    "qualified_count": "Qualification is per customer and per step; KLA reported TSMC >10% of revenue, Onto Dragonfly G5 qualified at one 2.5D logic and one HBM customer (snippet).",
@@ -4761,18 +4605,10 @@
      ]
     },
     "capacity": {
-     "value": "Global capacity not found. Maker data points: Nanda Optoelectronic ArF resist design capacity about 50 t/yr; Tongcheng (Kempur) Shanghai semiconductor resist total about 1,000 t; Dinglong 300 t line started March 2026 (per Chinese press).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Chinese-language press snippets; tonnage definitions differ by source and one source conflicts with another on Nanda.",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "Nanda ArF design capacity 50 t/yr; ArF resist localisation under 5% (other source under 1%); JSR/TOK/Shin-Etsu raising high-end ArF long-term contract prices 16-22% from 1 Oct 2026",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-24"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Fab-specific co-development with scanner and process; defect and metal-contamination qualification per layer. Chinese makers say validation has shortened from 1-2 years to 6-12 months (company claim). Korean Dongjin took years before Samsung used its EUV resist on one layer in 2022.",
@@ -4824,20 +4660,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Three Japanese leaders raised prices at once in Oct 2026, indicating oligopoly pricing power.",
-      "class": "hypothesis",
-      "date": "2026-09-24",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "Overseas photoresist giants about to raise prices; domestic firms say actual impact limited",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-24"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "JSR (Inpria)",
@@ -4882,21 +4705,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2025-11-06"
-      }
-     },
-     {
-      "company": "Dinglong (Hubei)",
-      "what": "300 t semiconductor materials line in production",
-      "status": "completed",
-      "timing": "Mar 2026",
-      "capex": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "Dinglong 300 t line formally started March 2026",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-24"
       }
      }
     ],
@@ -5082,14 +4890,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "ArF capacity 50 t/yr; H1 2026 resist sales +48%",
-       "class": "hypothesis",
-       "date": "2026-09-24"
-      }
-     ],
+     "evidence": [],
      "product_revenue_share": "ArF resist about RMB 20m in 2025, small vs company total"
     },
     {
@@ -5102,14 +4903,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "Tonne-scale semiconductor resist sales; validation shortened to 6-12 months",
-       "class": "hypothesis",
-       "date": "2026-09-24"
-      }
-     ],
+     "evidence": [],
      "product_revenue_share": "unknown"
     },
     {
@@ -5122,14 +4916,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-       "says": "ArF/KrF small-batch sales; resist 80-90% i-line and broadband negative",
-       "class": "hypothesis",
-       "date": "2026-09-24"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Entegris",
@@ -5239,7 +5026,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of TOK, Dongjin, Tongcheng, Jingrui, Nanda not found",
+    "[note kept private]",
     "No primary-source capacity or revenue share for any resist maker",
     "Sumitomo Chemical, Fujifilm, Merck resist capacity not found",
     "Dec 2026 price/lead-time reports not corroborated by company releases",
@@ -5780,7 +5567,7 @@
    ],
    "not_checked": [
     "Company-level 300 mm capacity and expansion figures from filings of SUMCO, Shin-Etsu, GlobalWafers, Siltronic, SK Siltron",
-    "Market caps for all public makers (none found)",
+    "[note kept private]",
     "Current wafer pricing and LTA terms",
     "Revenue share data for Shin-Etsu, Wacker, Tokuyama, OCI, Ferrotec",
     "SK Siltron ownership transaction status",
@@ -5895,18 +5682,6 @@
       }
      },
      {
-      "claim": "Hanmi sued Hanwha Semitech over TCB patents (Dec 2024); Hanwha countersued and sought invalidation; analysts see dual sourcing pressure.",
-      "class": "hypothesis",
-      "date": "2025-07-15",
-      "source": {
-       "url": "https://www.asiae.co.kr/en/article/2025071513415370851",
-       "says": "Bonder market competition including Hanwha and LG.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025-07-15"
-      }
-     },
-     {
       "claim": "Besi Q3 2026 orders rose 96% year on year to EUR 342.6M; Applied Materials to raise its Besi stake from about 9% to about 20% via an accelerated share purchase (pending antitrust review).",
       "class": "hypothesis",
       "date": "2026-10-27",
@@ -5993,7 +5768,7 @@
      "ticker": "0522",
      "country": "Hong Kong / Singapore",
      "makes": "TCB (including SK hynix HBM4 orders) and hybrid bonders",
-     "position": "No. 2 in TCB, share gaining; states target of [withheld] share (secondary source)",
+     "position": "[note kept private]",
      "product_revenue_share": "Unknown",
      "market_cap_usd": null,
      "new_to_engine": true,
@@ -6241,7 +6016,7 @@
    "concentration": "TCB: Hanmi about 71% (revenue, to Q3 2025) falling as ASMPT gains; hybrid: Besi leads, with Applied as partner. All shares are press-sourced.",
    "qualified_count": "Unknown; reportedly 2-3 TCB vendors at SK hynix (Hanmi, ASMPT), Micron (Hanmi), Samsung (SEMES plus others), Hanwha not in volume.",
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Revenue share of bonders in Hanmi, ASMPT, Besi (not extracted from filings)",
     "Lead times and price per tool",
     "Chinese bonder makers",
@@ -6262,25 +6037,10 @@
     "explain": "Chips stacked in an HBM memory tower, and the large GPU-plus-memory packages built on silicon interposers, are joined by thousands of tiny solder or copper bumps separated by gaps only 10-30 micrometres tall. Special epoxy materials fill those gaps and wrap the stack. They glue the dies together, protect the joints from moisture and the stress of heating and cooling, and (in better versions) help move heat out of the stack. Methods differ by memory maker: Micron and Samsung stack with thermo-compression bonding using a pre-applied non-conductive film (NCF) or paste (NCP); SK hynix uses mass reflow with a liquid molded underfill (MR-MUF) poured around the stack. Ordinary epoxy mold compound (EMC) encapsulates the outside of packages and capillary underfill seals large flip-chip joints. All are epoxy systems loaded with 60-90 percent ultra-fine spherical silica (sometimes alumina) plus hardeners and adhesion promoters. Making them is formulation and process know-how more than heavy plant: purified resin and filler are mixed, dispersed, filtered, and for NCF coated as thin film. The hard part is qualification: each formulation must flow without voids, cure with low warpage and survive years of thermal cycling in a specific customer's line. That locks in a handful of mostly Japanese and Korean formulators. In this session I could not open primary documents on shares or capacity, so most of this node is hypothesis-class.",
     "product": "Silica-filled epoxy dielectric materials: (a) NCF, B-stage film roughly 10-30 um thick for TC bonding between HBM DRAM layers; (b) NCP paste; (c) liquid molded underfill / liquid compression molding compound for MR-MUF; (d) capillary underfill and granular/sheet EMC for 2.5D and package overmold. Needs low-alpha, low-ionic-impurity spherical silica with sub-micron to few-micron particle size, low CTE, high thermal conductivity and low warpage.",
     "demand_growth_2030": {
-     "value": "Unquantified in primary sources. Third-party report (via search snippet) values HBM underfill market at about USD 47.4M in 2025 rising to about USD 120.8M by 2032 (roughly 14% CAGR); TrendForce projects HBM blended ASP +121% YoY and supply 19% short of demand into 2027 per JPMorgan via Maeil. Material demand scales with HBM stack count and layers (12-high to 16-high raises film layers per stack).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Market-report snippet and trade-press items; not read in full; market-report size likely understates total HBM materials spend.",
-     "sources": [
-      {
-       "url": "https://response.jp/release/dreamnews/20260814/304324.html",
-       "says": "Global HBM underfill market about USD 47.41M in 2025 to about USD 120.83M by 2032 (market research estimate)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-08-14"
-      },
-      {
-       "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
-       "says": "HBM blended ASP projected +121% YoY and market supply-constrained into 2027",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-09-29"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown in total. Resonac reportedly aims to expand NCF and thermal interface material capacity to 3.5-5x current level.",
@@ -6289,7 +6049,7 @@
      "sources": [
       {
        "url": "https://marketpublishers.com/report/advanced-materials/composite_materials/global-tc-ncf-gir.html",
-       "says": "Resonac announced capacity expansion for NCF and TIM targeting [withheld] current level; long customer qualification cycles prevent quick price decline",
+       "says": "[note kept private]",
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2026"
@@ -6444,14 +6204,7 @@
      "mentions_ai": "unknown",
      "sec_filer": false,
      "position": "leading underfill specialist (hypothesis)",
-     "evidence": [
-      {
-       "url": "https://finance.logmi.jp/382501",
-       "says": "Search for Namics HBM underfill returned no direct Namics document; role is from prior knowledge",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Resonac Holdings",
@@ -6628,9 +6381,9 @@
     }
    ],
    "not_checked": [
-    "Primary-source capacity, share and market cap for every maker; web budget used on 3 searches, SEC full-text found essentially no filers naming NCF or EMC",
+    "[note kept private]",
     "Exact tickers for Chang Wah and Korean makers",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Customer investments or LTAs in suppliers",
     "Qualification lead times from primary sources"
    ],
@@ -6653,39 +6406,16 @@
     "explain": "An HBM memory stack is a tower of 8 to 16 DRAM chips glued on top of each other and wired together by thousands of tiny copper-filled vertical holes (through-silicon vias, TSVs). To keep the tower short enough to sit beside a GPU, each DRAM wafer, normally about 775 microns thick, is ground down to roughly 30-50 microns, thinner than a sheet of paper. A wafer that thin cannot be handled, so it is first glued face-down to a rigid carrier (temporary bonding), ground, processed on the back, then peeled off (debonding, increasingly with a laser) and mounted on tape. A saw or laser then cuts it into single dies. The holes are cut with deep silicon etchers and filled with copper in electroplating tools. By my knowledge Disco of Japan dominates the grinders, dicers and laser saws; temporary bond/debond is led by EV Group (Austria, private) and SUSS MicroTec (Germany), with Tokyo Electron also active. TSV etch and fill come from the big etch and plating toolmakers (Lam, Applied, TEL, AMEC, ACM Research). It is hard because breaking or warping a 30 micron wafer destroys a die that already carries expensive DRAM processing, and one bad die ruins a whole stack.",
     "product": "(1) Back-grinding and stress-relief systems that thin 300 mm DRAM wafers to about 30-50 microns with tight thickness uniformity. (2) Temporary bonding and debonding systems (including laser debond) plus adhesives, release layers and glass or silicon carriers. (3) Dicing systems (blade, laser grooving, stealth, plasma) with dicing tape handling. (4) Deep silicon etch and copper electroplating tools for TSVs, with liner deposition and CMP.",
     "demand_growth_2030": {
-     "value": "Unknown as a number. Proxies: Disco shipments Apr-Jun 2026 JPY 135.9bn (+22.3% y/y, third straight record), Jul-Sep 2026 guide JPY 141bn; Lam expects advanced-packaging revenue growth above 40-50% in calendar 2026; SUSS Q1 2026 orders EUR 149m led by HBM temporary bonding.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Search-result snippets of company results; no HBM-specific unit forecast to 2030 found. Demand scales with HBM wafer starts and layer count (12-16 high), so thinning/dicing steps per stack rise with layers.",
-     "sources": [
-      {
-       "url": "https://finance.technews.tw/2026/07/24/disco-shipments-beat-forecasts-hit-record-high/",
-       "says": "Disco Apr-Jun 2026 shipments JPY 135.9bn, +22.3% y/y, record; guide JPY 141bn; HBM demand strong through FY2026",
-       "class": "hypothesis",
-       "date": "2026-07-24",
-       "source_type": "news"
-      },
-      {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/01/28/lam-research-lrcx-q2-2026-earnings-call-transcript",
-       "says": "Lam sees advanced packaging growing >40% in 2026, tied to HBM TSV etch and electroplating",
-       "class": "hypothesis",
-       "date": "2026-01-28",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
-     "value": "Unknown. No unit capacity found for any maker. Disco construction-in-progress doubled from JPY 16.9bn to JPY 33.9bn (FY2025), indicating capacity build; laser saws shipped cumulatively exceed 4,000 units (Feb 2026).",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "No maker states tool output per year in sources read.",
-     "sources": [
-      {
-       "url": "https://disco.co.jp/eg/news/corp/20260302.html",
-       "says": "Laser saw shipments exceed 4,000 units",
-       "class": "hypothesis",
-       "date": "2026-03-02",
-       "source_type": "company_release"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Tools must be qualified at each memory maker (SK hynix, Samsung, Micron) on thickness uniformity, warpage, particle and chipping limits for 30-50 micron wafers; bond/debond adhesive and carrier must be co-qualified with the tool. Process-of-record lock-in is strong because bad dies kill stacks.",
@@ -6720,18 +6450,6 @@
     },
     "shortage_evidence": [
      {
-      "claim": "Disco says HBM demand is quite strong and expected to continue through FY2026, investment led by the three largest memory makers; record shipments three quarters running",
-      "source": {
-       "url": "https://finance.technews.tw/2026/07/24/disco-shipments-beat-forecasts-hit-record-high/",
-       "says": "Shipments JPY 135.9bn vs own forecast JPY 132bn; HBM demand strong",
-       "class": "hypothesis",
-       "date": "2026-07-24",
-       "source_type": "news"
-      },
-      "class": "hypothesis",
-      "date": "2026-07-24"
-     },
-     {
       "claim": "SUSS order intake EUR 149m in Q1 2026 driven by temporary bonders/debonders for HBM makers; sales had been depressed by weak mid-2025 orders",
       "source": {
        "url": "https://financialreports.eu/filings/suss-microtec-se/quarterly-report/2026/43163299/",
@@ -6744,36 +6462,8 @@
       "date": "2026"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "No price increases or allocation found. Disco and SUSS record orders indicate demand strength only.",
-      "source": {
-       "url": "https://finance.technews.tw/2026/07/24/disco-shipments-beat-forecasts-hit-record-high/",
-       "says": "Revenue +27.1% and net profit +44.0% y/y in Apr-Jun 2026 quarter",
-       "class": "hypothesis",
-       "date": "2026-07-24",
-       "source_type": "news"
-      },
-      "class": "hypothesis",
-      "date": "2026-07-24"
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
-     {
-      "company": "Disco",
-      "what": "Capital investment in land and buildings to expand production capacity; construction in progress JPY 16.9bn to JPY 33.9bn",
-      "status": "under_construction",
-      "capex": "Construction in progress JPY 33.9bn (balance, FY2025)",
-      "timing": "FY2025-2026",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.roic.ai/quote/DISPF/transcripts",
-       "says": "Expansion of production capacity through active capital investment in land and buildings",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      }
-     },
      {
       "company": "Disco",
       "what": "New laser saw for HBM/AI chips with about 50% higher throughput, launch second half FY2026",
@@ -7187,7 +6877,7 @@
    "concentration": "Grinders and dicers believed highly concentrated in Disco (hypothesis); temporary bonding concentrated in EVG and SUSS; TSV etch/fill spread across large toolmakers.",
    "not_checked": [
     "Disco market share and capacity numbers",
-    "Market caps for all makers",
+    "[note kept private]",
     "Tokyo Electron, Applied, Accretech, AMEC and Naura roles (knowledge only)",
     "Customer investments, prepayments or long-term agreements",
     "Lead times and qualification durations",
@@ -7549,9 +7239,9 @@
     },
     {
      "name": "SkyWater Technology",
-     "status": "public",
-     "ticker": "SKYT",
-     "exchange": "NASDAQ",
+     "status": "acquired",
+     "ticker": null,
+     "exchange": null,
      "country": "US",
      "sec_filer": true,
      "makes": "Interposer technology licensed from IMEC at Florida facility; early-stage",
@@ -7569,6 +7259,10 @@
        "source_type": "sec_filing",
        "date": "2025-03-14"
       }
+     ],
+     "cik": "0001819974",
+     "former_tickers": [
+      "SKYT"
      ]
     },
     {
@@ -7854,7 +7548,7 @@
    "not_checked": [
     "No interposer-specific capacity or wafer counts found (only CoWoS proxies from trade press)",
     "VIS and UMC interposer volumes, and whether VIS is actually producing interposers at scale, unverified beyond one TSMC 6-K sentence",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Samsung I-Cube, Intel, Silicon Box, Chinese makers (SMIC, JCET, Tongfu) not verified",
     "Equipment lead times and input-supplier constraints not checked",
     "Third web search not used"
@@ -7875,7 +7569,7 @@
     "explain": "Glass cloth is a very thin woven fabric made from glass threads (yarn). Inside an ABF package substrate, it is the stiff 'rebar' of the core board: resin alone would swell and warp as the chip heats and cools, and a big AI accelerator package would crack solder joints or bend. T-glass is a special glass recipe (more silica and alumina than ordinary E-glass) whose thermal expansion is much lower, so the board stays flat and matches the silicon better. It is made by melting glass batch in a furnace, pulling hundreds of fine filaments through platinum-rhodium nozzles (bushings), twisting them into yarn, weaving the yarn on looms into cloth only about 10 to 30 microns thick, then heat-cleaning and treating it with a silane coupling agent so resin bonds to it. Nittobo (Japan) makes both the T-glass yarn and most of the cloth, with an estimated ~90% share per press, and in 2025-26 it is the tightest single input behind accelerator substrates. The difficulty is a tiny qualified supplier base: the glass composition, furnace and bushing know-how, ultra-thin weaving and customer qualification at substrate makers and chip designers all take years to replicate.",
     "product": "Low-CTE (T-glass / Nittobo 'T-glass', roughly 2.8 ppm/K glass fibre, next-generation about 2.0 ppm/K reported) woven glass fabric, ultra-thin styles (about 10-30 micron class) in rolls, plus the continuous-filament glass yarn it is woven from; also low-Dk (NE-glass) cloth for high-speed boards as a neighbouring product on the same looms and furnaces.",
     "demand_growth_2030": {
-     "value": "Not quantified from a primary source. Press and consultants say AI accelerator and substrate demand exceeds supply through at least 2027; Nittobo targets about 3x (later reported up to about 3.6x) T-glass capacity.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Capacity targets are supply-side proxies for expected demand. No stated demand figure to 2030 was found.",
      "sources": [
@@ -7888,17 +7582,10 @@
      ]
     },
     "capacity": {
-     "value": "Nittobo currently about 90% of T-glass; Fukushima expansion about 3x for leading-edge IC T-glass cloth (mass production planned fiscal Q4 2026, i.e. Jan-Mar 2027); later report of 3.6x target; Taiwan capacity targeted to double from 2025 by March 2028. Absolute tonnes or metres not found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "All figures from press reports of company statements; Nittobo release not opened.",
      "sources": [
-      {
-       "url": "https://finance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion/",
-       "says": "Nittobo raises forecast; T-glass capacity target 3.6x; FY revenue target raised from JPY 141.0bn to 143.0bn (snippet)",
-       "class": "hypothesis",
-       "date": "2026-11-06",
-       "source_type": "trade_press"
-      },
       {
        "url": "https://udn.com/news/story/7240/8972038",
        "says": "Nittobo to triple high-end substrate glass cloth capacity",
@@ -7957,17 +7644,6 @@
        "date": "2026-08-06",
        "source_type": "trade_press"
       }
-     },
-     {
-      "claim": "Ordinary electronic fiberglass cloth up about 50% last year in China with further price adjustments; Fulltech reportedly raised E-glass prices 30% in H2 2026.",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://money.udn.com/money/story/5607/9338993",
-       "says": "Mainland glass cloth prices up 50% last year and still rising; Taiwan Glass and Fulltech surge (snippet)",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
      }
     ],
     "shortage_evidence": [
@@ -8008,22 +7684,6 @@
     ],
     "expansions": [
      {
-      "company": "Nittobo",
-      "what": "Add glass cloth production equipment at Fukushima business centre; about 3x current leading-edge IC T-glass cloth output",
-      "capex": "about JPY 15bn (partly METI-subsidised per press)",
-      "timing": "Announced 2025-08-29; production start fiscal Q4 2026 (Jan-Mar 2027)",
-      "status": "under_construction",
-      "capacity_added": "about 2x additional (3x total) T-glass cloth; later reported 3.6x target",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.digitimes.com/news/a20250901PD242.html",
-       "says": "Nittobo to triple T-glass capacity with JPY 15bn investment (snippet)",
-       "class": "hypothesis",
-       "date": "2025-09-01",
-       "source_type": "trade_press"
-      }
-     },
-     {
       "company": "Nittobo (Taiwan: Fulong Glass Fiber, Chiayi)",
       "what": "T-glass mass production ceremony; glass-melting furnace and yarn capacity in Taiwan; Taiwan capacity to double from 2025 levels by March 2028; JPY 80bn semiconductor-materials commitment across Japan and Taiwan",
       "capex": "JPY 80bn (Japan and Taiwan semiconductor materials, press)",
@@ -8051,21 +7711,6 @@
        "class": "hypothesis",
        "date": "2025-11-28",
        "source_type": "trade_press"
-      }
-     },
-     {
-      "company": "Taiwan Glass",
-      "what": "High-end lines from 4 to 12 in 2025 (NT$2.25bn); further NT$2bn expansion approved targeting 2027; passed Low-Dk and Low-CTE qualifications",
-      "capex": "NT$2.25bn plus NT$2bn",
-      "timing": "2025-2027",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://money.udn.com/money/story/5612/9562886",
-       "says": "Taiwan Glass expands high-end lines, doubles capacity, NT$2bn expansion by 2027 (snippet)",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
       }
      },
      {
@@ -8126,13 +7771,6 @@
      "sec_filer": false,
      "confidence": "medium",
      "evidence": [
-      {
-       "url": "https://finance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion/",
-       "says": "Nittobo raises forecast, T-glass capacity target 3.6x, AI-related demand",
-       "class": "hypothesis",
-       "date": "2026-11-06",
-       "source_type": "trade_press"
-      },
       {
        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/glass-cloth-could-be-the-next-great-ai-shortage-as-major-manufacturers-scramble-to-secure-critical-material-japanese-manufacturer-courted-by-apple-nvidia-google-and-amazon",
        "says": "Nittobo about 90% of T-glass; courted by Apple, Nvidia, Google, Amazon",
@@ -8224,15 +7862,7 @@
      "sec_filer": false,
      "confidence": "medium",
      "product_revenue_share": "Unknown",
-     "evidence": [
-      {
-       "url": "https://money.udn.com/money/story/5612/9562886",
-       "says": "High-end lines 4 to 12, passed three qualifications, NT$2bn expansion to 2027",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Fulltech Fiber Glass (富喬 / Fu Chiao)",
@@ -8404,7 +8034,7 @@
    "not_checked": [
     "Nittobo IR releases and FY results not opened (press only)",
     "Absolute capacity in tonnes or metres",
-    "Market caps for all makers",
+    "[note kept private]",
     "Nittobo T-glass share of revenue",
     "Chinese makers' actual low-CTE status",
     "Asahi Kasei and Unitika low-CTE confirmation",
@@ -8526,7 +8156,7 @@
       }
      },
      {
-      "claim": "Reported price rises of about [withheld] for ABF film, with supply-demand gap expected to extend to 2027 (secondary outlets; unconfirmed).",
+      "claim": "[note kept private]",
       "class": "hypothesis",
       "date": "2026",
       "source": {
@@ -8809,10 +8439,10 @@
    "customer_investments": [],
    "not_checked": [
     "No primary Ajinomoto filing or release was read (non-SEC; only search snippets)",
-    "Market caps for Ajinomoto, Sekisui, Resonac not found (null)",
+    "[note kept private]",
     "Silica filler and epoxy resin makers named from knowledge only (hypothesis)",
     "Actual film capacity in area or tonnes unknown",
-    "[withheld] price rise reported only in secondary outlets",
+    "[note kept private]",
     "No customer prepayments or long-term agreements found",
     "SEC searches returned only ASE 20-F as direct evidence"
    ],
@@ -8987,7 +8617,7 @@
      "new_to_engine": true,
      "country": "Germany",
      "parent": "",
-     "makes": "Wet-process and plating equipment for high-end PCBs and IC substrates; says embedded-trace (ET) is next-level technology for high-end PCBs and substrates. Files 20-F, small cap, new to engine.",
+     "makes": "[note kept private]",
      "product_revenue_share": "Unknown; revenue split not retrieved.",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
@@ -9175,7 +8805,7 @@
    "expansions": "[]",
    "not_checked": [
     "No primary confirmation of 30-month lead times",
-    "Maker market caps and revenue shares not retrieved",
+    "[note kept private]",
     "Tickers for Via Mechanics, Meiki, Uyemura from memory",
     "Expansion capex of substrate makers not researched",
     "Direct-imaging and AOI market shares unknown"
@@ -9466,7 +9096,7 @@
     "Zeiss SMT press release and Tom's Hardware pages were not opened, only search summaries",
     "ASML's 24.9% Zeiss SMT stake and EUR 1bn 2016 funding from memory, not verified here",
     "Corning, Schott, AGC, Hoya roles for ULE/Zerodur substrates not confirmed in sources",
-    "Market caps of public makers not retrieved",
+    "[note kept private]",
     "Capex for Zeiss expansion not found",
     "Substrate-to-Zeiss supplier relationships and any customer investments not verified",
     "Chinese EUV optics efforts not checked",
@@ -9806,7 +9436,7 @@
     "Gigaphoton status",
     "Whether Coherent supplies EUV",
     "Tin supplier",
-    "Market caps for all makers",
+    "[note kept private]",
     "Only 1 of 3 web searches and a few SEC searches used; SEC full text had little on this niche"
    ],
    "web_searches_used": 1,
@@ -10123,7 +9753,7 @@
      "ticker": "ASML",
      "country": "Netherlands",
      "makes": "EUV pellicle membranes historically (sole supplier); production reportedly moved to Mitsui",
-     "position": "Large cap, one line",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "confidence": "medium",
      "evidence": [
@@ -10211,7 +9841,7 @@
      "ticker": "GLW",
      "country": "United States",
      "makes": "ULE ultra-low-expansion glass and HPFS fused silica for EUV optics and masks",
-     "position": "Large cap, one line",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "cik": "0000024741",
      "sec_filer": true,
@@ -10353,7 +9983,7 @@
    ],
    "not_checked": [
     "Web budget (3 searches) used; most claims rest on search snippets, so hypothesis/management_projection",
-    "Hoya/AGC/S&S/Mitsui/Lasertec market caps not found",
+    "[note kept private]",
     "Revenue share of blanks within Hoya, AGC, Mitsui not found",
     "Qualification lead times and prices not found",
     "Chinese blank/pellicle developers not checked",
@@ -10679,7 +10309,7 @@
    ],
    "not_checked": [
     "Primary-source confirmation of which lasers and optics KLA, Lasertec, Onto, Nova and Camtek actually buy",
-    "Market caps and revenue shares for Hamamatsu, Ushio, Nikon, MKS",
+    "[note kept private]",
     "Capacity, expansions, pricing and lead times for UV lasers and optics",
     "Gigaphoton/Cymer excimer sources, Jenoptik, Excelitas, Lasertec in-house sources",
     "Chinese suppliers beyond Castech",
@@ -11221,7 +10851,7 @@
    "qualified_count": "Not found. Production CD-SEM has essentially one source (Hitachi High-Tech, at about 70%), with Applied Materials and others behind it. E-beam inspection has ASML HMI as the leader, with KLA and Applied as other sources.",
    "concentration": "Very high. Hitachi High-Tech holds about 70% of CD-SEM (company statement, hypothesis). ASML HMI leads e-beam inspection and says it has the only multibeam inspection system in production. The other column makers (Thermo Fisher, Zeiss, Tescan, JEOL) mostly serve labs, not fabs.",
    "not_checked": [
-    "Market caps for all public makers: no stated market-cap figure was found, so they are null.",
+    "[note kept private]",
     "KLA, Thermo Fisher, Zeiss, Tescan, Denka, NuFlare, IMS and Raith claims come from my knowledge, not sources read this session.",
     "Applied Materials' exact e-beam products and share were not checked.",
     "No unit, capacity, price or shortage data found for e-beam columns.",
@@ -11337,18 +10967,6 @@
        "class": "hypothesis",
        "source_type": "web_snippet",
        "date": "2026"
-      }
-     },
-     {
-      "claim": "Counter-evidence on pricing power: PV-grade quartz crucible prices in China have fallen below pre-2023 levels and Pacific Quartz 9M 2025 revenue fell 24.5 percent and net profit 56.8 percent, so the sand and crucible for solar is oversupplied; the tight part is semiconductor-grade.",
-      "class": "hypothesis",
-      "date": "2025-10",
-      "source": {
-       "url": "https://stock.stockstar.com/JC2025102800025888.shtml",
-       "says": "Research note: 9M 2025 revenue RMB 750m down 24.5%, net profit RMB 140m down 56.8%; PV crucible prices below pre-2023 levels",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2025-10-28"
       }
      }
     ],
@@ -11519,16 +11137,8 @@
      "mentions_ai": "no",
      "sec_filer": false,
      "market_cap_usd": null,
-     "product_revenue_share": "Essentially all revenue is quartz sand, tubes and crucibles; 9M 2025 revenue RMB 750m (-24.5%), net profit RMB 140m (-56.8%). Semiconductor share not found.",
-     "evidence": [
-      {
-       "url": "https://stock.stockstar.com/JC2025102800025888.shtml",
-       "says": "Pacific Quartz products include HPQ sand, quartz tubes, crucibles; 9M 2025 revenue RMB 750m",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2025-10-28"
-      }
-     ],
+     "product_revenue_share": "[note kept private]",
+     "evidence": [],
      "agreements": []
     },
     {
@@ -11631,7 +11241,7 @@
      "exchange": "NASDAQ",
      "makes": "High-purity quartz quarries in the US, Spain and South Africa (mainly feed to its own silicon metal; whether any is crucible-grade is not shown)",
      "country": "UK / Spain",
-     "position": "Overlooked small cap; HPQ is not shown to be semiconductor-grade",
+     "position": "[note kept private]",
      "confidence": "low",
      "new_to_engine": true,
      "mentions_ai": "unknown",
@@ -11657,7 +11267,7 @@
      "exchange": "OTC",
      "makes": "High-purity quartz sand via Australian subsidiary Ausquartz (Quartz Sand Mining parent); polysilicon and wafers ambitions",
      "country": "Australia / US",
-     "position": "Micro-cap; purity grade not shown",
+     "position": "[note kept private]",
      "confidence": "low",
      "new_to_engine": true,
      "mentions_ai": "unknown",
@@ -11785,7 +11395,7 @@
     "Web search budget was used (3 searches); most claims rest on search snippets and are hypothesis.",
     "Capacity tonnage by maker not found.",
     "Qualification time for crucible suppliers not found.",
-    "Market caps for Ferrotec, Pacific Quartz, Ferroglobe, GSTX not found.",
+    "[note kept private]",
     "Whether Ferroglobe or Ausquartz quartz is semiconductor-grade not verified.",
     "Sibelco 2025-2026 completion status and the June 2026 Spruce Pine facility closure operator not verified.",
     "Heraeus and Shin-Etsu Quartz crucible capacity and any price or allocation evidence not found.",
@@ -11821,7 +11431,7 @@
      "class_corrections": [
       "The sentence is verified as TSMC's statement, but it does not say silicon (vs organic) interposers, volume, or that VIS ships to CoWoS today. Product claim stays unverified; link TSMC->VIS is only plausible-to-confirmed at the generic 'interposer production' level."
      ],
-     "corrections": "TSMC 6-K is a primary source but VIS has no own filing here. Needs a VIS or TWSE source. Listing and market cap not checked (no web budget used).",
+     "corrections": "[note kept private]",
      "market_cap_date": "",
      "market_cap_source": ""
     },
@@ -12185,7 +11795,7 @@
      "market_cap_usd": null,
      "product": "unverified",
      "verdict": "keep_flagged",
-     "corrections": "No SK hynix filing is searchable via SEC tools. SEC filings by others corroborate it as a major HBM-era DRAM maker: FormFactor 10-Q (Sep 2026) lists SK hynix as a >=10% customer; Adeia and Rambus 10-Ks name it as a DRAM maker. Own HBM output claim rests on TrendForce (industry report) only. Market cap not found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
       "says": "FormFactor describes HBM as stacked DRAM with TSVs and thermo-compression bonding; its Q3 2026 10-Q lists SK hynix as a customer over 10% of revenue. This corroborates but does not prove SK hynix makes HBM.",
@@ -12204,7 +11814,7 @@
      "market_cap_usd": null,
      "product": "confirmed",
      "verdict": "keep",
-     "corrections": "Primary source read via SEC search. Market cap not stated in sources read (null).",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "says": "In 2026, we began volume production of our HBM4 36GB 12-high on the 1-beta node and delivered samples of HBM4 48GB 16-high to multiple key customers.",
@@ -12455,7 +12065,7 @@
      "market_cap_usd": null,
      "product": "unverified",
      "verdict": "keep_flagged",
-     "corrections": "Evidence is an aggregator snippet and an event page; hypothesis.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.suss.com/en/company/events/ises-taiwan",
       "says": "SUSS presents HBM bonding and debonding solutions at I.S.E.S. Taiwan, May 2026",
@@ -12871,13 +12481,7 @@
      "product": "unverified",
      "listing": "TWSE:1802 (not re-verified)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://money.udn.com/money/story/5612/9562886",
-      "says": "Press: high-end cloth lines, qualifications, expansion. SEC search finds nothing. 'World number two' is a company claim relayed by press.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": [],
      "corrections": "Low-CTE (T-glass equivalent) not distinguished from low-Dk cloth; may be a different grade."
     },
@@ -13023,7 +12627,7 @@
       "date": "2026-05-15"
      },
      "agreements": [],
-     "corrections": "Market cap not stated in the filing; null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "fc-bga-substrate-equipment",
@@ -13385,13 +12989,13 @@
      "product": "unverified",
      "listing": "KOSDAQ:101490 (not verified)",
      "market_cap_usd": null,
-     "corrections": "Only a Google Sites 'report' (aggregator, low quality) backs the [withheld] share claim; treat as hypothesis. EUV blank supply to customers unconfirmed (development).",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "industry_report share claim hypothesis"
      ],
      "product_evidence": {
       "url": "https://sites.google.com/view/visionany12/research-reports/photomask-blank-binary-psm-euv-market",
-      "says": "Hoya, AGC, S&S Tech control about [withheld] of blank capacity (aggregator)",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "source_type": "industry_report",
       "date": "2026"
@@ -13423,7 +13027,7 @@
      "product": "confirmed",
      "listing": "Euronext Amsterdam ASML and Nasdaq ASML (not re-verified; no 2025-26 delisting known)",
      "market_cap_usd": null,
-     "corrections": "Cymer source claim is supported by the other ASML 10-K goodwill text. Market cap not stated in the 20-F text read; leave null.",
+     "corrections": "[note kept private]",
      "class_corrections": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
@@ -13658,7 +13262,7 @@
      "product": "unverified",
      "listing": "Tokyo Stock Exchange:6920 (correct; also OTC ADR LSRCY). Not an SEC filer.",
      "market_cap_usd": null,
-     "market_cap_source": "Aggregator pages only (Macrotrends ~[withheld] for ADR; CompaniesMarketCap ~[withheld] Aug 2026). Not a filing or exchange statement; left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
       "says": "KLA 10-K (FY ending 2026-06-30) names Lasertec as a competitor in its product markets, and describes reticle inspection (patterned EUV reticle, blank) as its own line.",
@@ -13671,7 +13275,7 @@
       "Specific ACTIS/MATRICS and SiC wafer inspection claims are not confirmed by any primary source read this session; need Lasertec's own annual report or product page"
      ],
      "agreements": [],
-     "corrections": "Competitor status confirmed by a primary third-party filing; the exact tool names are unverified. Market cap should stay null until a TSE close or Lasertec release is read."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "inspection-optical-subsystems",
@@ -13728,7 +13332,7 @@
       "'In-house columns' claim not stated in the quote; hypothesis"
      ],
      "agreements": [],
-     "corrections": "Product confirmed. Market cap not obtained from a stated source."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ebeam-columns-electron-sources",
@@ -13750,7 +13354,7 @@
       "'In-house cold-field-emission columns' unverified"
      ],
      "agreements": [],
-     "corrections": "Set listing to subsidiary of TSE:6501 (no own ticker). Parent market cap is for all of Hitachi and not a meaningful figure for this business; keep null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ebeam-columns-electron-sources",
@@ -13795,7 +13399,7 @@
      "product": "confirmed",
      "listing": "NASDAQ: CAMT and TASE: CAMT (correct as I know it)",
      "market_cap_usd": null,
-     "market_cap_source": "The [withheld] figure has no source in the entry. Searches gave only undated aggregator numbers (about [withheld]). Left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
       "says": "Camtek 20-F: inspection and metrology systems for advanced packaging; says new packaging technologies such as chiplets and HBM require more inspection and metrology steps; AI-related products about 50% of revenue.",
@@ -13822,7 +13426,7 @@
      "product": "confirmed",
      "listing": "NASDAQ: NVMI and TASE: NVMI (correct as I know it)",
      "market_cap_usd": null,
-     "market_cap_source": "[withheld] has no source in the entry; aggregator snippets show roughly [withheld] undated. Left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/zk2634307.htm",
       "says": "Nova 20-F: competes mainly with Onto and KLA; depends on a limited number of suppliers, in some cases a sole supplier.",
@@ -13842,7 +13446,7 @@
      "product": "confirmed",
      "listing": "NYSE: ONTO (correct as I know it)",
      "market_cap_usd": null,
-     "market_cap_source": "[withheld] comes from a CMC Markets article (hypothesis). 247wallst (2026-08-11) says about [withheld], so the figures conflict. The 10-K cites non-affiliate value of [withheld] at 2025-06-27, which is not market cap. Left null.",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm",
       "says": "Onto earnings release filed with an 8-K (2026-02-19): 'Closed a new volume purchase agreement estimated at over $240 million with a leading HBM manufacturer for Dragonfly 2D inspection and 3D bump metrology to support expansion plans through 2027.' The 10-K lists Dragonfly G3 inspection systems among field-established tools.",
@@ -13878,7 +13482,7 @@
       "date": "2026-08-06"
      },
      "class_corrections": [
-      "[withheld] share (247wallst) is hypothesis"
+      "[note kept private]"
      ],
      "agreements": []
     },
@@ -13917,7 +13521,7 @@
      },
      "class_corrections": [
       "Better primary source than the KLA competitor mention; 15% share (gminsights) is hypothesis",
-      "10-K cover non-affiliate value ($121.3B at 2025-04-27) is not a current market cap"
+      "[note kept private]"
      ],
      "agreements": []
     },
@@ -14110,7 +13714,7 @@
      "product": "confirmed",
      "listing": "TSE:4186 (not re-verified from a primary source)",
      "market_cap_usd": null,
-     "market_cap_source": "Only aggregator search snippets (about [withheld], Mar-Aug 2026, conflicting); no stated primary-source market capitalization, so null",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1819974/000181997426000009/skyt-20251228.htm",
       "says": "SkyWater 10-K supplier list names Tokyo Ohka Kogyo America, Inc. under (photoresist). Confirms a TOK group company supplies photoresist to a US fab; says nothing about EUV or ArF grades.",
@@ -14152,7 +13756,7 @@
      "product": "confirmed",
      "listing": "WRONG as submitted: DuPont completed the separation of its electronics business into Qnity Electronics, Inc. on 2025-11-01; Qnity trades on NYSE as Q (regular-way trading began 2025-11-03). Photoresists now belong to Qnity, not DuPont NYSE:DD.",
      "market_cap_usd": null,
-     "market_cap_source": "Qnity 10-K states only about USD 20bn held by non-affiliates as of 2025-11-03; that is public float, not market capitalization, so null",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000010/q-20251231.htm",
       "says": "Qnity 10-K: 'Lithographic materials, such as photoresists and anti-reflective coating materials, help create precise patterns'; offers materials for all lithography wavelengths including DUV and EUV; also CMP slurries and cleans.",
@@ -14195,13 +13799,7 @@
      "listing": "SSE:603650 (not verified)",
      "market_cap_usd": null,
      "market_cap_source": "none",
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-      "says": "Tonne-scale semiconductor resist sales (snippet only, not opened). Not an SEC filer; no primary source reached.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-09-24"
-     },
+     "product_evidence": null,
      "agreements": [],
      "corrections": "Capacity (about 1,000 t) and ArF claims unverified; KrF/i-line more plausible than ArF."
     },
@@ -14213,13 +13811,7 @@
      "listing": "SZSE:300655 (not verified)",
      "market_cap_usd": null,
      "market_cap_source": "none",
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-      "says": "Mostly i-line and broadband negative resist, small-batch ArF/KrF (snippet only). Not an SEC filer.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-09-24"
-     },
+     "product_evidence": null,
      "agreements": [],
      "corrections": "Not a meaningful ArF/EUV supplier on this evidence; high-purity wet chemicals is the stronger claim but also unsourced."
     },
@@ -14285,13 +13877,7 @@
      "listing": "SZSE:300346 (not verified)",
      "market_cap_usd": null,
      "market_cap_source": "none",
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202609243883866719.html",
-      "says": "ArF capacity 50 t/yr; H1 2026 resist sales +48% (snippet only). No SEC hits.",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-09-24"
-     },
+     "product_evidence": null,
      "class_corrections": [
       "Capacity 50 t/yr and RMB 20m revenue are design capacity and press figures: hypothesis, not verified"
      ],
@@ -14305,7 +13891,7 @@
      "product": "refuted",
      "listing": "NASDAQ:ENTG (consistent with SEC filings; still listed)",
      "market_cap_usd": null,
-     "market_cap_source": "10-K gives only USD 8.5bn non-affiliate value at 2025-06-28; that is float, not market cap, so null",
+     "market_cap_source": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
       "says": "Entegris 10-K: liquid filtration, high-purity packaging and dispense systems for photoresists, plus formulated cleaning and selective etch chemistries. It does not say it makes photoresist; it handles and filters it. SkyWater lists an Entegris subsidiary for process and CMP chemicals.",
@@ -14478,14 +14064,8 @@
      "product": "unverified",
      "listing": "SSE:603688 (not verified)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://stock.stockstar.com/JC2025102800025888.shtml",
-      "says": "Aggregator page: HPQ sand, quartz tubes and crucibles; [withheld] 2025 revenue [withheld]",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2025-10-28"
-     },
-     "corrections": "Only an aggregator snippet. The cited URL is a stock-portal page, not a company filing, so it is a news and web snippet, not an industry report. Semiconductor-grade crucible output is not shown. No SEC hits.",
+     "product_evidence": null,
+     "corrections": "[note kept private]",
      "class_corrections": [
       "Source type should be web_snippet; class hypothesis."
      ],
@@ -14525,7 +14105,7 @@
       "source_type": "sec_filing",
       "date": "2026-02-25"
      },
-     "corrections": "A pilot facility and microcap with ambitions, not a commercial supplier into crucibles or wafers. Its own 10-K describes 'ambitions' for polysilicon and wafers. Drop. The $112,160 is non-affiliate stock value, not market capitalization.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "'Verified' applies only to the pilot-scale statement."
      ],
@@ -14583,7 +14163,7 @@
       "source_type": "sec_filing",
       "date": "2026-02-12"
      },
-     "corrections": "Confirmed. Note HSG is partly solar-focused, and Corning does not state the semiconductor share of output. Market cap of Corning not found in a stated source.",
+     "corrections": "[note kept private]",
      "class_corrections": [],
      "agreements": []
     },
@@ -14636,14 +14216,14 @@
      "market_cap_usd": null,
      "product_evidence": {
       "url": "https://www.coherentmarketinsights.com/industry-reports/quartz-crucible-market",
-      "says": "Market-report aggregator: Ferrotec large PV crucible sales up [withheld] FY3/24; Yinchuan expansion. Not a primary source",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "source_type": "industry_report",
       "date": "2025"
      },
      "corrections": "Crucibles are mainly for solar (PV), not necessarily for semiconductor-grade wafers. Needs a primary Ferrotec source and its semiconductor share.",
      "class_corrections": [
-      "Aggregator page: hypothesis."
+      "[note kept private]"
      ],
      "agreements": []
     }
@@ -14668,14 +14248,14 @@
     "market_cap_date": null,
     "new_to_engine": true,
     "evidence_strength": "strong",
-    "why": "Camtek makes optical inspection and 3D metrology machines. They check bumps, TSVs, voids and wiring on wafers for advanced packaging and HBM stacks. A single bad die in a 12-16 layer HBM stack scraps the whole stack, so memory makers and OSATs must inspect every wafer. That is what ties inspection tool orders to HBM volume. Camtek's 20-F says demand rose as customers invest in AI equipment including HBM and advanced packaging. Press (Globes) reports orders or forecasts from two HBM makers above $260M over 2026-27. The company is mid-cap and its revenue is almost all inspection, so HBM and CoWoS-class expansion can move earnings directly. Earnings change if: HBM makers expand stacking capacity (more tools), hybrid bonding raises inspection steps per stack, or Onto/Nova/KLA win share at the same customers.",
+    "why": "[note kept private]",
     "constraint_evidence": "[verified] Camtek 20-F filed 2026-03-19: 'increased demand for inspection and metrology systems as customers invest in equipment supporting the production of AI related products, including HBM and advanced packaging'. [hypothesis] Globes: >$260M expected from two unnamed HBM makers over 2026-27 (verifier: unverified, press only, expected revenue not a contract). Qualification is per customer and per step. Nothing found on tool lead times.",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm (20-F, 2026-03-19)",
      "https://en.globes.co.il/en/article-1001485409 (news, order claim)"
     ],
     "open_questions": [
-     "Market cap needs a dated primary figure",
+     "[note kept private]",
      "Share of revenue that is HBM or advanced packaging (company says about 50% supports AI)",
      "Is the $260M a firm order?",
      "Competition from Onto (Dragonfly) at the same HBM customers"
@@ -14703,7 +14283,7 @@
      "https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm (8-K ex 99.1, 2026-02)"
     ],
     "open_questions": [
-     "Market cap needs a dated primary source",
+     "[note kept private]",
      "Is the agreement binding on volume?",
      "Customer identity (SK hynix, Micron, Samsung)",
      "Revenue timing by quarter"
@@ -14733,7 +14313,7 @@
     ],
     "open_questions": [
      "Revenue share of EUV blank IBD vs total",
-     "Market cap",
+     "[note kept private]",
      "Is Veeco the sole IBD supplier to Hoya and AGC?",
      "Order lead times"
     ]
@@ -14753,7 +14333,7 @@
     "market_cap_date": "",
     "new_to_engine": true,
     "evidence_strength": "moderate",
-    "why": "SCHMID makes wet-process and plating lines for IC substrates and PCBs. The ABF substrates under AI accelerators need 10-20+ layers and many sets of these tools. Reporting (one Korean outlet via TrendForce) says substrate equipment lead times rose from about 6 to about 30 months. Substrate makers (Unimicron, Ibiden, SEMCO and others) are raising capex steeply, so SCHMID could be a small-cap supplier on the critical path of every new substrate line. Earnings change if substrate capex orders arrive, or if motor and controller shortages (the reported cause of the long lead times) delay its own deliveries.",
+    "why": "[note kept private]",
     "constraint_evidence": "[verified] SCHMID files a 20-F and trades on Nasdaq (SHMD). [hypothesis] 30-month lead time and Unimicron saying >80% of its equipment is at 30 months rest on one Korean outlet relayed by TrendForce. ASE 20-F (verified) says ABF faces shortage and lead-time risk and IC substrates come from a few suppliers. Verifier confirmed the product only as listed in the node.",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/1987240/000110465926062643/shmd-20251231xex8d1.htm (20-F exhibit, subsidiaries)",
@@ -14762,7 +14342,7 @@
     "open_questions": [
      "Revenue mix: IC substrate vs PCB vs solar",
      "Backlog and customers",
-     "Market cap and share count",
+     "[note kept private]",
      "Whether the 30-month claim applies to its tools"
     ]
    },
@@ -14790,7 +14370,7 @@
     "open_questions": [
      "Advanced Solutions share of revenue",
      "Any named HBM or CoWoS customer",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -14815,7 +14395,7 @@
     "open_questions": [
      "Named AI customers and share of revenue",
      "Competition from Advantest and Teradyne system-level test",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -14834,7 +14414,7 @@
     "market_cap_date": "",
     "new_to_engine": true,
     "evidence_strength": "moderate",
-    "why": "ACM makes single-wafer clean and plating tools, including the Ultra ECP 3d for TSV copper fill and Ultra SFP for advanced packaging. TSV fill is needed for both HBM DRAM dies and silicon interposers. It is a mid-cap with most operations in China, so export controls are a major swing factor, and TSV is a small part of revenue. Earnings change if Korean HBM makers or interposer lines buy its tools, or from China-related restrictions.",
+    "why": "[note kept private]",
     "constraint_evidence": "[verified] 10-K FY2024 (filed 2025-03-03): product extensions include Ultra SFP ap for advanced packaging and Ultra ECP 3d for TSV. Newer 10-K should be checked. No shortage or lead-time evidence found.",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/1680062/000168006225000003/acmr-20241231.htm"
@@ -14842,7 +14422,7 @@
     "open_questions": [
      "TSV and packaging revenue share",
      "Export-control exposure",
-     "Market cap",
+     "[note kept private]",
      "FY2025 10-K confirmation"
     ]
    },
@@ -14868,7 +14448,7 @@
      "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm"
     ],
     "open_questions": [
-     "Market cap",
+     "[note kept private]",
      "Is $2B total or annual?",
      "Capex GF must fund and customer prepayments",
      "Interposer yield and qualification time"
@@ -14898,7 +14478,7 @@
     ],
     "open_questions": [
      "Nvidia/AMD volumes at Amkor",
-     "Market cap",
+     "[note kept private]",
      "Advanced packaging revenue share",
      "Capex funding"
     ]
@@ -14925,7 +14505,7 @@
     ],
     "open_questions": [
      "DRAM and HBM share of revenue",
-     "Market cap",
+     "[note kept private]",
      "Competitive position vs Technoprobe"
     ]
    }
@@ -14969,15 +14549,15 @@
    },
    {
     "name": "Graphene & Solar Technologies (GSTX)",
-    "why": "Verifier dropped: pilot-stage microcap, not a supplier."
+    "why": "[note kept private]"
    },
    {
     "name": "Hoya, AGC, Lasertec, Nittobo, Ajinomoto, Disco, Hanmi, ASMPT, Besi, TOK",
-    "why": "Real chokepoint players but non-SEC filers; I found no primary source here (verifier keep_flagged or unverified) and market caps are unknown. Worth a follow-up with TSE/KRX/Euronext filings; not recommended for full evaluation on this evidence."
+    "why": "[note kept private]"
    },
    {
     "name": "ASML, KLA, Applied Materials, Micron, TSMC, SK hynix, Samsung",
-    "why": "Large caps; the products are a small share or already well known, and they do not meet the small/mid-cap preference."
+    "why": "[note kept private]"
    },
    {
     "name": "Ferroglobe, Jiangsu Pacific Quartz",
@@ -14998,7 +14578,7 @@
    {
     "name": "Ajinomoto Fine-Techno (ABF film)",
     "owner": "Ajinomoto Co (listed), noted here as the key near-monopoly product",
-    "why": "Roughly [withheld] of ABF film (press), reported rationing and price rises."
+    "why": "[note kept private]"
    },
    {
     "name": "EV Group",
@@ -15044,7 +14624,7 @@
    "Silicon wafers are not a bottleneck on price: SUMCO said it cannot fill volume but pricing is LTA-fixed and weak, so the constraint shows in volume, not margins. Do not treat the five-company wafer oligopoly as a price-power node.",
    "Bonder supply is fragmenting (Hanmi, ASMPT, Hanwha, SEMES, Besi, K&S) and dual sourcing is pressure on Hanmi's roughly 71% share (press). Applied Materials is increasing its stake in Besi to about 20% (verified in Applied's release).",
    "Likely cross-chain links: EUV and the silicon wafer chain share fused silica and quartz suppliers (Corning, Heraeus, Shin-Etsu Quartz) with optical and turbine chains; CoWoS capacity competes with co-packaged optics for the same TSMC, ASE and Amkor lines (verified for those makers); platinum-rhodium bushings for glass cloth link to the gas-turbine platinum node; TRUMPF and Coherent lasers and vacuum pumps (Edwards, Ebara) are shared with the jet-engine and other chains (to check once the jet-engine index is ready).",
-   "Gaps: market caps are mostly unknown (no web search used), and Asian chokepoint makers (Nittobo, Ajinomoto, Hoya, AGC, Disco, Hanmi) need exchange filings that SEC tools cannot reach. Several 10-K quotes (ACM FY2024, Lam) are stale or unreadable."
+   "[note kept private]"
   ]
  },
  "connections": {
@@ -15687,7 +15267,7 @@
    {
     "node_id": "abf-film-resin",
     "class": "hypothesis",
-    "why": "Ajinomoto is estimated at [withheld] of ABF film, with rationing and price rises of about [withheld] reported in press. The only verified part is ASE's 20-F warning of ABF shortage risk. The next film plant is not expected before about 2032."
+    "why": "[note kept private]"
    },
    {
     "node_id": "low-cte-glass-cloth",

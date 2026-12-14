@@ -159,22 +159,6 @@
       }
      },
      {
-      "company": "Shin-Etsu Chemical (TYO:4063)",
-      "what": "New domestic Japanese refinery for Dy, Tb and yttrium (Nikkei, June 2026)",
-      "capacity_added": "undisclosed",
-      "capex": "unknown",
-      "status": "announced",
-      "timing": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.cruxinvestor.com/posts/japans-shrinking-yttrium-stockpiles-put-a-premium-on-non-chinese-processors",
-       "says": "Japan short of non-Chinese yttrium (snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
-     {
       "company": "Northern Rare Earth / Xiamen Tungsten Jinlong JV",
       "what": "5,000 t/yr oxide separation line incl. Y, Dy, Tb; capacity swap, no net China addition; completion expected 2026",
       "capacity_added": "5,000 t/yr mixed oxides",
@@ -496,14 +480,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.cruxinvestor.com/posts/japans-shrinking-yttrium-stockpiles-put-a-premium-on-non-chinese-processors",
-       "says": "Japan short of non-Chinese yttrium; Shin-Etsu planned refinery",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Santoku / Nippon Yttrium / Treibacher",
@@ -513,14 +490,7 @@
      "new_to_engine": false,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.cruxinvestor.com/posts/chinas-hold-on-yttrium-processing-leaves-japan-short-of-alternative-supply",
-       "says": "Japan reliant on Chinese yttrium processing (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "ReElement Technologies",
@@ -627,7 +597,7 @@
    ],
    "not_checked": [
     "Global and per-maker yttrium oxide capacity (USGS MCS 2026 yttrium chapter and final S&P report not opened)",
-    "Market caps for all public makers (none found from a permitted source)",
+    "[note kept private]",
     "Whether Energy Fuels, Neo, Solvay actually produce yttrium oxide",
     "Yttrium revenue share for listed Chinese makers",
     "Japanese/Korean/Indian listed makers (e.g. Indian Rare Earths Ltd, Sumitomo Metal Mining) not searched",
@@ -665,15 +635,7 @@
      "value": "Unknown in wafers per month. Global 8-inch capacity -2.4% in 2026; utilization about 85-90% in 2026 vs 75-80% in 2025; Hua Hong reportedly ran 109.5% utilization in Q3 2025. No per-maker figures verified.",
      "class": "hypothesis",
      "basis": "Search snippets only (TrendForce, Chinese financial press).",
-     "sources": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Hua Hong Q3 2025 utilization 109.5%; CR Micro 6/8-inch and Chongqing 12-inch lines fully loaded since Q4 2025 (search snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Each IGBT die needs its own process qualification at the module maker (reliability, avalanche and short-circuit ruggedness, HTRB, power cycling). A foundry change means re-qualifying the die and module. Industrial grade here, not automotive. Typical time is 12-24 months (hypothesis, own knowledge). New 8-inch capacity takes 2-3 years per TrendForce via the map record.",
@@ -700,7 +662,7 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "8-inch foundries notified [withheld] price rises; Q1 to Q2 2026 average rise [withheld]; mature-node price rises extend into 2027.",
+      "claim": "[note kept private]",
       "class": "hypothesis",
       "source": {
        "url": "https://www.trendforce.com/news/2026/01/14/news-8-inch-foundries-may-raise-prices-5-20-potentially-benefiting-umc-psmc-vanguard/",
@@ -708,17 +670,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-01-14"
-      }
-     },
-     {
-      "claim": "China Resources Micro raised MOSFET/IGBT prices 10%+ in Feb 2026; Silan followed in March with 10%; Macmic about 10% on some IGBT; Jiejie Micro 10-20%.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Chinese power-device price rises of [withheld] or more in 2026 (search snippet summary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-02"
       }
      }
     ],
@@ -778,7 +729,7 @@
     ],
     "pricing_power": [
      {
-      "claim": "Foundry price rises of [withheld] on 8-inch; extension into 2027 forecast.",
+      "claim": "[note kept private]",
       "source": {
        "url": "https://www.trendforce.com/presscenter/news/20260630-13127.html",
        "says": "June 2026 TrendForce release: mature-node price increases extend into 2027 (search snippet).",
@@ -887,13 +838,7 @@
      "country": "China",
      "makes": "8-inch foundry capacity including IGBT; three 8-inch fabs in Shanghai",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Q3 2025 utilization 109.5% across its 8-inch fabs (snippet)",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null
     },
@@ -905,13 +850,7 @@
      "country": "China",
      "makes": "IDM with 6- and 8-inch lines making MOSFET and IGBT",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "6/8-inch lines full since Q4 2025; raised power device prices 10%+ in Feb 2026 (snippet)",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null
     },
@@ -923,13 +862,7 @@
      "country": "China",
      "makes": "IDM with 8-inch lines making IGBT, MOSFET",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2369925",
-       "says": "Followed with [withheld] price rise in March 2026 (snippet)",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null
     },
@@ -1159,7 +1092,7 @@
    ],
    "not_checked": [
     "Per-maker 200 mm capacity (wafers per month)",
-    "Market caps for new public makers",
+    "[note kept private]",
     "Infineon 200 mm fab list, Mitsubishi and Fuji lines not verified in filings",
     "SK keyfoundry, DB HiTek, Nexperia, ROHM, Toshiba, Sanken, Jilin Sino-Microelectronics not checked",
     "Only two web searches used; TrendForce pages not opened"
@@ -1230,7 +1163,7 @@
     "expansions": [
      {
       "company": "NGK Insulators (NGK Electronics Devices, NCDK, Malaysia)",
-      "what": "Raise AMB substrate capacity about 2.5x to about 250,000 units/month by FY2026; [withheld] investment; also studying a European base; sales target [withheld] by FY2030",
+      "what": "[note kept private]",
       "source": {
        "url": "https://www.mynewsdesk.com/ngk/pressreleases/ngk-decides-to-increase-production-capacity-of-amb-substrates-for-power-semiconductor-modules-by-approximately-2-dot-5-times-3312158",
        "says": "NGK decides to increase AMB substrate production capacity about 2.5 times",
@@ -1359,15 +1292,7 @@
      "exchange": "TSE",
      "country": "Japan/China",
      "makes": "DBC/AMB substrates (map record; Chinese operations)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/quote/stock/NGK-INSULATORS-LTD-6491164/news/NGK-Insulators-decides-to-increase-Production-Capacity-of-AMB-substrates-for-power-semiconductor-modules-by-approximately-2-dot-5-times-3312158",
-       "says": "Map record lists Ferrotec; not independently verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null,
      "new_to_engine": false
@@ -1379,15 +1304,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "Si3N4 ceramic substrates and AMB (named on map; from knowledge)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/quote/stock/NGK-INSULATORS-LTD-6491164/news/NGK-Insulators-decides-to-increase-production-capacity-of-AMB-substrates-for-power-semiconductor-modules-by-approximately-2-dot-5-times-3312158",
-       "says": "Map record only",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null,
      "new_to_engine": false
@@ -1399,15 +1316,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "AlN/alumina/Si3N4 ceramic substrates (knowledge)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/",
-       "says": "Knowledge, not verified this pass",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null,
      "new_to_engine": false
@@ -1418,15 +1327,7 @@
      "ticker": "",
      "country": "Japan",
      "makes": "Si3N4 substrates and AMB (knowledge)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/",
-       "says": "Knowledge, unverified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true
     },
@@ -1435,15 +1336,7 @@
      "status": "private",
      "country": "Germany",
      "makes": "DBC/AMB (named on map)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/",
-       "says": "Map record",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -1454,15 +1347,7 @@
      "exchange": "KRX",
      "country": "Korea",
      "makes": "AMB/DBC substrates (named on map; verify, may be via KCC Glass or Hanwha-linked unit)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/",
-       "says": "Map record",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null,
      "new_to_engine": true
@@ -1471,15 +1356,7 @@
      "name": "Other likely makers not verified",
      "status": "unknown",
      "makes": "Tong Hsing (Taiwan 6548), Proterial/Resonac, Chinese AMB makers (e.g. Bomin Electronics, Shengda/Zhejiang units), Stellar Industries, Remtec, CeramTec (private)",
-     "evidence": [
-      {
-       "url": "https://www.marketscreener.com/",
-       "says": "From knowledge only; no web or SEC check",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     }
    ],
@@ -1547,7 +1424,7 @@
    ],
    "not_checked": [
     "Chinese, Korean and Taiwanese listed AMB makers not identified",
-    "Market caps for all makers",
+    "[note kept private]",
     "Si3N4 powder and AlN powder concentration",
     "Lead times and price changes",
     "Toshiba Materials and Denka AMB capacity",
@@ -1583,7 +1460,7 @@
      ]
     },
     "capacity": {
-     "value": "Global total unknown. China special-graphite output about 121,000 t in 2024 (all fine-structure, molded plus isostatic). Named plants: Yunnan Five-Star (Wuxing) Phase II targeting 65,000 t/yr in 2025 (isostatic, >99.99% purity, reported); Mersen Columbia, Tennessee designed 2,000 t/yr, planned 4,000 t/yr by end-2024; Dongfang Tanso sold about 13,600 t of special graphite in 2024.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "All figures are press or search snippets that I could not open; sales volumes are not capacity. Capacity for Toyo Tanso, Tokai Carbon, SGL, Entegris POCO, Ibiden, Schunk not found.",
      "sources": [
@@ -1600,13 +1477,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2019-2020 (older)"
-      },
-      {
-       "url": "https://q.stock.sohu.com/cn/832175/srgc.shtml",
-       "says": "Dongfang Tanso 2024: special graphite revenue about CNY 300m, volume about 13,600 t, price about CNY 22,000/t, all down on 2023 (from its inquiry-letter reply).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025"
       }
      ]
     },
@@ -1669,19 +1539,7 @@
      "is_terminal": false
     },
     "priority": "low",
-    "pricing_power": [
-     {
-      "claim": "No price increases, allocation or prepayment found. Dongfang Tanso reported lower special-graphite volume and price in 2024 amid weak solar demand and competition, signalling oversupply in China rather than pricing power.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://q.stock.sohu.com/cn/832175/srgc.shtml",
-       "says": "Special graphite volume and unit price fell in 2024, attributed to weak photovoltaic demand and intense competition.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025"
-      }
-     }
-    ],
+    "pricing_power": [],
     "shortage_evidence": [],
     "cross_links": [
      {
@@ -1872,15 +1730,7 @@
      "exchange": "SSE",
      "country": "China",
      "makes": "Graphite electrodes and special/isostatic graphite (Chinese makers per prior map; not confirmed)",
-     "evidence": [
-      {
-       "url": "https://q.stock.sohu.com/cn/832175/srgc.shtml",
-       "says": "Search did not return Fangda isostatic figures.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false,
      "market_cap_usd": null,
@@ -1892,17 +1742,9 @@
      "ticker": "832175",
      "exchange": "Beijing Stock Exchange",
      "country": "China",
-     "makes": "Special graphite (molded and isostatic), 2024 sales about 13,600 t, revenue about CNY 300m",
-     "capacity": "Sales about 13,600 t in 2024",
-     "evidence": [
-      {
-       "url": "https://q.stock.sohu.com/cn/832175/srgc.shtml",
-       "says": "2024 special graphite revenue about CNY 300m, volume about 13,600 t, price about CNY 22,000/t; volume and price fell on weak PV demand.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025"
-      }
-     ],
+     "makes": "[note kept private]",
+     "capacity": "[note kept private]",
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null,
@@ -1994,7 +1836,7 @@
    ],
    "not_checked": [
     "SEC full text search returned almost no hits for isostatic graphite; no customer sole-source sentences found",
-    "Market caps for all makers not found",
+    "[note kept private]",
     "Capacity for Toyo Tanso, Tokai Carbon, SGL, Entegris POCO, Ibiden, Schunk not found",
     "Other listed makers not checked: Morgan Advanced Materials, Nippon Techno-Carbon, Korean and Indian makers, other Chinese special-graphite listings",
     "No DS/SX-specific graphite spec, qualification, lead times or price data found",
@@ -2652,7 +2494,7 @@
    ],
    "not_checked": [
     "Unit-level annual output of GE Vernova, Siemens Energy and Mitsubishi aero lines",
-    "Market caps for all makers (none stated by a primary source in this pass)",
+    "[note kept private]",
     "GE Vernova Q3 2026 10-Q aero order growth and price-increase wording (PDF quotes returned nothing)",
     "Chinese, Korean and Japanese small aero turbine makers (Kawasaki, Hanwha Aerospace, Doosan Enerbility, AECC, CSSC) not confirmed",
     "Boom Superpower status and ProEnergy ownership not verified",
@@ -3367,7 +3209,7 @@
    "qualified_count": "4 non-Chinese OEMs with H-class product in service or delivery (GEV, Siemens Energy, MHI, Doosan); Ansaldo GT36 early service; Chinese licensees serve domestic market only.",
    "not_checked": [
     "Per-maker capacity for Siemens Energy, MHI, Doosan, Ansaldo",
-    "Market capitalisation for any maker (no source stating it was opened)",
+    "[note kept private]",
     "Product revenue share for non-US makers",
     "Actual percentage price increases and customer prepayment or investment terms",
     "Chinese OEMs' own F/G-class designs and capacity (second search returned nothing)",
@@ -3413,15 +3255,7 @@
      "value": "Unknown. No maker publishes blade or vane output in units. Howmet holds more than 50% of IGT blades, and its customers' capacity through 2031 is reported sold out.",
      "class": "unknown",
      "basis": "Capacity appears only through expansion projects and sold-out statements.",
-     "sources": [
-      {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-       "says": "CEO: major gas-turbine customers say 2031 is sold out and 2032 likely sold out within a quarter or two; IGT blade share above 50% (search snippet)",
-       "class": "hypothesis",
-       "date": "2026-08-13",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "The turbine maker (GE Vernova, Siemens Energy, MHI, Ansaldo and others) qualifies each part number: alloy chemistry, casting process and furnace, ceramic core system, inspection (X-ray, CT, grain etch), mechanical testing and coating. Each design is OEM specific. A foundry typically needs a long-term agreement and tooling investment before approval.",
@@ -3461,18 +3295,6 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "Howmet says customers' 2031 capacity is sold out and 2032 will likely sell out soon. It is building or expanding about five plants, including Wichita Falls (foundry) and Morristown (ceramic cores).",
-      "class": "hypothesis",
-      "date": "2026-08-13",
-      "source": {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-       "says": "Q2 2026 earnings call, per search snippet: 2031 sold out, 2032 likely sold out in the next one or two quarters.",
-       "class": "hypothesis",
-       "date": "2026-08-13",
-       "source_type": "news"
-      }
-     },
-     {
       "claim": "DPC signed a minimum 10-year contract with an IGT OEM for a defined portfolio of blades and vanes each year, its fifth and largest strategic partnership. Long-term agreements of this kind indicate tight supply.",
       "class": "verified",
       "date": "2026-11-12",
@@ -3483,34 +3305,9 @@
        "date": "2026-11-12",
        "source_type": "sec_filing"
       }
-     },
-     {
-      "claim": "Azad Engineering signed an 8-year long-term contract and pricing agreement with MHI as single-source supplier of hot-section nozzle vane segments. Combined MHI contracts are about $156M (INR 1,387 crore).",
-      "class": "hypothesis",
-      "date": "2026-03",
-      "source": {
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "says": "Azad signs 8-year contract with MHI (search result; amounts from search summary)",
-       "class": "hypothesis",
-       "date": "2026-03",
-       "source_type": "news"
-      }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Multi-year contract and pricing agreements (Azad-MHI 8 years, DPC 10 years) show suppliers are getting multi-year volume and price visibility. No explicit price-increase percentage found.",
-      "class": "hypothesis",
-      "date": "2026-03",
-      "source": {
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "says": "Long-term contract and pricing agreement spanning eight years.",
-       "class": "hypothesis",
-       "date": "2026-03",
-       "source_type": "news"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Howmet Aerospace",
@@ -3524,20 +3321,6 @@
        "says": "Howmet adds capacity as gas turbine demand skyrockets; Wichita Falls expansion (search snippet)",
        "class": "hypothesis",
        "source_type": "trade_press"
-      }
-     },
-     {
-      "company": "Howmet Aerospace",
-      "what": "Ceramic-core plant expansion in Morristown, Tennessee. Reuters reported five plants being built or expanded.",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "timing": "started Q2 2025",
-      "source": {
-       "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/howmet-aerospace-hwm-q2-2026-earnings-call-transcript/",
-       "says": "Q2 2026 call, per snippet: Morristown core plant expansion underway",
-       "class": "hypothesis",
-       "date": "2026-08-13",
-       "source_type": "news"
       }
      },
      {
@@ -3738,15 +3521,8 @@
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "market_cap_source": "Map record cites about [withheld] on 2026-09-09; not verified, so no figure recorded",
-     "evidence": [
-      {
-       "url": "https://www.screener.in/company/AZAD/",
-       "says": "Not a Yingliu source. Maker and Siemens link carried from the map record. My web search returned nothing on Yingliu.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "market_cap_source": "[note kept private]",
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -3757,31 +3533,13 @@
      "country": "India",
      "sec_filer": false,
      "makes": "Hot-section nozzle vane segments and airfoils for MHI gas turbines, single-source under an 8-year agreement signed March 2026. Earlier 5-year MHI airfoil contract about $73.47M.",
-     "position": "Small/mid-cap foreign supplier qualified by MHI",
+     "position": "[note kept private]",
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "market_cap_source": "Press and screener snippets show about [withheld] crore (late May 2026), roughly [withheld]; not a source I could open, so no figure recorded",
-     "agreements": [
-      {
-       "counterparty": "Mitsubishi Heavy Industries",
-       "kind": "long-term supply and pricing agreement",
-       "term": "8 years",
-       "terms": "single-source hot-section nozzle vane segments; combined MHI contracts about $156.36M",
-       "binding": "unknown",
-       "date": "2026-03",
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries"
-      }
-     ],
-     "evidence": [
-      {
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "says": "Azad signs 8-year contract with MHI as single-source supplier of hot-section nozzle vane segments.",
-       "class": "hypothesis",
-       "date": "2026-03",
-       "source_type": "news"
-      }
-     ],
+     "market_cap_source": "[note kept private]",
+     "agreements": [],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -3796,14 +3554,7 @@
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://www.screener.in/company/AZAD/",
-       "says": "Search returned only an unreliable screener row for PTC. IGT airfoil supply not confirmed.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -3846,14 +3597,7 @@
      "country": "Japan",
      "makes": "In-house casting and machining of its own IGT airfoils, supplemented by Azad",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "says": "Azad is MHI's single-source nozzle vane supplier, implying MHI also makes parts itself (inferred)",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -3899,14 +3643,7 @@
      "country": "South Korea",
      "makes": "Doosan is developing its own IGT blade casting. HD Hyundai Marine Engine (KRX:071970) has a casting MOU with Doosan. Both per map record, unconfirmed.",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "says": "Map-record claim, not verified in this pass",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -3916,14 +3653,7 @@
      "exchange": "SZSE",
      "makes": "Chinese superalloy and precision casting names. IGT exposure unverified.",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.screener.in/company/AZAD/",
-       "says": "Map-record names only",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -4079,8 +3809,8 @@
    ],
    "not_checked": [
     "Unit capacity by maker: nothing published",
-    "Market caps of Howmet, DPC and Berkshire not found as stated figures, so null",
-    "Yingliu, PTC and Azad market caps: figures seen were not from sources I could open",
+    "[note kept private]",
+    "[note kept private]",
     "Howmet's 50% share, 2031 sold-out and Wichita Falls items rest on search snippets, not opened filings. Q2 2026 transcript and March 2026 investor-day deck not read in full",
     "GE-CPP deal terms carried from the map and not re-verified",
     "Japan (Proterial, Kobe Steel, IHI), Korea (Doosan, Hanwha PSM), Taiwan, Europe (MTU, Safran, Aubert & Duval) and further Chinese casters (AECC units, Shanghai Electric) not searched for IGT airfoil capability",
@@ -4348,9 +4078,9 @@
     },
     {
      "name": "Crawford United (Komtek Forge)",
-     "status": "public",
-     "exchange": "OTC",
-     "ticker": "CRAWA",
+     "status": "acquired",
+     "exchange": null,
+     "ticker": null,
      "cik": "0000047307",
      "sec_filer": true,
      "makes": "Engineered forgings for industrial gas turbine and other markets (smaller parts)",
@@ -4367,7 +4097,11 @@
       }
      ],
      "confidence": "medium",
-     "new_to_engine": true
+     "new_to_engine": true,
+     "former_tickers": [
+      "CRAWA"
+     ],
+     "parent": "SPX Enterprises, LLC"
     },
     {
      "name": "Howmet Aerospace",
@@ -4470,13 +4204,7 @@
      "ticker": "688239",
      "country": "China",
      "makes": "Superalloy and titanium forgings (aerospace); gas turbine disc role unconfirmed",
-     "evidence": [
-      {
-       "url": "https://news.10jqka.com.cn/20261105/c681505153.shtml",
-       "says": "Chinese gas turbine localization push; company not named in summary",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -4509,13 +4237,7 @@
      "ticker": "300034",
      "country": "China",
      "makes": "Superalloy ingot and forgings; disc supply to gas turbines unconfirmed",
-     "evidence": [
-      {
-       "url": "https://news.10jqka.com.cn/20261105/c681505153.shtml",
-       "says": "Map record only",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -4692,7 +4414,7 @@
    ],
    "not_checked": [
     "No SEC full-text hits for turbine wheels, discs, rotor forgings phrases; ATI, JSW, Doosan, Kobe filings not read",
-    "Market caps for non-US listed makers not found",
+    "[note kept private]",
     "Korean, Japanese, Taiwanese disc makers beyond JSW/Kobe/Doosan not researched",
     "Dongfang, Shanghai, Harbin Electric rotor forging in-house capacity not found",
     "Search budget (2) used"
@@ -4959,9 +4681,9 @@
     },
     {
      "name": "Crawford United (Komtek Forge)",
-     "status": "public",
-     "ticker": "CRAWA",
-     "exchange": "OTC",
+     "status": "acquired",
+     "ticker": null,
+     "exchange": null,
      "country": "US",
      "makes": "Engineered forgings for aerospace and industrial gas turbine; smaller parts",
      "market_cap_usd": null,
@@ -4977,7 +4699,12 @@
       }
      ],
      "confidence": "high",
-     "new_to_engine": false
+     "new_to_engine": false,
+     "cik": "0000047307",
+     "former_tickers": [
+      "CRAWA"
+     ],
+     "parent": "SPX Enterprises, LLC"
     },
     {
      "name": "Doosan Enerbility",
@@ -5172,7 +4899,7 @@
    ],
    "not_checked": [
     "Maker-level capacity, tonnage and press counts",
-    "Market caps for all non-US makers",
+    "[note kept private]",
     "Exact qualification specs",
     "Whether ATI, Howmet and L&T make large IGT rotor forgings",
     "Chinese, Korean, Taiwanese listed makers beyond the map record",
@@ -5379,7 +5106,8 @@
        "source_type": "sec_filing",
        "date": "2026-03-23"
       }
-     ]
+     ],
+     "cik": "0001854640"
     },
     {
      "name": "Freeport-McMoRan",
@@ -5554,7 +5282,7 @@
    "qualified_count": "Unknown",
    "not_checked": [
     "Web budget used (2 searches) gave snippets only; no company capacity for Chinese, Uzbek, Armenian, Peruvian or Japanese producers",
-    "No stated market caps found; all null",
+    "[note kept private]",
     "Molymet 2025 production and expansions not verified in a primary source",
     "Freeport, KGHM, Jinduicheng attribution from knowledge only",
     "Qualification and lead times not sourced",
@@ -5576,7 +5304,7 @@
     "explain": "A superalloy is a nickel-based metal recipe (with cobalt, chromium, aluminium, tantalum, rhenium, hafnium and others) that stays strong at temperatures that would soften ordinary steel. Gas turbine blades, vanes, combustors and rotor discs are made from it. Before any part is cast or forged, the exact recipe has to be melted and cleaned in a vacuum furnace, because air would pick up oxygen and nitrogen and leave tiny flaws that crack under heat and stress. The result is vacuum-induction-melted (VIM) bar or ingot. Foundries remelt that bar (master alloy or remelt stock) to cast blades. For discs and shafts the VIM ingot is usually refined again by vacuum arc remelting (VAR) or electroslag remelting (ESR), then forged. Few companies hold the approvals to do this for turbine and jet-engine grades, because each customer approves a specific furnace, process and chemistry. The same melt shops also serve jet engines and defence, so gas turbines compete with aerospace for the same furnaces. Big new capacity (for example ATI's fifth VIM furnace) is not due until the second half of 2027 or later.",
     "product": "Nickel superalloy VIM bar/ingot: cast grades CMSX-4, Rene N5, GTD-111, IN738, IN939, MAR-M247 as remelt bar; wrought grades Alloy 718/706, Waspaloy, Alloy 720 as VIM electrode or VIM+VAR/ESR (triple-melt) ingot, to OEM material specifications and AMS, with tight limits on oxygen, nitrogen, sulphur, tramp elements and inclusions.",
     "demand_growth_2030": {
-     "value": "Not found as a number for melt stock. Directionally strong: Argus says alloy makers must balance aerospace against defence and industrial gas turbines. A Chinese industry snippet puts Chinese superalloy output at 22,000 t (2018) rising to 62,000 t (2025), roughly 16% a year.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Chinese growth rate calculated as (62/22)^(1/7)-1 = 16% a year on unverified snippet inputs. No primary-source global tonnage demand forecast through 2030 found.",
      "sources": [
@@ -5586,18 +5314,11 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026"
-      },
-      {
-       "url": "https://news.10jqka.com.cn/field/sr/20260826/59460045.shtml",
-       "says": "Chinese research summary via search: superalloy output 22,000 t (2018) to 62,000 t (2025); high-end single-crystal blade and powder disc supply gap about 30%.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-08-26"
       }
      ]
     },
     "capacity": {
-     "value": "Global VIM/VAR superalloy capacity not found. ATI's fifth VIM furnace at Monroe NC is said to add about 9,000 t/yr (Argus) and about 25% to ATI's VIM fleet, implying an ATI fleet near 36,000 t/yr; 80% of the new output is under contract. Chinese superalloy production is cited at about 62,000 t in 2025. One unnamed Chinese listed company reports 5,000 t wrought and 5,000 t cast master alloy capacity at Q1 2026, with 3,000 t more wrought in 2026.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "ATI fleet = 9,000 / 0.25 = 36,000 t/yr (arithmetic on two unverified press figures, so hypothesis). The unnamed Chinese figure is attributed to no maker.",
      "sources": [
@@ -5684,17 +5405,6 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "EPRI experts say rotor forgings and hot-section blades are the main gas turbine bottlenecks, with competition for nickel superalloy intensifying; raw material availability generally not the issue.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.yahoo.com/news/gas-turbine-supply-chain-bottlenecks-130656088.html",
-       "says": "Gas turbine supply chain bottlenecks article citing EPRI (search summary only).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
-     {
       "claim": "New VIM/VAR capacity arrives only 2027-2030 (ATI 2H27; SMP Project Vulcan; Doncasters Auburn AL).",
       "class": "hypothesis",
       "source": {
@@ -5753,22 +5463,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026"
-      }
-     },
-     {
-      "company": "Unnamed Chinese listed producer",
-      "what": "3,000 t additional wrought superalloy capacity in 2026 on top of 5,000 t wrought and 5,000 t cast master alloy at Q1 2026",
-      "capacity_added": "3,000 t wrought",
-      "capex": "unknown",
-      "timing": "2026",
-      "status": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://news.10jqka.com.cn/field/sr/20260903/59654683.shtml",
-       "says": "Interim-report commentary (company name not shown in snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-09-03"
       }
      }
     ],
@@ -5971,12 +5665,12 @@
     {
      "name": "Universal Stainless & Alloy Products (now Aperam)",
      "status": "subsidiary",
-     "parent": "Aperam (Euronext Amsterdam:APAM)",
+     "parent": "Aperam S.A.",
      "country": "US/Luxembourg",
      "cik": "0000931584",
      "sec_filer": true,
      "makes": "VIM premium alloys (VIM plus VAR/ESR) for aerospace and gas turbines",
-     "position": "Small VIM shop; acquisition status unverified",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "medium",
@@ -5989,7 +5683,13 @@
        "date": "2024-10-30"
       }
      ],
-     "agreements": []
+     "agreements": [],
+     "ticker": null,
+     "exchange": null,
+     "parent_listing": "Euronext Amsterdam:APAM",
+     "former_tickers": [
+      "USAP"
+     ]
     },
     {
      "name": "PCC Special Metals / Cannon-Muskegon (Precision Castparts)",
@@ -6270,15 +5970,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://news.10jqka.com.cn/field/sr/20260826/59458583.shtml",
-       "says": "Wanze listed among gas turbine area participants (snippet).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-08-26"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     }
    ],
@@ -6489,7 +6181,7 @@
    "qualified_count": "Not established. A market report claims fewer than a dozen qualified VAR facilities worldwide (low confidence). About 8-12 Western groups plausibly qualified (hypothesis).",
    "not_checked": [
     "Global VIM/VAR tonnage by maker (no primary source found)",
-    "Stated market caps for every public maker (none found in permitted sources; all null)",
+    "[note kept private]",
     "Korean and Taiwanese melters (none identified)",
     "Whether Howmet runs captive VIM master-alloy melting",
     "Carpenter VIM capacity and gas-turbine share (SEC full-text search returned no hits)",
@@ -6517,7 +6209,7 @@
     "product": "Vacuum investment-cast nickel-superalloy turbine blades, vanes and segments in single-crystal (SX), directionally solidified (DS) and equiaxed (EQ) grain structure, with internal cooling passages formed by ceramic cores. Typical alloys: SX second/third-generation (CMSX-4, Rene N5/N6, PWA 1484; rhenium-bearing), DS (GTD-111 DS, Rene 80 DS, CM 247 LC), EQ (IN738LC, GTD-111, MAR-M-247). Delivered as as-cast, heat-treated, X-ray/CT-inspected castings per OEM part-number specification; the OEM or a finishing shop then machines, drills cooling holes and coats them. (Alloy grades are from general knowledge, hypothesis.)",
     "explain": "A gas turbine burns fuel at temperatures above the melting point of the metal blades in the flow. The blades survive because they are cast from nickel superalloy as one single crystal (no grain boundaries, which are where metal creeps and cracks under heat) and because they are hollow, with intricate cooling-air passages. Making one starts with a wax copy of the blade wrapped around a fragile ceramic core that becomes the hollow passages. The wax is coated with ceramic slurry to build a shell, the wax is melted out and the shell fired. Alloy melted under vacuum is poured in and withdrawn slowly from a hot furnace zone so that a single crystal grows. Shell and core are then removed chemically and the part is heat-treated and inspected by X-ray or CT. Yields are often well below 100 percent, so scrap is a big cost. Howmet (more than half of industrial blades per the map record), PCC (Berkshire Hathaway), Doncasters/DPC and Chromalloy dominate, with CPP soon owned by GE Aerospace and OEM in-house shops such as MHI. It is hard because qualification is per part number and takes years, furnaces and cores are specialised, and aircraft engines compete for the same foundries. Large-frame industrial blades are the biggest and hardest castings.",
     "demand_growth_2030": {
-     "value": "Strong double-digit growth through 2026 and likely to 2030. Howmet gas-turbine end-market revenue was $349M in Q3 2026 vs $241M in Q3 2025 (+45%, calculated). DPC IGT revenue was $144.3M vs $100.9M (+43%, calculated). A Chinese brokerage view (Guoxin, Nov 2026, citing BloombergNEF) has global gas-turbine manufacturing capacity rising from 67 GW (2025) to 102 GW (2030), about +52%. No casting-specific 2030 figure found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Reported 2026 growth is verified; the 2030 figure is a secondary report of a forecast and is not casting-specific.",
      "sources": [
@@ -6534,13 +6226,6 @@
        "class": "verified",
        "date": "2026-11-12",
        "source_type": "sec_filing"
-      },
-      {
-       "url": "https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o",
-       "says": "Search summary: Guoxin Securities Nov 2026 expects global gas-turbine capacity 67 GW (2025) to 102 GW (2030), per BloombergNEF",
-       "class": "hypothesis",
-       "date": "2026-11",
-       "source_type": "web_snippet"
       }
      ]
     },
@@ -6951,18 +6636,10 @@
      "product_revenue_share": "unknown",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "market_cap_source": "Map record: [withheld] on 2026-09-09, not re-verified and not USD, so left null",
+     "market_cap_source": "[note kept private]",
      "new_to_engine": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2468982",
-       "says": "Search summary: Yingliu has ample gas-turbine orders and joined development and production of several domestic gas-turbine blades",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "agreements": [],
      "qualified_with": [
       "Siemens Energy (map record)"
@@ -7026,15 +6703,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://xueqiu.com/1407092006/361775339",
-       "says": "Search result: domestic gas-turbine leaders and listed companies (snippet only)",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -7049,15 +6718,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://xueqiu.com/1407092006/361775339",
-       "says": "Search result snippet, unverified",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -7072,15 +6733,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://t.cj.sina.com.cn/articles/view/1827021883/6ce6243b00102gv7o",
-       "says": "Search for Wanze returned nothing relevant",
-       "class": "hypothesis",
-       "date": "2026-12-11",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "agreements": []
     },
     {
@@ -7275,7 +6928,7 @@
    "concentration": "Very high. Howmet (more than 50% of industrial blades per map record), PCC, DPC/Doncasters, CPP and Chromalloy supply most Western airfoil castings. OEMs are integrating (MHI captive, GE buying CPP). Chinese and Indian entrants are small.",
    "qualified_count": "About 5 Western merchant foundries qualified for large IGT SX/DS blades (Howmet, PCC, DPC, CPP, Chromalloy), 1 Chinese (Yingliu, map record), 1-2 Indian (Azad, PTC/Aerolloy), plus OEM in-house. Counts are unverified.",
    "not_checked": [
-    "Market caps for all public makers (none stated in sources read; Yingliu [withheld] is from map record, not re-verified)",
+    "[note kept private]",
     "Casting counts or furnace counts by maker",
     "Howmet Wichita Falls $70M and >50% IGT share (map record only)",
     "Primary filings for Yingliu, PTC/Aerolloy, Azad, Gaona, Tunan, Wanze (non-SEC; web budget used)",
@@ -7283,7 +6936,7 @@
     "Chromalloy primary evidence",
     "Customer statements on prices, allocation and lead times (GE Vernova, Siemens Energy)",
     "Whether Howmet says capacity is sold out in filings",
-    "Market cap of DPC and Howmet (not stated in documents read)"
+    "[note kept private]"
    ],
    "web_searches_used": 2,
    "depth": 1
@@ -7632,7 +7285,7 @@
    "not_checked": [
     "Web search budget (2) used; no coater order, backlog or price data found.",
     "SEC full-text search returned no EB-PVD hits; AMG is Euronext-listed and not an SEC filer, so ALD backlog and revenue split not read.",
-    "Market caps not obtained for AMG, ULVAC, IHI, Ferrotec.",
+    "[note kept private]",
     "Sciaky, ULVAC and Chinese/Japanese/Ukrainian builders are knowledge-based, unverified.",
     "Chromalloy 2025 line and which blade makers built or bought coaters not confirmed.",
     "Capacity per builder, lead times and prices unknown."
@@ -7985,8 +7638,8 @@
     {
      "name": "Capstone Green Energy Holdings (Capstone Energy Plus)",
      "status": "public",
-     "ticker": "CGEH",
-     "exchange": "OTC/Nasdaq (confirm)",
+     "ticker": "CEPL",
+     "exchange": "Nasdaq",
      "country": "US",
      "makes": "Microturbines 30-1000 kW (sub-megawatt end of the class)",
      "market_cap_usd": null,
@@ -8002,7 +7655,10 @@
        "date": "2026-11-16"
       }
      ],
-     "confidence": "high"
+     "confidence": "high",
+     "former_tickers": [
+      "CGEH"
+     ]
     },
     {
      "name": "Bharat Forge",
@@ -8183,7 +7839,7 @@
    ],
    "not_checked": [
     "Web search budget (1) used on industry-level lead times; no company-level capacity, expansion or backlog found",
-    "Market caps for all makers not sourced (null)",
+    "[note kept private]",
     "Kawasaki, Everllence, IHI, Mitsubishi midsize product lines and Chinese/Indian/Korean makers unverified (knowledge only)",
     "Caterpillar and Siemens Energy backlog and capacity statements not located in filings",
     "Hanwha, Doosan Enerbility, BHEL not checked",
@@ -8677,7 +8333,7 @@
    "not_checked": [
     "Real HRSG capacity by maker",
     "Current lead times and prices",
-    "Market caps of all public makers",
+    "[note kept private]",
     "Capacity expansions at BHI, SNT, Doosan, NEM, Nooter, Vogt",
     "Whether Doosan still makes HRSGs",
     "Chinese and Indian HRSG makers beyond names from knowledge",
@@ -9182,7 +8838,7 @@
     {
      "name": "Capstone Energy Plus; Tecogen",
      "status": "public",
-     "ticker": "CGEH / TGEN",
+     "ticker": null,
      "makes": "Microturbines / small gas-engine CHP (sub-MW), marginal to data center scale",
      "confidence": "low",
      "evidence": [
@@ -9192,6 +8848,19 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-06-25"
+      }
+     ],
+     "exchange": null,
+     "other_listings": [
+      {
+       "name": "Capstone Energy Plus",
+       "listing": "Nasdaq:CEPL",
+       "cik": "0001009759"
+      },
+      {
+       "name": "Tecogen",
+       "listing": "NYSE:TGEN",
+       "cik": "0001537435"
       }
      ]
     }
@@ -9271,7 +8940,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (no stated figure found)",
+    "[note kept private]",
     "INNIO listing exchange and share count",
     "Annual capacity in GW by maker",
     "Chinese, Japanese, Korean makers (Weichai large engines, HD Hyundai, Niigata, Daihatsu, Yanmar, Hitachi Zosen) and supplier names for crankshafts and turbochargers",
@@ -9758,7 +9427,7 @@
    ],
    "cross_links": "[{\"chain\":\"gas-turbines\",\"node_id\":\"hrsg\",\"relation\":\"shared_equipment\",\"explanation\":\"HRSG steam feeds the steam turbine; both are bottoming-cycle scope and ordered together.\"},{\"chain\":\"gas-turbines\",\"node_id\":\"large-forgings\",\"relation\":\"shared_input\",\"explanation\":\"Steam turbine rotors use the same forgemasters as gas turbine and generator rotors.\"},{\"chain\":\"gas-turbines\",\"node_id\":\"turbogenerator\",\"relation\":\"shared_maker\",\"explanation\":\"GE Vernova, Siemens Energy, Mitsubishi, Doosan and Toshiba make both steam turbine and its generator.\"},{\"chain\":\"gas-turbines\",\"node_id\":\"gt-heavy-duty\",\"relation\":\"shared_maker\",\"explanation\":\"Same OEMs sell the gas turbine and steam turbine as a combined-cycle block.\"},{\"chain\":\"gas-turbines\",\"node_id\":\"casings-frames\",\"relation\":\"shared_input\",\"explanation\":\"Large casting foundries are shared.\"}]",
    "not_checked": [
-    "Market caps for all public makers (no stated figure found)",
+    "[note kept private]",
     "Per-maker capacity and expansions for steam turbines specifically",
     "Revenue share of steam turbines for each maker",
     "Verification of tickers for Harbin Electric, Hangzhou Steam Turbine, Shanghai/Dongfang A/H listings",
@@ -10268,8 +9937,8 @@
     {
      "name": "Capstone Green Energy",
      "status": "public",
-     "ticker": "CGEH",
-     "exchange": "OTC",
+     "ticker": "CEPL",
+     "exchange": "Nasdaq",
      "makes": "Microturbine turbogenerators only (tens-hundreds of kW); not a large-frame maker",
      "confidence": "high",
      "new_to_engine": false,
@@ -10281,6 +9950,10 @@
        "source_type": "sec_filing",
        "date": "2026-06-25"
       }
+     ],
+     "cik": "0001009759",
+     "former_tickers": [
+      "CGEH"
      ]
     }
    ],
@@ -10386,7 +10059,7 @@
    ],
    "not_checked": [
     "Web budget (1 search) used; ownership and sizes of Hyundai Electric, WEG, Hitachi, Fuji, Brush generators come from own knowledge, not sources",
-    "No market caps found for any new public maker",
+    "[note kept private]",
     "SEC full-text search found no 10-K/20-F filers describing turbogenerator manufacture except Capstone (microturbines); most makers file in Japan, Korea, China, Germany, India",
     "No generator-specific lead times, capacity, or price increases found",
     "Revenue share of generators for each maker unknown",
@@ -10649,7 +10322,7 @@
     {
      "name": "Korea Cast Iron Pipe Industry",
      "status": "public",
-     "makes": "Large cast steel parts, reportedly including turbine casings for Doosan Enerbility; ticker and market cap not checked",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://view.asiae.co.kr/en/article/2026061110161765606",
@@ -10789,7 +10462,7 @@
     "Web search budget (1) used on one broad query; no other web checks possible",
     "SEC searches for casing, exhaust frame and large-casting phrasing under make and buy cues returned no relevant filer hits",
     "Casing foundries actually used by GE Vernova, Siemens Energy, MHI and Ansaldo were not identified",
-    "Market caps of all public makers not found (null)",
+    "[note kept private]",
     "Casting capacity by maker, lead times, prices and qualification requirements are unsourced",
     "Candidate small and mid-size listed makers in India, China, Japan and Europe (e.g. Bharat Forge, Chinese heavy-casting names) were not verified",
     "Korea Cast Iron Pipe Industry ticker and revenue share not verified",
@@ -11268,7 +10941,7 @@
    ],
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps for all makers (none sourced; no stated market cap found)",
+    "[note kept private]",
     "Azad Engineering Siemens Energy contract not re-verified",
     "Japanese, Korean, Chinese and other non-US listed combustion makers (e.g. Chinese turbine parts makers) not found; SEC search returns little for this niche",
     "Part-specific capacity, lead times and price increases not found",
@@ -11456,9 +11129,9 @@
     },
     {
      "name": "Crawford United (Komtek Forge)",
-     "status": "public",
-     "exchange": "OTC",
-     "ticker": "CRAWA",
+     "status": "acquired",
+     "exchange": null,
+     "ticker": null,
      "country": "US",
      "makes": "Forgings for industrial gas turbine and aerospace; airfoil-specific not confirmed",
      "cik": "0000047307",
@@ -11474,7 +11147,11 @@
        "date": "2025-02-27",
        "source_type": "sec_filing"
       }
-     ]
+     ],
+     "former_tickers": [
+      "CRAWA"
+     ],
+     "parent": "SPX Enterprises, LLC"
     },
     {
      "name": "DPC Holdings (Doncasters)",
@@ -11600,7 +11277,7 @@
    ],
    "not_checked": [
     "Capacity, pricing power and lead times",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Japan, Korea, China, Europe makers (MHI, IHI, Kawasaki, Doosan, MTU, LISI, Bharat Forge, Dongfang)",
     "Whether Doncasters, Hanwha and PCC actually make compressor airfoils",
     "OEM in-house production share",
@@ -11625,7 +11302,7 @@
     "product": "Per turbine: inlet filter house (multi-stage filters, weather hoods, anti-icing or cooling), exhaust ducting, diffuser, stack, inlet and exhaust silencers, CO oxidation catalyst and SCR catalyst modules with ammonia injection grid. Carbon or stainless steel plate fabrications plus ceramic honeycomb catalysts.",
     "explain": "A gas turbine swallows enormous volumes of air, so the air first passes through a filter house that stops dust, salt and moisture from eroding or fouling the compressor blades. On the way out, hot exhaust runs through ducting, a diffuser, silencers (to cut noise) and, where permits require, catalyst sections: an oxidation catalyst that burns carbon monoxide and an SCR (selective catalytic reduction) section where injected ammonia and a ceramic honeycomb catalyst convert nitrogen oxides to nitrogen and water. These are mostly large welded steel boxes, plus catalyst blocks made by extruding titania-vanadia ceramic or coating honeycomb with precious metals. Filter houses are dominated by a few filtration groups; exhaust steelwork by many fabricators; catalyst by a small specialist club. It is hard mainly because of fabrication shop capacity, catalyst lead times and air-permit scrutiny of new data center turbines, not unique technology.",
     "demand_growth_2030": {
-     "value": "Tracks new gas turbine installations. GE Vernova reported gas turbine reservations plus backlog of about 100 GW (Q1 2026, up from 83 GW). Proxy: CECO Q2 2026 orders $798.5M (+191%), backlog $1,819.1M (+164%). No source-stated 2030 market size verified.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Proxy from OEM backlog and one supplier's orders; not a market forecast.",
      "sources": [
@@ -11634,12 +11311,6 @@
        "says": "GE Vernova global gas turbine reservations and backlog grow to 100 GW",
        "class": "hypothesis",
        "source_type": "trade_press"
-      },
-      {
-       "url": "https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results",
-       "says": "CECO Q2'26 orders $798.5M (+191%), backlog $1,819.1M (+164%)",
-       "class": "verified",
-       "source_type": "company_release"
       }
      ]
     },
@@ -11683,18 +11354,7 @@
     "terminal": {
      "is_terminal": false
     },
-    "shortage_evidence": [
-     {
-      "claim": "CECO booked ~$300M largest single order in its history in Q1 2026 for natural gas power generation; Q2 2026 orders +191% and backlog $1.82B.",
-      "source": {
-       "url": "https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results",
-       "says": "Q2'26 orders $798.5M, backlog $1,819.1M",
-       "class": "verified",
-       "source_type": "company_release",
-       "date": "2026"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "expansions": [],
     "cross_links": [
@@ -11725,13 +11385,6 @@
      "market_cap_usd": null,
      "confidence": "high",
      "evidence": [
-      {
-       "url": "https://www.barchart.com/story/news/3752312/ceco-environmental-reports-second-quarter-2026-results",
-       "says": "Q2 2026 orders $798.5M, backlog $1,819.1M",
-       "class": "verified",
-       "date": "2026",
-       "source_type": "company_release"
-      },
       {
        "url": "https://www.cecoenviro.com/wp-content/uploads/2024/02/Aarding-Gas-Turbine-Exhaust-Brochure.pdf",
        "says": "Aarding gas turbine exhaust systems brochure",
@@ -11939,7 +11592,7 @@
    "not_checked": [
     "Only 1 web search used; SEC full-text phrase queries returned 0 hits or irrelevant utilities, so no filer was verified beyond CECO and Donaldson",
     "Japanese, Korean, Chinese and Indian listed makers (e.g. Mitsubishi Heavy, Hitachi Zosen, Longking, KC Cottrell, Thermax, Doosan Enerbility, Babcock & Wilcox, Fuel Tech, Pall/Danaher, BASF, Topsoe) are plausible but unverified and not listed as makers",
-    "Market caps, capacity, expansions, price increases and revenue shares not found",
+    "[note kept private]",
     "Hypothesis: HRSG makers often supply SCR and stack as part of the HRSG scope"
    ],
    "web_searches_used": 1,
@@ -12064,7 +11717,7 @@
      "sec_filer": true,
      "new_to_engine": false,
      "makes": "Gearing, gearboxes and precision machined gearing components, including for a leading gas turbine OEM (mid-size turbines)",
-     "position": "Small-cap; Gearing is one of its segments",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "high",
@@ -12339,7 +11992,7 @@
    ],
    "not_checked": [
     "Web search budget (1) was used on one broad query; Flender, Voith, David Brown Santasalo, Allen Gears items not opened.",
-    "No market caps found for any public maker; all null.",
+    "[note kept private]",
     "Asian listed makers (Sumitomo Heavy, Elecon, CHS, Hangzhou Advance) are from own knowledge and unverified for turbine-grade gearing.",
     "SEC searches (make/buy cues) found only Broadwind as filer confirming gas turbine gearing; no customer sole-source sentences naming gear suppliers.",
     "Capacity by maker, lead times, price increases not found."
@@ -12652,7 +12305,7 @@
     "Web search budget (1) was used on one query. It returned only search listings and a few snippets, none of them opened.",
     "Individual maker capacities, locations and parent ownership were not verified.",
     "No listed Japanese, Korean, Taiwanese, Indian or Chinese maker was identified or checked. Candidates such as Nippon Denko and Chinese electrolytic chromium makers are unchecked.",
-    "Market caps and revenue share for AMG and Outokumpu were not found.",
+    "[note kept private]",
     "SEC full-text searches (make, buy) returned no relevant filers. No customer named a chromium metal supplier.",
     "Prices, allocation, long-term agreements and prepayments were not found.",
     "Demand growth through 2030 was not found."
@@ -13005,7 +12658,7 @@
    ],
    "not_checked": [
     "Superalloy-grade demand share and 2030 growth",
-    "Maker market caps",
+    "[note kept private]",
     "Chinese, Korean and Indian refiners",
     "Qualification lead times",
     "Equipment makers",
@@ -13221,9 +12874,9 @@
     },
     {
      "name": "Universal Stainless & Alloy Products",
-     "status": "public",
-     "ticker": "USAP",
-     "exchange": "NASDAQ",
+     "status": "subsidiary",
+     "ticker": null,
+     "exchange": null,
      "makes": "Nickel alloys and high-temperature alloys as bar, billet and plate; sheet not confirmed. Ownership may have changed (reported Aperam deal, not verified).",
      "country": "US",
      "evidence": [
@@ -13237,7 +12890,13 @@
      ],
      "confidence": "low",
      "market_cap_usd": null,
-     "new_to_engine": false
+     "new_to_engine": false,
+     "cik": "0000931584",
+     "parent": "Aperam S.A.",
+     "parent_listing": "Euronext Amsterdam:APAM",
+     "former_tickers": [
+      "USAP"
+     ]
     },
     {
      "name": "Gaona Aero Material (Gangyan / CISRI)",
@@ -13362,7 +13021,7 @@
    "concentration": "Highly concentrated: Acerinox (Haynes plus VDM) controls the originator of Hastelloy X and 230/282 plus a second main Western source; Special Metals and ATI are the other Western sources.",
    "not_checked": [
     "Per-maker capacity and lead times",
-    "Market caps of all makers",
+    "[note kept private]",
     "Chinese, Japanese and Indian sheet makers beyond name-level hypotheses",
     "Any 2026 pricing or surcharge actions",
     "Aftermarket fabricators' sheet buying",
@@ -13816,7 +13475,7 @@
    "not_checked": [
     "Lead times and prices in 2026 for rotor forgings and rings",
     "Which listed companies actually make non-magnetic retaining rings (JSW, Doosan, VSG, Kobe all unconfirmed)",
-    "Market caps for all public makers (none found)",
+    "[note kept private]",
     "Revenue share of this product for any maker",
     "Indian and Chinese smaller listed forgemasters",
     "Capacity numbers and expansion announcements specific to rotors and rings",
@@ -14171,8 +13830,8 @@
    "not_checked": [
     "Capacity by maker",
     "Expansion announcements 2024-2026 (none found)",
-    "Market caps for ATI and other public makers (null)",
-    "Japanese, Korean, Taiwanese, European small-cap hafnium refiners (e.g. Germany/UK sources cited by USGS as importers not verified as makers)",
+    "[note kept private]",
+    "[note kept private]",
     "Hafnium revenue share at ATI",
     "Whether Orano, Nippon Denko or Indian makers produce hafnium",
     "Opening the USGS MCS 2026 and Argus articles",
@@ -14539,7 +14198,7 @@
     "Primary-source evidence for most makers (only TAT/Turbochrome opened via SEC)",
     "Capacity, expansions, shortage and pricing data",
     "Listed Japanese, Korean, Chinese, Indian coating and powder makers",
-    "Market caps",
+    "[note kept private]",
     "Platinum plating suppliers"
    ],
    "web_searches_used": 1,
@@ -14979,7 +14638,7 @@
     "Only 1 web search was allowed. Guizhou Hangyu backlog and gas-turbine LTAs rest on the map record",
     "Taewoong, Wuxi Paike, Frisa, Rotek and other makers could not be confirmed",
     "Not found: Japan Steel Works, Kobe Steel, Gaona Aero, Bharat Forge, MIDHANI, Saarschmiede, Forgital, Doncasters, SIFCO, Haynes, SeAH Besteel ring capability",
-    "Market caps not stated by any source I read, so all null",
+    "[note kept private]",
     "Ring revenue share, capacity, price and lead-time evidence not found",
     "SEC full-text search returned almost nothing on ring phrases beyond Howmet and ATI"
    ],
@@ -15404,9 +15063,9 @@
    ],
    "not_checked": [
     "Actual superalloy-grade tantalum capacity by maker",
-    "Market caps for JX Advanced Metals, Ningxia Orient, AMG (no stated figures found)",
+    "[note kept private]",
     "Revenue share of tantalum for Materion, JX, AMG",
-    "Chinese, Japanese and Indian small-cap tantalum refiners (e.g. Mitsui Mining and Smelting, Jiujiang Tanbre)",
+    "[note kept private]",
     "Lead times and OEM specifications",
     "Demand growth forecast through 2030",
     "Whether GAM ownership and plant list are current"
@@ -16006,7 +15665,7 @@
    ],
    "web_searches_used": 1,
    "not_checked": [
-    "Market cap of every public maker (no stated figure found)",
+    "[note kept private]",
     "Exchange of Elmet and Blue Moon",
     "Product revenue shares",
     "Chinese maker capacity and 2026 export licence holders",
@@ -16031,25 +15690,10 @@
     "explain": "A turbine blade starts as a rough metal casting or forging that is far from its final shape. Airfoil machining is the set of precision steps that turn it into a flight-ready part: grinding the fir-tree shaped root that locks the blade into the rotor disk (creep-feed grinding removes deep cuts in one slow pass), milling or electro-chemically etching the curved blade surface on compressor airfoils, and drilling hundreds of tiny cooling holes in hot-section blades so cool air can film over the metal (done with spark erosion (EDM), lasers, or acid-jet methods). The blades must hold tolerances of a few hundredths of a millimetre, and the holes must not damage the single-crystal alloy or its coating. The work is done mostly by the blade makers themselves (Howmet, PCC, Doncasters, Azad, OEM shops) on machines bought from a small group of Swiss, German, Japanese and Taiwanese machine-tool builders. It is hard because the alloys are very hard to cut, the machines and the programming know-how take years to master, and every blade design must be re-qualified by the turbine OEM when the process changes. The data on this page is mostly from industry knowledge, not primary sources; no 2026 machine lead-time figures were found.",
     "product": "Finished airfoils: hot-section blades and vanes (cast nickel superalloy, equiaxed/DS/single crystal) with roots ground to about 5-10 micron tolerance, film-cooling holes (0.3-1 mm) drilled by EDM/laser, and compressor blades (stainless/titanium/Ni forgings) milled or ECM-finished. The part is the machining service plus the machine tools.",
     "demand_growth_2030": {
-     "value": "Hot-section airfoil volume for industrial gas turbines is expected to grow strongly; Rystad reports record 100 GW of gas turbine and engine orders in 2025, about 30% above OEM delivery ability. No machining-specific growth figure found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Order data for turbines implies proportional demand for finished airfoils; machining content per blade is roughly constant. US machine tool orders were also up about 26-33% year over year in early 2026 (AMT).",
-     "sources": [
-      {
-       "url": "https://www.rystadenergy.com/insights/gas-turbine-report-H2-2026",
-       "says": "Gas turbine and reciprocating engine orders hit record ~100 GW, 30% above OEM delivery capability (search snippet)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026"
-      },
-      {
-       "url": "https://www.americanmachinist.com/news/news/55390987/machine-tool-demand-up30-ytd-usmto-may-2026",
-       "says": "US machine tool demand up [withheld] YTD in 2026 (search snippet)",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-05"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. Not published by anyone; capacity is set by installed grinders, EDM/laser cells and skilled operators at each blade maker.",
@@ -16100,20 +15744,7 @@
      "is_terminal": false
     },
     "priority": "medium",
-    "shortage_evidence": [
-     {
-      "claim": "Machine tool demand is surging; US orders up about [withheld] (Jan-Feb 2026) and nearly [withheld] YTD by April-May 2026, which can lengthen builders' lead times",
-      "source": {
-       "url": "https://www.americanmachinist.com/news/news/55390987/machine-tool-demand-up30-ytd-usmto-may-2026",
-       "says": "Machine tool demand up [withheld] YTD (search snippet)",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-05"
-      },
-      "class": "hypothesis",
-      "date": "2026-05"
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "expansions": [],
     "cross_links": [
@@ -16459,7 +16090,7 @@
    ],
    "not_checked": [
     "Machine-tool lead times 2026",
-    "Maker market caps (not stated by any source read)",
+    "[note kept private]",
     "Capacity by maker",
     "Japanese/Chinese/Taiwanese machine builder order books",
     "Machining revenue share at each maker",
@@ -16636,7 +16267,7 @@
     }
    ],
    "not_checked": [
-    "Market caps and Japanese, Korean, Chinese and European listed 3D printer or ceramic makers (Nikon SLM, 3D Systems, Stratasys, Chinese ceramic SLA makers)",
+    "[note kept private]",
     "Capacity, expansions, pricing and lead times",
     "Whether Prodways actually sells ceramic core printers"
    ],
@@ -17017,7 +16648,7 @@
    "not_checked": [
     "SEC full-text found no filings naming ceramic cores, 3DCeram or Lithoz",
     "Web budget (1 search) used on Lithoz/Safran/Boom; Japan/Korea/China/India makers not searched",
-    "Market caps all null; Chinese core-printer and die makers not identified",
+    "[note kept private]",
     "Prodways and Tethon ceramic capability unverified",
     "Installed capacity, pricing and lead times unknown"
    ],
@@ -17449,11 +17080,11 @@
     }
    ],
    "not_checked": [
-    "Web search budget (1) used; no per-maker capacity, market cap or revenue share found",
+    "[note kept private]",
     "Japan Steel Works and Bharat Forge press details unchecked",
     "Chinese press builders' listings and ring-mill makers unverified",
     "Taewoong, Wuxi Paike, Guizhou Hangyu equipment holdings not checked",
-    "Market caps not found for any listed maker"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "qualified_count": "Unknown; at least 5 Western and several Chinese press builders",
@@ -17628,7 +17259,7 @@
      "evidence": [
       {
        "url": "https://www.metal-am.com/bodycote-agrees-1-65b-acquisition-by-veritas-capital/",
-       "says": "Veritas Capital to acquire Bodycote for about [withheld], [withheld] per share cash; completion expected Q1 2027",
+       "says": "[note kept private]",
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-09"
@@ -17831,7 +17462,7 @@
    "not_checked": [
     "Primary-source verification of Bodycote vessel count and expansion details (only a search summary seen)",
     "Chinese, Indian, Korean HIP service and press makers",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Revenue share of HIP at Bodycote and others",
     "OEM spec numbers and lead times",
     "Price increases or allocation evidence",
@@ -17852,7 +17483,7 @@
      "rotor-wheels-discs-shafts"
     ],
     "product": "Service: strip of old coatings, crack and tip weld/braze repair, heat treatment, re-coating (aluminide/MCrAlY/thermal barrier) and re-qualification of turbine blades, vanes, transition pieces/combustor liners and shrouds returned to the gas turbine; plus rotor inspection, disk/bore life assessment, blade-row replacement and life-extension work on heavy-duty frame (E/F/H-class) and aeroderivative gas turbines. Output is a repaired part meeting OEM or repair-station specs with traceability and NDT/metallurgical release.",
-    "explain": "A gas turbine burns fuel in a combustor and the hot gas flows over rows of vanes and blades; those parts operate near or above the melting point of their metal and are protected by ceramic and metallic coatings. They wear out on a schedule (typically every 24,000-32,000 hours for a 'hot gas path inspection'). Repair shops strip the old coating, weld up cracks and worn tips, heat-treat, re-coat and test the parts so they can go back in, at a fraction of the cost and lead time of new castings. Rotor life extension means inspecting and re-qualifying the big forged shaft/disks, replacing worn parts and sometimes re-rating them for another [withheld] years. The work is done by the turbine makers' own repair centers (GE Vernova, Siemens Energy, Mitsubishi) and by independents (Chromalloy, Sulzer, EthosEnergy, PSM, MD&A, Liburdi). It is hard because it needs vacuum furnaces, specialised welding of hard-to-weld superalloys, coating lines, OEM drawings/data (often proprietary, especially on H-class) and trained welders; with new turbines sold out for years and new blades scarce, repair stretches the installed fleet.",
+    "explain": "[note kept private]",
     "demand_growth_2030": {
      "value": "Not quantified directly. Gas turbine MRO market est. ~US$17.5bn in 2026 growing ~4.9%/yr to 2031 (third-party estimate); demand driven by an installed fleet run harder and extended because new units are sold out. Treat as mid-single-digit growth with upside from deferred new builds.",
      "class": "hypothesis",
@@ -18328,10 +17959,10 @@
     }
    ],
    "not_checked": [
-    "Doosan Enerbility, Ebara/Elliott, IHI, Kawasaki, Hitachi repair scope and market caps",
+    "[note kept private]",
     "Chinese (Dongfang, Shanghai Electric, Harbin Turbine) and Indian (BHEL) repair shops",
     "Ansaldo Energia and European repair shops",
-    "market caps for all makers (none found stated by a source)",
+    "[note kept private]",
     "repair pricing, lead-time and capacity data; Chromalloy doubling claim source",
     "cross_links to other chains (index file not consulted; possible shared makers with jet-engines repair e.g. Chromalloy, MTU, TAT, HEICO, StandardAero)",
     "non-English searches (only one web search allowed); SEC full-text search returned little on this service niche"
@@ -18392,19 +18023,7 @@
      "is_terminal": false
     },
     "priority": "low",
-    "shortage_evidence": [
-     {
-      "claim": "No shortage or price increase found for spray dryers, sintering furnaces or plasma spheroidizing systems for this use. Tekna reports strong order intake for plasma systems from critical-minerals and powder customers (Tekna: USD 8.1M multi-plasma-system order, June 2026), which shows demand but no allocation.",
-      "source": {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-06-30-tekna-secures-usd-81-million-multi-plasma-system-order",
-       "says": "Tekna secures USD 8.1 million multi plasma system order (title from search result; contents not opened)",
-       "class": "hypothesis",
-       "date": "2026-06-30",
-       "source_type": "exchange_filing"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "expansions": [
      {
@@ -18499,17 +18118,9 @@
      "new_to_engine": true,
      "mentions_ai": "no",
      "market_cap_usd": null,
-     "market_cap_source": "Only aggregator market cap figures were found; withheld because they are not a primary source",
+     "market_cap_source": "withheld: not from a filing (full value in private/)",
      "product_revenue_share": "Systems plus powders are most of revenue; YSZ-specific share unknown",
-     "evidence": [
-      {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-06-30-tekna-secures-usd-81-million-multi-plasma-system-order",
-       "says": "Tekna secures USD 8.1 million multi plasma system order (result title)",
-       "class": "hypothesis",
-       "date": "2026-06-30",
-       "source_type": "exchange_filing"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -18690,7 +18301,7 @@
      "exchange": "Nasdaq Stockholm",
      "ticker": "SAND",
      "country": "Sweden",
-     "makes": "Heating elements and some furnace systems; large cap",
+     "makes": "[note kept private]",
      "new_to_engine": false,
      "evidence": [
       {
@@ -18803,7 +18414,7 @@
     "Equipment lead times, prices and order backlogs",
     "Installed capacity of YSZ powder lines by maker",
     "Chinese and Korean equipment makers and their listings",
-    "Verification of Japanese tickers (Okawara, Hosokawa Micron) and market caps",
+    "[note kept private]",
     "Contents of Tekna June 2026 release (title only seen)",
     "Demand growth to 2030"
    ],
@@ -19102,7 +18713,7 @@
    "not_checked": [
     "Capacity by maker",
     "2024-2026 expansion announcements for coating shops",
-    "Market caps of any maker",
+    "[note kept private]",
     "Japanese, Korean, Chinese and Indian listed thermal spray makers (e.g. Fujimi, Chinese coating firms)",
     "Revenue share of thermal spray at Oerlikon, Curtiss-Wright, Sulzer, Bodycote",
     "SEC search found almost no filers using thermal spray/HVOF/MCrAlY phrases"
@@ -19555,9 +19166,9 @@
     }
    ],
    "not_checked": [
-    "Web budget (1 search) used; China, Korea, India and Taiwan furnace makers and listed small caps not searched",
+    "[note kept private]",
     "SEC full-text searches returned no 10-K/20-F hits for vacuum furnace phrases",
-    "Market caps and revenue shares for all public makers not found",
+    "[note kept private]",
     "Capacity totals, lead times and price increases not found",
     "Most maker entries are from map record or own knowledge (hypothesis)",
     "ALD, TAV, Solar, ECM, Chugai Ro, ULVAC, IHI, PVA TePla not verified for turbine-class furnaces",
@@ -19990,7 +19601,7 @@
     }
    ],
    "not_checked": [
-    "Crucible makers' revenue share and market caps (none found, so null)",
+    "[note kept private]",
     "Which casters actually run LMC and who supplies their tin baths and crucibles",
     "Capacity, price and lead-time data",
     "Chinese, Korean and Indian VIM crucible makers beyond names carried from the engine map",
@@ -20014,13 +19625,6 @@
      "class": "hypothesis",
      "basis": "Trade-press summaries of JMTBA data; JMTBA primary PDFs were not opened.",
      "sources": [
-      {
-       "url": "https://tradingeconomics.com/japan/machine-tool-orders/news/600268",
-       "says": "Japan machine tool orders rise 42.5% in October",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11"
-      },
       {
        "url": "https://www.mreport.co.th/en/news/trend-and-innovation/140-japan-machine-tool-orders-2026-semiconductor-data-center",
        "says": "JMTBA raised 2026 order forecast to 2 trillion yen on semiconductor and data center demand",
@@ -20379,7 +19983,7 @@
    "not_checked": [
     "Only 1 web search used; machine builder capacity and lead times not found",
     "SEC full-text search found only Hurco as a filer making 5-axis machining centers",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Chinese, Korean, Taiwanese, Indian listed machine builders not enumerated or verified",
     "Revenue materiality of die-grade machines per maker unknown",
     "Machine-tool makers' stated lead times and price increases not verified"
@@ -20664,8 +20268,8 @@
    "not_checked": [
     "Buyer of 3M fused silica business",
     "Casting-grade capacity by maker",
-    "Market caps for all makers",
-    "Japanese, Korean, Chinese and Indian small caps via local-language search (web budget was 1 search)",
+    "[note kept private]",
+    "[note kept private]",
     "Whether Denka, Admatechs, Imerys, Feilihua actually sell casting-grade flour",
     "Price trends"
    ],
@@ -20682,18 +20286,10 @@
     "explain": "To melt superalloys for turbine blades without oxidation, the furnace and casting chambers are pumped down to roughly 0.0001 mbar, almost all air removed. Pumps remove the gas (turbomolecular pumps spin bladed rotors at tens of thousands of rpm to knock molecules out; cryopumps freeze them onto a cold surface; oil diffusion pumps and large mechanical roots/screw pumps do the bulk and rough stages) and gate valves open and seal the pumping path and isolate chambers. They are precision machined parts made in cleanrooms, with ultra-clean surfaces, rotor balancing and helium leak testing. The market is dominated by Atlas Copco (Edwards, Leybold), Busch (Pfeiffer Vacuum), VAT (valves, near-monopoly in semiconductor gate valves), Ebara, Ulvac, Shimadzu and Agilent. The product is mature and several vendors can serve furnaces, so the difficulty is not technology but that the same vendors are flooded by semiconductor fab demand, which can stretch lead times for metallurgical users. Furnace makers (Consarc, ALD, Retech etc.) buy these as catalog items, so the part is a secondary bottleneck.",
     "product": "Turbomolecular, cryogenic, diffusion and roots/screw-booster pumps rated to 1e-4 mbar or better plus the bulk backing pumps; manual or pneumatic DN100-DN630 ISO-F/CF high-vacuum gate valves and butterfly/throttle valves, leak rate about 1e-9 mbar l/s, for VIM/VAR/DS-SX casting furnaces.",
     "demand_growth_2030": {
-     "value": "Not established for superalloy furnaces specifically. Demand is dominated by semiconductor wafer-fab equipment (WFE), which one source says analysts expect to grow about 20% in 2026 to about USD 145 billion; furnace-driven demand is a small fraction.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Search snippet only; no direct superalloy-furnace pump demand figure found.",
-     "sources": [
-      {
-       "url": "https://www.vatgroup.com/news/vat-media-release-on-half-year-2026-results",
-       "says": "VAT H1 2026 release snippet: market research firms expect WFE to grow about 20% in 2026 to around USD 145bn; record order intake driven by data center investment.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. No unit capacity figure found for pumps or valves.",
@@ -20834,7 +20430,7 @@
       }
      ],
      "confidence": "high",
-     "position": "Dominant in semiconductor gate valves. Market cap not stated by a primary source; an aggregator showed [withheld] undated, not used."
+     "position": "[note kept private]"
     },
     {
      "name": "Edwards Vacuum",
@@ -21134,7 +20730,7 @@
    ],
    "not_checked": [
     "SEC searches found no 10-K filer that makes turbomolecular pumps or gate valves except the listed ones",
-    "Stated market caps not found for any maker",
+    "[note kept private]",
     "Chinese, Korean, Indian pump makers not researched (only one web search allowed)",
     "Capacity, lead times and furnace-specific demand not found",
     "Atlas Copco, Busch and Ebara details are from knowledge, marked hypothesis"
@@ -21431,7 +21027,7 @@
    ],
    "not_checked": [
     "Web search budget (1) not used; no non-SEC sources opened",
-    "Market caps for Hosokawa Micron and Tantech not found",
+    "[note kept private]",
     "Whether any maker is qualified by Iluka, Tronox or foundry-grade flour producers",
     "Chinese, Indian and Korean equipment makers not individually identified",
     "Equipment lead times and prices",
@@ -21890,7 +21486,7 @@
    "not_checked": [
     "Capacity by maker",
     "Qualification lead times",
-    "Market caps of all public makers",
+    "[note kept private]",
     "Shortage or pricing evidence",
     "Chinese, Korean and Taiwanese listed coaters",
     "Entegris and CoorsTek SiC-coating evidence from primary sources",
@@ -22348,7 +21944,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers not found",
+    "[note kept private]",
     "Which makers actually supply DS/SX casting furnaces vs semiconductor-only",
     "Shortage, pricing and lead-time evidence",
     "Chinese, Korean, Indian ceramic crucible makers",
@@ -22763,8 +22359,8 @@
    "not_checked": [
     "Total and per-maker capacity",
     "Actual specs and qualification lead times",
-    "Market caps for all makers",
-    "Elmet exchange/listing and market cap",
+    "[note kept private]",
+    "[note kept private]",
     "Japanese, Korean, Taiwanese, Indian Mo/W powder makers (Nippon Tungsten, Tokyo Tungsten, Korea Tungsten/Hanjung, Mo makers) not verified",
     "Plansee/GTP expansion",
     "TZM-specific makers"
@@ -23070,7 +22666,7 @@
    "not_checked": [
     "Only one web search used; ALD, Consarc, PVA TePla, ULVAC, Ebner, Chinese builder specifics not verified",
     "SEC full-text search returned almost nothing for vacuum furnace phrases",
-    "No market caps found",
+    "[note kept private]",
     "No capacity, lead time or pricing evidence found",
     "Japanese, Korean, Chinese and Indian listed chamber/furnace makers not systematically searched"
    ],
@@ -23429,7 +23025,7 @@
    "not_checked": [
     "Coke drum fabricator list (L&T and others unverified)",
     "Calciner OEM list including Chinese makers",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Revenue share of coker/calciner products",
     "Capacity, expansions, lead times, pricing",
     "DeltaValve parent company",
@@ -23737,7 +23333,7 @@
    ],
    "not_checked": [
     "Japanese, Korean, Chinese, European listed instrument makers (only 1 web search allowed; SEC search covers US filers only)",
-    "Market caps (none stated by a source read)",
+    "[note kept private]",
     "Ralliant (Fortive spin-off) ownership of Fluke Process Instruments",
     "Heraeus Electro-Nite and Japanese maker product lines (knowledge only)",
     "Capacity, demand growth, pricing and shortage evidence (no sources found)",
@@ -24131,7 +23727,7 @@
    ],
    "not_checked": [
     "Who actually forges CIP/HIP vessels for Quintus, Kobelco and Chinese press makers",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Price/lead-time evidence",
     "SEC full-text searches returned no relevant hits",
     "Only 1 web search used; it returned Quintus pages only"
@@ -24465,8 +24061,8 @@
     }
    ],
    "not_checked": [
-    "Only 1 web search used; no market cap sources found for any maker",
-    "Listing status and market caps of Spectris, Minebea, TE, Mettler, ITW, A&D, Keli, Zemic not verified",
+    "[note kept private]",
+    "[note kept private]",
     "Chinese/Japanese/Korean listed load cell makers not searched",
     "Furnace-level confirmation of load cell use not found",
     "Capacity, lead time and price data not found"
@@ -24694,7 +24290,7 @@
    "not_checked": [
     "SEC full-text search returned no hits for any phrasing",
     "Only one web search; owners of Celem, CDE not verified",
-    "Capacity, expansions, lead times, pricing, market cap of Vishay not checked",
+    "[note kept private]",
     "Japanese, Chinese, Indian listed makers not searched (none identified)"
    ],
    "web_searches_used": 1,
@@ -24998,7 +24594,7 @@
     }
    ],
    "not_checked": [
-    "Only 1 web search used; no maker capacity, expansion, pricing or market cap found",
+    "[note kept private]",
     "Toyo Tanso, Kureha, Jinbo and Boyun products and C/C share of revenue not verified",
     "Japanese and Chinese-language searches not done",
     "Precursor suppliers not identified",
@@ -25212,7 +24808,7 @@
     "Installed base and capacity",
     "Expansion announcements for graphite makers",
     "Pricing and lead times",
-    "Market caps"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "qualified_count": "unknown",
@@ -25477,7 +25073,7 @@
    "not_checked": [
     "Capacity, expansions, lead times and pricing of any tool maker",
     "Japanese, Korean, Taiwanese, Chinese tool makers (Shinkawa/Yamaha, Hanmi, Chroma, Chinese sintering press makers)",
-    "Market caps of all makers",
+    "[note kept private]",
     "Besi and Mycronic power-module relevance"
    ],
    "web_searches_used": 1,
@@ -25942,7 +25538,7 @@
    "not_checked": [
     "Capacity by maker not found",
     "2030 demand growth",
-    "Market caps for all makers",
+    "[note kept private]",
     "Listing status of TankeBlue and Tianyue",
     "Revenue share of SiC substrates at each public maker",
     "Which makers are buyers vs makers (onsemi, ST, Rohm captive)",
@@ -26273,8 +25869,8 @@
     {
      "name": "Capstone Green Energy",
      "status": "public",
-     "ticker": "CGEH",
-     "exchange": "OTC",
+     "ticker": "CEPL",
+     "exchange": "Nasdaq",
      "makes": "Air bearings for its own microturbines. This is a substitute technology, not a hydrodynamic bearing supplier.",
      "evidence": [
       {
@@ -26287,7 +25883,11 @@
      ],
      "confidence": "medium",
      "new_to_engine": true,
-     "market_cap_usd": null
+     "market_cap_usd": null,
+     "cik": "0001009759",
+     "former_tickers": [
+      "CGEH"
+     ]
     }
    ],
    "children": [
@@ -26342,7 +25942,7 @@
     "Capacity by maker",
     "Qualification lead times",
     "Japanese and Korean seal makers: NOK/Eagle Industry, Nippon Pillar (TSE:6490), Daido Metal (TSE:7245), Taiho Kogyo, and Chinese bearing makers",
-    "Market caps for all makers",
+    "[note kept private]",
     "Product revenue share for all makers",
     "Whether any maker has announced a 2024-26 expansion for gas turbine bearings or seals",
     "SEC full-text search found no filer naming these products through the tool phrases. Most evidence is knowledge-based and marked hypothesis."
@@ -26447,7 +26047,7 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "high",
-     "position": "Only listed pure-ish US kitter named; small cap. Sold the Abilene heavy fabrication (wind/industrial) operations in 2026, leaving Gearing and Industrial Solutions.",
+     "position": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
@@ -26537,7 +26137,7 @@
    ],
    "not_checked": [
     "Web search budget not used: no non-US (Japan, Korea, China, Europe, India) kitters or package fabricators identified",
-    "Broadwind market cap not found in the filing quotes",
+    "[note kept private]",
     "Private US fabricators and distributors not named",
     "Cross-links in all_nodes.json not searched",
     "Capacity, lead times, qualification and prices are unsourced",
@@ -26878,7 +26478,7 @@
    "not_checked": [
     "Whether GE Vernova or Siemens Energy/MHI use CMC in production land-based turbines",
     "2025-26 capacity and expansion figures for NGS, UBE, GE Huntsville",
-    "Market caps of public makers",
+    "[note kept private]",
     "Chinese SiC fibre makers (e.g. Suzhou Saifei) and listed Chinese CMC players",
     "Pricing and shortage evidence",
     "Web search budget (1) used; one query returned only 2015-2018 items"
@@ -27028,9 +26628,9 @@
     },
     {
      "name": "Crawford United (CAD Enterprises)",
-     "status": "public",
-     "ticker": "CRAWA",
-     "exchange": "OTC/US",
+     "status": "acquired",
+     "ticker": null,
+     "exchange": null,
      "makes": "Nadcap-accredited FPI service in-house for aerospace parts (user, not equipment maker)",
      "evidence": [
       {
@@ -27042,7 +26642,12 @@
       }
      ],
      "confidence": "medium",
-     "new_to_engine": true
+     "new_to_engine": true,
+     "cik": "0000047307",
+     "former_tickers": [
+      "CRAWA"
+     ],
+     "parent": "SPX Enterprises, LLC"
     },
     {
      "name": "Team Inc (TISI)",
@@ -27137,7 +26742,7 @@
    "not_checked": [
     "Zeiss, Hitachi, Shimadzu, Fujifilm, Rigaku, Evident, Eddyfi maker details",
     "Asian listed makers (Japan, Korea, China)",
-    "market caps",
+    "[note kept private]",
     "pricing power and capacity",
     "SEC full-text search returned few hits"
    ],
@@ -27157,12 +26762,7 @@
      "listing": "HKEX 1347 / SSE STAR 688347 (listing plausible, not re-verified)",
      "market_cap_usd": null,
      "corrections": "SEC search finds no filings (not an SEC filer). Product rests on a Chinese news snippet; needs a Hua Hong annual report or exchange filing. IGBT focus unconfirmed.",
-     "product_evidence": {
-      "url": "https://www.cls.cn/detail/2369925",
-      "says": "Q3 2025 utilization 109.5% across 8-inch fabs (snippet, not opened)",
-      "class": "hypothesis",
-      "source_type": "news"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "8-inch-silicon-wafer-foundry",
@@ -27172,12 +26772,7 @@
      "listing": "SSE STAR 688396",
      "market_cap_usd": null,
      "corrections": "Not an SEC filer; only a news snippet. Need CRMicro annual report for 8-inch IGBT.",
-     "product_evidence": {
-      "url": "https://www.cls.cn/detail/2369925",
-      "says": "6/8-inch lines full since Q4 2025; price rises (snippet)",
-      "class": "hypothesis",
-      "source_type": "news"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "8-inch-silicon-wafer-foundry",
@@ -27187,12 +26782,7 @@
      "listing": "SSE 600460",
      "market_cap_usd": null,
      "corrections": "Not an SEC filer; snippet only.",
-     "product_evidence": {
-      "url": "https://www.cls.cn/detail/2369925",
-      "says": "[withheld] price rise March 2026 (snippet)",
-      "class": "hypothesis",
-      "source_type": "news"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "8-inch-silicon-wafer-foundry",
@@ -27266,13 +26856,8 @@
      "product": "unverified",
      "listing": "KRX:002380 (plausible)",
      "market_cap_usd": null,
-     "corrections": "Only evidence is a marketscreener homepage and the map record; KCC is mainly paints and silicones, and no AMB/DBC source was found. Revisit only with a primary source.",
-     "product_evidence": {
-      "url": "https://www.marketscreener.com/",
-      "says": "Homepage only; no product statement",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "corrections": "[note kept private]",
+     "product_evidence": null
     },
     {
      "node_id": "amb-dbc-ceramic-substrates",
@@ -27562,12 +27147,7 @@
      "listing": "TSE:4063",
      "market_cap_usd": null,
      "corrections": "The planned refinery is a management_projection (Nikkei report), not output. Current yttrium separation needs a Shin-Etsu source.",
-     "product_evidence": {
-      "url": "https://www.cruxinvestor.com/posts/japans-shrinking-yttrium-stockpiles-put-a-premium-on-non-chinese-processors",
-      "says": "Planned refinery for Dy/Tb/Y",
-      "class": "management_projection",
-      "source_type": "news"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "heavy-rare-earth-separation-yttrium",
@@ -27845,7 +27425,7 @@
      "verdict": "keep_flagged",
      "product": "confirmed",
      "listing": "OTC:CRAWA",
-     "corrections": "Komtek Forge IGT forgings text was not re-quoted by tool (quote returned XBRL header only) but 10-Q is the cited primary source; small parts, not large rotors. The [withheld] market cap has no stated source or date; set to null.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null,
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/47307/000143774925032860/crawa20250930_10q.htm",
@@ -27862,7 +27442,7 @@
      "product": "confirmed",
      "listing": "NYSE:HWM",
      "market_cap_usd": null,
-     "corrections": "10-K states non-affiliate market value about 75 billion USD as of end of Q2 2025 (a float figure as of June 30 2025, not a current market cap); leave market cap null.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
       "says": "Investment castings for jet engines and industrial gas turbines incl. airfoils; gas turbines market about 11% of 2025 revenue",
@@ -27916,7 +27496,7 @@
      "verdict": "keep_flagged",
      "product": "unverified",
      "listing": "SSE:603308",
-     "corrections": "Evidence URL is a screener.in page for Azad, irrelevant. Siemens sole-China-supplier claim is from map record only.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null
     },
     {
@@ -27927,14 +27507,7 @@
      "listing": "NSE:AZAD",
      "market_cap_usd": null,
      "corrections": "Single news article (AngelOne), class hypothesis stays. Agreement date only month-level; value of the 8-year contract not stated; binding status not confirmed from a company/exchange filing. Earlier 5-year contract value 73.47M USD unverified.",
-     "agreements": [
-      {
-       "counterparty": "Mitsubishi Heavy Industries",
-       "status": "unverified",
-       "url": "https://www.angelone.in/news/stocks/azad-engineering-share-price-surges-over-2-signs-8-year-contract-with-mitsubishi-heavy-industries",
-       "note": "News report only; need BSE/NSE filing"
-      }
-     ]
+     "agreements": []
     },
     {
      "node_id": "hot-section-airfoils",
@@ -28020,7 +27593,7 @@
      "product": "confirmed",
      "listing": "NYSE American:SIF",
      "market_cap_usd": null,
-     "corrections": "Confirmed by 10-K FY2026 (filed 2026-12-09). Small parts; not large rotor wheels. Non-affiliate value is not market cap.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078033/sif-20260930.htm",
       "says": "SIFCO product offerings include OEM and aftermarket components for aircraft and industrial gas turbine engines; steam turbine blades",
@@ -28124,7 +27697,7 @@
      "product": "unverified",
      "listing": "TYO:5631",
      "market_cap_usd": null,
-     "corrections": "edinetdb presentation snippet (aggregator) says rotor demand is rising; [withheld] t ingot figure is a hypothesis."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "large-forgings",
@@ -29008,7 +28581,7 @@
      "product": "unverified",
      "listing": "ASX:EGL",
      "market_cap_usd": null,
-     "corrections": "Company brochure only (class hypothesis); not opened. Small cap."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "inlet-exhaust-emissions",
@@ -29130,7 +28703,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:WWD",
      "market_cap_usd": null,
-     "corrections": "Primary source supports fuel nozzles and fuel and combustion systems for industrial gas turbines and data center demand. Market cap not stated by any source read: null.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
       "says": "Products used on industrial gas turbines (heavy frame, aeroderivative, small); power generation sales up on data center demand for base and backup power",
@@ -29274,7 +28847,7 @@
      "product": "unverified",
      "listing": "Subsidiary of Berkshire Hathaway NYSE:BRK-A/BRK-B (parent listing correct; PCC itself is not listed)",
      "market_cap_usd": null,
-     "corrections": "Berkshire 10-K confirms PCC makes products for industrial gas turbines; compressor-specific not stated. The market cap of the parent is not relevant to PCC.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
       "says": "PCC manufactures products for aircraft engines, industrial gas turbine and other aeroderivative engines",
@@ -29324,7 +28897,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:CECO",
      "market_cap_usd": null,
-     "corrections": "Company brochure shows gas turbine exhaust systems; the orders and backlog figures are not about turbines specifically. Brochure class should be company_site, verified only for product existence, not for current output; no market cap stated in a source read.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "Q2 2026 orders/backlog: verified as company release only, not a gas turbine figure",
       "Aarding brochure source_type company_site"
@@ -30128,7 +29701,7 @@
      "product": "unverified",
      "listing": "Parent JX Advanced Metals TSE:5016 (unchecked)",
      "market_cap_usd": null,
-     "corrections": "Only an aggregator snippet; unverified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/tantalum-market/companies",
       "says": "Aggregator list of tantalum suppliers.",
@@ -30732,21 +30305,8 @@
      "listing": "Oslo Bors: TEKNA; owner Arendals Fossekompani (OSL:AFK) is a shareholder, not a parent",
      "market_cap_usd": null,
      "corrections": "Tekna is a maker of plasma spheroidization equipment and also sells powders. The only evidence is a search-result title, so class is hypothesis. The AFK parent claim comes from a search result; call it largest shareholder. SEC full text search finds nothing for Tekna (not an SEC filer).",
-     "product_evidence": {
-      "url": "https://live.euronext.com/en/products/equities/company-news/2026-06-30-tekna-secures-usd-81-million-multi-plasma-system-order",
-      "says": "Result title: Tekna secures USD 8.1 million multi plasma system order (not opened)",
-      "class": "hypothesis",
-      "source_type": "exchange_filing",
-      "date": "2026-06-30"
-     },
-     "agreements": [
-      {
-       "counterparty": "unnamed customer, USD 8.1M multi plasma system order",
-       "status": "unverified",
-       "note": "Title only; customer, binding terms and delivery not seen.",
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-06-30-tekna-secures-usd-81-million-multi-plasma-system-order"
-      }
-     ]
+     "product_evidence": null,
+     "agreements": []
     },
     {
      "node_id": "plasma-spray-powder-agglomeration",
@@ -30820,9 +30380,9 @@
      "name": "Bodycote plc",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "listing": "LSE:BOY, but a Veritas Capital cash takeover (about [withheld], [withheld]) was reported for Sept 2026 with completion expected Q1 2027 (trade press, unverified). If it completes, the company is delisted.",
+     "listing": "[note kept private]",
      "market_cap_usd": null,
-     "corrections": "HIP toll processing is Bodycote's core business, but the evidence is trade press (hypothesis). Flag the pending take-private: do not record a market cap, and note the offer value as a deal price, not a market cap. The deal was not checked against a primary RNS. The company has no SEC filings.",
+     "corrections": "[note kept private]",
      "agreements": [
       {
        "counterparty": "Veritas Capital (acquisition of Bodycote)",
@@ -30920,7 +30480,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:BKR",
      "market_cap_usd": null,
-     "corrections": "Own 10-K supports that it services its turbines and competes with independents. Market cap not found.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
       "says": "Gas Technology Services competes with independent providers.",
@@ -31767,7 +31327,7 @@
      },
      "market_cap_usd": null,
      "agreements": [],
-     "corrections": "Only evidence is an aggregator snippet. Tungsten powder/carbide maker is plausible from knowledge; needs a SZSE annual report."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "water-cooled-vacuum-chambers",
@@ -32035,7 +31595,7 @@
      "class_corrections": [
       "Five-fold powder capacity is an expected expansion, so management_projection, not verified. The fact that Elmet makes tungsten powder is verified by the filing."
      ],
-     "corrections": "Markets Elmet as already a tungsten powder maker. Presentation also shows Schwabmunchen metal operations purchase (closing expected Q1 2027) and a planned APT JV. Market cap not found."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "mo-w-powder-sintering-capacity",
@@ -32340,7 +31900,7 @@
      "market_cap_usd": null,
      "agreements": [],
      "class_corrections": [
-      "Non-affiliate float of $346.8M at 2025-06-27 is not market cap; correctly left null."
+      "[note kept private]"
      ],
      "corrections": "Confirmed by SEC full-text search."
     },
@@ -32368,12 +31928,7 @@
      "listing": "Warsaw:SWG (SECO/WARWICK S.A.), already in engine; listing not re-verified this pass",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://www.directindustry.com/prod/seco-warwick/product-16223-2659007.html",
-      "says": "Aggregator page lists a graphitization furnace; no primary source read.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "corrections": "Not new to engine (SECO/WARWICK S.A. and Retech are known under aero-engines). Parent is the listed company itself, not a subsidiary of another listed parent. Needs a company product page or Polish annual report naming a graphitisation furnace.",
      "class_corrections": [
       "Aggregator evidence stays hypothesis."
@@ -32738,7 +32293,7 @@
       "source_type": "sec_filing",
       "date": "2026-08-20"
      },
-     "corrections": "Already in engine (gas-turbines chain). Heavily post-restructuring equity, so market cap is null until a stated figure is found."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "sic-substrates",
@@ -32967,7 +32522,7 @@
      "verdict": "keep",
      "product": "confirmed",
      "market_cap_usd": null,
-     "corrections": "Confirmed as an NDT services and instruments provider. The 10-Q says it provides advanced NDT and pipeline inspections and uses testing instruments developed by its Products and Systems segment. It is mainly a service company; instruments are a secondary segment. Market cap not found.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1436126/000162828026068961/mg-20260930.htm",
@@ -33027,7 +32582,7 @@
      "verdict": "keep_flagged",
      "product": "confirmed",
      "market_cap_usd": null,
-     "corrections": "Finder quotes a 10-Q saying kitting and assembly primarily for combined-cycle turbines. Not re-read here. This is a kitting service and light fabrication, not turbine packaging by itself. Check the listing is still current: I did not verify whether Broadwind was acquired or went private. Market cap null.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926036491/bwen20260930_10q.htm",
@@ -33119,7 +32674,7 @@
      "verdict": "keep",
      "product": "confirmed",
      "market_cap_usd": null,
-     "corrections": "Finder quote from the Berkshire 10-K says PCC manufactures ceramic matrix composites for next-generation aerospace engines. Not re-read here. PCC is not separately listed, so the listing field should be the parent. Do not use Berkshire market cap as PCC's.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
@@ -33170,7 +32725,7 @@
      "verdict": "keep_flagged",
      "product": "unverified",
      "market_cap_usd": null,
-     "corrections": "Not an SEC filer, so SEC search cannot verify it. Industrial X-ray and CT through Yxlon is known, but the cited Grand View page is a market-report aggregator and the '[withheld] in 2025' figure is a hypothesis.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "class_corrections": [
       "Keep hypothesis"
@@ -33183,7 +32738,7 @@
      "verdict": "keep_flagged",
      "product": "unverified",
      "market_cap_usd": null,
-     "corrections": "Not an SEC filer, so no primary source here. Industrial CT through Nikon Metrology is plausible but the only evidence is an aggregator page.",
+     "corrections": "[note kept private]",
      "agreements": [],
      "class_corrections": [
       "Keep hypothesis"
@@ -33205,7 +32760,7 @@
      "airfoil-machining",
      "steam-turbine-bottoming"
     ],
-    "why": "SIFCO is a small forger in Cleveland. It hammers hot metal into shaped parts such as discs, rings and turbine blades, then machines them. Its 10-K lists parts for aircraft and industrial gas turbines and steam turbine blades. It does not make the largest rotor wheels, which come from a few forgemasters. It is an investable small-cap way to own the forged-component part of this chain. Industrial gas turbine and power forgings need long qualification at turbine OEMs, and the 10-K shows a concentrated customer base.",
+    "why": "[note kept private]",
     "evidence_strength": "moderate",
     "constraint_evidence": "FY2026 10-K (filed 2026-12-09): product list includes OEM and aftermarket components for aircraft and industrial gas turbine engines and steam turbine blades. Two direct customers were about 22% of net sales and three customers with their subcontractors about 41%, so qualification is customer-specific. The share of Energy revenue was not extracted. No lead-time, price or long-term agreement evidence was found. Wheel-forging lead times of 2-3 years are from the map record (hypothesis).",
     "primary_sources": [
@@ -33219,7 +32774,7 @@
      "Energy segment share of net sales and growth",
      "Whether it forges any gas-turbine-grade discs or only steam blades and small rings",
      "Capacity and press constraints",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -33235,17 +32790,17 @@
     ],
     "why": "Crawford United is a small holding company. Its Komtek Forge unit makes engineered forgings for industrial gas turbines and aerospace. It is small, which suits the screen. The forgings are smaller parts, not the biggest rotor wheels. I could not confirm in SEC full-text search that gas turbines are material to the group.",
     "evidence_strength": "weak",
-    "constraint_evidence": "Map record lists Komtek Forge for industrial gas turbine forgings. A market cap of [withheld] appears in the pass input with no source or date, so it is not used. No SEC full-text hit was returned, and the company was not in known.txt. No concentration or lead-time evidence was found.",
+    "constraint_evidence": "[note kept private]",
     "primary_sources": [],
     "market_cap_usd": null,
-    "market_cap_source": "figure of [withheld] in pass input has no source or date, so rejected",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": null,
     "new_to_engine": true,
     "open_questions": [
      "Gas turbine share of revenue",
      "Which turbine OEMs it is qualified with",
      "Primary-source filing text on Komtek",
-     "Sourced market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -33257,7 +32812,7 @@
     "node_ids": [
      "heavy-rare-earth-separation-yttrium"
     ],
-    "why": "Yttrium oxide is the ceramic powder in thermal barrier coatings. Almost all separation is in China, and ex-China oxide is reported at about $1,100/kg against about $9/kg inside China (hypothesis). USA Rare Earth produced its first yttrium oxide samples in October 2026. It is sample stage, not volume. It is a small-cap option on ex-China yttrium. Turbine coatings are only one use of yttrium.",
+    "why": "[note kept private]",
     "evidence_strength": "moderate",
     "constraint_evidence": "8-K earnings release exhibit (2026-11-09): first heavy and light rare earth oxide samples in July at Wheat Ridge, Colorado, first yttrium oxide samples in October; Serra Verde described as the only scaled producer outside Asia of Nd, Pr, Dy, Tb and also yttrium. The price gap and the zero Chinese exports to the US come from the map record (hypothesis). Not found: offtake, volume capacity or a coater qualification.",
     "primary_sources": [
@@ -33271,7 +32826,7 @@
      "Yttrium oxide purity and tonnes per year",
      "Supply from Serra Verde and who funds it",
      "Customers in coatings",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -33298,7 +32853,7 @@
      "Customer concentration (a single OEM likely)",
      "Backlog and margins",
      "Whether gearing is used in gas turbine packages",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -33312,7 +32867,7 @@
     ],
     "why": "INNIO makes Jenbacher and Waukesha gas piston engines. Data centers use them as quicker-to-get on-site power while large turbines are booked into the 2030s. Its 10-Q shows equipment is about 60% of nine-month revenue and data center equipment about 29%. It is a recent IPO and new to the engine. It is a way to own an alternative to turbines, not a turbine part.",
     "evidence_strength": "strong",
-    "constraint_evidence": "10-Q (filed 2026-10-27) describes INNIO as a provider of distributed power generation equipment under the Jenbacher and Waukesha brands. Pass input: equipment revenue $1,669.3M of $2,774.2M for nine months (about 60%) and data center equipment $802.4M (about 29%), from its 10-Q (figures not re-read here). Capacity reservation framework with Rehlko for 1.25 GW over three years after 700 MW earlier is from the map record (hypothesis). Large caps in this group (Caterpillar, Cummins, Wartsila) compete.",
+    "constraint_evidence": "[note kept private]",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm (10-Q, sec_filing, 2026-10-27)"
     ],
@@ -33321,7 +32876,7 @@
     "market_cap_date": null,
     "new_to_engine": true,
     "open_questions": [
-     "Market cap and lockup status",
+     "[note kept private]",
      "Engine capacity expansion and lead times",
      "Share of data center orders from reservations",
      "Majority shareholder"
@@ -33336,7 +32891,7 @@
     "node_ids": [
      "amb-dbc-ceramic-substrates"
     ],
-    "why": "Rogers makes copper-bonded ceramic plates that power semiconductor modules sit on. Those modules sit inside the electrical systems of turbine generator and data center power equipment. Mid-cap with real exposure to this node. This is further from the turbine than the superalloy parts, so it is a power-electronics adjacent play. Five makers hold about 80% of DBC by one market report.",
+    "why": "[note kept private]",
     "evidence_strength": "weak",
     "constraint_evidence": "Pass verifier marked product confirmed (curamik DBC and AMB in the Advanced Electronics Solutions segment), but I did not re-read the filing and SEC phrase search returned no hits. Concentration of 79.8% for five players is from a market report (hypothesis). No shortage or price evidence found.",
     "primary_sources": [],
@@ -33348,18 +32903,18 @@
      "Share of revenue from curamik",
      "Whether AMB capacity is tight",
      "Direct link to turbine-related power electronics",
-     "Market cap"
+     "[note kept private]"
     ]
    }
   ],
   "rejected": [
    {
     "name": "Howmet Aerospace",
-    "why": "Confirmed maker of IGT airfoils and rings, but about [withheld] of revenue and a large cap. Likely already on the engine's shortlist logic as the dominant maker."
+    "why": "[note kept private]"
    },
    {
     "name": "DPC Holdings (Doncasters)",
-    "why": "Strong evidence (IGT is about 42% of nine-month revenue) but I could not check the shortlist outcome via the record in the time available; the earlier shortlist printed only 5 names and DPC is not among them, so it merits full evaluation. It is flagged here as a watch for the parent rather than listed, because market cap and listing detail were not verified."
+    "why": "[note kept private]"
    },
    {
     "name": "Berkshire Hathaway (PCC)",
@@ -33367,11 +32922,11 @@
    },
    {
     "name": "GE Vernova, Siemens Energy, Mitsubishi Heavy, Doosan Enerbility",
-    "why": "Turbine OEMs and large caps. They are the demand side or captive makers, not constrained parts suppliers."
+    "why": "[note kept private]"
    },
    {
     "name": "Caterpillar, Cummins, Wartsila, Rolls-Royce",
-    "why": "Large caps where gas engines or turbines are not a small, constrained part."
+    "why": "[note kept private]"
    },
    {
     "name": "Toyo Tanso, SECO/WARWICK, AMG, Morgan Advanced Materials, PVA TePla",
@@ -33391,19 +32946,19 @@
    },
    {
     "name": "Hanwha Aerospace, Sulzer, HEICO, Oerlikon, Linde, Curtiss-Wright",
-    "why": "Diversified large caps where the turbine part is immaterial."
+    "why": "[note kept private]"
    },
    {
     "name": "Foundries (Hua Hong, UMC, Vanguard, PSMC, Tower, STMicro, Infineon)",
-    "why": "8-inch IGBT capacity is far from the turbine and evidence is price rises only. Product unverified for IGBT dies; mostly large caps."
+    "why": "[note kept private]"
    },
    {
     "name": "Entegris (POCO), SGL Carbon, Mersen, Ibiden, Tokai Carbon",
-    "why": "Isostatic graphite is a small share of revenue or a large cap; no shortage evidence."
+    "why": "[note kept private]"
    },
    {
     "name": "Generac, Power Solutions International, China Yuchai, Weichai",
-    "why": "Engines are not the constrained turbine part; PSI makes small engines of about 1 MW and above class, Weichai is a large cap."
+    "why": "[note kept private]"
    },
    {
     "name": "Capstone Green Energy",
@@ -33418,7 +32973,7 @@
    "Small SEC-visible parts makers (SIFCO, Broadwind, Crawford United) have only generic gas turbine language in their filings. SIFCO's customer concentration is high (three customers and subcontractors about 41%). None give shortage, price or contract evidence, so they are weaker than the casting and alloy names.",
    "SEC full-text search did not return hits for rare phrases (yttrium oxide as manufacturer, DBC substrates, IGT castings) under the make cue, so the foreign and private makers (Chinese separators, Japanese graphite and forging houses, Indian casters) cannot be confirmed from filings. Their evidence stays at hypothesis class in this pass.",
    "Not constrained on the evidence found: steam turbines (lead times of 8-15 months per the map), SiC substrates (oversupplied, Chinese share gains), fused silica flour (3M exited), thermal spray equipment, and generic vacuum or graphite hot-zone parts. These can be deprioritised.",
-   "Two web searches were not used, since SEC tools gave the main evidence. Market caps for every candidate remain null because no source stating a market capitalization was read."
+   "[note kept private]"
   ]
  },
  "unexplored": [

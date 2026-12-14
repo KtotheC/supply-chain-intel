@@ -14,6 +14,8 @@ is withheld from the public copy rather than trusted to be clean.
 
   python -m engine.valuation.deepdive import <result.json> [...] [--date YYYY-MM-DD]
   python -m engine.valuation.deepdive report
+  python -m engine.valuation.deepdive listing     # SEC listing status of each company; a delisted one is marked and fails
+  python -m engine.valuation.deepdive refresh     # screen, flags and share change from backlog.json, then listing
 
 Research output, not investment advice."""
 import argparse, copy, datetime, json, os, re
@@ -168,6 +170,81 @@ def write(data, p=None, private=True):
         L.write_text(L.private_twin(report_path() if p == path() else os.path.splitext(p)[0] + ".md"), render(data))
 
 
+def mark_listing(data, ident=None, on=None):
+    """Each deep dive with its SEC identity (identity.compact_record: the equity class's listing_status, the issuer's
+    reporting_status, the securities and the equity_ticker; verified: SEC's ticker file, cover pages and the filings that
+    change them; D1). A company with an eligibility reason (not reporting, reports not current, equity delisted, pending,
+    unresolved or not listed) gets screen "fail", with those reasons (backlog.eligibility texts) first in screen_reasons,
+    as the backlog screen gives them. Other companies keep the screen they were imported with."""
+    from engine.ingestion.sec import identity as ID
+    from engine.valuation import backlog as B
+    ident = ident or ID.default()
+    data = copy.deepcopy(data)
+    for c in data.get("companies") or []:
+        if not c.get("cik"): continue
+        try: rec = ident.record(c["cik"], on)
+        except ID.IdentityUnavailable: continue
+        x = ID.compact_record(rec)
+        if x["listing_status"] is None: continue
+        c.update(x)
+        el = [e["text"] for e in B.eligibility(c)]
+        c["eligibility"] = [e["code"] for e in B.eligibility(c)]
+        if el:
+            c["screen"] = "fail"
+            c["screen_reasons"] = el + [r for r in c.get("screen_reasons") or [] if r not in el]
+    return data
+
+
+SHARE_FIELDS = ("shares_yoy", "shares_basis", "split", "shares_from", "shares_from_date", "shares_from_accn",
+                "shares_to", "shares_to_date", "shares_to_accn")
+
+
+def backlog_record(c, rows):
+    """The backlog.json company a deep dive is about: same CIK, else (no CIK) the same ticker in its tickers."""
+    from engine.valuation import backlog as B
+    k = B._cik(c.get("cik"))
+    if k:
+        return next((r for r in rows if B._cik(r.get("cik")) == k), None)
+    t = c.get("ticker")
+    return next((r for r in rows if t and t in (r.get("tickers") or [])), None) if t else None
+
+
+def sync_backlog(data, backlog=None):
+    """Each deep dive's screen, screen_flags and share change from its backlog.json record (default: the full copy of the
+    site file), so the dilution flag and sentence have one definition (backlog.share_change, from
+    engine.scoring.score.share_dilution: cover-page shares outstanding over about a year, split-adjusted; calculated):
+    shares_yoy, shares_basis, split, shares_from/_date/_accn, shares_to/_date/_accn and shares_note (backlog.share_text).
+    A deep dive with no backlog record keeps what it has. Returns (data, tickers not found)."""
+    from engine.valuation import backlog as B
+    if backlog is None: backlog = L.read_json(B.site_path()) or {}
+    rows = backlog.get("companies") or []
+    data, missing = copy.deepcopy(data), []
+    for c in data.get("companies") or []:
+        r = backlog_record(c, rows)
+        if r is None: missing.append(c.get("ticker")); continue
+        c["screen"], c["screen_flags"] = r.get("screen"), sorted(r.get("flags") or [])
+        for k in SHARE_FIELDS: c[k] = r.get(k)
+        c["shares_note"] = B.share_text(r)
+    return data, missing
+
+
+def listing_line(c):
+    """'Not an investable equity: reporting: terminated 2026-07-29 (15-12G ...); equity: delisted 2026-07-16 (25-NSE ...);
+    screen fail.' for a company with an eligibility reason, else None."""
+    from engine.ingestion.sec import identity as ID
+    if not ID.eligibility(c.get("reporting_status"), c.get("listing_status"), c.get("equity_reason")): return None
+    note = ID.identity_note(c.get("reporting_status"), c.get("listing_status"), c.get("equity_reason"))
+    return f"Not an investable equity: {note}; screen {c.get('screen') or 'n/a'}." if note else None
+
+
+def label(c):
+    """'Park (PKE)' for an investable equity; 'Chart (not an investable equity; formerly GTLS)' for one with an eligibility
+    reason, so a symbol that is not the company's verified equity is never shown as its ticker."""
+    if listing_line(c):
+        return f"{c['name']} (not an investable equity; formerly {c['ticker']})" if c.get("ticker") else f"{c['name']} (not an investable equity)"
+    return f"{c['name']} ({c['ticker']})"
+
+
 def _m(v):
     if not isinstance(v, (int, float)): return "n/a"
     a, s = abs(v), "-" if v < 0 else ""
@@ -191,12 +268,13 @@ def render(data):
     out += [hdr, "|" + "---|" * (hdr.count("|") - 1)]
     for c in cs:
         b = c.get("backlog_check") or {}
-        row = f"| {c['name']} ({c['ticker']}) | {_m(b.get('value'))} ({b.get('as_of') or 'n/a'}) | {_p(b.get('growth'))} | {(c.get('part_relevance') or {}).get('relevance', 'n/a')} | {(c.get('review') or {}).get('status', 'n/a').replace('_', ' ')} |"
+        row = f"| {label(c)} | {_m(b.get('value'))} ({b.get('as_of') or 'n/a'}) | {_p(b.get('growth'))} | {(c.get('part_relevance') or {}).get('relevance', 'n/a')} | {(c.get('review') or {}).get('status', 'n/a').replace('_', ' ')} |"
         if full: row += f" {VIEW_TEXT.get((c.get('valuation') or {}).get('final_view'), 'n/a')} |"
         out.append(row)
     for c in cs:
         b, pr, cap, f, rv = (c.get(k) or {} for k in ("backlog_check", "part_relevance", "capacity", "fundamentals", "review"))
-        out += ["", f"## {c['name']} ({c['ticker']})", ""]
+        out += ["", f"## {label(c)}", ""]
+        if listing_line(c): out += [f"**Listing** (verified, SEC). {listing_line(c)}", ""]
         if c.get("parts"): out.append("Mapped parts: " + "; ".join(f"{p.get('part')} ({p.get('chain')})" for p in c["parts"]) + ".")
         out += ["", f"**Summary.** {_t(c, 'thesis')}", "",
                 f"**Backlog** (verified): {b.get('measure', '')}, {b.get('scope') or 'scope n/a'}, {_m(b.get('value'))} as of {b.get('as_of') or 'n/a'}; "
@@ -210,7 +288,10 @@ def render(data):
         for s in cap.get("signals") or []: out.append(f"- {s.get('kind')} ({s.get('class')}, {s.get('date') or 'undated'}): \"{_t(s, 'quote')}\" {s.get('url') or ''}")
         out += ["", f"**Fundamentals** (SEC XBRL): revenue TTM {_m(f.get('revenue_ttm'))} to {f.get('revenue_ttm_end') or 'n/a'} ({_p(f.get('revenue_growth_ttm'))}), "
                 f"gross margin {_p(f.get('gross_margin_ttm')).lstrip('+')}, operating income TTM {_m(f.get('operating_income_ttm'))}, FCF TTM {_m(f.get('fcf_ttm'))}, "
-                f"cash {_m(f.get('cash'))}, debt {_m(f.get('total_debt'))} ({f.get('balance_date') or 'date n/a'}). {_t(f, 'split_or_dilution_note')} {_t(f, 'notes')}".rstrip(), ""]
+                f"cash {_m(f.get('cash'))}, debt {_m(f.get('total_debt'))} ({f.get('balance_date') or 'date n/a'}). {_t(f, 'notes')}".rstrip(), ""]
+        if c.get("shares_note"): out += [f"**Shares** (calculated, the backlog screen's share change): {c['shares_note']}", ""]
+        if _t(f, "split_or_dilution_note"):
+            out += [f"Researcher's note on shares ({'not the screen figure' if c.get('shares_note') else 'unchecked'}): {_t(f, 'split_or_dilution_note')}", ""]
         if c.get("risks"):
             out.append("**Risks.**")
             for r in c["risks"]: out.append(f"- {r.get('kind')}: {_t(r, 'text')}" + (f" \"{_t(r, 'quote')}\" {r.get('url') or ''}" if r.get("quote") else ""))
@@ -239,13 +320,21 @@ def render(data):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Backlog deep dives")
-    ap.add_argument("cmd", choices=["import", "report"])
+    ap.add_argument("cmd", choices=["import", "report", "listing", "refresh"])
     ap.add_argument("files", nargs="*")
     ap.add_argument("--jobs", help="jobs.json with each ticker's screen entry (mapped parts)")
     ap.add_argument("--date")
     a = ap.parse_args(argv)
     if a.cmd == "report":
         write(load()); print(report_path()); return
+    if a.cmd == "refresh":       # screen, flags and share change from backlog.json, then the SEC identity
+        from engine.valuation import backlog as B
+        d, missing = sync_backlog(load()); d = mark_listing(d); write(d)
+        print(f"{len(d['companies'])} deep dives synced with {os.path.relpath(B.site_path(), config.ROOT)}"
+              + (f"; no backlog record: {', '.join(map(str, missing))}" if missing else "") + f" -> {path()}"); return
+    if a.cmd == "listing":       # SEC listing status of every deep dive; a delisted company's screen becomes fail
+        d = mark_listing(load()); write(d)
+        print("; ".join(f"{c['ticker']} {c['listing_status']['status']} / {(c.get('reporting_status') or {}).get('status')}" for c in d["companies"] if c.get("listing_status")) + f" -> {path()}"); return
     res = []
     for fp in a.files:
         with open(fp) as fh: x = json.load(fh)

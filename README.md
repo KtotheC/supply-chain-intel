@@ -204,7 +204,10 @@ multiples sit in their own five-year range.
   data private"). `--private` on `engine.valuation.history` and `engine.scoring.score` writes the full version
   under `private/` (git-ignored), including a private copy of the page. Market caps read off quote sites or typed by a person
   belong in `private/research/market_data/quotes.csv` (read first; its rows are marked licensed); only rows of a public
-  `research/market_data/quotes.csv` are not licensed.
+  `research/market_data/quotes.csv` are not licensed. Tracked JSON files and the reports rendered from them are
+  `licensing.public_copy` of their private twins, followed by the text freeze (`engine/ingestion/market_data/freeze.py`):
+  a public data file holds only text that was public at commit e277a58, SEC identity fields, or a stub; the full text
+  stays in the private twin. The rules are in the docstrings of `licensing.py` and `freeze.py`.
 - **Tiingo** (`engine/ingestion/market_data/tiingo.py`): daily prices with split factors, daily fundamentals
   (market cap and EV, a cross-check only, flagged over [withheld]), as-reported statements and metadata. Statuses:
   ok, no_key, not_entitled, unknown_ticker, rate_limited, blocked. Raw replies are cached under `private/`. To

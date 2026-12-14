@@ -257,7 +257,7 @@
    ],
    "not_checked": [
     "Whether any pBN maker buys furnaces from a merchant builder",
-    "Market caps of PVA TePla, SECO/WARWICK, Hakuto",
+    "[note kept private]",
     "Chinese and Japanese furnace builders (ULVAC, Koyo Thermo, Naura)",
     "Furnace lead times and prices"
    ],
@@ -332,17 +332,6 @@
      }
     ],
     "shortage_evidence": [
-     {
-      "claim": "Needle coke pricing expected to rise in 2H 2026 on input costs and supply disruption at needle coke producers (GrafTech expectation, via search result)",
-      "source": {
-       "url": "https://finance.yahoo.com/markets/stocks/articles/graftech-international-ltd-q1-2026-204853377.html",
-       "says": "Management anticipates higher input costs and supply disruptions for global needle coke producers will catalyse higher merchant needle coke pricing in 2H26",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     },
      {
       "claim": "Low-sulphur pre-calcined pet coke DDP China up 6.5% June-Aug 2026",
       "source": {
@@ -680,7 +669,7 @@
    ],
    "not_checked": [
     "Isotropic-grade coke capacity",
-    "Market caps of all new public makers",
+    "[note kept private]",
     "Japanese, Korean and Chinese makers verified only from own knowledge",
     "Equipment makers",
     "Specialty pitch qualification"
@@ -950,7 +939,7 @@
    ],
    "not_checked": [
     "Furnace lead times and prices",
-    "Market caps for any maker",
+    "[note kept private]",
     "Whether Tokai Carbon, SGL, Mersen, Ibiden buy or build furnaces",
     "Chinese listed furnace builders",
     "Only SEC hits were NOVONIX and E-Power; web budget used (2 searches)"
@@ -1117,7 +1106,7 @@
     }
    ],
    "not_checked": [
-    "Only 1 web search used. SEC full-text searches for zone refining, vacuum distillation and zone melting returned no relevant equipment makers. No dedicated merchant maker of indium purification furnaces identified. Market caps not looked up. Chinese, Korean, Taiwanese and Indian equipment makers not found; Shenyang, Beijing and Hunan furnace builders not verified. Capacity, expansions, lead times, pricing and shortage evidence for the equipment not found."
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "qualified_count": "Unknown; equipment is mostly captive and custom-built",
@@ -1167,15 +1156,7 @@
      "value": "Unknown in units. Qualitative: Lumentum says CPO-related high-power laser wafer fabs are almost fully booked (reported by Digitimes, 40% of expansion complete, 20% more planned); Coherent orders booked through 2026 and much of 2027-28 (press).",
      "class": "hypothesis",
      "basis": "No primary-source engine or ELS unit capacity found.",
-     "sources": [
-      {
-       "url": "https://apps.digitimes.com/news/a20260304PD202/news_a20260304pd202.html.html",
-       "says": "Digitimes (via search snippet): Nvidia put US$2B into each of Lumentum and Coherent to expand capacity; Lumentum CPO laser fabs near fully booked.",
-       "class": "hypothesis",
-       "date": "2026-03-04",
-       "source_type": "trade_press"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Platform-level co-design with the switch/accelerator vendor (Nvidia, Broadcom, Marvell, AMD, Celestica/hyperscaler programs): known-good-die test at wafer level, fibre attach and connector reliability, laser reliability and hot-swap ELS, thermal cycling and telemetry integration, plus qualification of the packaging line (TSMC COUPE, OSAT). Qualification is per customer platform and typically multi-quarter. 2026 is described as a validation year.",
@@ -1264,19 +1245,6 @@
        "date": "2025-12-08",
        "source_type": "sec_filing"
       }
-     },
-     {
-      "company": "Suzhou TFC Optical (300394.SZ)",
-      "what": "CPO FAU and ELS products in delivery; passive line expanding; Thailand site ramping, Jiangxi phase 2 building in use, Suzhou HQ/super-factory partial use from 2027",
-      "status": "under_construction",
-      "timing": "2026-2027",
-      "source": {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Search snippet citing Aug 2026 institutional survey notes: CPO-related products in mass delivery; Thailand base ramping; Suzhou super factory partial use 2027.",
-       "class": "hypothesis",
-       "date": "2026-08",
-       "source_type": "trade_press"
-      }
      }
     ],
     "shortage_evidence": [
@@ -1298,16 +1266,6 @@
        "class": "verified",
        "date": "2026-03-02",
        "source_type": "sec_filing"
-      }
-     },
-     {
-      "claim": "TFC reported material shortages limiting active-line utilisation in H1 2026, easing from Q3",
-      "source": {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Snippet: active line utilisation low in H1 due to certain material shortages, eased since Q3 2026.",
-       "class": "hypothesis",
-       "date": "2026-08",
-       "source_type": "trade_press"
       }
      }
     ],
@@ -1529,15 +1487,7 @@
      "exchange": "SZSE ChiNext",
      "country": "China",
      "makes": "FAU and ELS external laser source for CPO; CPO products in delivery",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Snippet citing Aug 2026 investor notes: CPO FAU and ELS in delivery; Thailand and Jiangxi expansion.",
-       "class": "hypothesis",
-       "date": "2026-08",
-       "source_type": "trade_press"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -1561,7 +1511,7 @@
      ],
      "confidence": "medium",
      "new_to_engine": false,
-     "position": "Small-mid cap; CPO optics/connector supplier, share of revenue not found",
+     "position": "[note kept private]",
      "mentions_ai": "yes"
     },
     {
@@ -1584,7 +1534,7 @@
      ],
      "confidence": "medium",
      "new_to_engine": false,
-     "position": "Development stage, small cap"
+     "position": "[note kept private]"
     },
     {
      "name": "Celestica",
@@ -1742,15 +1692,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "ELS / laser source; reported sample shipments",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Snippet: Furukawa Electric has begun sample shipments (ELS).",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "trade_press"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false
     },
@@ -1777,15 +1719,7 @@
      "name": "Guangchuanglian (光创联, Everbright/HGTECH-related; owner not confirmed)",
      "status": "unknown",
      "makes": "ELS external light source module; trial production Q3-Q4 2026, volume Q1 2027",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Plans trial production of ELS module in Q3-Q4 2026, volume as early as Q1 2027.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "trade_press"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true
     },
@@ -1796,15 +1730,7 @@
      "exchange": "SZSE",
      "country": "China",
      "makes": "ELS samples delivered",
-     "evidence": [
-      {
-       "url": "https://uanalyze.com.tw/articles/8331255940",
-       "says": "Mingpu has started sample delivery of ELS.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "trade_press"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -1929,7 +1855,7 @@
     }
    ],
    "not_checked": [
-    "Market caps (none found in a primary source)",
+    "[note kept private]",
     "Unit capacity for engines or ELS",
     "Direct 2030 demand forecast",
     "Innolight, Eoptolink, Accelink, Fabrinet, Hisense Broadband CPO status",
@@ -2255,7 +2181,7 @@
    ],
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Per-maker capacity",
     "Calient, DiCon, Accelink and Polatis primary-source confirmation",
     "Equipment makers for MEMS fab",
@@ -2620,15 +2546,7 @@
      "exchange": "SSE STAR",
      "ticker": "688498.SS",
      "makes": "CW DFB laser chips (map record, source not re-opened)",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
-       "says": "Dongxing Securities April 2026 report: external CW source is mainstream SiPh solution; no generation gap between domestic and foreign CW lasers (snippet)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-04-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "China",
      "new_to_engine": false
@@ -2695,15 +2613,7 @@
      "exchange": "SSE STAR",
      "ticker": "688048.SS",
      "makes": "High-power laser chips; CW DFB involvement unverified (hypothesis)",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
-       "says": "Domestic CW laser chip makers named in Chinese brokerage report (snippet)",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-04-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "China",
      "new_to_engine": false
@@ -2714,15 +2624,7 @@
      "exchange": "SSE STAR",
      "ticker": "688313.SS",
      "makes": "DFB/CW laser chips (hypothesis, own knowledge; not verified)",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
-       "says": "Search could not confirm; recorded as candidate",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "China",
      "new_to_engine": false
@@ -2733,15 +2635,7 @@
      "exchange": "SZSE",
      "ticker": "002281.SZ",
      "makes": "Optical chips incl. lasers; CW unverified",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202604221821439407_1.pdf",
-       "says": "Candidate only",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "China",
      "new_to_engine": false
@@ -2839,7 +2733,7 @@
    ],
    "not_checked": [
     "Primary TrendForce report not opened (only press snippets); per-maker capacity unknown",
-    "Market caps not found for any maker (null)",
+    "[note kept private]",
     "Revenue materiality of CW lasers per maker not found",
     "Nvidia $2B investments in Lumentum/Coherent not confirmed in SEC filing",
     "Yuanjie, GCS, Shijia, Accelink, Everbright CW DFB production not confirmed",
@@ -3266,7 +3160,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity numbers by maker",
     "Per-maker EML revenue share",
     "Lumentum fab expansion primary source",
@@ -3306,15 +3200,7 @@
      "value": "Unknown as a number. Directional: TFC says CPO-related FAU/ELS revenue should rise noticeably from 2027; 1.6T pluggables (one FAU each) are ramping through 2026-27.",
      "class": "management_projection",
      "basis": "Company statement relayed in search snippet; no independent unit forecast found. Not checked: LightCounting or Yole FAU unit forecasts.",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606283785619679.html",
-       "says": "TFC says CPO companion products (FAU, ELS) are in stable volume delivery and should rise visibly in revenue share from 2027",
-       "class": "management_projection",
-       "date": "2026-06-28",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. No unit capacity found for any maker.",
@@ -3351,17 +3237,6 @@
     ],
     "shortage_evidence": [
      {
-      "claim": "TFC said active-product (1.6T engine) capacity utilization was low in H1 2026 due to individual material shortages, easing from Q3 2026. Passive FAU is not itself reported short.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202606283785619679.html",
-       "says": "Active products hit by material shortages in H1; shortage easing from Q3 2026; passive revenue +77.4% y/y",
-       "class": "hypothesis",
-       "date": "2026-06-28",
-       "source_type": "news"
-      }
-     },
-     {
       "claim": "Related: fiber supply tight (map record), pricing power for arrays themselves not found.",
       "class": "hypothesis",
       "source": {
@@ -3375,22 +3250,6 @@
     ],
     "pricing_power": [],
     "expansions": [
-     {
-      "company": "Suzhou TFC Optical Communication (300394.SZ)",
-      "what": "Thailand plant passive and active lines ramping; Jiangxi phase 2 building in use; Suzhou new HQ and super factory partly in use from 2027; ~210 mu new land in Nanchang (Nov 2026); capex to keep rising",
-      "capacity_added": "unknown",
-      "capex": "unknown",
-      "timing": "2026-2027",
-      "status": "under_construction",
-      "class": "management_projection",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202606283785619679.html",
-       "says": "TFC expects capex to keep rising; Thailand lines ramping; Jiangxi phase 2 delivered",
-       "class": "management_projection",
-       "date": "2026-06-28",
-       "source_type": "news"
-      }
-     },
      {
       "company": "Largan Precision (3008.TW)",
       "what": "Newcomer: automated FA pilot line planned; FAU still at customer sample stage",
@@ -3443,15 +3302,7 @@
      "exchange": "SZSE ChiNext",
      "country": "China",
      "makes": "FAU for CPO and pluggables, ELS, passive optical components",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606283785619679.html",
-       "says": "FAU and ELS in stable volume delivery; H1 2026 revenue RMB 2.828bn, net profit RMB 1.204bn; passive revenue +77.4%",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-28"
-      }
-     ],
+     "evidence": [],
      "confidence": "high",
      "new_to_engine": false,
      "mentions_ai": "yes",
@@ -3483,15 +3334,7 @@
      "exchange": "TPEx",
      "country": "Taiwan",
      "makes": "FAU, fiber arrays (reported TSMC partner)",
-     "evidence": [
-      {
-       "url": "https://www.sinotrade.com.tw/richclub/hotstock/FAU-%E5%85%89%E7%BA%96%E9%99%A3%E5%88%97%E5%AE%8C%E6%95%B4%E8%A7%A3%E6%9E%90-%E5%85%A8%E7%90%83%E5%A4%A7%E5%BB%A0%E8%B2%A1%E5%8B%99%E5%B0%8D%E6%AF%94-%E5%8F%B0%E5%BB%A0%E5%9C%A8-1-6T-CPO-%E4%BE%9B%E6%87%89%E9%8F%88%E7%9A%84%E7%AB%B6%E7%88%AD%E5%8D%A1%E4%BD%8D%E8%88%87-2D-1D-%E7%94%9F%E7%94%A2%E6%88%90%E6%9C%AC%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-69df3002afb40b0a693352b1",
-       "says": "Search result: global FAU makers compared, Taiwan makers positioned in 1.6T CPO chain",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -3502,15 +3345,7 @@
      "exchange": "TPEx/TWSE (not confirmed)",
      "country": "Taiwan",
      "makes": "FAU and fiber shuffle box lines for CPO; reported on Nvidia Vera Rubin platform",
-     "evidence": [
-      {
-       "url": "https://money.udn.com/money/amp/story/5607/9465556",
-       "says": "Search result title: Browave and Luxnet push CPO",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true
     },
@@ -3750,7 +3585,7 @@
    ],
    "not_checked": [
     "Unit capacity of any maker",
-    "Market caps of any maker (none found from a permitted source)",
+    "[note kept private]",
     "Revenue share of FAU for each maker",
     "LightCounting/Yole demand forecasts",
     "Korean, Indian and European FAU makers",
@@ -3784,17 +3619,10 @@
      "retimer"
     ],
     "demand_growth_2030": {
-     "value": "1.6T module demand ramping from near zero in 2025 to tens of millions of units by 2027; a reported Nomura expert-call estimate puts the DSP gap at about 3M units in 2026 widening to over 20M in 2027. No sourced 2030 DSP unit forecast found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Secondary Chinese-language press summary of a Nomura expert call; not verified against primary data. MaxLinear reports infrastructure revenue up 210% year over year in Q3 2026 on optical AI DSP ramp (verified for MaxLinear only). LPO and CPO may cap the DSP count per Gb/s.",
+     "basis": "[note kept private]",
      "sources": [
-      {
-       "url": "https://news.cnyes.com/news/id/6614058",
-       "says": "Expert-call summary: 1.6T DSP structural supply gap until at least 2H 2027, about 3M units short in 2026, over 20M in 2027, due to limited 3nm capacity and low yields.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/a09302026exhibit991.htm",
        "says": "MaxLinear Q3 2026: revenue $218.1M, infrastructure up 210% y/y, volume ramp of Keystone PAM4 DSP platform.",
@@ -3822,15 +3650,7 @@
      "requirements": "A module maker must design the DSP into a module, pass interop and BER tests, then pass hyperscaler module qualification (thermal, reliability, firmware, host-switch interoperability); DSP vendors also need software/firmware and link-tuning support. Roughly 2 years for a new entrant per the map record (not independently verified).",
      "lead_time": "About 2 years for a new DSP entrant to be design-won (hypothesis); chip wafer-to-ship cycle at TSMC about 4-6 months (hypothesis, own knowledge).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Chinese press: 1.6T is bottlenecked by DSP chips; domestic module makers dependent on overseas DSP and 200G EML oligopolies.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -3895,41 +3715,7 @@
       }
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "1.6T DSP structural supply gap expected to last to at least 2H 2027 on limited TSMC 3nm capacity and low yields",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://news.cnyes.com/news/id/6614058",
-       "says": "Nomura expert-call summary of DSP gap about 3M units 2026 and over 20M 2027.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
-     {
-      "claim": "AAOI named DSPs and TIAs as a main operational challenge for 800G/1.6T delivery on its latest earnings call",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Chinese press report (snippet) of AAOI call citing DSP/TIA constraints.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
-     {
-      "claim": "Eoptolink says 1.6T supply chain remains tight and relies on lock-in agreements and prepayments",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/news/1354,202609123872755458.html",
-       "says": "Search snippet: Eoptolink on 21 Sep said 1.6T in sustained ramp, supply chain tight, stockpiling via locking agreements and prepayment.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [
      {
       "claim": "Electrical chips (DSP+driver+TIA) estimated at 15-22% of 1.6T module value with high gross margins; MaxLinear gross margin 58.7% in Q3 2026 and up 180 bps y/y while infrastructure grew 210%",
@@ -4140,15 +3926,7 @@
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://news.cnyes.com/news/id/6614058",
-       "says": "Chinese source lists Semtech among three volume suppliers of 100G driver/TIA chips.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Innolight (中际旭创) and Eoptolink (新易盛)",
@@ -4161,15 +3939,7 @@
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/news/1354,202609123872755458.html",
-       "says": "Eoptolink says 1.6T in sustained ramp and relies on lock-in agreements and prepayment.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09"
-      }
-     ]
+     "evidence": []
     }
    ],
    "children": [
@@ -4270,7 +4040,7 @@
    "cross_links": "[]",
    "not_checked": [
     "Web search budget (2) used; no primary source for market share, 2030 demand or lead times",
-    "Market caps not found from non-vendor sources: all null",
+    "[note kept private]",
     "Chinese domestic DSP developers (Montage optical DSP, others) not confirmed",
     "Alphawave/Qualcomm, Semtech 200G, MACOM DSP status not verified",
     "Marvell-Lumentum deal terms and Nvidia-Marvell investment (reported in press) not read",
@@ -4460,22 +4230,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-10-28"
-      }
-     },
-     {
-      "company": "CanSemi / Guangzhou Yuexin (private)",
-      "what": "First 12-inch SiPh production line (90-65 nm) completed in 2025",
-      "status": "completed",
-      "timing": "2025",
-      "capex": "unknown",
-      "class": "hypothesis",
-      "capacity_added": "unknown",
-      "source": {
-       "url": "https://t.cj.sina.com.cn/articles/view/1960136440/74d54ef8027085fm6",
-       "says": "Chinese-language foundry silicon photonics roundup (search summary): Yuexin completed first 12-inch SiPh volume line covering 90-65 nm",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
       }
      },
      {
@@ -4717,7 +4471,7 @@
      "name": "Marvell Technology / Lumentum (announced combination)",
      "status": "public",
      "exchange": "Nasdaq",
-     "ticker": "MRVL / LITE",
+     "ticker": "MRVL",
      "country": "US",
      "cik": "0001835632",
      "sec_filer": true,
@@ -4735,7 +4489,15 @@
        "date": "2026-11-02"
       }
      ],
-     "market_cap_usd": null
+     "market_cap_usd": null,
+     "other_listings": [
+      {
+       "name": "Lumentum Holdings",
+       "listing": "Nasdaq:LITE",
+       "cik": "0001633978",
+       "role": "announced combination partner; the source check found its cited asset is InP fab capacity, not silicon photonics PICs"
+      }
+     ]
     },
     {
      "name": "Coherent",
@@ -4745,7 +4507,7 @@
      "country": "US",
      "cik": "0000820318",
      "sec_filer": true,
-     "makes": "Designs SiPho and CPO products; large cap, one line only",
+     "makes": "[note kept private]",
      "position": "Designer, part-integrated",
      "mentions_ai": "yes",
      "confidence": "medium",
@@ -4763,9 +4525,9 @@
     },
     {
      "name": "SkyWater Technology",
-     "status": "public",
-     "exchange": "Nasdaq",
-     "ticker": "SKYT",
+     "status": "acquired",
+     "exchange": null,
+     "ticker": null,
      "country": "US",
      "cik": "0001819974",
      "sec_filer": true,
@@ -4782,7 +4544,10 @@
        "source_type": "sec_filing"
       }
      ],
-     "market_cap_usd": null
+     "market_cap_usd": null,
+     "former_tickers": [
+      "SKYT"
+     ]
     },
     {
      "name": "Quantum Computing Inc (TFLN foundry, adjacent)",
@@ -4818,15 +4583,7 @@
      "mentions_ai": "unknown",
      "confidence": "low",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://t.cj.sina.com.cn/articles/view/1960136440/74d54ef8027085fm6",
-       "says": "Search summary: Yuexin completed first 12-inch silicon photonics volume line (90-65nm)",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "market_cap_usd": null
     },
     {
@@ -4954,7 +4711,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Vanguard International Semiconductor, Hua Hong, X-FAB, AIM Photonics, imec, CEA-Leti, LioniX as SiPh makers",
     "Wafer-start capacity by maker",
     "Tower primary-source SiPho revenue figure; the $1.3B and $290M numbers are from trade press via search summary",
@@ -5006,13 +4763,6 @@
      "basis": "No unit capacity figures found; only relative increases and capex. Coherent capacity undisclosed.",
      "sources": [
       {
-       "url": "https://www.logi-today.com/1011115",
-       "says": "Oxide to boost Faraday rotator capacity at Hokuto Plant 6, JPY 1.455bn, operating in 2H FY2/2027; Oct 14 additional JPY 841m; JX Metals capital/business alliance ~JPY 2.5bn.",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026-08-19"
-      },
-      {
        "url": "https://news.metal.com/th/newscontent/103822334-GRANOPT-to-Cut-Faraday-Rotator-Production-Due-to-Rare-Earth-Supply-Delays-from-China",
        "says": "GRANOPT to reduce Faraday rotator production from Jan 2026 due to China rare earth supply delays.",
        "class": "hypothesis",
@@ -5053,18 +4803,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2026-03-24"
-      }
-     },
-     {
-      "claim": "Optical module upstream supply tightening; domestic substitution accelerating (Chinese report, March 2026).",
-      "class": "hypothesis",
-      "date": "2026-03-27",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Headline: optical module upstream supply tightens, domestic substitution accelerates, downstream majors say impact limited.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
       }
      },
      {
@@ -5110,28 +4848,12 @@
       }
      },
      {
-      "company": "Oxide Corporation / JX Advanced Metals",
-      "what": "Capital and business alliance, about JPY 2.5bn to increase Faraday rotator output",
-      "capex": "about JPY 2.5bn",
-      "timing": "2026-2027",
-      "status": "announced",
-      "capacity_added": "unknown",
-      "class": "management_projection",
-      "source": {
-       "url": "https://minkabu.jp/news/4674214",
-       "says": "Optical single-crystal maker (about 95% world share in a crystal for semiconductor inspection) partners with JX Metals to boost AI optical-communication parts output.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-11-27"
-      }
-     },
-     {
       "company": "Granopt (Sumitomo Metal Mining 5713.T 51% / Mitsubishi Gas Chemical 4182.T 49%)",
       "what": "Triple Faraday rotator capacity vs FY2025",
       "capex": "unknown",
       "timing": "during FY2027",
       "status": "announced",
-      "capacity_added": "[withheld] FY2025",
+      "capacity_added": "[note kept private]",
       "class": "management_projection",
       "source": {
        "url": "https://www.logi-today.com/1011115",
@@ -5246,15 +4968,7 @@
      "makes": "Faraday rotators / isolators (per map record)",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Chinese optical-module upstream tightening; Castech from map record, not confirmed in snippet.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -5264,15 +4978,7 @@
      "country": "China",
      "new_to_engine": false,
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Domestic substitution context; maker identity from map record.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -5351,7 +5057,7 @@
    "not_checked": [
     "Gooch & Housego, Lumentum and other isolator makers' in-house rotator production",
     "Chinese listed makers beyond Castech (e.g. Photop, Accelink isolator lines)",
-    "Market caps of all makers",
+    "[note kept private]",
     "SEC searches returned no relevant hits",
     "Coherent external-sales halt unverified",
     "Unit capacity, lead times, qualification, price rise and prepayments not verified",
@@ -5387,18 +5093,11 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-08-06"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202608223850129153.html",
-       "says": "Institutions expect 2026 global InP supply-demand gap above 70%.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-22"
       }
      ]
     },
     "capacity": {
-     "value": "Total merchant plus captive InP epi capacity not found. Known fragments: Sanan (SSE:600703) says its InP optical-chip capacity is 2,750 wafers/month, with epitaxy expanded to near 6,000 wafers/month; Sumitomo Chemical started mass production of 4-inch InP epi at Ibaraki in Aug 2026 (volume not found).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Company statements reported via search snippets; units and wafer sizes not comparable.",
      "sources": [
@@ -5408,13 +5107,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-09-03"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202608223850129153.html",
-       "says": "Sanan: 6-inch InP optical chip mass production, optical capacity 2,750 wafers/month, epitaxy expanded to nearly 6,000/month.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-22"
       }
      ]
     },
@@ -5475,17 +5167,6 @@
        "source_type": "trade_press",
        "date": "2026-08-06"
       }
-     },
-     {
-      "claim": "InP substrate lead times 24-40 weeks, some buyers prepay 30-50%.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202608223850129153.html",
-       "says": "2026 InP substrate lead times 24-40 weeks, some require 30-50% deposits.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-22"
-      }
      }
     ],
     "expansions": [
@@ -5500,19 +5181,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-09-03"
-      }
-     },
-     {
-      "company": "Sanan Optoelectronics (SSE:600703)",
-      "what": "6-inch InP optical chip mass production; epitaxy expansion toward ~6,000 wafers/month",
-      "timing": "2026",
-      "status": "under_construction",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202608223850129153.html",
-       "says": "Epitaxy expanded to nearly 6,000 wafers/month.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08-22"
       }
      },
      {
@@ -5673,17 +5341,10 @@
      "exchange": "SSE",
      "ticker": "600703",
      "country": "China",
-     "makes": "In-house InP epitaxy for 6-inch InP optical chips; epi capacity toward ~6,000 wafers/month",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202608223850129153.html",
-       "says": "Sanan: 6-inch InP chips in mass production; epitaxy near 6,000 wafers/month.",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "mentions_ai": "unknown"
     },
@@ -5978,7 +5639,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers (no stated-market-cap sources found)",
+    "[note kept private]",
     "IntelliEPI, LandMark and VPEC capacity and revenue share (no filings or exchange documents opened)",
     "Exact epi share of revenue for any maker",
     "Japanese, Korean and Indian additional merchant epi houses",
@@ -6000,15 +5661,8 @@
     "demand_growth_2030": {
      "value": "Unquantified by primary sources. Secondary estimate: 2026 global demand near 2.0M wafers (4-inch equivalent), 2.5-2.8M in 2027 (about 25-40% a year). AXT management says it has more than quadrupled its 2026 InP revenue opportunity versus the start of the year. 2030 figure not found.",
      "class": "hypothesis",
-     "basis": "Chinese press summary of an analyst estimate (via web search snippet, not opened); AXT quote is management statement. Demand drivers are 800G/1.6T/3.2T transceivers needing more EML/CW lasers and a shift toward co-packaged optics external lasers.",
+     "basis": "[note kept private]",
      "sources": [
-      {
-       "url": "https://www.huxiu.com/article/4885116.html",
-       "says": "Analyst estimate: 2026 global InP substrate demand near 2 million pieces (4-inch equivalent), 2027 2.5-2.8 million (search snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926033941/ex_1013304.htm",
        "says": "AXT: 'we have more than quadrupled our 2026 indium phosphide revenue opportunity'; Q3 2026 revenue $73.4M, up 162% y/y, driven by InP",
@@ -6019,9 +5673,9 @@
      ]
     },
     "capacity": {
-     "value": "Global capacity not stated in any primary source. Reported shares (secondary): AXT plus Sumitomo almost 80% of supply, JX about 10%; other source says three firms >90%. AXT committed to double InP capacity in 2026 and says it has surpassed that goal (absolute wafer numbers not found). Yunnan Xinyao reportedly signed about 220,000 wafer orders for 2026 (unit/size unclear).",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Reuters-via-search summary and Chinese broker report snippets; no primary capacity table located.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.kitco.com/news/off-the-wire/2026-06-11/chinas-control-over-indium-phosphide-exports-threatens-ai-data-centre",
@@ -6050,13 +5704,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-11-12"
-      },
-      {
-       "url": "https://www.huxiu.com/article/4885116.html",
-       "says": "Customer lead times 24-40 weeks in 2026; Changguang Huaxin validating domestic substrates from Yunnan Germanium and Tongmei (snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
       }
      ]
     },
@@ -6118,20 +5765,6 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2026-08-06"
-      }
-     },
-     {
-      "company": "Yunnan Germanium / Yunnan Xinyao (002428.SZ)",
-      "what": "InP substrate project reaching full output 2H27 (from map record); reportedly claims ~80% of China's domestic InP substrate market and #3 globally; 6-inch epi process with Jiufengshan Lab",
-      "capacity_added": "not stated",
-      "timing": "full output 2H27",
-      "status": "under_construction",
-      "source": {
-       "url": "https://www.huxiu.com/article/4885116.html",
-       "says": "Broker report: Yunnan Xinyao ~80% of China domestic InP substrate market, ~220k wafer orders signed for 2026 (snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
       }
      }
     ],
@@ -6197,18 +5830,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Substrate makers have raised prices sharply; JPMorgan reportedly expects JX to introduce price revisions of 2-3x prior levels",
-      "source": {
-       "url": "https://www.scmp.com/tech/tech-trends/article/3364327/next-silicon-ai-data-centre-material-faces-price-spike-amid-china-supply-crunch",
-       "says": "AI data-centre material faces price spike amid China supply crunch (search summary)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     }
-    ],
+    "pricing_power": [],
     "priority": "high",
     "terminal": {
      "is_terminal": false
@@ -6368,22 +5990,14 @@
      "exchange": "Shenzhen Stock Exchange",
      "country": "China",
      "makes": "InP substrates through subsidiary Yunnan Xinyao (Lincang Xinyuan Germanium group); 6-inch epi process developed with Jiufengshan Lab.",
-     "position": "Claims about 80% of China's domestic InP substrate market and #3 globally (broker report; unverified); full output of project 2H27.",
+     "position": "[note kept private]",
      "product_revenue_share": "Unknown.",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": false,
      "confidence": "medium",
-     "capacity": "Not stated; about 220k wafers orders signed for 2026 per broker report.",
-     "evidence": [
-      {
-       "url": "https://www.huxiu.com/article/4885116.html",
-       "says": "Yunnan Xinyao ~80% of domestic InP substrate market; Changguang Huaxin validating substrates from Yunnan Germanium and Tongmei (snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
-      }
-     ]
+     "capacity": "[note kept private]",
+     "evidence": []
     },
     {
      "name": "Freiberger Compound Materials",
@@ -6536,7 +6150,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (no primary-source stated figure found)",
+    "[note kept private]",
     "Primary-source capacity numbers for Sumitomo, JX and Yunnan Xinyao",
     "Whether Vital Materials, IQE/Wafer Technology, DOWA or Chinese entrants actually sell InP substrates",
     "Korean and Taiwanese InP substrate makers",
@@ -6573,7 +6187,7 @@
     "id": "optical-fiber-preform",
     "name": "Optical fiber and fiber preform (incl. bend-insensitive single-mode)",
     "kind": "component",
-    "product": "Single-mode G.652D and bend-insensitive G.657.A1/A2 glass optical fiber (125 um cladding, coated, on spools) and OM3/OM4/OM5 multimode fiber, drawn from a solid glass preform rod (typically 100-200+ mm diameter).",
+    "product": "[note kept private]",
     "explain": "Optical fiber is a hair-thin strand of ultra-pure glass that carries light signals. In an AI data center it is the cabling that links GPU racks to switches and to each other, and it feeds the connector, fiber-array and cable products above it. It is made in two steps. First a 'preform', a solid glass rod about the width of a wrist, is built by depositing layers of silica doped with germanium or fluorine from gases such as silicon tetrachloride (methods named MCVD, OVD and VAD). Then the preform is heated to about 2,000 C at the top of a draw tower several storeys high and pulled into fiber at tens of metres per second, coated with polymer and spooled. Bend-insensitive fiber has an extra low-index glass trench around the core so it survives tight turns inside dense racks. The preform is the scarce step: the deposition equipment is slow to build and tune, so adding preform capacity takes 18-24 months, while drawing fiber from existing preforms is comparatively easy. Corning, YOFC, Hengtong, ZTT, FiberHome, Fujikura, Sumitomo Electric, Furukawa/OFS and Prysmian make most of the world's fiber; only vertically integrated makers have secure supply, and cable makers that buy fiber are exposed.",
     "parents": [
      "fiber-cabling-connectivity",
@@ -6582,7 +6196,7 @@
     "phrases": [
      "optical fiber preform",
      "bend-insensitive fiber",
-     "G.657.A2",
+     "[note kept private]",
      "single-mode optical fiber",
      "fiber drawing",
      "OVD VAD MCVD",
@@ -6592,24 +6206,10 @@
     ],
     "priority": "high",
     "demand_growth_2030": {
-     "value": "No 2030 figure found. 2026 global shortfall estimated at about 180 million fiber-km (over 16% of demand). G.657.A2 data-center fiber: 2026 demand about 370 million core-km vs effective capacity 200-210 million (46% gap). Corning Enterprise Networks sales up 65% y/y in Q2 2026.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press reports citing CRU/TrendForce; Corning figure is from its filing (verified).",
      "sources": [
-      {
-       "url": "https://www.trendforce.com/presscenter/news/20261019-13275.html",
-       "says": "2026 global shortfall 180M fiber-km, spot prices 2.8-5x 2025, shortage through at least 2028, utilization 92%",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2026-10-19"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "G.657.A2 demand about 370M core-km vs effective capacity 200-210M; 46% gap",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000253/glw-20260728xex99xq22026.htm",
        "says": "Corning Q2 2026: Optical Communications sales up 32% to $2.07B, Enterprise Networks up 65%",
@@ -6620,7 +6220,7 @@
      ]
     },
     "capacity": {
-     "value": "Global total not found in a primary source. Utilization about 92% in 2026 (reported). G.657.A2 effective capacity about 200-210 million core-km (reported). YOFC reported at about 5,600 t/yr preform capacity, largest in the world (press). Hengtong plans +800 t/yr.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press and industry-report snippets I could not open; no filing figure for total fiber-km or preform tonnage.",
      "sources": [
@@ -6630,18 +6230,11 @@
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2026-10-19"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "Changfei, Hengtong, ZTT, FiberHome run rod and fiber capacity at high load",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-23"
       }
      ]
     },
     "qualification": {
-     "requirements": "ITU-T G.652D / G.657.A1/A2 and IEC 60793 compliance (attenuation, macrobend loss, geometry, hydrogen sensitivity), cable-maker and operator plant audits and field trials; operator tenders pre-qualify suppliers (e.g. China Telecom 2026-27 outdoor cable tender, 18 suppliers). A new preform line needs months of tuning and yield ramp.",
+     "requirements": "[note kept private]",
      "lead_time": "Preform capacity expansion 18-24 months (reported); finished fiber lead times reported 20 weeks for large buyers and up to a year for small ones.",
      "class": "hypothesis",
      "sources": [
@@ -6694,17 +6287,6 @@
       }
      },
      {
-      "claim": "China: G.652D preform quotes up over 180% and G.657.A2 preform up nearly 550% vs early 2025; G.652D fiber RMB 32.25 to 95.78 per core-km Jan-Jun 2026; 17 of 18 shortlisted suppliers bid at the cap in the China Telecom tender; listed firms say tightness may last to 2027",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "Shanghai Securities News summary of preform price rise",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-23"
-      }
-     },
-     {
       "claim": "Optical Cable Corp (cable maker, a buyer) says the industry is experiencing optical fiber shortages and delays due to data center demand, and fiber pricing has been rising significantly",
       "class": "verified",
       "source": {
@@ -6737,17 +6319,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-07-28"
-      }
-     },
-     {
-      "claim": "Buyers sign long-term agreements and bids hit price caps in Chinese tenders, indicating supplier pricing power",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "17 of 18 shortlisted suppliers bid at the cap",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-23"
       }
      }
     ],
@@ -6782,38 +6353,6 @@
        "class": "management_projection",
        "source_type": "sec_filing",
        "date": "2026-02-12"
-      }
-     },
-     {
-      "company": "Hengtong Optic-Electric (600487.SS)",
-      "what": "New 800 t/yr preform capacity at Inner Mongolia base",
-      "status": "announced",
-      "timing": "not found",
-      "capacity_added": "800 t/yr preform",
-      "capex": "not found",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "Hengtong plans 800 t/yr rod capacity in Inner Mongolia (press)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
-      }
-     },
-     {
-      "company": "FiberHome (600498.SS)",
-      "what": "Preform project with about 2-year build",
-      "status": "under_construction",
-      "timing": "about 2 years",
-      "capacity_added": "not found",
-      "capex": "not found",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "FiberHome preform project 2-year construction (press)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
       }
      }
     ],
@@ -6926,19 +6465,11 @@
      "exchange": "SSE / HKEX",
      "country": "China",
      "new_to_engine": false,
-     "makes": "Preforms (PCVD, VAD, OVD) and fiber, all grades; reported about 5,600 t/yr preform capacity and 14.6% global fiber share in 2025.",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "position": "Global #2 by share (press)",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "Press: YOFC 5,600 t preform capacity, 14.57% global share in 2025",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Hengtong Optic-Electric",
@@ -6947,19 +6478,11 @@
      "exchange": "SSE",
      "country": "China",
      "new_to_engine": false,
-     "makes": "Preforms and fiber; plans +800 t/yr preform",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "position": "Top-4 Chinese integrated maker",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "Hengtong 800 t preform expansion",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Zhongtian Technology (ZTT)",
@@ -6972,15 +6495,7 @@
      "market_cap_usd": null,
      "position": "Top-4 Chinese integrated maker",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "ZTT among four leaders with rod and fiber at high load",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-23"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "FiberHome Telecommunication Technologies (Fenghuo)",
@@ -6993,15 +6508,7 @@
      "market_cap_usd": null,
      "position": "Top-4 Chinese integrated maker",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202609113871911665.html",
-       "says": "FiberHome preform project 2-year build",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-11"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Fujikura",
@@ -7113,15 +6620,7 @@
      "makes": "Fiber and cable; preform integration unknown",
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "Own knowledge, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-23"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Shenzhen SDG Information",
@@ -7133,15 +6632,7 @@
      "makes": "Optical fiber and cable (small); integration unknown",
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "Own knowledge, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-23"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Zhejiang Futong Optical Fibre Technology",
@@ -7151,15 +6642,7 @@
      "makes": "Fiber and preforms (Futong group)",
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202606233778478541.html",
-       "says": "Own knowledge, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-23"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "IPG Photonics",
@@ -7299,7 +6782,7 @@
    "concentration": "Four Chinese integrated makers plus Corning, Prysmian and three Japanese makers hold most preform capacity (hypothesis); YOFC about 14.6% global fiber share in 2025 (press).",
    "web_searches_used": 2,
    "not_checked": [
-    "No market caps stated by any source, so all null",
+    "[note kept private]",
     "Prysmian, Fujikura, Sumitomo, Furukawa, STL capacity and share not checked",
     "Shin-Etsu preform role unverified",
     "Korean makers (LS Cable, Taihan Fiberoptics), Taiwanese and small Indian makers (Birla, Aksh) not checked",
@@ -7312,11 +6795,11 @@
   {
    "node": {
     "id": "photonics-soi-wafers",
-    "name": "Photonics-SOI wafers (200/300mm)",
-    "explain": "A silicon-on-insulator (SOI) wafer is a silicon disc with a thin, very flat layer of single-crystal silicon sitting on a layer of glass (silicon dioxide) above a bulk silicon base. For silicon photonics chips (the chips inside 800G/1.6T pluggable transceivers and co-packaged optics) the thin top silicon is patterned into waveguides, the glass layer keeps light from leaking into the base, and so the thickness of both layers must be uniform to a fraction of a nanometre-scale tolerance across the whole disc. The main process is Smart Cut: hydrogen ions are implanted into a donor silicon wafer, which is bonded to a second oxidised wafer and then split at the implant depth, leaving a thin film transferred onto the new wafer, which is then annealed and polished. Soitec of France invented and dominates this process (analyst estimate about 95 percent of photonics SOI, UBS via company-linked press) and supplies essentially all of the 300mm photonics SOI used by GlobalFoundries and, as far as can be told, Tower and TSMC-class foundries. It is hard because the film uniformity and defect specification are tight, the Smart Cut IP is licensed and guarded, and a foundry must requalify every process on a new substrate source. Shanghai-based NSIG is licensed by Soitec and is only now ramping 300mm in China.",
-    "product": "SOI wafers with a buried oxide (BOX) of roughly 2-3 micrometres and a top silicon device layer of about 220 nm (some 300 nm) with tight thickness uniformity, in 200mm and 300mm diameters. Delivered as polished prime wafers to silicon photonics foundries. Exact grade specs are customer-specific and were not found in public sources (hypothesis).",
+    "name": "[note kept private]",
+    "explain": "[note kept private]",
+    "product": "[note kept private]",
     "demand_growth_2030": {
-     "value": "Very high. Soitec photonics-SOI revenue passed $100M in FY2026 (ended March 2026) and Soitec guided FY2027 to more than double (a later press report cites $250-300M, a Chinese-language report says at least $200M). No 2030 market figure found.",
+     "value": "[note kept private]",
      "class": "management_projection",
      "basis": "Company statements reported in press; no independent 2030 forecast was found. Soitec states roughly $1.2bn of customer capacity reservation commitments, most running through 2028.",
      "sources": [
@@ -7326,32 +6809,17 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2026-08-31"
-      },
-      {
-       "url": "https://www.investing.com/news/earnings/soitec-shares-surge-14-on-fy26-cash-flow-beat-and-ai-photonics-growth-4713703",
-       "says": "FY26 results: photonics SOI revenue above $100M; FY27 expected to more than double",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05-27"
       }
      ]
     },
     "capacity": {
-     "value": "Not disclosed in wafers per year. Soitec has qualified its Singapore (Pasir Ris) 300mm SOI fab with first customers and is converting its Bernin 4 fab (France) to SOI. FY27 capex about EUR 130M. Soitec has said no new plant needed until about 2029 (map record). Total market volume unknown.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press summaries of Soitec results; wafer-count capacity not found",
-     "sources": [
-      {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-27-soitec-reports-fourth-quarter-revenue-and-full-year",
-       "says": "Soitec FY2026 results release (Euronext): capex, Singapore qualification, Bernin 4 conversion, Pasir Ris extension impairment (EUR 29M)",
-       "class": "hypothesis",
-       "source_type": "exchange_filing",
-       "date": "2026-05-27"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
-     "requirements": "A foundry must requalify its whole silicon photonics process flow (waveguide loss, thickness-driven phase and coupling behaviour, modulators) on any new SOI source. GlobalFoundries states that if it could not obtain 300mm SOI from Soitec, its primary supplier, it would take an extended period to find a replacement on commercially acceptable terms. Soitec fabs qualified: France (Bernin) and Singapore.",
+     "requirements": "[note kept private]",
      "lead_time": "Extended; typically many quarters to over a year for a foundry to requalify a new substrate source (hypothesis). Customers reserve capacity with deposits through 2028.",
      "class": "verified",
      "sources": [
@@ -7377,7 +6845,7 @@
      },
      {
       "what": "SOI from alternative makers (Shin-Etsu, NSIG, Okmetic-type bonded SOI)",
-      "feasibility": "Possible for 200mm/legacy; 300mm photonics-grade volume from non-Soitec sources is not established; requires requalification",
+      "feasibility": "[note kept private]",
       "class": "hypothesis"
      }
     ],
@@ -7397,58 +6865,19 @@
       }
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Soitec reports 2027 capacity already locked by reservations; Chinese press quotes Soitec executives saying 2027 releasable capacity is pre-booked",
-      "source": {
-       "url": "https://news.10jqka.com.cn/20260916/c679940522.shtml",
-       "says": "NSIG VP says photonics SOI to ship in volume next year; cites Soitec executives on 2027 capacity locked in by long-term reservation orders",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-16"
-      }
-     }
-    ],
-    "expansions": [
-     {
-      "company": "Soitec",
-      "what": "Qualified 300mm SOI in Singapore with first customers; converting Bernin 4 to SOI; FY27 capex cash-out about EUR 130M",
-      "source": {
-       "url": "https://live.euronext.com/en/products/equities/company-news/2026-05-27-soitec-reports-fourth-quarter-revenue-and-full-year",
-       "says": "FY26 results: Bernin 4 pivot to SOI, Singapore 300mm qualified",
-       "class": "management_projection",
-       "source_type": "exchange_filing",
-       "date": "2026-05-27"
-      },
-      "status": "under_construction",
-      "capex": "about EUR 130M FY27 cash-out",
-      "timing": "FY2027"
-     },
-     {
-      "company": "NSIG (Shanghai Silicon Industry Group, 688126) via subsidiary Xin Ao Xin Yi (Sino Wafer 300mm)",
-      "what": "300mm SOI mass-production breakthrough in 2026; new Soitec licence extended from 200mm to 300mm (10-year term, March 2026); volume photonics SOI shipments expected 2027",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202609273884525945.html",
-       "says": "NSIG is the only Chinese firm licensed by Soitec; 300mm licence agreed March 2026; ramping",
-       "class": "management_projection",
-       "source_type": "news",
-       "date": "2026-09-27"
-      },
-      "status": "under_construction",
-      "timing": "2026-2027"
-     }
-    ],
+    "shortage_evidence": [],
+    "expansions": [],
     "not_checked": [
      "Wafer-per-year capacity of Soitec and others",
      "Shin-Etsu, SUMCO, GlobalWafers, Siltronic actual photonics-grade SOI sales and capability (no filing or release found; hypothesis from knowledge)",
      "Okmetic status and ownership (NSIG acquired Okmetic in 2021, from knowledge)",
-     "Market caps of all public makers (no stated figure found within the 2-search budget)",
+     "[note kept private]",
      "Exact photonics SOI film specs",
      "Tower and TSMC SOI sourcing",
      "Japanese/Korean/Taiwanese-language sources"
     ],
     "web_searches_used": 2,
-    "qualified_count": "Effectively one for 300mm photonics volume (Soitec; France and Singapore fabs). NSIG ramping; others unqualified/unknown."
+    "qualified_count": "[note kept private]"
    },
    "makers": [
     {
@@ -7458,8 +6887,8 @@
      "exchange": "Euronext Paris",
      "country": "France",
      "makes": "Smart Cut engineered substrates including photonics-SOI (200mm and 300mm); dominant source of photonics SOI",
-     "position": "About 95% share of photonics SOI (UBS estimate via press)",
-     "product_revenue_share": "Photonics-SOI above $100M in FY2026 (ended Mar 2026); total company revenue not captured here",
+     "position": "[note kept private]",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "yes",
      "new_to_engine": false,
@@ -7472,13 +6901,6 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-02-27"
-      },
-      {
-       "url": "https://www.investing.com/news/earnings/soitec-shares-surge-14-on-fy26-cash-flow-beat-and-ai-photonics-growth-4713703",
-       "says": "Photonics SOI revenue crossed $100M in FY26 and is expected to more than double in FY27",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-05-27"
       }
      ],
      "agreements": [
@@ -7501,7 +6923,7 @@
      "ticker": "688126",
      "exchange": "Shanghai STAR Market",
      "country": "China",
-     "makes": "Licensed Soitec Smart Cut SOI: 200mm in production, 300mm SOI in mass-production ramp 2026; photonics SOI volume shipments expected 2027. Also owns Okmetic (Finland) bonded SOI (from knowledge).",
+     "makes": "[note kept private]",
      "position": "Only Chinese company licensed by Soitec; early volume",
      "product_revenue_share": "Unknown; company loss-making (net loss RMB 971M in 2024, RMB 1,508M in 2025 per press)",
      "market_cap_usd": null,
@@ -7509,33 +6931,8 @@
      "new_to_engine": false,
      "sec_filer": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://news.10jqka.com.cn/20260916/c679940522.shtml",
-       "says": "NSIG executive: silicon photonics SOI wafers to enter volume shipment next year; customers focus on 300mm supply stability",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-16"
-      },
-      {
-       "url": "https://finance.eastmoney.com/a/202609273884525945.html",
-       "says": "Sole Chinese licensee of Soitec; new licence extends 200mm to 300mm, 10 years; 300mm mass production breakthrough in 2026",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-27"
-      }
-     ],
-     "agreements": [
-      {
-       "counterparty": "Soitec",
-       "kind": "technology licence (Smart Cut SOI)",
-       "term": "10 years, auto-renewable",
-       "binding": "yes",
-       "class": "hypothesis",
-       "url": "https://finance.eastmoney.com/a/202609273884525945.html",
-       "date": "2026-03"
-      }
-     ]
+     "evidence": [],
+     "agreements": []
     },
     {
      "name": "Shin-Etsu Chemical (Shin-Etsu Handotai)",
@@ -7615,15 +7012,7 @@
      "new_to_engine": true,
      "sec_filer": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://news.10jqka.com.cn/20260916/c679940522.shtml",
-       "says": "Ownership by NSIG is from my knowledge, not stated in this source",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-09-16"
-      }
-     ]
+     "evidence": []
     }
    ],
    "children": [
@@ -7690,7 +7079,7 @@
    ],
    "cross_links": "[{\"chain\":\"ai-chips\",\"node_id\":\"silicon-wafers-300mm\",\"relation\":\"shared_input\",\"explanation\":\"Same prime silicon wafer makers supply donor and handle wafers\",\"makers_in_common\":[\"Shin-Etsu\",\"SUMCO\",\"GlobalWafers\"],\"class\":\"hypothesis\"},{\"chain\":\"ai-chips\",\"node_id\":\"tc-hybrid-bonders\",\"relation\":\"shared_equipment\",\"explanation\":\"Wafer bonders (EV Group) also used in hybrid bonding\",\"makers_in_common\":[\"EV Group\"],\"class\":\"hypothesis\"}]",
    "customer_investments": [],
-   "concentration": "Soitec about 95% of photonics SOI (UBS estimate via press, hypothesis); GlobalFoundries names Soitec its primary 300mm SOI supplier (verified).",
+   "concentration": "[note kept private]",
    "web_searches_used": 2,
    "depth": 1
   },
@@ -8109,7 +7498,7 @@
     }
    ],
    "not_checked": [
-    "Stock market caps for all public makers",
+    "[note kept private]",
     "Revenue share of photonics bonders at Mycronic, RoboTechnik, ASMPT",
     "Suruga Seiki, TOYO Automation, GMT, Allring, FitTech listing status",
     "Chinese, Korean and Japanese domestic alignment tool makers (language searches not run)",
@@ -8426,7 +7815,7 @@
    ],
    "not_checked": [
     "SEC searches returned zero hits; no filer-named e-beam supplier found",
-    "Web budget used (2 searches): tool prices, Raith/Elionix/Vistec status, and market caps unverified",
+    "[note kept private]",
     "Capacity per maker, e-beam lead times unknown",
     "Nanoimprint vendors (Canon 7751, EV Group, Obducat) not researched",
     "Chinese e-beam tool makers not checked"
@@ -8715,7 +8104,7 @@
      "exchange": "TSE",
      "ticker": "6857",
      "country": "Japan",
-     "makes": "Large-cap ATE and burn-in; photonics-specific burn-in not verified",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
@@ -8883,7 +8272,7 @@
    "qualified_count": "At least 2 named SiPh customers for Aehr (OpenLight plus an unnamed lead customer).",
    "not_checked": [
     "Chroma ATE laser aging product and revenue share not verified",
-    "Market caps not found for any maker; none stated in sources read",
+    "[note kept private]",
     "Yelo, Chinese (e.g. aging-test makers), Japanese and Korean die-level burn-in makers not searched; only 2 web searches budgeted (1 used)",
     "Order values for Aehr photonics orders not found",
     "TrendForce aging-test bottleneck claim not re-opened",
@@ -9137,7 +8526,7 @@
      "sec_filer": true,
      "new_to_engine": false,
      "makes": "Optical fibre, cable, MPO/MMC connectivity with PRIZM TMT ferrule (licensed)",
-     "position": "Largest Western fibre and connectivity maker; large cap",
+     "position": "[note kept private]",
      "mentions_ai": "yes",
      "market_cap_usd": null,
      "evidence": [
@@ -9207,7 +8596,7 @@
      "sec_filer": true,
      "new_to_engine": true,
      "makes": "Fibre and copper cable, enterprise connectivity",
-     "position": "Mid cap US cable maker",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "evidence": [
@@ -9231,7 +8620,7 @@
      "sec_filer": true,
      "new_to_engine": true,
      "makes": "Fibre optic interconnect (MPO assemblies) through Amphenol Fiber Optic Technology and other units; CommScope CCS acquisition reported in 2025-26 (not verified)",
-     "position": "Large cap",
+     "position": "[note kept private]",
      "mentions_ai": "yes",
      "market_cap_usd": null,
      "evidence": [
@@ -9255,7 +8644,7 @@
      "sec_filer": true,
      "new_to_engine": true,
      "makes": "Fibre optic closures and cable hardware (adjacent, not fibre or ferrules)",
-     "position": "Small cap; peripheral",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "evidence": [
@@ -9279,7 +8668,7 @@
      "sec_filer": true,
      "new_to_engine": true,
      "makes": "Fibre optic interconnect assemblies (structured cabling flagged in search); adjacent",
-     "position": "Small cap",
+     "position": "[note kept private]",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
      "evidence": [
@@ -9667,11 +9056,11 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Fibre-km and ferrule capacity by maker",
     "Hakusan, Sanwa, Senko facts not verified",
     "CommScope/Amphenol CCS deal status",
-    "Japan/Korea/Taiwan small-cap connector makers (e.g. Taihan, LS Cable, Adamant)",
+    "[note kept private]",
     "Prysmian, Hexatronic, Sterlite maker claims from knowledge only",
     "Corning Optical Communications revenue share",
     "Only one web search used; most pricing and expansion claims are unopened snippets"
@@ -10052,7 +9441,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Product revenue shares",
     "Korean, Japanese, Taiwanese, Indian and European module makers (Sumitomo Electric, Furukawa, Luxshare, Foxconn Interconnect, O-Net, Browave, Jabil, Nokia/Infinera, Smartoptics)",
     "Primary capacity figures for Innolight and Eoptolink",
@@ -10374,8 +9763,8 @@
     {
      "name": "Broadcom, MACOM (buyers only)",
      "status": "public",
-     "exchange": "NASDAQ",
-     "ticker": "AVGO, MTSI",
+     "exchange": "Nasdaq",
+     "ticker": "AVGO",
      "makes": "Not makers; they buy ceramic packages",
      "evidence": [
       {
@@ -10387,7 +9776,15 @@
       }
      ],
      "confidence": "high",
-     "new_to_engine": false
+     "new_to_engine": false,
+     "other_listings": [
+      {
+       "name": "MACOM Technology Solutions",
+       "listing": "Nasdaq:MTSI",
+       "cik": "0001493594",
+       "role": "buyer of ceramic packages (its 10-K)"
+      }
+     ]
     }
    ],
    "children": [
@@ -10425,7 +9822,7 @@
    ],
    "not_checked": [
     "Web search budget (1) used; HTCC optical package makers and shortage evidence not confirmed",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Capacity and expansion figures not found",
     "Tong Hsing ticker from memory",
     "Sinopack, Niterra, Maruwa, Tecnisco, Schott optical relevance unverified",
@@ -10445,53 +9842,22 @@
     "explain": "Inside every optical transceiver and co-packaged optics engine, light leaves a laser or a chip as a diverging beam only a few microns wide, and it must be pushed into an optical fiber about as thin as a hair. Tiny lenses do this focusing and collimating: single glass-molded aspheric lenses (a curved glass pellet pressed in a heated mold), arrays of many micro-lenses on one plate (one per laser channel, 4 to 16 per module or engine), and silicon lenses, which are micro-lens arrays etched into a silicon wafer because silicon is transparent at the infrared wavelengths (1310 nm) used in data-center links. Glass lenses are made by precision molding of glass preforms; silicon and wafer-level lenses are made like chips, with photolithography, etching or imprinting on whole wafers and then dicing. Chinese suppliers (Lante Optics, Union Optech, Focuslight) are the names most cited for datacom, with Himax (Taiwan) in wafer-level optics for CPO. The difficulty is sub-micron shape accuracy and batch-to-batch consistency, so that thousands of lenses per module line align with lasers without active tuning, plus the cleanroom and etch capacity for silicon versions. Most capacity and customer data is from Chinese press and forums, not filings.",
     "product": "Optical-grade lens components for 1310 nm (and 850 nm for VCSEL) datacom: molded glass aspheres (typically 0.5-3 mm diameter, AR-coated), silicon or fused-silica micro-lens arrays (pitch about 250 microns to match fiber arrays, 4-16 lenses per array), and WLO/imprinted polymer-on-glass lens arrays; tight sag and pitch tolerance (sub-micron to a few microns) and consistency across batches.",
     "demand_growth_2030": {
-     "value": "Strong, unquantified for lenses specifically; follows 800G/1.6T/3.2T module and CPO engine growth. One Chinese think-tank article says each CPO engine needs 8-16 micro-lens arrays; value per lens in CPO reportedly 10x a pluggable lens (headline claim 20 yuan lens sells for 200).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "No filing quantifies lens demand. Derived from transceiver unit growth (see parent node) and web claims of a 35-50% high-end shortfall.",
-     "sources": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260510072712898791720",
-       "says": "Search snippet: Chinese article says Focuslight is the only domestic maker with mass-produced silicon lenses; others in R&D or small batch.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-05-10"
-      },
-      {
-       "url": "https://hao.cnyes.com/post/265312",
-       "says": "Snippet title: a 20-yuan lens sells for 200 inside CPO (could not open).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
-     "value": "Unknown in total. Lante reportedly planned (2026 private placement, 122 million yuan) 2.8 million imprinted and 90 million etched micro-lens arrays per year at full run (forum post, unverified).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Single unofficial forum figure citing an OPIE interview; no filing read.",
-     "sources": [
-      {
-       "url": "https://xueqiu.com/5672267868/387181331/405375622",
-       "says": "Snippet: Lante 2026 placement project 122M yuan; at full output 2.8M imprinted and 90M etched micro-lens arrays per year; samples to Innolight and Eoptolink.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Customer qualification on dimensional consistency (process capability), AR coating durability, thermal cycling (Telcordia GR-468 style reliability), and passive-alignment compatibility with the module design; each lens material or design change needs requalification.",
      "lead_time": "New supplier 3-6 months for sampling and batch-consistency validation (map record); Union Optech reportedly needs 3-6 more months of small-batch validation at O-Net with batch consistency about 1.33 versus the customer's 1.8 requirement (web claim).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://cj.sina.com.cn/articles/view/5160876646/1339cba660190323ke",
-       "says": "Snippet: silicon lens industry-chain overview; Union Optech sampling glass-molded straight lenses to O-Net for 800G from Q2 2026, quoted about 20% below Lante.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -10525,66 +9891,10 @@
        "date": "2026"
       },
       "class": "hypothesis"
-     },
-     {
-      "claim": "Map record: one analysis says capacity limited by cleanrooms, imported equipment and optical-grade silicon, gap above 40%.",
-      "source": {
-       "url": "https://cj.sina.com.cn/articles/view/5160876646/1339cba660190323ke",
-       "says": "Chinese press lists silicon lenses among upstream bottlenecks (per map record).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "class": "hypothesis"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Lens price inside CPO reportedly about 10x a pluggable lens; Union Optech quoted about 20% below Lante, implying Lante holds price premium (all unverified).",
-      "source": {
-       "url": "https://hao.cnyes.com/post/265312",
-       "says": "Title only: 20-yuan lens sells for 200 in CPO.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     }
-    ],
-    "expansions": [
-     {
-      "company": "Lante Optics (688127.SS)",
-      "what": "Micro-nano optical components project: imprinted and etched micro-lens arrays",
-      "capex": "122 million yuan (RMB)",
-      "capacity_added": "2.8M imprinted + 90M etched micro-lens arrays/yr at full run",
-      "timing": "2026 placement; ramp date unknown",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://xueqiu.com/5672267868/387181331/405375622",
-       "says": "Forum post citing placement project figures; needs confirmation against company announcement.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     },
-     {
-      "company": "Union Optech (300790.SZ)",
-      "what": "Glass-molded aspheric lens samples for 800G to O-Net; still small-batch validation",
-      "capex": "unknown",
-      "capacity_added": "unknown",
-      "timing": "samples from Q2 2026",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://cj.sina.com.cn/articles/view/5160876646/1339cba660190323ke",
-       "says": "Search summary of Chinese article.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     }
-    ],
+    "pricing_power": [],
+    "expansions": [],
     "parents": [
      "pluggable-transceivers",
      "cpo-optical-engines"
@@ -10641,15 +9951,7 @@
      "exchange": "SSE STAR",
      "country": "China",
      "makes": "Glass prisms, glass-molded lenses and silicon/wafer-level micro-lens arrays; reported mass supply to Innolight and Eoptolink",
-     "evidence": [
-      {
-       "url": "https://xueqiu.com/5672267868/387181331/405375622",
-       "says": "Samples and volume to Innolight/Eoptolink; 122M yuan micro-nano optics project (forum, unverified).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-04"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "position": "leading Chinese datacom lens maker",
@@ -10662,15 +9964,7 @@
      "exchange": "SZSE ChiNext",
      "country": "China",
      "makes": "Glass-molded aspheric lenses for 800G modules (small-batch sampling to O-Net); main business security camera lenses",
-     "evidence": [
-      {
-       "url": "https://cj.sina.com.cn/articles/view/5160876646/1339cba660190323ke",
-       "says": "Sampling to O-Net from Q2 2026; 3-6 months from volume.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "position": "challenger",
@@ -10683,15 +9977,7 @@
      "exchange": "SSE STAR",
      "country": "China",
      "makes": "Reported by one article as the only domestic mass producer of silicon lenses (wafer-level micro-optics, from its Swiss/German LIMO and Suzhou fabs)",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260510072712898791720",
-       "says": "Snippet: Focuslight sole domestic silicon-lens mass producer; conflicts with Lante claims.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-05-10"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false,
      "position": "claimed leader in silicon lenses",
@@ -10859,7 +10145,7 @@
    ],
    "not_checked": [
     "Company announcements of Lante, Union Optech, Focuslight (only search snippets seen)",
-    "Market caps for all makers (no stated source found)",
+    "[note kept private]",
     "Japanese, Korean, Taiwanese makers (Largan, Asia Optical, Nalux, Kyocera, Alps, etc.) not searched",
     "Private makers (Viavi, Corning, LightPath-like datacom lens firms, Chinese privates)",
     "Real capacity in units; Himax CPO/WLO revenue share",
@@ -11147,7 +10433,7 @@
     "Who fabricates Google's Palomar mirror arrays (in-house vs merchant MEMS foundry)",
     "Whether Accelink's OCS uses MEMS",
     "DiCon's actual role",
-    "Market caps for all makers (none sourced)",
+    "[note kept private]",
     "Lumentum OCS backlog and expansion capex (map record claims not re-verified)",
     "Chinese, Japanese, Korean MEMS OCS suppliers (for example Santec, Sercalo, other private firms); only 1 web search allowed",
     "Capacity figures; none disclosed"
@@ -11167,15 +10453,7 @@
      "value": "Unquantified; unit demand scales with transceiver lane counts. A Chinese report cites LightCounting that demand exceeded supply by over 2x and that overseas customers raised 2026 plans to about 20 million units (module count, not isolators).",
      "class": "hypothesis",
      "basis": "Secondary Chinese market commentary from search snippets; no isolator-specific 2030 forecast found.",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Optical module upstream supply tightening; demand versus supply gap cited from LightCounting; domestic substitution accelerating",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. No verified total or per-maker capacity found.",
@@ -11187,15 +10465,7 @@
      "requirements": "Isolator cores are specified per customer into the laser module (isolation, insertion loss, temperature stability, reliability to Telcordia GR-468 type testing). New rotator material (for example TSAG for silicon photonics) needs re-qualification; the Chinese report notes lower yields on larger apertures. Specific lead-time figures were not found.",
      "lead_time": "Unknown; the map record states makers prepay to lock rotator capacity for 2026-27.",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://hao.cnyes.com/post/260792",
-       "says": "Title: optical module isolators, price doubling and still short of supply",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -11209,56 +10479,8 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Faraday rotator prices have risen since 2024, up roughly 20-30% in 2026 after nearly doubling in 2025; standard 800G/1.6T isolators about 16-20 yuan each, while silicon-photonics isolators moved from 16-20 to 30-40 yuan because of TSAG material and lower yields on larger apertures.",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://finance.ifeng.com/c/8xxi9LgO6d5",
-       "says": "Search snippet summary of Chinese analysis of Faraday rotator prices and demand from AI optical modules",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     },
-     {
-      "claim": "Cambridge Technology (600353-type listing in Shanghai, as reported) said it locks in Faraday rotators through supply agreements, capacity commitments and equity ties; buyers who sign long-term agreements and pay deposits get delivery certainty.",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Upstream supply tightening, domestic substitution, downstream large makers say limited impact",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     },
-     {
-      "claim": "Fuzhou Castech/Fujing said magneto-optic products incl. Faraday rotators were only about 1% of its business and in small-batch supply (as reported).",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Secondary report",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     }
-    ],
-    "pricing_power": [
-     {
-      "claim": "Rotator and isolator prices rising, silicon-photonics isolator price roughly doubled; makers prepaying for capacity (map record: about +50%).",
-      "source": {
-       "url": "https://hao.cnyes.com/post/260792",
-       "says": "Isolators for optical modules: price doubling and still undersupplied (title)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     }
-    ],
+    "shortage_evidence": [],
+    "pricing_power": [],
     "expansions": [],
     "cross_links": [
      {
@@ -11326,15 +10548,7 @@
      "country": "China",
      "new_to_engine": false,
      "makes": "Crystals and magneto-optic products incl. Faraday rotators/isolator cores",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Reported that magneto-optic products incl. Faraday rotators are about 1% of business, in small-batch supply",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "market_cap_usd": null,
      "product_revenue_share": "about 1% (reported, hypothesis)"
@@ -11365,15 +10579,7 @@
      "country": "China",
      "new_to_engine": false,
      "makes": "Isolator cores per map record",
-     "evidence": [
-      {
-       "url": "https://hao.cnyes.com/post/260792",
-       "says": "Map-record source; not re-verified",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null
     },
@@ -11384,15 +10590,7 @@
      "country": "China",
      "new_to_engine": true,
      "makes": "Transceiver maker that locks rotator supply via agreements and equity ties; not shown to make isolators itself",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-       "says": "Locks Faraday rotators via supply agreements, capacity commitments, equity ties",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-03-27"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null
     }
@@ -11433,7 +10631,7 @@
     }
    ],
    "not_checked": [
-    "Web budget (1 search) used; no maker capacities, expansions or market caps found",
+    "[note kept private]",
     "Shin-Etsu, Kyocera, Henan Xinyu current status not verified",
     "Japanese/Korean/Taiwanese isolator makers (e.g. FDK, Namiki, Opneti, Photop) not searched",
     "SEC searches with --cue make/buy returned no named suppliers",
@@ -11591,7 +10789,7 @@
      "cik": "0000820318",
      "sec_filer": true,
      "makes": "InP edge-emitting lasers and photodiodes; 200G/lane InP PIN photodiode singlets and 1x4 arrays",
-     "position": "Merchant and in-house; large cap",
+     "position": "[note kept private]",
      "mentions_ai": "yes",
      "new_to_engine": false,
      "market_cap_usd": null,
@@ -11961,7 +11159,7 @@
    ],
    "not_checked": [
     "Web budget was 1 search; no capacity, price, allocation or expansion data for photodiodes specifically",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Mitsubishi Electric, GCS, Hamamatsu, Sumitomo Electric, Accelink, OSI datacom photodiode claims unverified",
     "Korean, Taiwanese (e.g. other epi/foundry), Chinese chip makers (Yuanjie, Wuhan, Haiguang) and private makers (Albis, Kyosemi, Fermionics, Emcore) not researched",
     "Revenue share of photodiodes for each public maker not found",
@@ -12255,7 +11453,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for Ferrotec, KELK/Komatsu, Fuxin",
+    "[note kept private]",
     "Chinese, Korean and Taiwanese TEC makers beyond Fuxin",
     "Ferrotec shortage and expansion claims not re-verified",
     "Tellurium supply",
@@ -12651,7 +11849,7 @@
    ],
    "not_checked": [
     "Primary-source GeCl4 capacity by maker",
-    "Market caps for any maker (none found from allowed sources)",
+    "[note kept private]",
     "Whether Umicore, 5N Plus, Teck, Zhuzhou Smelter and Vital Materials actually sell fiber-grade GeCl4",
     "Exact fiber-grade purity specifications",
     "Japanese, Korean and Indian GeCl4 makers (Sumitomo, Shin-Etsu etc. may be captive)",
@@ -13063,7 +12261,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers",
+    "[note kept private]",
     "Japanese/Korean/Russian refiner identities and capacities",
     "Chinese listed gallium refiners and their revenue shares",
     "6N-7N capacity by maker",
@@ -13087,17 +12285,10 @@
     "product": "Packaged co-packaged-optics assembly: a photonic IC (PIC) stacked with its electronic IC (EIC) as an optical engine (e.g. TSMC COUPE with SoIC-X hybrid bonding), then mounted on the same substrate/interposer as the switch or XPU ASIC (CoWoS, FOCoS-Bridge, EMIB-class), with fibre-array/connector attach, external laser interface and tested known-good output. Form: substrate-level multi-die module, leading-edge 2.5D/3D interposer-class.",
     "explain": "Co-packaged optics (CPO) moves the light-to-electricity conversion off a pluggable module at the panel and puts it right next to the switch chip. This step is the assembly: a silicon photonics chip (carries light) is stacked with a small electronic chip (drivers and amplifiers), and that optical engine is mounted on the same package substrate as the big switch or accelerator chip. It is done with the same advanced packaging machinery as AI accelerators (2.5D interposers, hybrid bonding, fan-out), plus extra steps unique to light: attaching fibre arrays, aligning to laser sources, and testing optically. TSMC (COUPE) and the big OSATs ASE/SPIL and Amkor dominate because they own the packaging lines and the yield learning; it is hard because it competes for CoWoS-class capacity, needs micron-level optical alignment, heat management and optical test that few lines have. Volumes are still early (Nvidia Quantum-X/Spectrum-X photonics, Broadcom Bailly/Davisson), so the real constraint is yield and qualification, not yet raw capacity.",
     "demand_growth_2030": {
-     "value": "Unknown as a unit figure. Directional: TSMC plans COUPE on substrate mass production 2H26, TC-bonded optical engines 2027, turnkey CPO services 2029; Morgan Stanley (via TechNews) cited TSMC PIC capacity of about 500 wafers/month rising to ~10,000 by Q1 2027.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Press and analyst figures from web snippets; no company discloses CPO volumes. Not opened.",
      "sources": [
-      {
-       "url": "https://technews.tw/2026/03/17/silicon-photonics-hits-the-market-tsmc-and-ase-spearhead-taiwans-strategic-push/",
-       "says": "TSMC and ASE spearhead Taiwan silicon photonics push; Morgan Stanley estimate of TSMC PIC monthly capacity ~500 wafers growing to ~10,000 by Q1 2027",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026-03-17"
-      },
       {
        "url": "https://www.trendforce.com/news/2026/05/18/news-tsmc-targets-2h26-coupe-on-substrate-nvidia-could-eye-long-term-substrate-deals-amid-cpo-push/",
        "says": "TSMC targets COUPE on Substrate mass production in 2H26; optical engines on TC bonding in 2027; turnkey CPO 2029",
@@ -13548,7 +12739,7 @@
    "qualified_count": "Unknown; no maker discloses qualified CPO volumes",
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps for all makers (no stated figure found)",
+    "[note kept private]",
     "TrendForce/TechNews articles not opened; only search summaries",
     "Powertech, KYEC, JCET, Tongfu, Hana Micron, Nepes CPO capability unverified",
     "Intel CPO packaging unverified",
@@ -13896,7 +13087,7 @@
    ],
    "not_checked": [
     "Which laser makers actually coat in-house vs outsource",
-    "Market caps for all makers",
+    "[note kept private]",
     "Facet-coating capacity by maker",
     "Chinese, Korean, Taiwanese laser makers (e.g. Accelink, Hisense, Photon Chip) and coating services",
     "Oxford Instruments, Optorun, Shincron, Evatec facet-specific products",
@@ -14226,7 +13417,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity by maker",
     "Revenue share of niche for each maker",
     "Korean, Taiwanese, Indian makers",
@@ -14499,8 +13690,8 @@
     "Indium-specific vessel volumes and prices",
     "Shin-Etsu, Toyo Tanso, Tokai Carbon, Heraeus indium-grade product lines (carried from map, unconfirmed)",
     "Capacity and expansion announcements",
-    "Chinese and Korean small-cap quartzware and graphite makers",
-    "Market caps for makers",
+    "[note kept private]",
+    "[note kept private]",
     "AXT pBN revenue share"
    ],
    "web_searches_used": 1,
@@ -14892,7 +14083,7 @@
    "makers_note": "unused",
    "not_checked": [
     "Samco backlog and order figures original source (only map record; web search budget of 1 used and did not return it)",
-    "Market caps for all makers (no stated market-cap source found)",
+    "[note kept private]",
     "Oxford Instruments, SPTS, Plasma-Therm, ULVAC, SENTECH, Corial, Trion InP product specifics and shipments",
     "Chinese vendors' (Naura, AMEC, others) use on InP lines",
     "Etch-tool lead times and prices",
@@ -15202,7 +14393,7 @@
    ],
    "not_checked": [
     "Web search budget unused: no non-US makers beyond Fujikin/Nippon Sanso/SAES (e.g. China, Korea, Taiwan, India valve and cylinder makers) searched",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Capacity, expansions, lead times, pricing and shortage evidence not found",
     "Pall, SAES, Nippon Sanso entries are from own knowledge, unverified",
     "Demand growth through 2030 unknown",
@@ -15400,15 +14591,7 @@
      "makes": "Electronic-grade TMA, TMGa, TMIn and other MO sources (reportedly integrated from alkyl), TMIn about 5 t/yr",
      "exchange": "SZSE ChiNext",
      "ticker": "300346",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260623230148911234920",
-       "says": "Nata TMIn capacity 5 t/yr, high-purity grade about 2 t/yr (from parent record, attribution uncertain)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-06-23"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -15509,7 +14692,7 @@
    ],
    "not_checked": [
     "Capacity and expansions by maker (no primary sources found)",
-    "Market caps for all makers (none from a permitted source found)",
+    "[note kept private]",
     "Native-language search for Chinese, Japanese and Korean alkyl makers (budget of 1 web search used on an English query)",
     "Whether Tosoh Finechem, Merck and Lanxess actually supply electronics-grade alkyl",
     "Other makers such as Gulbrandsen, Dockweiler, UP Chemical and Sasol: not verified",
@@ -15961,7 +15144,7 @@
    "qualified_count": "1 confirmed contract maker (Fabrinet); 4 EMS candidates unconfirmed",
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps for all makers (no stated source found)",
+    "[note kept private]",
     "Unit capacity by maker",
     "Asian EMS makers (Foxconn Interconnect, Luxshare, Sercomm, Cal-Comp) and Chinese or Taiwanese contract assemblers",
     "Jabil, Sanmina, Celestica, Benchmark volume optical programs",
@@ -16238,7 +15421,7 @@
    ],
    "not_checked": [
     "Capacity, lead times and pricing",
-    "Market caps for all makers",
+    "[note kept private]",
     "Tokyo Electron, Tokyo Seimitsu, Cascade Microtech/FormFactor-adjacent Japanese and Chinese probe makers",
     "Chroma and MPI photonics products unconfirmed",
     "Only 1 web search used; SEC phrase searches returned mostly FormFactor"
@@ -16657,7 +15840,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (not searched)",
+    "[note kept private]",
     "Chinese, Korean and Indian ICP-MS/GC makers (e.g. Skyray, Focused Photonics, Hexin) not confirmed",
     "Spectris corporate status after 2025 takeover offers",
     "Demand growth, capacity, expansions, shortage and pricing evidence: none found",
@@ -16858,7 +16041,7 @@
     "SEC full-text search (4 phrasings, cue make and none) returned zero hits",
     "Only 1 web search used; no dedicated indium zone refiner vendor was verified",
     "Japanese, Chinese and Korean-language searches for refiner equipment suppliers (Dowa, Korea Zinc, Chinese refiners) not done",
-    "No market caps looked up",
+    "[note kept private]",
     "Capacity, lead times and expansion data not found"
    ],
    "web_searches_used": 1,
@@ -17168,8 +16351,8 @@
    ],
    "not_checked": [
     "Only one web search used; Kobelco, Linton, Cyberstar and Sumitomo/AXT in-house furnace building not verified",
-    "Chinese furnace builders (e.g. Jingsheng Mechanical & Electrical 300316.SZ, others) not checked for InP VGF",
-    "Market caps not found for any maker",
+    "[note kept private]",
+    "[note kept private]",
     "Capacity, lead times, prices, expansions not found",
     "SEC full-text search returned no filers describing VGF furnaces or high-pressure vessels for crystal growth",
     "Freiberger VGF installation vendor not confirmed",
@@ -17521,9 +16704,9 @@
    ],
    "not_checked": [
     "No primary-source read; SEC phrase searches (isostatic graphite, high purity graphite, buy cue) returned no relevant filers",
-    "Market caps for all makers",
+    "[note kept private]",
     "Revenue share of hot-zone products per maker",
-    "Small-cap Japanese, Korean, Taiwanese graphite machiners not searched",
+    "[note kept private]",
     "Capacity by maker and 2024-2026 expansions beyond relayed Mersen, SGL (2019), Toyo Tanso plans",
     "Price increases, allocation and shortage evidence",
     "Chengdu Carbon listing status",
@@ -18183,10 +17366,10 @@
    "not_checked": [
     "Only 1 web search (overview); no Japanese, Chinese or Korean searches",
     "SEC full-text search found no filer describing graphite hot-zone parts; makers are mostly foreign",
-    "No market caps from permitted sources; all null",
+    "[note kept private]",
     "Per-maker current capacity, lead times, prices unverified",
     "Which graphite vendor AXT, Sumitomo Electric, JX or Chinese InP growers use",
-    "Calcarb ownership, Hunan Boyun relevance to InP/GaAs, Korean/Taiwanese/Indian small caps",
+    "[note kept private]",
     "Furnace OEM in-house graphite (PVA TePla, Kobelco)"
    ],
    "web_searches_used": 1,
@@ -18240,19 +17423,7 @@
      "is_terminal": false
     },
     "priority": "low",
-    "shortage_evidence": [
-     {
-      "claim": "No shortage of refining equipment found. USGS 2026 summary says ITO-scrap indium recovery is concentrated in Japan and Korea and reports a 72% drop in unwrought indium exports from China Sep 2024 to Sep 2025.",
-      "source": {
-       "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf",
-       "says": "Indium is most commonly recovered from ITO scrap in Japan and Korea; Chinese export restrictions on indium",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
     "cross_links": [
      {
       "chain": "optical",
@@ -18372,7 +17543,7 @@
    "not_checked": [
     "Individual ITO recycler tonnage and expansion plans",
     "Equipment vendors for indium lines (none named in SEC filings)",
-    "Market caps of makers",
+    "[note kept private]",
     "Asian-language searches (budget of 1 search used)"
    ],
    "web_searches_used": 1,
@@ -18393,7 +17564,7 @@
     "capacity": {
      "value": "Unknown. No ITO target or scrap tonnage found.",
      "class": "unknown",
-     "basis": "No filing or readable source gave tonnage. SCI Engineered Materials (SCIA) describes ITO targets of [withheld] density and rotatable targets up to [withheld], but gives no capacity.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/830616/000110465926119901/scia-20260930x10q.htm",
@@ -18642,7 +17813,7 @@
    ],
    "not_checked": [
     "Web budget (1 search) used on a general market query; it returned only paywalled report listings.",
-    "Tickers and maker status for the Chinese listed firms (Longhua, Oulai, Asia Material, Vital Materials) were not verified and have no market cap.",
+    "[note kept private]",
     "No tonnage, expansion, pricing or lead-time data found for ITO scrap.",
     "SEC search for suppliers named by buyers (--cue buy) returned zero hits.",
     "Korean (Samsung Corning, LT Metal, Hyundai) and Taiwanese ITO target makers not researched.",
@@ -18948,7 +18119,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for Horiba, Fujikin, Lintec, Naura, MKS, UCTT, ICHR, CVV not retrieved",
+    "[note kept private]",
     "Other Japanese/Korean/Taiwan/Chinese valve and MFC makers (Kitz SCT, Tokyo Keiso, Kofloc, Proterial, GST, Hanwha-type panel builders)",
     "MOCVD revenue share per maker",
     "Capacity, lead times and expansion data",
@@ -19523,7 +18694,7 @@
     }
    ],
    "not_checked": [
-    "Maker market caps not looked up",
+    "[note kept private]",
     "No evidence on MOCVD-specific share of any maker's revenue",
     "Capacity, expansions, pricing power not found",
     "Only one web search used; Japanese, Korean and Chinese-language sources not searched",
@@ -19972,9 +19143,9 @@
    ],
    "not_checked": [
     "Chinese domestic dry pump and abatement makers (STAR/ChiNext) not identified",
-    "Taiwan small caps not identified",
+    "[note kept private]",
     "Kanken Techno ownership and listing, Japan Pionics ownership, Pfeiffer delisting, Leybold ownership not verified",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Capacity, pricing, lead times and shortage data",
     "Dry-bed adsorption media suppliers",
     "SEC full-text search found no filer that makes this product (several phrasings), and no customer naming a supplier",
@@ -20250,7 +19421,7 @@
    ],
    "not_checked": [
     "Capacity, expansion and price data",
-    "Market caps for all publics",
+    "[note kept private]",
     "Whether Kennametal, Shin-Etsu, Momentive and Veeco really make pBN (not verified)",
     "Japanese/Korean/Chinese listed makers (Ferrotec, Mitsubishi Chemical, Tokuyama, Denka not confirmed)",
     "Cross-links not examined beyond graphite nodes"
@@ -20483,7 +19654,7 @@
    ],
    "not_checked": [
     "Named makers of vacuum sublimation or zone-refining furnaces for P and As, not found in the single allowed web search",
-    "Market caps for the listed names",
+    "[note kept private]",
     "Capacity and expansion figures for quartz tubing or pBN ware",
     "Japanese, Chinese and Korean listed furnace and quartz makers"
    ],
@@ -20725,7 +19896,7 @@
    ],
    "not_checked": [
     "Equipment vendors for CIP presses and graphitization furnaces were not verified from any source",
-    "Market caps not found",
+    "[note kept private]",
     "Chinese press/furnace builders",
     "Demand growth and lead times",
     "Only one web search allowed; SEC search found no equipment-maker disclosures"
@@ -20742,7 +19913,7 @@
      "inp-polycrystal-synthesis"
     ],
     "product": "Red (or yellow/white) elemental phosphorus at 6N to 7N purity (99.9999% to 99.99999%), supplied as lumps/pieces of roughly 2-10 mm or small ingots, sealed under inert gas and low in oxide, moisture, arsenic, sulfur and metals, used to synthesise stoichiometric InP polycrystal.",
-    "explain": "Indium phosphide (InP) is the chip material for the lasers and modulators inside 400G/800G/1.6T optical transceivers. To make InP crystals, fabs first combine indium metal and phosphorus in a sealed high-pressure furnace to make a polycrystalline InP charge, which is then melted and grown into a single-crystal boule by VGF or LEC. The phosphorus must be extremely pure because impurities carry into the crystal and spoil the laser or detector chips. The raw material is yellow phosphorus made in electric furnaces from phosphate rock, then converted to red phosphorus and repeatedly distilled, sublimed and handled in clean conditions to reach 6N-7N. The market is small (tens of tons), and per a Chinese brokerage report (not verified here) Japanese firms Nippon Chemical Industrial and RASA hold over 80% of it. It is hard because purification and packaging need very clean handling, qualification by each substrate maker takes months, and few suppliers exist. Evidence in this pass is thin: SEC filings only confirm AXT depends on limited phosphorus suppliers, and most maker detail comes from one web search of Chinese-language reports (hypothesis class).",
+    "explain": "[note kept private]",
     "demand_growth_2030": {
      "value": "Unknown as a number; demand tracks InP substrate and polycrystal volumes, which industry reports describe as growing sharply with AI optics. A 2026 market report (secondary, unverified) sizes InP polycrystal at about USD 112M in 2025 (6N ~USD 82M, 7N ~USD 30M).",
      "class": "hypothesis",
@@ -20768,29 +19939,13 @@
      "value": "Unknown. A Chinese report claims one domestic producer (Caijian Technology) reached 30 t/yr of 7N output; global total not found.",
      "class": "hypothesis",
      "basis": "Single secondary snippet from the web search; not opened.",
-     "sources": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Chinese-language article on widening high-purity red phosphorus supply gap and phosphorus chemical firms entering; Japanese firms reported to hold over 80% share; Caijian said to have 30 t of 7N mass production.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Each InP substrate maker or polycrystal synthesiser qualifies lots by impurity analysis (GDMS/ICP-MS), then by crystal yield and carrier concentration in test growths. Requires packaging under inert gas to avoid oxide and moisture. Details not found in primary sources.",
      "lead_time": "Reported trade-press lead time of about 3 months for domestic Chinese 6N (hypothesis); qualification of new suppliers reportedly takes months; Chinese phosphorus producers in Hubei and Guizhou reportedly passed InP substrate-maker validation in pilot production.",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://www.cls.cn/detail/2434507",
-       "says": "Search snippet: Hubei and Guizhou phosphorus producers entered pilot production and passed InP substrate maker validation; Japanese firms tightened quotas for China in 2026.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -20826,48 +19981,10 @@
        "date": "2026-08-13"
       },
       "class": "verified"
-     },
-     {
-      "claim": "Chinese article claims 7N imported red phosphorus rose from about 40,000 to over 220,000 yuan/t since early 2024 and domestic 6N from 86,000 to over 150,000 yuan/t; Japanese quota tightening for China.",
-      "source": {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "High-purity red phosphorus supply-demand gap widens; phosphorus chemical firms race in (price figures per search snippet, secondary).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      },
-      "class": "hypothesis"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Suppliers (Japanese duopoly per Chinese reports) appear to hold pricing power; prices reportedly several-fold higher since 2024. Unverified.",
-      "source": {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Price rise and supply gap claims for high-purity red phosphorus.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     }
-    ],
-    "expansions": [
-     {
-      "company": "Chinese phosphorus chemical producers (Hubei, Guizhou; incl. Caijian Technology, Weidun, Guangdong Xiandao, Xingfa per article)",
-      "what": "Entry into 6N/7N red phosphorus, pilot and mass production",
-      "source": {
-       "url": "https://www.cls.cn/detail/2434507",
-       "says": "Hubei and Guizhou phosphorus producers in pilot production, passed InP substrate maker validation (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      "status": "unknown",
-      "capacity_added": "Caijian reportedly 30 t 7N",
-      "timing": "2025-2026"
-     }
-    ],
+    "pricing_power": [],
+    "expansions": [],
     "priority": "medium",
     "terminal": {
      "is_terminal": false
@@ -20912,15 +20029,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Reported as global leader in high-purity red phosphorus with RASA; Japanese firms over 80% share (snippet, secondary).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "position": "Leader",
      "product_revenue_share": "unknown",
@@ -20934,15 +20043,7 @@
      "exchange": "TSE",
      "ticker": "4022 (unverified from memory)",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Named as second major Japanese supplier (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null,
      "product_revenue_share": "unknown"
@@ -20955,15 +20056,7 @@
      "exchange": "SSE",
      "country": "China",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Xingfa named among Chinese firms with breakthroughs in 6N/7N lines (snippet).",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -20972,15 +20065,7 @@
      "makes": "7N red phosphorus, reportedly 30 t mass production",
      "country": "China",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Reported 30 t of 7N mass production (snippet); listing status not established.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "market_cap_usd": null
     },
@@ -20990,15 +20075,7 @@
      "makes": "6N/7N red phosphorus lines (reported breakthroughs)",
      "country": "China",
      "new_to_engine": true,
-     "evidence": [
-      {
-       "url": "https://www.stcn.com/article/detail/4036370.html",
-       "says": "Named in snippet as making breakthroughs; identities and listing unverified.",
-       "class": "hypothesis",
-       "source_type": "trade_press",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -21068,7 +20145,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers (not searched)",
+    "[note kept private]",
     "Global capacity by maker",
     "Primary-source confirmation of the Nippon Chemical Industrial/RASA duopoly and RASA ticker",
     "Listing status of Caijian, Weidun, Guangdong Xiandao",
@@ -21392,7 +20469,7 @@
    ],
    "not_checked": [
     "Only 1 web search allowed; most non-AXT makers unverified",
-    "AXT market cap not found (null)",
+    "[note kept private]",
     "Japanese, Korean, Taiwanese and Chinese listed pBN makers (e.g. Denka, Shin-Etsu pBN lines, Sumitomo Electric, Sino-Nitride type firms) not confirmed",
     "B2O3 encapsulant makers not identified",
     "No capacity, price or lead-time data",
@@ -21657,8 +20734,8 @@
     "SEC searches returned zero hits for every phrasing",
     "Only one web search used",
     "Carbon felt makers (e.g. Calcarb, Kureha, Nippon Carbon, Carbon-Carbon Advanced Technologies) not verified",
-    "Market caps not looked up",
-    "Chinese and Korean small caps not searched",
+    "[note kept private]",
+    "[note kept private]",
     "Capacity and pricing figures unknown"
    ],
    "web_searches_used": 1,
@@ -21986,7 +21063,7 @@
     }
    ],
    "not_checked": [
-    "Maker market caps and revenue shares not found",
+    "[note kept private]",
     "Chinese and Korean small makers (e.g. LOT Vacuum, Milaebo, domestic Chinese dry pump firms) not verified",
     "Capacity, lead times, prices and expansions not found",
     "Only 1 web search used; SEC full text gave no maker filings"
@@ -22215,7 +21292,7 @@
     "Kobe Steel large CIP capability not verified",
     "Japanese graphite makers' in-house presses not verified",
     "Chinese large CIP makers (Taiyuan, Erzhong, AVIC) not verified",
-    "Market caps not researched",
+    "[note kept private]",
     "Capacity, lead times and pricing not found",
     "Only 1 web search used; SEC found only SCIA, a small CIP user, not a maker"
    ],
@@ -22446,7 +21523,7 @@
     "Primary-source pressure/temperature specification of InP synthesis vessels",
     "Actual vessel fabricators used by PVA TePla and other furnace makers",
     "Chinese, Korean, Indian vessel and quartz makers",
-    "Market caps for any public makers",
+    "[note kept private]",
     "Capacity, lead times, shortage or pricing evidence",
     "Only 1 web search used; SEC phrase searches returned almost no direct hits"
    ],
@@ -22974,7 +22051,7 @@
    ],
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps for all public makers (none found from permitted sources)",
+    "[note kept private]",
     "Whether Shin-Etsu, Sumitomo Electric, Mitsubishi Chemical, Hankook Carbon, Kennametal actually sell pBN or graphite hot-zone parts (memory only)",
     "Global pBN and isostatic graphite capacity and expansion announcements",
     "pBN or graphite share of AXT or any maker revenue",
@@ -23224,9 +22301,9 @@
     },
     {
      "name": "EMCORE Corp",
-     "status": "public",
-     "ticker": "EMKR",
-     "exchange": "Nasdaq",
+     "status": "acquired",
+     "ticker": null,
+     "exchange": null,
      "country": "US",
      "cik": "0000808326",
      "sec_filer": true,
@@ -23242,6 +22319,9 @@
        "date": "2024-08-14",
        "source_type": "sec_filing"
       }
+     ],
+     "former_tickers": [
+      "EMKR"
      ]
     },
     {
@@ -23324,7 +22404,7 @@
    ],
    "not_checked": [
     "Volume of TFLN shipments for data centers",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Chinese TFLN makers (e.g. Zhongke/Nanjing-based) and Japanese thin-film programs of Sumitomo Osaka Cement, Fujitsu, NTT",
     "Soitec LNOI status",
     "Capacity numbers and prices",
@@ -23358,15 +22438,7 @@
      "value": "Unit demand tracks 800G/1.6T/3.2T optical port shipments; each 8-lane 800G module needs about 8 TIA channels and 8 driver channels, 1.6T about 8 at 200G/lane. No sourced figure for TIA/driver units found; growth likely multiples of 2025 but unquantified.",
      "class": "hypothesis",
      "basis": "Inferred from transceiver demand (parent node) and per-module channel count from engineering knowledge; the web search found only that MACOM calls 200G/lane products a growth driver. Offsetting: integration into DSPs (LPO/CPO) lowers standalone content.",
-     "sources": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Chinese-language analysis: bottleneck spreading from lasers to electrical chips including DSPs, TIAs and drivers; AAOI cites DSP and TIA supply for 800G/1.6T as a challenge; MACOM says 200G/lane is a data-center growth driver.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. Not disclosed by any maker; output is limited by SiGe BiCMOS wafer starts at foundries and by die-level test capacity.",
@@ -23391,20 +22463,7 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Reports that TIAs and drivers for 800G/1.6T modules are a supply challenge (AAOI earnings call, as relayed by Chinese-language article); lasers/InP are the bigger documented shortage.",
-      "class": "hypothesis",
-      "date": "2026",
-      "source": {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Constraint spreading from lasers to electrical chips such as DSPs, TIAs, drivers; AAOI names DSP and TIA supply as a main operational challenge.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "expansions": [],
     "cross_links": [
@@ -23508,15 +22567,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Marvell 1.6T LPO chipset combines 200G-per-lane TIAs and laser drivers (relayed by web search summary).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Broadcom",
@@ -23548,15 +22599,7 @@
      "market_cap_usd": null,
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Not confirmed; named on map record only.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Analog Devices",
@@ -23568,15 +22611,7 @@
      "market_cap_usd": null,
      "new_to_engine": true,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Named on map record only; not confirmed in this pass.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "MaxLinear",
@@ -23588,15 +22623,7 @@
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/articles/3779593",
-       "says": "Not confirmed in this pass.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     }
    ],
    "children": [
@@ -23652,7 +22679,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for all makers",
+    "[note kept private]",
     "Chinese makers (3Peak, HiSilicon, others) and Japanese/Korean/Taiwanese listed makers not identified",
     "Primary-source confirmation for Marvell, Broadcom, Semtech, ADI, MaxLinear",
     "Expansion announcements",
@@ -23821,7 +22848,7 @@
      "new_to_engine": false,
      "sec_filer": true,
      "mentions_ai": "yes",
-     "position": "Large cap, dominant datacom VCSEL maker"
+     "position": "[note kept private]"
     },
     {
      "name": "Coherent Corp.",
@@ -24111,7 +23138,7 @@
    ],
    "not_checked": [
     "Datacom-only VCSEL volumes and per-maker capacity",
-    "Market caps for all makers (none found in sources read)",
+    "[note kept private]",
     "Trumpf, Vertilite, ams OSRAM, Sanan, Ricoh, Furukawa datacom VCSEL status",
     "Hisense, Sony and Chinese VCSEL makers",
     "Web search budget of 1 used"
@@ -24427,7 +23454,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Sumitomo Electric, Freiberger and Coherent GaAs capacity and expansions",
     "Whether DOWA and Powerway currently sell GaAs wafers",
     "Chinese A-share and Taiwan listed GaAs substrate makers",
@@ -24489,21 +23516,7 @@
       "class": "hypothesis"
      }
     ],
-    "expansions": [
-     {
-      "company": "Domestic Chinese specialty-gas listed firms (Huate, Kemeite, Jinhong, Nata, Hegas, Haohua)",
-      "what": "A broker report cited by a search result says these firms plan over RMB 1bn each of investment in expansion of electronic specialty gas projects; not specific to phosphine/arsine.",
-      "source": {
-       "url": "https://pdf.dfcfw.com/pdf/H301_AP202305241587131051_1.pdf",
-       "says": "Search snippet: several Chinese gas firms planned >RMB 1bn each for electronic specialty gas expansion (2023 report).",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2023"
-      },
-      "status": "announced",
-      "class": "hypothesis"
-     }
-    ],
+    "expansions": [],
     "shortage_evidence": [],
     "pricing_power": [],
     "priority": "low",
@@ -24677,15 +23690,7 @@
      "status": "unknown",
      "makes": "Possible electronic hydride/dopant gas makers; no evidence that they make MOCVD-grade PH3/AsH3.",
      "new_to_engine": false,
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/1094132",
-       "says": "Search result lists these as Chinese listed specialty gas firms; no phosphine/arsine statement found.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low"
     },
     {
@@ -24755,11 +23760,11 @@
    ],
    "not_checked": [
     "Capacity by maker and global total",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Shortage or pricing evidence",
     "Expansion announcements specific to phosphine/arsine",
     "Whether Merck, Linde, Air Liquide, Nippon Sanso, Nippon Chemical actually sell MOCVD PH3/AsH3 (taken from map record)",
-    "Chinese, Korean, Taiwanese and Indian small caps; web search budget was 1 and returned no tonnage data",
+    "[note kept private]",
     "Product revenue share for every maker"
    ],
    "web_searches_used": 1,
@@ -24926,13 +23931,7 @@
      "listing": "SZSE:002902",
      "market_cap_usd": null,
      "corrections": "Only a trade-press snippet of sample delivery; samples are not production.",
-     "product_evidence": {
-      "url": "https://uanalyze.com.tw/articles/8331255940",
-      "says": "Mingpu has started sample delivery of ELS.",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "optical-circuit-switches",
@@ -24975,7 +23974,7 @@
      "product": "unverified",
      "listing": "Nasdaq:CVV",
      "market_cap_usd": null,
-     "corrections": "Makes custom CVD/CVI systems per 10-K; no pBN furnace mention found (boron nitride search returned nothing). $14.6M is non-affiliate market value, not market cap.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm",
       "says": "Orders for production CVI systems from an aerospace company; backlog $6.6M at 12/31/2025",
@@ -25313,13 +24312,7 @@
      "listing": "SZSE:300394",
      "market_cap_usd": null,
      "corrections": "Only a snippet of investor notes.",
-     "product_evidence": {
-      "url": "https://uanalyze.com.tw/articles/8331255940",
-      "says": "CPO FAU and ELS in delivery (snippet)",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026-08"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "cpo-optical-engines",
@@ -25610,7 +24603,7 @@
      "product": "unverified",
      "listing": "SSE STAR:688498",
      "market_cap_usd": null,
-     "corrections": "Broker report snippet only.",
+     "corrections": "[note kept private]",
      "class_corrections": []
     },
     {
@@ -25767,7 +24760,7 @@
      "product": "unverified",
      "listing": "SZSE ChiNext:300620",
      "market_cap_usd": null,
-     "corrections": "Aggregator snippet; Innolight relationship unconfirmed.",
+     "corrections": "[note kept private]",
      "class_corrections": []
     },
     {
@@ -27094,13 +26087,7 @@
      "product": "unverified",
      "listing": "SZSE:002222 (suffix .SZ is a data-vendor style; fine)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://finance.eastmoney.com/a/202603273687008773.html",
-      "says": "Magneto-optic products incl. Faraday rotators about 1% of business, small-batch",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-03-27"
-     },
+     "product_evidence": null,
      "corrections": "Small-batch only; needs annual report."
     },
     {
@@ -27562,7 +26549,7 @@
      "product": "unverified",
      "listing": "TSE:5310 (plausible, not re-checked)",
      "market_cap_usd": null,
-     "corrections": "Only evidence is an aggregator snippet; SEC full-text search returns no hits. Company is a well-known isotropic graphite maker (own knowledge, hypothesis). Needs a company site or securities report.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/special-graphite-market/companies",
       "says": "Toyo Tanso expanding SiC/TaC coated graphite capacity (snippet, unopened)",
@@ -27804,7 +26791,7 @@
      "product": "unverified",
      "listing": "BSE:832175 (unverified)",
      "market_cap_usd": null,
-     "corrections": "Aggregator snippet only; listing code not verified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/special-graphite-market",
       "says": "Chinese isostatic graphite makers (snippet)",
@@ -27898,7 +26885,7 @@
      "product": "unverified",
      "listing": "TSE Prime:6387",
      "market_cap_usd": null,
-     "corrections": "Aggregator page only; SEC search finds no Samco equipment hits. Samco is a known ICP-RIE maker (own knowledge). Revenue figure not independently verified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://financialfilings.com/companies/samco-inc/",
       "says": "Manufacturer of process equipment for semiconductor and electronic devices",
@@ -28186,13 +27173,7 @@
      "listing": "SZSE ChiNext:300346",
      "market_cap_usd": null,
      "corrections": "Snippet only, attribution uncertain; company is a known MO source maker (own knowledge). Capacity figures remain hypothesis.",
-     "product_evidence": {
-      "url": "https://caifuhao.eastmoney.com/news/20260623230148911234920",
-      "says": "TMIn capacity 5 t/yr (attribution uncertain)",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-06-23"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "optical-module-contract-manufacturing",
@@ -28257,7 +27238,7 @@
      "listing": "NYSE:FN",
      "verdict": "keep",
      "product": "confirmed",
-     "corrections": "Product confirmed by the 10-K cited (optical communications contract manufacturing). Market cap not sourced here, so null.",
+     "corrections": "[note kept private]",
      "class_corrections": [],
      "agreements": [
       {
@@ -30186,7 +29167,7 @@
      "product": "unverified",
      "listing": "KOSDAQ:083450",
      "market_cap_usd": null,
-     "corrections": "Aggregator page only; unverified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.giiresearch.com/report/qyr1873669-semiconductor-abatement-systems-global-market.html",
       "says": "Key abatement player (aggregator)",
@@ -30241,7 +29222,7 @@
      "product": "unverified",
      "listing": "NASDAQ:ADI",
      "market_cap_usd": null,
-     "corrections": "No primary source found for datacom TIAs or drivers. ADI sells Maxim-heritage high-speed optical ICs (own knowledge), but this is hypothesis only. The cited URL is an aggregator snippet.",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -30258,7 +29239,7 @@
       "source_type": "sec_filing",
       "date": "2025-11-14"
      },
-     "corrections": "Product confirmed by SEC full-text search (cue make). The 'quote' date is the filing date, which I did not re-check. No market cap stated by a source.",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -30449,7 +29430,7 @@
      "product": "refuted",
      "listing": "NASDAQ:LEDS",
      "market_cap_usd": null,
-     "corrections": "The source says 'Sensor components incorporating LED or VCSEL', so it is a sensor-component line, not datacom VCSELs. It is a micro-cap LED maker. Drop.",
+     "corrections": "[note kept private]",
      "agreements": []
     },
     {
@@ -30657,7 +29638,7 @@
      "cpo-optical-engines"
     ],
     "new_to_engine": false,
-    "why": "POET makes an optical interposer, a base plate that lets lasers and photonic chips sit together without hand alignment, aimed at external light sources for CPO. It is a micro-cap with a thesis tied to CPO adoption, and the interposer approach is unusual. Revenue is still tiny, so this is a technology option.",
+    "why": "[note kept private]",
     "constraint_evidence": "Task data: about $20M invested in transmit/receive chiplets and external light source programs. The SEC search returned no hits, so volume customers are unconfirmed (hypothesis).",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -30678,7 +29659,7 @@
      "photonics-soi-wafers"
     ],
     "new_to_engine": false,
-    "why": "Photonics-SOI wafers are the silicon base that silicon photonics chips are built on, and Soitec is the near-sole source (about 95% per a UBS estimate via press). GlobalFoundries names Soitec its primary 300mm SOI supplier. Soitec says 2027 capacity is already reserved. Photonics SOI was above $100M in FY2026, so it is a growing but not yet dominant slice.",
+    "why": "[note kept private]",
     "constraint_evidence": "Soitec 2027 capacity pre-booked (Chinese press quoting executives, hypothesis); GlobalFoundries naming Soitec primary supplier is marked verified in the task data. Licensee NSIG and Shin-Etsu are alternatives but photonics volume is unconfirmed.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
@@ -30785,7 +29766,7 @@
      "optical-circuit-switches"
     ],
     "new_to_engine": true,
-    "why": "A micro-cap that says it is developing optical circuit switches, which steer light between racks with mirrors and no electronics. The bigger OCS makers are Lumentum and Coherent, so this is a long shot.",
+    "why": "[note kept private]",
     "constraint_evidence": "Development stage; no OCS revenue stated. SEC search returned nothing, so this rests on the task input.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -30805,7 +29786,7 @@
      "siph-wafer-test"
     ],
     "new_to_engine": false,
-    "why": "Makes the probers and probe cards that test silicon photonics chips on the wafer before packaging. It acquired Keystone Photonics in Dec 2025 and is working with Advantest on photonics test. CPO revenue is running above plan per the map record. Photonics is a modest share of a broader probe card business, so it is a mid-cap option.",
+    "why": "[note kept private]",
     "constraint_evidence": "Task data lists it as confirmed for optical probing; CPO revenue above plan is from the map record and unverified here. Teradyne and ficonTEC are competitors.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
@@ -30820,7 +29801,7 @@
   "rejected": [
    {
     "name": "Coherent, Lumentum, Broadcom, Marvell, Nvidia, TSMC, Corning",
-    "why": "Large caps where this part, while important, is not a single-name lever, or already covered elsewhere in the engine."
+    "why": "[note kept private]"
    },
    {
     "name": "Fabrinet",
@@ -30852,7 +29833,7 @@
    },
    {
     "name": "Chinese module makers (Innolight, Eoptolink, Accelink, HGTech, Hisense)",
-    "why": "Buyers and assemblers of the constrained parts, not makers of them. Large caps."
+    "why": "[note kept private]"
    },
    {
     "name": "Entegris, Ultra Clean, Ichor, MKS, Fujikin, Edwards, Ebara, Agilent, Thermo",
@@ -30875,7 +29856,7 @@
    "Small listed names with a single-vendor position are rare: Aehr (merchant wafer-level photonics burn-in) and Soitec (photonics SOI) stand out. Eulitha (Talbot lithography) is private with its backlog full to mid-2028.",
    "Surprise: Lumentum agreed to combine with Marvell (Nov 2026) per task data, which merges the main merchant EML/CW laser source with a DSP/SiPh house. Treat Lumentum and Marvell as one supply decision.",
    "Equipment is demand-pulled, not short: Aehr, Veeco IBD, FormFactor and Samco show orders rising, but no documented tool shortages except die-bond/alignment lead times of 3-4 months.",
-   "The SEC full-text search has poor reach for foreign small caps (Aehr, POET and UTStarcom returned no hits for photonics phrases), so most evidence for candidates here is the task data, not primary reads. Most strengths are therefore moderate or weak; no market caps were sourced."
+   "[note kept private]"
   ],
   "private_watch": [
    {

@@ -1,0 +1,407 @@
+{
+ "note": "[note kept private]",
+ "nodes": {
+  "hot-gas-path-repair": {
+   "makers": [
+    {
+     "name": "Siemens Energy service network",
+     "label": "Siemens Energy and Mitsubishi Heavy Industries service networks",
+     "split_from": "Siemens Energy and Mitsubishi Heavy Industries service networks",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "Mitsubishi Heavy Industries (Mitsubishi Power)",
+     "label": "Siemens Energy and Mitsubishi Heavy Industries service networks",
+     "split_from": "Siemens Energy and Mitsubishi Heavy Industries service networks",
+     "why": "[note kept private]"
+    },
+    {
+     "name": "Ebara (Elliott)",
+     "label": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "split_from": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "6361",
+     "exchange": "TSE",
+     "listing_check": "TSE:6361 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "IHI",
+     "label": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "split_from": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "7013",
+     "exchange": "TSE",
+     "listing_check": "TSE:7013 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Kawasaki Heavy Industries",
+     "label": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "split_from": "Ebara (Elliott), IHI, Kawasaki Heavy",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Japan",
+     "ticker": "7012",
+     "exchange": "TSE",
+     "listing_check": "TSE:7012 as the composite research row gave it [hypothesis]"
+    }
+   ]
+  },
+  "hot-section-airfoils": {
+   "makers": [
+    {
+     "name": "GE Vernova",
+     "label": "GE Vernova / GE Aerospace (in-house and Avio Aero)",
+     "split_from": "GE Vernova / GE Aerospace (in-house and Avio Aero)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1996810",
+     "ticker": "GEV",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1996810 (GE Vernova Inc.) NYSE:GEV [verified]"
+    },
+    {
+     "name": "GE Aerospace (Avio Aero)",
+     "label": "GE Vernova / GE Aerospace (in-house and Avio Aero)",
+     "split_from": "GE Vernova / GE Aerospace (in-house and Avio Aero)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "40545",
+     "ticker": "GE",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 40545 (GENERAL ELECTRIC CO) NYSE:GE [verified]"
+    },
+    {
+     "name": "Doosan Enerbility (in-house)",
+     "label": "Doosan Enerbility (in-house) and HD Hyundai Marine Engine",
+     "split_from": "Doosan Enerbility (in-house) and HD Hyundai Marine Engine",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "034020",
+     "exchange": "KRX",
+     "listing_check": "KRX:034020 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "HD Hyundai Marine Engine",
+     "label": "Doosan Enerbility (in-house) and HD Hyundai Marine Engine",
+     "split_from": "Doosan Enerbility (in-house) and HD Hyundai Marine Engine",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "071970 (unverified)",
+     "exchange": "KRX",
+     "listing_check": "KRX:071970 as the composite research row gave it; not checked against the exchange [hypothesis]"
+    }
+   ]
+  },
+  "heavy-rare-earth-separation-yttrium": {
+   "makers": [
+    {
+     "name": "Solvay",
+     "label": "Solvay / Syensqo (La Rochelle)",
+     "split_from": "Solvay / Syensqo (La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SOLB",
+     "exchange": "Euronext Brussels",
+     "listing_check": "Euronext Brussels:SOLB as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Syensqo",
+     "label": "Solvay / Syensqo (La Rochelle)",
+     "split_from": "Solvay / Syensqo (La Rochelle)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Belgium",
+     "ticker": "SYENS",
+     "exchange": "Euronext Brussels"
+    }
+   ]
+  },
+  "hrsg": {
+   "makers": [
+    {
+     "name": "Harbin Electric",
+     "label": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "split_from": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "1133",
+     "exchange": "HKEX",
+     "listing_check": "Harbin Electric HKEX:1133, as the verifier gave it [hypothesis]"
+    },
+    {
+     "name": "Dongfang Electric",
+     "label": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "split_from": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "600875 / 1072",
+     "exchange": "SSE / HKEX",
+     "listing_check": "Dongfang Electric SSE:600875 and HKEX:1072, as the verifier gave them [hypothesis]"
+    },
+    {
+     "name": "Shanghai Electric",
+     "label": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "split_from": "Harbin Electric / Dongfang Electric / Shanghai Electric",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "601727 / 2727",
+     "exchange": "SSE / HKEX",
+     "listing_check": "Shanghai Electric SSE:601727 and HKEX:2727, as the verifier gave them [hypothesis]"
+    }
+   ]
+  },
+  "recip-gas-gensets": {
+   "makers": [
+    {
+     "name": "Capstone Energy Plus",
+     "label": "Capstone Energy Plus; Tecogen",
+     "split_from": "Capstone Energy Plus; Tecogen",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1009759",
+     "ticker": "CEPL",
+     "exchange": "Nasdaq",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1009759 (Capstone Energy Plus, Inc.) Nasdaq:CEPL [verified]"
+    },
+    {
+     "name": "Tecogen",
+     "label": "Capstone Energy Plus; Tecogen",
+     "split_from": "Capstone Energy Plus; Tecogen",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "US",
+     "cik": "1537435",
+     "ticker": "TGEN",
+     "exchange": "NYSE",
+     "sec_filer": true,
+     "listing_check": "SEC company_tickers_exchange.json gives CIK 1537435 (TECOGEN INC.) NYSE:TGEN [verified]"
+    }
+   ]
+  },
+  "ceramic-crucibles-and-liquid-metal-bath": {
+   "makers": [
+    {
+     "name": "Puyang Refractories",
+     "label": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "split_from": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "002225",
+     "exchange": "SZSE",
+     "listing_check": "SZSE:002225 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Beijing Lier",
+     "label": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "split_from": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "China",
+     "ticker": "002392",
+     "exchange": "SZSE",
+     "listing_check": "SZSE:002392 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Chosun Refractories",
+     "label": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "split_from": "Puyang Refractories / Beijing Lier / Chosun Refractories",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "South Korea",
+     "ticker": "000480",
+     "exchange": "KRX",
+     "listing_check": "KRX:000480 as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "ALD Vacuum Technologies (AMG)",
+     "label": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "split_from": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "why": "[note kept private]",
+     "status": "subsidiary",
+     "parent": "AMG Critical Materials (Euronext Amsterdam:AMG)",
+     "ticker": "AMG",
+     "exchange": "Euronext Amsterdam",
+     "listing_check": "Euronext Amsterdam:AMG as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Retech (SECO/WARWICK)",
+     "label": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "split_from": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "why": "[note kept private]",
+     "status": "subsidiary",
+     "parent": "SECO/WARWICK S.A. (WSE:SWG)",
+     "ticker": "SWG",
+     "exchange": "WSE",
+     "listing_check": "WSE:SWG as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "PVA TePla",
+     "label": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "split_from": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "why": "[note kept private]",
+     "status": "public",
+     "country": "Germany",
+     "ticker": "TPE",
+     "exchange": "Xetra",
+     "listing_check": "Xetra:TPE as the composite research row gave it [hypothesis]"
+    },
+    {
+     "name": "Consarc",
+     "label": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "split_from": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "why": "[note kept private]",
+     "status": "unknown"
+    },
+    {
+     "name": "Centorr",
+     "label": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "split_from": "Furnace builders for LMC systems (ALD/AMG, Retech/SECO-WARWICK, PVA TePla, Consarc, Centorr)",
+     "why": "[note kept private]",
+     "status": "unknown"
+    }
+   ]
+  },
+  "airfoil-machining": {
+   "makers": [
+    {
+     "name": "PCC Airfoils (Precision Castparts)",
+     "cik": "0001067983",
+     "cik_basis": "same issuer as another row: its name is that of the row 'PCC Airfoils (Precision Castparts Corp.)' (gas-turbines/hot-section-airfoils), which carries CIK 1067983"
+    }
+   ]
+  },
+  "cmc-components": {
+   "makers": [
+    {
+     "name": "Precision Castparts (PCC)",
+     "cik": "0001067983",
+     "cik_basis": "same issuer as another row: it names the same companies as the row 'Precision Castparts (PCC), subsidiary of Berkshire Hathaway' (aero-engines/cmc-components), which carries CIK 1067983"
+    }
+   ]
+  },
+  "compressor-airfoils": {
+   "makers": [
+    {
+     "name": "PCC (Precision Castparts)",
+     "cik": "0001067983",
+     "cik_basis": "same issuer as another row: it names the same companies as the row 'Precision Castparts (PCC), subsidiary of Berkshire Hathaway' (aero-engines/cmc-components), which carries CIK 1067983"
+    }
+   ]
+  },
+  "core-die-machining-equipment": {
+   "makers": [
+    {
+     "name": "Fanuc (Robocut wire EDM)",
+     "cik": "0001446596",
+     "cik_basis": "same issuer as another row: its research listing TSE:6954 is a home listing of CIK 1446596 named on another row of the issuer"
+    }
+   ]
+  },
+  "load-cells-strain-gauges": {
+   "makers": [
+    {
+     "name": "MinebeaMitsumi (Minebea Intec)",
+     "cik": "0001034983",
+     "cik_basis": "same issuer as another row: its research listing TSE:6479 is a home listing of CIK 1034983 named on another row of the issuer"
+    }
+   ]
+  },
+  "mcraly-bond-coats": {
+   "makers": [
+    {
+     "name": "Curtiss-Wright Surface Technologies (Sermatech)",
+     "cik": "0000026324",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Curtiss-Wright Surface Technologies' (gas-turbines/thermal-spray-equipment), which carries CIK 26324"
+    },
+    {
+     "name": "Linde Advanced Material Technologies (formerly Praxair Surface Technologies)",
+     "label": "Linde Advanced Material Technologies (ex Praxair Surface Technologies)",
+     "split_from": "Linde Advanced Material Technologies (ex Praxair Surface Technologies)",
+     "verdict": "keep_flagged"
+    }
+   ]
+  },
+  "ndt-ct-inspection": {
+   "makers": [
+    {
+     "name": "Waygate Technologies (Baker Hughes)",
+     "cik": "0001701605",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Waygate Technologies (Baker Hughes)' (aero-engines/ct-inspection-cores), which carries CIK 1701605"
+    }
+   ]
+  },
+  "seamless-rolled-rings": {
+   "makers": [
+    {
+     "name": "Precision Castparts Corp. (incl. Carlton Forge Works)",
+     "cik": "0001067983",
+     "cik_basis": "same issuer as another row: it names the company of the row 'Precision Castparts (PCC), subsidiary of Berkshire Hathaway' (aero-engines/cmc-components), which carries CIK 1067983"
+    }
+   ]
+  },
+  "sic-substrates": {
+   "makers": [
+    {
+     "name": "Soitec (SmartSiC)",
+     "cik": "0001445214",
+     "cik_basis": "same issuer as another row: its research listing Euronext Paris:SOI is a home listing of CIK 1445214 named on another row of the issuer"
+    }
+   ]
+  },
+  "tbc-specialty-coatings": {
+   "makers": [
+    {
+     "name": "Linde Advanced Material Technologies (Praxair Surface Technologies)",
+     "cik": "0001707925",
+     "cik_basis": "same issuer as another row: its name is that of the row 'Linde Advanced Material Technologies (Praxair Surface Technologies)' (gas-turbines/thermal-spray-equipment), which carries CIK 1707925"
+    }
+   ]
+  },
+  "turbogenerator": {
+   "makers": [
+    {
+     "name": "Hitachi (Hitachi Mitsubishi / Hitachi Energy not generators)",
+     "cik": "0000047710",
+     "cik_basis": "same issuer as another row: its research listing TSE:6501 is a home listing of CIK 47710 named on another row of the issuer"
+    }
+   ]
+  },
+  "ceramic-cores-shell": {
+   "makers": [
+    {
+     "name": "PCC Airfoils (captive)",
+     "label": "Precision Castparts (PCC)",
+     "split_from": "Precision Castparts (PCC)",
+     "verdict": "keep_flagged"
+    }
+   ]
+  },
+  "rotor-wheels-discs-shafts": {
+   "makers": [
+    {
+     "name": "PCC (Wyman-Gordon / PCC Forged Products)",
+     "label": "PCC Wyman-Gordon (Precision Castparts)",
+     "split_from": "PCC Wyman-Gordon (Precision Castparts)",
+     "verdict": "keep"
+    }
+   ]
+  }
+ }
+}

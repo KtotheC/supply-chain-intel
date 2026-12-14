@@ -357,7 +357,7 @@ def report():
     """research/discovery/candidates.md from the public copy of each record; the full report goes under private/."""
     recs = load()
     p = report_path(); os.makedirs(os.path.dirname(p), exist_ok=True)
-    licensing.write_text_split(p, _report_text(recs), _report_text([licensing.scrub(r) for r in recs]))
+    licensing.write_text_split(p, _report_text(recs), _report_text(licensing.public_copy(recs)))    # the tracked copy's records
     return p
 
 def _report_text(recs):

@@ -67,6 +67,7 @@ Out:   sectors/<sector>/data/valuation.json (public view); private/sectors/<sect
 import argparse, bisect, datetime, json, os, sys
 from engine import config
 from engine.ingestion.sec.http import fetch
+from engine.ingestion.sec import identity as ID
 from engine.ingestion import market_data
 from engine.ingestion.market_data import licensing
 from engine.valuation import structural
@@ -598,7 +599,7 @@ def main(argv=None):
     valued = []   # tickers valued in this run (refresh.py records state from them)
     try:
         for c in D_:
-            t = (c.get("tickers") or [""])[0]
+            t = ID.quote_ticker(c) or ""      # the equity ticker only: never a debt, preferred, warrant or unknown-type line
             if not t or (want and t.upper() not in want): continue
             try:
                 prices = prov.history(t, start)

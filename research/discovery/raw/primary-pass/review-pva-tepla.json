@@ -4,7 +4,7 @@
   "relevant_revenue/scenarios claim 'no management 2030 target verified', but the annual report (management report and Capital Markets Day text) states a medium-term goal of approx. EUR500m consolidated revenue (grep: 'approximately EUR 500 million in the medium term'); omitted, and the bull case (EUR450m) is framed without it.",
   "Q1 2026 statement attributes the InP item to 'synthesis ... including initial equipment for the production of indium phosphide crystals'; record's commitment #1 labels it crystal-production equipment without noting the statement groups it under synthesis; minor wording.",
   "total_revenue_usd 268.7m and net_income_usd 8.4m are EUR x 1.10 with the FX flagged hypothesis only inside market.fx; top-level fields carry no class note.",
-  "Market-cap/P/E ratio ([withheld]) rests on Edison [withheld], a secondary hypothesis; fine as labelled but verdict-relevant valuation is effectively unknown.",
+  "[note kept private]",
   "FY2025 Semiconductor Systems 156.6m / order split 185.3 / 82.3 were not re-opened by the author; I did not re-check them either (not material)."
  ],
  "corrections": [

@@ -1,0 +1,73 @@
+{
+ "cik": "0001406234",
+ "name": "Brookfield Infrastructure Partners L.P.",
+ "tickers": [
+  "BILPF",
+  "BIPF-PA",
+  "BIPF-PB",
+  "BIPH",
+  "BIPI",
+  "BIPJ",
+  "BIP-PA",
+  "BIP-PB",
+  "BRIPF"
+ ],
+ "exchanges": [
+  "OTC",
+  "NYSE",
+  "NYSE",
+  "NYSE",
+  "NYSE",
+  "NYSE",
+  "NYSE",
+  "NYSE",
+  "OTC"
+ ],
+ "note": "Slice of https://data.sec.gov/submissions/CIK0001406234.json read 2026-12-12: listing-related filings and the latest periodic reports.",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0000876661-26-000949",
+    "0001406234-26-000002",
+    "0001628280-25-014380",
+    "0001104659-24-066968"
+   ],
+   "filingDate": [
+    "2026-11-23",
+    "2026-03-17",
+    "2025-03-24",
+    "2024-05-31"
+   ],
+   "acceptanceDateTime": [
+    "2026-11-23T17:16:52.000Z",
+    "2026-03-17T00:54:49.000Z",
+    "2025-03-21T22:31:45.000Z",
+    "2024-05-31T14:00:19.000Z"
+   ],
+   "form": [
+    "25-NSE",
+    "20-F",
+    "20-F",
+    "8-A12B"
+   ],
+   "items": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "primaryDocument": [
+    "xslF25X02/primary_doc.xml",
+    "bip-20251231.htm",
+    "bip-20241231.htm",
+    "tm2415565d6_8a12b.htm"
+   ],
+   "reportDate": [
+    "",
+    "2025-12-31",
+    "2024-12-31",
+    ""
+   ]
+  }
+ }
+}

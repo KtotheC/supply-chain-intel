@@ -6,43 +6,25 @@
  "what_it_makes": "Material Solutions segment (from 2026): crystal growth systems for silicon, SiC, CaF2, and compound semiconductors including indium phosphide (InP), synthesis systems, vacuum brazing furnaces, CMC/graphite equipment; Metrology segment: scanning acoustic microscopy (SAM) and other inspection tools. Q1 2026 statement: 'initial equipment for the production of indium phosphide crystals'; Q3 2026 presentation: 'first tool orders from a second customer for crystal growing equipment for indium phosphide'. VGF/40 bar/Kronos product specifics remain website/Edison-only (hypothesis).",
  "total_revenue_usd": 268700000,
  "net_income_usd": 8400000,
- "financial_period": "FY2025 (Dec year-end) and 9M 2026 (to 2026-09-30)",
+ "financial_period": "[note kept private]",
  "market": {
   "market_cap_usd": {
    "value": null,
    "class": "hypothesis",
    "date": null,
-   "basis": "No exchange close read from a primary source. Annual report states market cap [withheld] at 2025-12-31 on [withheld] shares (verified, annual report p.30) i.e. ~[withheld]/share (calculated); Edison [withheld] on 2026-11 is secondary and its date was a Saturday. Left null; do not use stale value.",
+   "basis": "[note kept private]",
    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Annual_Report_2025.pdf"
   },
-  "shares_outstanding": {
-   "value": 20422590,
-   "class": "verified",
-   "date": "2025-12-31",
-   "basis": "Issued [withheld] less [withheld] treasury shares = [withheld] outstanding (annual report, management report, 'Powers of the Management Board'). Q3 2026 balance sheet shows share capital [withheld] and treasury EUR-18,[withheld] both unchanged vs 2025-12-31, so no buyback/issue through 2026-09-30 (calculated inference).",
-   "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Annual_Report_2025.pdf"
-  },
+  "shares_outstanding": null,
   "enterprise_value_usd": {
    "value": null,
    "class": "hypothesis",
    "date": null,
-   "basis": "Needs a dated close; net financial debt [withheld] at 2026-09-30 is verified (Q3 statement p.3, p.9) = about [withheld] at [withheld] (hypothesis FX).",
+   "basis": "[note kept private]",
    "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVATePla_Interim_Statement_Q3_2026.pdf"
   },
-  "cash_usd": {
-   "value": 6327200,
-   "class": "calculated",
-   "date": "2026-09-30",
-   "basis": "[withheld] cash (Q3 statement balance sheet) x [withheld] (FX hypothesis). [withheld] at 2025-12-31.",
-   "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVATePla_Interim_Statement_Q3_2026.pdf"
-  },
-  "debt_usd": {
-   "value": 53405000,
-   "class": "calculated",
-   "date": "2026-09-30",
-   "basis": "Financial liabilities [withheld] non-current + [withheld] current = [withheld] (Q3 balance sheet; net [withheld]=[withheld] matches stated net financial debt) x [withheld]. Mostly syndicated loan maturing 2029-05-15 (annual report).",
-   "source": "https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVATePla_Interim_Statement_Q3_2026.pdf"
-  },
+  "cash_usd": null,
+  "debt_usd": null,
   "fx": {
    "pair": "USD per EUR",
    "rate": 1.1,
@@ -99,7 +81,7 @@
  },
  "financing": {
   "class": "verified",
-  "needs": "Net financial debt [withheld] at 2026-09-30 (EUR30.5m at YE25; +EUR6.8m net cash at YE24). Cash only EUR5.8m; financial liabilities EUR48.6m; equity ratio 45.4%; inventories EUR82.7m (+13.4m), contract assets +6.9m, offset by prepayments. Operating cash flow +EUR3.7m, investing -10.7m, financing -5.4m in 9M.",
+  "needs": "[note kept private]",
   "instruments": [
    "Syndicated loan, EUR, variable rate, matures 2029-05-15 (annual report)",
    "Authorized Capital 2022/I: up to 5,437,497 new shares until 2027-06-22 (about 25% of share capital) and equal Conditional Capital for convertibles/options (annual report)"
@@ -137,7 +119,7 @@
   "low": 12,
   "mid": 16,
   "high": 20,
-  "basis": "Hypothesis: German small-cap equipment peers cyclical range; PVA trailing P/E is elevated on depressed earnings ([withheld] / FY25 net income [withheld] = [withheld], calculated).",
+  "basis": "[note kept private]",
   "class": "hypothesis"
  },
  "constraint": {
@@ -152,26 +134,26 @@
    "'Significant demand drivers so far this year have come from ... crystal growth systems for various compound semiconductor materials, including systems for the production of indium phosphide - a key material for optical data transmission in AI data centers' - Q3 statement, order intake section",
    "Q3 2026 Material Solutions orders EUR36.0m (vs 41.8m), 'primarily driven by systems for the energy sector and first tool orders from a second customer for crystal growing equipment for indium phosphide' - Q3 presentation slide 4 (https://www.pvatepla.com/fileadmin/sitepackage/pdf/Pr%C3%A4sentationen/1_PVATePla_Presentation_Q3_2026.pdf)",
    "Q1 2026: Material Solutions orders EUR59.0m, 'including the first systems for the production of indium phosphide'; parts not recognized as revenue until next fiscal year - Q1 statement (https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Interim_Statement_Q1_2026.pdf)",
-   "Cash [withheld]; financial liabilities 24.916 non-current + 23.634 current; net financial debt [withheld] at 2026-09-30 - Q3 statement balance sheet and p.9",
+   "[note kept private]",
    "9M 2026 revenue EUR181.8m (MS 93.3, Metrology 88.6), EBITDA EUR10.4m, EBIT EUR1.6m, net loss EUR2.0m - Q3 statement p.3",
    "Guidance confirmed 2026-11-05: revenue EUR255-275m, EBITDA at lower end of EUR26-31m - Q3 statement 'Guidance'",
    "FY2025: revenue EUR244.3m, order intake EUR267.6m (Semiconductor Systems 185.3, Industrial 82.3), EBITDA margin 10.4%, net result EUR7.626m (FY24 27.068) - annual report (https://www.pvatepla.com/fileadmin/sitepackage/pdf/investor_relations/berichte/2026/PVA_TePla_Annual_Report_2025.pdf)",
-   "Shares: 21,749,988 issued, 1,327,398 treasury, 20,422,590 outstanding at 2025-12-31; no customer >10% of 2025 revenue (prior year one customer EUR57.4m) - annual report",
+   "[note kept private]",
    "Annual report mentions InP only once: 'crystal growth - for example for silicon, silicon carbide, calcium fluoride, or indium phosphide - remains an important focus' (no InP figures)",
    "Coherent 10-Q for 2026-09-30: expanding InP capacity to address industry-wide shortage - https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm (prior pass, verified)"
   ],
   "calculated": [
-   "Net debt check: 24.916+23.634-5.752 = EUR42.798m, matches stated",
-   "Cash USD 6.33m = 5.752 x 1.10; debt USD 53.4m = 48.550 x 1.10 (FX hypothesis)",
+   "[note kept private]",
+   "[note kept private]",
    "Q2 2026 Material Solutions orders ~EUR30m = 36.0/1.2 ('20% above Q2'); H1 = 125.0-36.0 = EUR89.0m",
-   "Year-end 2025 market cap [withheld] / [withheld] shares = ~[withheld]/share",
-   "Authorized capital 5,437,497 / 21,749,988 = 25%"
+   "[note kept private]",
+   "[note kept private]"
   ],
   "management_projections": [
    "FY2026 revenue EUR255-275m, EBITDA lower end of EUR26-31m; Q4 'significant increase in revenue and earnings'; 'expect a continuation of the current order momentum for Q4'; Material Solutions improvement driven by crystal growing equipment and energy systems - Q3 statement and presentation"
   ],
   "hypotheses": [
-   "Market cap/EV: Edison [withheld] (2026-11) secondary; no primary close read",
+   "[note kept private]",
    "Kronos VGF InP 40 bar, 100-150 mm, PVA estimate of 510-580 InP furnaces - company website/Edison, not in reports read",
    "FX 1.10 USD/EUR (FXStreet snippet)",
    "Furnace price and InP share of Material Solutions orders unknown"
@@ -194,13 +176,13 @@
  "open_questions": [
   "Order backlog total and Material Solutions backlog EUR (not in Q3/AR text; see FY2025 presentation PVA_TePla_Presentation_FY_2025_final.pdf, not opened)",
   "InP unit count, price, customer names (undisclosed; earnings-call Q&A)",
-  "Dated exchange close for market cap",
+  "[note kept private]",
   "Gross margin of InP projects; capex split"
  ],
  "assessment": {
   "situation": "promising, needs research",
-  "summary": "Primary reports confirm PVA TePla is selling InP crystal growth tools to two customers in 2026 and names InP as a demand driver, but gives no InP value; group is loss-making over 9M with net debt [withheld] and EUR5.8m cash. Link to InP substrate scarcity remains unquantified.",
-  "overlooked": "Management itself now frames InP as AI-data-center driven, so not hidden; sell-side coverage (11 analysts per annual report) exists."
+  "summary": "[note kept private]",
+  "overlooked": "[note kept private]"
  },
  "id": "pva-tepla",
  "name": "PVA TePla",
@@ -228,15 +210,15 @@
   "what_changed": [
    "Verified two InP tool-order disclosures (Q1 first systems, Q3 second customer) but no value",
    "Verified 9M segment order split MS 125.0 / Metrology 148.4",
-   "Verified cash [withheld], financial debt EUR48.55m, net debt [withheld] (was Edison 38.3 at 30 Jun)",
-   "Verified shares 20,422,590 outstanding / 21,749,988 issued; treasury unchanged to Sep 2026; 25% authorized capital to 2027-06",
-   "Downgraded Edison-based market cap to null; evidence labels cleaned; dropped vacuum-melting node; bear scenario now break-even with dilution",
+   "[note kept private]",
+   "[note kept private]",
+   "[note kept private]",
    "Synthesis systems: reports say 'synthesis for compound semiconductor' in Q1 but no separate InP synthesis figure"
   ],
   "open_after": [
    "Order backlog total and Material Solutions backlog EUR (not in Q3/AR text; see FY2025 presentation PVA_TePla_Presentation_FY_2025_final.pdf, not opened)",
    "InP unit count, price, customer names (undisclosed; earnings-call Q&A)",
-   "Dated exchange close for market cap",
+   "[note kept private]",
    "Gross margin of InP projects; capex split"
   ]
  }

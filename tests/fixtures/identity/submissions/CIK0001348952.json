@@ -1,0 +1,50 @@
+{
+ "cik": "0001348952",
+ "name": "ENTERGY LOUISIANA, LLC",
+ "tickers": [
+  "ELC"
+ ],
+ "exchanges": [
+  "NYSE"
+ ],
+ "note": "Slice of https://data.sec.gov/submissions/CIK0001348952.json read 2026-12-12: listing-related filings and the latest periodic reports.",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0000065984-26-000325",
+    "0000065984-26-000283",
+    "0000065984-25-000074"
+   ],
+   "filingDate": [
+    "2026-11-02",
+    "2026-07-31",
+    "2025-07-01"
+   ],
+   "acceptanceDateTime": [
+    "2026-11-02T17:13:00.000Z",
+    "2026-07-31T17:06:58.000Z",
+    "2025-07-01T19:17:20.000Z"
+   ],
+   "form": [
+    "10-Q",
+    "10-Q",
+    "8-K"
+   ],
+   "items": [
+    "",
+    "",
+    "2.01,7.01,8.01,9.01"
+   ],
+   "primaryDocument": [
+    "etr-20260930.htm",
+    "etr-20260630.htm",
+    "etr-20250701.htm"
+   ],
+   "reportDate": [
+    "2026-09-30",
+    "2026-06-30",
+    "2025-07-01"
+   ]
+  }
+ }
+}

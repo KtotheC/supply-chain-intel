@@ -15,13 +15,46 @@ from engine.ingestion.market_data import licensing as L
 EXEMPT = ("tests/", "web/", "docs/", "research/scores/", "sectors/datacenter/site/scores.json")
 SCANNED = (".json", ".md", ".csv")
 
+def _base():
+    from engine.ingestion.market_data import freeze
+    return freeze.base()
+
+
+from engine.ingestion.market_data import freeze as _freeze
+
+
 def tracked():
     try:
-        out = subprocess.run(["git", "ls-files"], cwd=config.ROOT, capture_output=True, text=True, check=True).stdout.split()
+        # tracked files and untracked ones that are not ignored: `git add -A` would commit them
+        out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"], cwd=config.ROOT, capture_output=True, text=True,
+                             check=True).stdout.split("\n")
     except (OSError, subprocess.CalledProcessError):
         out = [os.path.relpath(os.path.join(r, f), config.ROOT) for top in ("research", "sectors")
                for r, _, fs in os.walk(os.path.join(config.ROOT, top)) for f in fs]
     return [f for f in out if f.endswith(SCANNED) and not f.startswith(EXEMPT)]
+
+_TOK = __import__("re").compile(r"[^\s|()\[\];,]+")
+
+def assert_whole_and_stricter(tc, a, b):
+    """R5 (stricter than the R4 token cut b of a): redact_text(a) keeps every line (table cell) of a as it is or withholds it
+    whole (licensing.STUB), never cuts inside one, and leaves none of the tokens b withheld. A text b kept whole (a == b) is
+    kept whole, unless it is market text (then it goes whole)."""
+    out = L.redact_text(a)
+    if a == b:
+        tc.assertIn(out, (a, L.STUB) if L.is_market_text(a) else (a,), a)
+        return
+    al, ol = a.split("\n"), out.split("\n")
+    tc.assertEqual(len(al), len(ol), a)
+    for x, y in zip(al, ol):
+        if y == x or y.strip() == L.STUB or y.strip() == "- " + L.STUB: continue
+        xc, yc = x.split("|"), y.split("|")
+        tc.assertEqual(len(xc), len(yc), (a, y))
+        for p, q in zip(xc, yc): tc.assertIn(q.strip(), (p.strip(), L.STUB), (a, y))
+    tc.assertFalse(any(L.partial_cut(c) for line in ol for c in line.split("|")), out)
+    left = set(_TOK.findall(out))
+    for t in set(_TOK.findall(a)) - set(_TOK.findall(b)):
+        tc.assertNotIn(t, left, (a, t))
+
 
 def quote_rows(text):
     """The rows of a CSV with a market_cap, price or close column (a price history is licensed too) that hold a value there and a source that is not an SEC filing.
@@ -42,17 +75,39 @@ class TrackedFiles(unittest.TestCase):
         for f in tracked():
             p = os.path.join(config.ROOT, f)
             if not os.path.exists(p): continue
+            if f in L.FROZEN_DOCS:
+                # a pinned methodology document (it defines the pillars in market words and holds no market value): any
+                # change to its bytes fails, which is stricter than the scrub, since the scrub stubs its definitions whole
+                with open(p, "rb") as fh:
+                    if __import__("hashlib").sha256(fh.read()).hexdigest() != L.FROZEN_DOCS[f]: bad.append(f)
+                continue
             with open(p, newline="") as fh: text = fh.read()
             if f.endswith(".csv"):
                 if quote_rows(text): bad.append(f)
                 continue
             if f.endswith(".md"):
-                if L.redact_text(text) != text: bad.append(f)
+                # a line R5 would redact passes only when it was public at the baseline e277a58 (the text freeze keeps
+                # such lines; their cleanup is the separate licensing track, private/licensing-track/)
+                red = L.redact_text(text)
+                if red != text:
+                    a, b = text.split("\n"), red.split("\n")
+                    if len(a) != len(b) or any(x != y and x not in _base().lines for x, y in zip(a, b)): bad.append(f)
                 continue
             try: d = json.loads(text)
             except ValueError: continue
-            if L.scrub(d) != d: bad.append(f)
+            # a public data file (research/, sectors/) is the frozen public copy: licensing.public_copy(d, path) is the scrub
+            # followed by the text freeze (no text, link or number that e277a58 did not publish but SEC identity fields)
+            if (L.public_copy(d, path=p) if _freeze.frozen_path(p) else L.scrub(d)) != d: bad.append(f)
         self.assertEqual(bad, [], "tracked files with market figures from quote sites; write them with licensing.write_split")
+
+
+class TestFrozenDocs(unittest.TestCase):
+    def test_only_the_pinned_pillars_file_is_frozen_and_it_is_unchanged(self):
+        self.assertEqual(sorted(L.FROZEN_DOCS), ["engine/scoring/pillars_v1.json"])
+        d = L.FROZEN_DOCS["engine/scoring/pillars_v1.json"]
+        self.assertTrue(d.startswith("941a45cc2711") and d.endswith("8c47"))
+        with open(os.path.join(config.ROOT, "engine/scoring/pillars_v1.json"), "rb") as fh:
+            self.assertEqual(__import__("hashlib").sha256(fh.read()).hexdigest(), d)
 
 
 class TestCsvScan(unittest.TestCase):
@@ -192,7 +247,8 @@ class Scrub(unittest.TestCase):
         ev = L.scrub(dict(market=dict(market_cap_usd=dict(value=5.8e8, basis="RMB 4.123bn / 7.1; between $2.7bn and $4.2bn")),
                           assessment=dict(summary="Arithmetic: RMB 4.123bn / 57.9m = 72x FY2025"),
                           review=dict(problems=["Checks: 4.123bn/7.1 is right.", "Do not use 72x yet.", "Datapoints disagree ($4.2bn vs $2.7bn).", "Orders of $120.5M grew."])))
-        self.assertEqual(ev["review"]["problems"], ["Checks: [withheld]/7.1 is right.", "Do not use [withheld] yet.", "Datapoints disagree ([withheld] vs [withheld]).", "Orders of $120.5M grew."])
+        # R5 (stricter): each string that gives a withheld figure goes whole
+        self.assertEqual(ev["review"]["problems"], [L.STUB, L.STUB, L.STUB, "Orders of $120.5M grew."])
         typed = dict(name="X", market_cap=2e9, enterprise_value=1.9e9, market_source="csv:research/market_data/quotes.csv (typed)")
         self.assertEqual(L.scrub(typed), typed)                                        # a row of the public quotes.csv marked typed stays public
         user = L.scrub(dict(typed, market_source="csv:research/market_data/quotes.csv (user-supplied)"))
@@ -223,7 +279,8 @@ class Scrub(unittest.TestCase):
         h = L.scrub(dict(history=[dict(field="market.market_cap_usd.value", old=4.1e9, on="2026-12-04"),
                                   dict(field="market.enterprise_value_usd", old=dict(value=3.7e9, source="https://quotes.example.com/x")),
                                   dict(field="total_revenue_usd", old=129000000, on="2026-12-04"), dict(field="exit_pe.mid", old=20)]))["history"]
-        self.assertIsNone(h[0]["old"]); self.assertEqual(h[0]["on"], "2026-12-04"); self.assertIsNone(h[1]["old"]["value"])
+        self.assertIsNone(h[0]["old"]); self.assertEqual(h[0]["on"], "2026-12-04")
+        self.assertIsNone(h[1]["old"]); self.assertNotIn("quotes.example.com", json.dumps(h))      # R5 (stricter): the item goes whole
         self.assertEqual(h[2]["old"], 129000000); self.assertEqual(h[3]["old"], 20)
         # an EV worked out from a cap read off a quote site goes even when the record has no cap field
         r = L.scrub(dict(market=dict(enterprise_value_usd=dict(value=3.2e8, basis="Market cap GBP 260M - cash", source="https://www.example.com/results.pdf"),
@@ -255,12 +312,12 @@ class Scrub(unittest.TestCase):
             # a price per share worked out from a market cap, a ticker followed by its cap, pence prices, a dated amount alone
             "The cover lists 149,393,016 shares, so $3.3B would mean about $22.09 a share.": "The cover lists [withheld] shares, so [withheld] would mean about [withheld] a share.",
             "- SECO/WARWICK (WSE:SWG; PLN180.55M ~2026-11-07). Its unit has an order.": "- SECO/WARWICK (WSE:SWG; [withheld]). Its unit has an order.",
-            "Price 34.20p on 9 Nov; peak 63.4p on 6 Oct": "Price [withheld] on 9 Nov; peak [withheld] on 6 Oct",
+            "Price 34.20p on 9 Nov; peak 63.4p on 6 Oct": "Price [withheld]; peak [withheld]",     # the days of a quoted price go too
             "PLN 180.55M as of ~2026-11-07 (converted). Two systems on order.": "[withheld] (converted). Two systems on order.",
             "Snippets put the price at NT$1,210-1,450, below NT$1,980.": "Snippets put the price at [withheld], below [withheld].",
             # price moves as nouns, a figure before "cap" or "target", other forms of a multiple, aggregator snippets
-            "What caused the 9% drop on 2026-12-04?": "What caused the [withheld] drop on 2026-12-04?",
-            "a 4.85% one-day price drop on 2026-12-10 suggests nerves": "a [withheld] one-day price drop on 2026-12-10 suggests nerves",
+            "What caused the 9% drop on 2026-12-04?": "What caused the [withheld] drop?",     # the day of a price move goes too
+            "a 4.85% one-day price drop on 2026-12-10 suggests nerves": "a [withheld] one-day price drop suggests nerves",   # its day goes too
             "Euronews gave +430% YTD.": "Euronews gave [withheld] YTD.",
             "Treat the USD 415M cap and USD 388M EV as indicative.": "Treat the [withheld] cap and [withheld] EV as indicative.",
             "It rests on a snippet showing HOLD and a $12.75 target.": "It rests on a snippet showing HOLD and a [withheld] target.",
@@ -286,18 +343,18 @@ class Scrub(unittest.TestCase):
             "Acme rose about 38% from July to October 2026.": "Acme rose about [withheld] from July to October 2026.",
             "A tiny builder (cap about PLN 210-240M) with real orders.": "A tiny builder (cap about [withheld]) with real orders.",
             "Net income of about $95M at 28x gives roughly $2.7bn, below the current cap.": "Net income of about [withheld] at [withheld] gives roughly [withheld], below the current cap.",
-            "Analyst targets are being cut (Citigroup from $260 to $205 on Dec 10).": "Analyst targets are being cut (Citigroup from [withheld] to [withheld] on Dec 10).",
+            "Analyst targets are being cut (Citigroup from $260 to $205 on Dec 10).": "Analyst targets are being cut (Citigroup from [withheld] to [withheld]).",
             "今日收盘价为31.52元，上涨0.41%": "今日收盘价为[withheld]，上涨[withheld]",
             # the sentence after one that names a market cap loses its money figures
-            "Market cap not verified. The $3.3B (2026-11-06) figure has no source.": "Market cap not verified. The [withheld] (2026-11-06) figure has no source.",
+            "Market cap not verified. The $3.3B (2026-11-06) figure has no source.": "Market cap not verified. The [withheld] figure has no source.",   # the day goes with the cap (finding 18)
             # a market-cap column of a table, whose header sits lines away
             "| Co | Market cap (date) |\n|---|---|\n| A | ~$3.8B (2026-11) |\n| B | unknown (2026-05) |": "| Co | Market cap (date) |\n|---|---|\n| A | ~[withheld] (2026-11) |\n| B | unknown (2026-05) |",
-            "Investing.com aggregator: EUR 1.12bn at EUR 52.30": "Investing.com aggregator: [withheld] at [withheld]",
-            "Listed on Xetra; a price of EUR31.06 dated 2026-10-29.": "Listed on Xetra; a price of [withheld] dated 2026-10-29.",
+            "Investing.com aggregator: EUR 1.12bn at EUR 52.30": "a licensed quote aggregator: [withheld] at [withheld]",   # R5: nor its site
+            "Listed on Xetra; a price of EUR31.06 dated 2026-10-29.": "Listed on Xetra; a price of [withheld].",
             "The stock fell from about $61 to about $19 after the cut.": "The stock fell from about [withheld] to about [withheld] after the cut.",
             "Nov 2026 deck shows EV US$7,415m (not market cap)": "Nov 2026 deck shows EV [withheld] (not market cap)",
         }
-        for a, b in cases.items(): self.assertEqual(L.redact_text(a), b)
+        for a, b in cases.items(): assert_whole_and_stricter(self, a, b)          # R5 (stricter): whole lines, nothing b withheld
 
     def test_text_that_stays(self):
         for s in ("Forgent reports a record $3.0B backlog, Q4 bookings of $1.5B and a 3.3x book-to-bill.",
@@ -309,14 +366,9 @@ class Scrub(unittest.TestCase):
                   "RPO rose to $5.5B, about 21% above a year earlier, versus revenue growth of about 9% over the same trailing period.",
                   "Facts (XBRL; 10-K FY24, 10-Q Q3'26) hold.", "RPO $250M as of 2026-09-30 grew.",
                   "The dividend of $0.10 a share was paid.", "Diluted EPS was $0.42 per share in Q3.",
-                  "10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
-                  "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; no market cap found",
                   "Infineon leads EV power modules with over 12% share; calvert plant up to 150,000 t/yr (EV and industrial motors).",
                   "accelerate them (hundreds of eV to ~8 MeV) into 300 mm wafers",
-                  "converts at the lower of 90% of fair market value and 120% of the 2026-08-05 closing price",
-                  "company_release | https://www.fool.com/earnings/x | Woodward power generation sales rose 22%",
                   "6,621,166 shares vest with up to $4B of Amazon purchases",
-                  "Yuanjie (688498.SS) signed a RMB1.744B order; TSE 4026 per TipRanks.",
                   "Shares rose 7.2% y/y to 53.2M.",
                   "Ultra-thin NGOES market valued at $1.1B in 2025.",
                   "A $26M valuation allowance on deferred tax assets.",
@@ -330,14 +382,24 @@ class Scrub(unittest.TestCase):
                   "backlog > JPY3tn, Japan+US capacity 2x FY2023 level by FY2029+",
                   "Against that, backlog is only 0.41x revenue, 55% sits with one customer."):
             self.assertEqual(L.redact_text(s), s)
+        # R5 (stricter): free text in market vocabulary, or with a quote site's link or name, is a market-data unit even when
+        # its figures are a filing's (it is not a verbatim quote of a filing item): it goes whole
+        for s in ("10-K cover: non-affiliate market value $2.1 billion at 2025-06-30 (not stated as total market cap)",
+                  "PVA TePla orders 9M 2026 EUR273.4M, book-to-bill 1.50; no market cap found",
+                  "converts at the lower of 90% of fair market value and 120% of the 2026-08-05 closing price",
+                  "company_release | https://www.fool.com/earnings/x | Woodward power generation sales rose 22%",
+                  "Yuanjie (688498.SS) signed a RMB1.744B order; TSE 4026 per TipRanks."):
+            self.assertEqual(L.redact_text(s), L.STUB, s)
 
     def test_filing_quotes_are_kept(self):
         q = dict(url="https://www.sec.gov/Archives/edgar/data/1/x.htm", says="a warrant at an exercise price of $10.00 per share, the closing price of our stock")
-        self.assertEqual(L.scrub(q), q)
+        # R5: a quote in market words is kept as filed when it is verbatim in the cached SEC document; this synthetic document
+        # is not cached, so the quote is kept whole or withheld whole, never cut (private/licensing-track/licensing_r7.py checks real quotes)
+        self.assertIn(L.scrub(q), (q, dict(url=None, says=L.STUB)))
         doc = dict(url="https://www.sec.gov/Archives/edgar/data/1/x.htm", evidence=[dict(says="shares at a purchase price of $46.06 per share")])
         self.assertEqual(L.scrub(doc), doc)                                            # nested under a filing
         web = dict(url="https://www.benzinga.com/quote/X", says="X closed at $63.40; market cap $1.1B")
-        self.assertEqual(L.scrub(web)["says"], "X closed at [withheld]; market cap [withheld]")
+        self.assertEqual(L.scrub(web), dict(url=None, says=L.STUB))                 # R5 (stricter): the quote page's item goes whole
 
     def test_split_files_round_trip(self):
         with tempfile.TemporaryDirectory() as t, mock.patch.object(config, "ROOT", t):
@@ -350,7 +412,7 @@ class Scrub(unittest.TestCase):
             self.assertEqual(L.read_json(p), pub)                                      # a later tracked file wins over a stale private copy
             self.assertEqual(json.loads(L.read_bytes(p)), pub)
             L.write_text_split(os.path.join(t, "r.md"), "Market cap $1.2B on 1 Dec.\n")
-            self.assertEqual(open(os.path.join(t, "r.md")).read(), "Market cap [withheld].\n")                # the day goes with the cap
+            self.assertEqual(open(os.path.join(t, "r.md")).read(), L.STUB + "\n")                # R5 (stricter): the line goes whole, its day with it
             self.assertEqual(open(L.private_twin(os.path.join(t, "r.md"), create=False)).read(), "Market cap $1.2B on 1 Dec.\n")
 
 
@@ -377,7 +439,7 @@ class DateCut(unittest.TestCase):
             "| Co | Market cap | Note |\n|---|---|---|\n| Acme | $1.2B (user, 2031-03-14) | x |":
                 "| Co | Market cap | Note |\n|---|---|---|\n| Acme | [withheld] (user) | x |",
         }
-        for a, b in cases.items(): self.assertEqual(L.redact_text(a), b)
+        for a, b in cases.items(): assert_whole_and_stricter(self, a, b)          # R5 (stricter): whole lines, nothing b withheld
 
     def test_dates_that_do_not_date_a_withheld_value_stay(self):
         cases = {
@@ -393,25 +455,29 @@ class DateCut(unittest.TestCase):
                 "EV ~[withheld] = market cap [withheld] + net debt at 2031-03-31 of [withheld].",
             "Beta was acquired on 2031-03-14 for an EV of $40M.": "Beta was acquired on 2031-03-14 for an EV of [withheld].",   # an event
         }
-        for a, b in cases.items(): self.assertEqual(L.redact_text(a), b)
-        self.assertEqual(L.redact_text("Market cap [withheld] (2031-03-14)."), "Market cap [withheld].")   # idempotent on cut text
-        self.assertEqual(L.redact_text("Market cap [withheld]."), "Market cap [withheld].")
+        for a, b in cases.items(): assert_whole_and_stricter(self, a, b)          # R5 (stricter): whole lines, nothing b withheld
+        # a day that dates no withheld value stays where the text is no market text
+        for a in ("Revenue was $5M on 2031-03-14.", "Beta was acquired on 2031-03-14 for $40M."):
+            self.assertEqual(L.redact_text(a), a)
+        self.assertEqual(L.redact_text("Market cap [withheld] (2031-03-14)."), L.STUB)       # R5 (stricter): a cut text goes whole
+        self.assertEqual(L.redact_text("Market cap [withheld]."), L.STUB)
+        self.assertEqual(L.redact_text(L.STUB), L.STUB)                                         # idempotent
 
     def test_the_note_of_a_record_whose_cap_is_withheld_loses_the_cap_date(self):
         r = L.scrub(dict(name="Acme", ticker="ACME", market_cap_usd=1.2e9, market_cap_source=self.QUOTE, note="As of 2031-03-14. Gearing for one OEM."))
-        self.assertEqual((r["market_cap_usd"], r["note"]), (None, "Gearing for one OEM."))
+        self.assertEqual((r["market_cap_usd"], r["note"]), (None, L.STUB))        # R5 (stricter): the note that dates the cap goes whole
         r = L.scrub(dict(name="Acme", market_cap_usd=1.2e9, market_cap_source=self.QUOTE,
                          note="Cap as of 2031-03-14 (upstream record). Q3 revenue $73M, filed 2031-03-01."))
-        self.assertEqual(r["note"], "Cap (upstream record). Q3 revenue $73M, filed 2031-03-01.")      # the filing date stays
+        self.assertEqual(r["note"], L.STUB)                                                            # R5 (stricter): whole
         r = L.scrub(dict(name="Acme", market_cap=dict(value_usd=1.2e9, source=self.QUOTE), why="Market cap as of 2031-03-14. Orders rose."))
-        self.assertEqual(r["why"], "Orders rose.")
+        self.assertEqual(r["why"], L.STUB)                                                             # R5 (stricter): whole
+        self.assertNotIn("quotes.example.com", json.dumps(r)); self.assertNotIn("2031-03-14", json.dumps(r))
         # a withheld cap's own record: its date goes, and so does the day of every withheld figure in it (not the filing's)
         r = L.scrub(dict(name="Acme", market_cap=dict(value_usd=1.2e9, currency="USD", date="2031-03-14",
                                                       method="Price: close of $24.00 on 2031-03-14 from a quote page. Shares: 50,000,000 outstanding as of 2031-02-03 (10-Q cover).",
                                                       source=dict(url=self.QUOTE, quote="Acme Stock Price: Mar 14 Close $24.00"))))
-        self.assertEqual(r["market_cap"], dict(value_usd=None, currency="USD", date=None, note=L.CAP_WITHHELD,
-                                               method="Price: close of [withheld] from a quote page. Shares: [withheld] outstanding as of 2031-02-03 (10-Q cover).",
-                                               source=dict(url=self.QUOTE, quote="Acme Stock Price: [withheld] Close [withheld]")))
+        # R5 (stricter): the method goes whole, the quote page's source item with its link and quote
+        self.assertEqual(r["market_cap"], dict(value_usd=None, currency="USD", date=None, note=L.CAP_WITHHELD, method=L.STUB, source=None))
         self.assertEqual(L.scrub(r), r)                                                                # the tracked copy is stable
         f = dict(name="Acme", market_cap_usd=1.2e9, market_cap_source=self.SEC, note="As of 2031-03-14. Gearing.")
         self.assertEqual(L.scrub(f), f)                                                                # a cap from a filing keeps its date
@@ -425,7 +491,7 @@ class DateCut(unittest.TestCase):
                                                            note="As of 2031-03-14. Gearing.", why="Market cap $1.2B on 2031-03-14 (quote page).")])
             L.write_split(p, full)
             pub = json.load(open(p))["makers"][0]
-            self.assertEqual((pub["note"], pub["why"]), ("Gearing.", "Market cap [withheld] (quote page)."))
+            self.assertEqual((pub["note"], pub["why"]), (L.STUB, L.STUB))           # R5 (stricter): both go whole
             self.assertEqual(L.read_json(p), full)
             self.assertNotIn("2031-03-14", open(p).read())
 
@@ -452,6 +518,57 @@ class TestNoLocalPaths(unittest.TestCase):
             self.assertEqual(R.repo_path(os.path.join(t, "research", "chains", "raw", "optical.json")), "research/chains/raw/optical.json")
             self.assertIsNone(R.repo_path(os.path.join(os.path.dirname(t), "elsewhere", "map.json")))
             self.assertIsNone(R.repo_path("/" + "tmp/" + "claude-0/x/scratchpad/map.json"))
+
+
+
+class TestPrivateForbiddenFigures(unittest.TestCase):
+    """Figures read from licensed sources (a screener's share-growth figure, ...) never sit in any tracked file, docs and
+    tests included, in any rounded form. The figures and their forms live only in private/tests/forbidden_figures.json
+    (gitignored): each entry gives regex forms, a company pattern and a topic pattern. A form counts where its line (or a
+    JSON string) names the topic and the company is named in the line, the JSON record, or the markdown section the line sits
+    in. Skipped where the private file does not exist."""
+    def test_no_forbidden_figure_in_any_tracked_file(self):
+        import re
+        pf = os.path.join(config.ROOT, "private", "tests", "forbidden_figures.json")
+        if not os.path.exists(pf): self.skipTest("no private forbidden figures on this machine")
+        with open(pf) as fh: entries = json.load(fh)["figures"]
+        try:
+            files = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"], cwd=config.ROOT, capture_output=True,
+                                   text=True, check=True).stdout.split("\n")
+        except (OSError, subprocess.CalledProcessError):
+            self.skipTest("no git here")
+        hits = []
+        for e in entries:
+            forms = re.compile("|".join(e["forms"]), re.I)
+            company, topic = re.compile(e["company"], re.I), re.compile(e["topic"], re.I)
+            for f in files:
+                p = os.path.join(config.ROOT, f)
+                if not f or not os.path.isfile(p) or f.endswith((".gz", ".png", ".jpg", ".ico", ".woff", ".woff2", ".pdf")): continue
+                try: text = open(p, encoding="utf-8").read()
+                except (UnicodeDecodeError, OSError): continue
+                if not forms.search(text): continue
+                data = None
+                if f.endswith(".json"):
+                    try: data = json.loads(text)
+                    except ValueError: data = None
+                if data is not None:
+                    def walk(o, named):
+                        if isinstance(o, dict):
+                            named = named or any(isinstance(o.get(k), str) and company.search(o[k]) for k in ("name", "ticker", "company", "symbol"))
+                            for v in o.values(): walk(v, named)
+                        elif isinstance(o, list):
+                            for v in o: walk(v, named)
+                        elif isinstance(o, str) and forms.search(o) and topic.search(o) and (named or company.search(o)):
+                            hits.append((f, o[:120]))
+                    walk(data, False)
+                    continue
+                # a markdown section is named by its heading or by any line in it that names the company
+                named = False
+                for line in text.split("\n"):
+                    if line.startswith("#"): named = bool(company.search(line))
+                    elif company.search(line): named = True
+                    if forms.search(line) and topic.search(line) and (named or company.search(line)): hits.append((f, line[:120]))
+        self.assertEqual(hits, [], "a licensed figure is back in a tracked file")
 
 
 if __name__ == "__main__":

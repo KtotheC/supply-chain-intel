@@ -447,7 +447,7 @@
    "rate": 0.08,
    "date": "2026-08-06",
    "agreement_date": "2026-08-05",
-   "conversion": "automatic on 2028-08-07 (or a change of control): principal plus 8% simple interest converts at the lower of 90% of fair market value on the conversion date and 115% of the 2026-08-05 closing price; Nasdaq 20% cap, any excess settled in cash",
+   "conversion": "[note kept private]",
    "repayable": "only with Micron's consent",
    "stated_purpose": "accelerate global adoption of Fab Technology Co-Optimization (FTCO)",
    "covenants": "while outstanding, consolidated borrowed-money debt limited to about $50M",
@@ -712,7 +712,7 @@
    "principal_usd": 1000000.0,
    "date": "2026-10-05",
    "linked_contract": "NLST-MICRON-LICENSE-2026",
-   "stated_purpose": "bought with the settlement and patent licence; [withheld] shares for [withheld], locked up and released [withheld] a year; not a supply investment",
+   "stated_purpose": "bought with the settlement and patent licence; 10M shares for $1M, locked up and released 20% a year; not a supply investment",
    "treatment": {
     "revenue": false,
     "debt_usd": 0,

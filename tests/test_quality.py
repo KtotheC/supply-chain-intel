@@ -4,6 +4,7 @@ import json, os, tempfile, unittest
 from unittest import mock
 from engine import config
 from engine.discovery import quality as Q, recursive as R
+from engine.ingestion.sec import identity as ID
 
 def row(**kw): return dict(dict(cik="0000000123", name="Acme", tickers=["ACM"], triage="maker", doc_url="http://sec/doc", form="10-K", filed="2026-01-01", quote="we make x"), **kw)
 def idx(*rows, node="n1"): return {node: dict(yes=_side([r for r in rows if r["triage"] in Q.YES]), no=_side([r for r in rows if r["triage"] in Q.NO]))}
@@ -74,12 +75,15 @@ class TestConfidence(unittest.TestCase):
     def test_foreign_listing_does_not_borrow_ticker(self):
         self.assertEqual(Q.confidence(mk(ticker="ACM", exchange="TSE", cik=None), idx(row(cik="999")))["level"], "unconfirmed")
 
+def _no_fetch(url): raise AssertionError(f"test tried to fetch {url}")
+
 class Temp(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup); t = self.tmp.name
         os.makedirs(os.path.join(t, "sectors", "s", "chains")); os.makedirs(os.path.join(t, "sectors", "s", "parts")); os.makedirs(os.path.join(t, "sectors", "s", "site"))
         for p in (mock.patch.object(config, "ROOT", t), mock.patch.object(config, "sector_dir", lambda s: os.path.join(t, "sectors", s)),
-                  mock.patch.object(R, "sec_tickers", lambda: ({}, {}))):
+                  mock.patch.object(R, "sec_tickers", lambda: ({}, {})),
+                  mock.patch.object(ID, "_DEFAULT", ID.Identity(rows=[], submissions={}, fetch=_no_fetch))):   # never reach SEC
             p.start(); self.addCleanup(p.stop)
     def chain(self):
         return dict(chain="toy", title="Toy", updated="2026-01-01", end_demand=[], buyers=[], hypotheses=None, nodes=[

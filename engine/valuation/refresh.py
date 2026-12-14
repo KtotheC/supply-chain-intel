@@ -94,7 +94,9 @@ def save_state(sector, st, today):
 
 def companies(sector, want=None):
     D_ = licensing.read_json(os.path.join(config.data_dir(sector), "discovered.json"))["companies"]
-    return [(c["cik"], c["tickers"][0]) for c in D_ if c.get("tickers") and (not want or c["tickers"][0].upper() in want)]
+    from engine.ingestion.sec import identity as ID
+    out = [(c["cik"], ID.quote_ticker(c)) for c in D_]        # the ticker the valuation run prices (identity.quote_ticker)
+    return [(cik, t) for cik, t in out if t and (not want or t.upper() in want)]
 
 def get_submissions(cos, fetch):
     subs, failed = {}, []

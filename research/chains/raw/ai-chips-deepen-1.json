@@ -151,7 +151,7 @@
     "Primary Lasertec filings",
     "KLA or Zeiss actinic products",
     "China, Korea, Taiwan actinic toolmakers",
-    "market caps",
+    "[note kept private]",
     "lead times",
     "capacity"
    ],
@@ -165,9 +165,9 @@
     "explain": "Hybrid bonding joins two chips or wafers with no solder bumps: copper pads and the oxide (glass-like) layer around them are pressed together and heated, and the surfaces fuse. For that to work the two faces must be almost perfectly flat (roughness well under a nanometre, with the copper pads sunk only a few nanometres below the oxide), perfectly clean and chemically 'activated'. Three steps do this. First, chemical-mechanical planarization (CMP) polishes the wafer with a spinning pad and a chemical slurry of fine abrasive particles until copper and oxide sit at precisely the right heights. Second, post-CMP cleaning and a plasma (an energised gas) treatment strip residues and make the oxide sticky so it bonds on contact. Third, metrology tools measure flatness, dishing, particles and film thickness, because a single particle can leave a void that scraps a whole stack. The product is therefore a set of polishing and plasma machines, polishing consumables (slurry, pads, cleaners) and measurement tools sold to memory makers, foundries and packagers. Applied Materials (CMP, plasma, partnered with Besi), Ebara, Tokyo Electron, EV Group and SUSS make the machines; Entegris, Fujifilm, Resonac, DuPont/Qnity, Fujimi and Merck KGaA lead consumables; Camtek, Nova, Onto, KLA and Park Systems lead measurement. It is hard because the tolerances are atomic, the slurry chemistry must be tuned to each customer's copper and oxide stack, and each new tool or consumable must be qualified in the customer's line before any volume order.",
     "product": "Wafer-level CMP tools (copper and dielectric, 300 mm), post-CMP and plasma-activation modules, CMP slurry tuned for Cu/SiO2 or SiCN hybrid-bond surfaces (copper dishing in the single-digit nm range, sub-nm roughness, very low particle and scratch count), buffing and post-CMP cleaners, and nm-level surface and particle metrology (AFM, optical profilometry, inspection).",
     "demand_growth_2030": {
-     "value": "Not quantified for hybrid-bond prep alone. Drivers: HBM4E/HBM5 and 3D logic adopting hybrid bonding; Entegris says hybrid-bonding CMP is a new served market. Third-party: CMP materials market about USD 3.8B in 2025 to USD 4.2B in 2026 (+10.3%).",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Market figures from TECHCET via a Chinese news search snippet (not opened). Entegris slide only states hybrid bonding CMP is a new addressable market expansion, with no number. SK hynix expects large-scale hybrid bonding starting with a next-generation HBM (press, TheElec via cls.cn).",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm",
@@ -175,13 +175,6 @@
        "class": "management_projection",
        "date": "2026-11-10",
        "source_type": "sec_filing"
-      },
-      {
-       "url": "https://news.10jqka.com.cn/20260818/c679025134.shtml",
-       "says": "Search snippet: TECHCET puts 2025 global CMP materials market at USD 3.8B, growing 10.3% to USD 4.2B in 2026, slurry about 60%.",
-       "class": "hypothesis",
-       "date": "2026-08-18",
-       "source_type": "web_snippet"
       }
      ]
     },
@@ -281,19 +274,6 @@
       },
       "status": "completed",
       "timing": "2025"
-     },
-     {
-      "company": "SK hynix (customer)",
-      "what": "Reported order of about KRW 20B hybrid-bonding related equipment including Applied Materials CMP and plasma tools",
-      "source": {
-       "url": "https://www.cls.cn/detail/2330586",
-       "says": "Search snippet citing TheElec: SK hynix ordered hybrid bonding equipment incl. Applied CMP and plasma etch.",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      },
-      "status": "announced",
-      "timing": "2026"
      }
     ],
     "cross_links": []
@@ -316,7 +296,7 @@
       }
      ],
      "confidence": "high",
-     "position": "CMP and plasma leader in the US; large cap",
+     "position": "[note kept private]",
      "sec_filer": true,
      "new_to_engine": false
     },
@@ -709,7 +689,7 @@
      "ticker": "8035",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Wafer bonders with surface activation, cleaning and CMP-adjacent tools (large cap)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -729,7 +709,7 @@
      "ticker": "KLAC",
      "exchange": "NASDAQ",
      "country": "US",
-     "makes": "Inspection and metrology (large cap)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
@@ -816,7 +796,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (no stated source found)",
+    "[note kept private]",
     "Hybrid-bond-specific revenue shares",
     "Okamoto Machine Tool, Revasum, SK enpulse, Soulbrain, KC Tech, Fujibo, Hermes Epitek, Nextin, Toray Engineering, Bruker, ASMPT: from own knowledge only, not added as makers",
     "Capacity in tools or slurry tonnes",
@@ -1029,7 +1009,7 @@
     }
    ],
    "not_checked": [
-    "Veeco market cap and IBD revenue share",
+    "[note kept private]",
     "Canon Anelva, ULVAC, Evatec, AMEC, Naura as EUV blank IBD makers (no evidence found)",
     "Hoya and AGC in-house tool choice",
     "Merger completion status with Axcelis (no 8-K found in last year)",
@@ -1053,23 +1033,8 @@
     "demand_growth_2030": {
      "value": "Unknown quantitatively. Direction: up with EUV layer count and high-NA adoption (A300 designed for high-NA), but Lasertec reported mask-shop initial-phase demand is largely exhausted and a shift to fab (wafer-fab incoming mask check) demand in 2026; a secondary report says H1 FY26 sales were flat year on year on delivery timing.",
      "class": "hypothesis",
-     "basis": "Search snippets (marketscreener, investing.com summaries) not opened; no primary Lasertec filing was readable through the available tools. No unit forecast found.",
-     "sources": [
-      {
-       "url": "https://www.marketscreener.com/news/lasertec-is-beaming-straight-to-the-bank-ce7e51dcde8dfe23",
-       "says": "Actinic inspection described as de facto standard for qualifying advanced masks; 2026 focus on high-NA EUV; ACTIS produces most revenue and nearly all operating profit.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
-      {
-       "url": "https://ng.investing.com/news/earnings/lasertec-reports-strong-q1-results-exceeding-market-expectations-93CH-2178008",
-       "says": "Q1 FY2026 sales up 47% y/y; mask shop-related demand's initial phase exhausted; fab demand expected to increase during 2026; backlog declining.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "capacity": {
      "value": "Not found. Lasertec is the volume maker; units per year not disclosed in sources read (hypothesis: tens of tools per year across ACTIS, blank inspection and AIMS combined). The map's secondary figure of 322.9bn yen backlog is unverified.",
@@ -1112,58 +1077,9 @@
      "is_terminal": false
     },
     "priority": "high",
-    "pricing_power": [
-     {
-      "claim": "Lasertec EUV mask inspection (ACTIS) drives most of its revenue and nearly all operating profit, consistent with sole-source pricing power.",
-      "source": {
-       "url": "https://www.marketscreener.com/news/lasertec-is-beaming-straight-to-the-bank-ce7e51dcde8dfe23",
-       "says": "EUV mask inspection under ACTIS produced most revenue and nearly all operating profit.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      }
-     }
-    ],
-    "shortage_evidence": [
-     {
-      "claim": "Not a shortage now: backlog reported declining and mask-shop demand phase exhausted (secondary).",
-      "source": {
-       "url": "https://ng.investing.com/news/earnings/lasertec-reports-strong-q1-results-exceeding-market-expectations-93CH-2178008",
-       "says": "Mask shop-related business has exhausted initial-phase demand; backlog declining.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     }
-    ],
-    "expansions": [
-     {
-      "company": "Lasertec",
-      "what": "ACTIS A200HiT high-throughput series released for wafer-fab use, three times the inspection speed of ACTIS A150",
-      "status": "completed",
-      "timing": "Oct 2025",
-      "source": {
-       "url": "https://www.lasertec.co.jp/en/news/2025/20251031_3912.html",
-       "says": "Lasertec release of ACTIS A200HiT series (title only seen in search result).",
-       "class": "hypothesis",
-       "source_type": "company_release",
-       "date": "2025-10-31"
-      }
-     },
-     {
-      "company": "Lasertec",
-      "what": "ACTIS A300 series actinic EUV patterned mask inspection for high-NA and anamorphic masks with URASHIMA source",
-      "status": "completed",
-      "timing": "2024-2025",
-      "source": {
-       "url": "https://uk.marketscreener.com/quote/stock/LASERTEC-CORPORATION-11551536/news/Lasertec-Corporation-Releases-ACTIS-A300-Series-Actinic-EUV-Patterned-Mask-Inspection-System-45432441/",
-       "says": "Lasertec releases ACTIS A300 series.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     }
-    ],
+    "pricing_power": [],
+    "shortage_evidence": [],
+    "expansions": [],
     "phrases": [
      "actinic inspection",
      "ACTIS",
@@ -1237,13 +1153,6 @@
      "sec_filer": false,
      "product_revenue_share": "EUV mask inspection (ACTIS) is most of revenue and nearly all operating profit per secondary summary",
      "evidence": [
-      {
-       "url": "https://www.marketscreener.com/news/lasertec-is-beaming-straight-to-the-bank-ce7e51dcde8dfe23",
-       "says": "ACTIS produced most revenue and nearly all operating profit.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026"
-      },
       {
        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
        "says": "KLA 10-K lists Lasertec among its competitors in product markets.",
@@ -1396,7 +1305,7 @@
     }
    ],
    "not_checked": [
-    "Lasertec primary filings (TSE) and exact backlog, capacity and market cap",
+    "[note kept private]",
     "KLA actinic capability beyond reticle inspection",
     "Zeiss AIMS capacity",
     "Chinese/Korean/Taiwan actinic inspection developers",
@@ -1683,7 +1592,7 @@
     "Gigaphoton/Komatsu current EUV status",
     "Suppliers of amplifier optics, RF generators and laser gas to TRUMPF",
     "Chinese or Russian domestic EUV drive laser programs (e.g., Chinese LPP source efforts)",
-    "Market caps for new public makers (not found; null)",
+    "[note kept private]",
     "Whether Cymer builds seed/pre-pulse lasers in-house or buys them"
    ],
    "web_searches_used": 1,
@@ -1977,7 +1886,7 @@
     "Collector substrate material and supplier",
     "Collector lifetime, replacement interval and refurbishment loop (ASML in-house vs Zeiss)",
     "Any Chinese collector development (e.g. CIOMP, SiCarrier) - not searched",
-    "Market cap for Veeco, Komatsu and ASML not sought (large caps or not new; no stated market cap found)",
+    "[note kept private]",
     "Only 1 of 2 allowed web searches used for substantive content; both returned only older technical papers, no current commercial data",
     "Capacity, expansions, pricing and shortage specific to collectors: nothing public found"
    ],
@@ -2276,7 +2185,7 @@
    "not_checked": [
     "Johnson Matthey and Umicore current bushing activity",
     "Chinese bushing makers (e.g. Kunming Sino-Platinum 600459) and Japanese fabricators",
-    "Market caps for all publics",
+    "[note kept private]",
     "Bushing and T-glass furnace capacity",
     "Furnace builders (Sorg, Horn etc.)",
     "Nittobo expansion not re-verified"
@@ -2882,7 +2791,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers (none located)",
+    "[note kept private]",
     "Revenue share of servo products per maker",
     "Unit capacity by maker and expansion announcements",
     "Demand growth through 2030",
@@ -2916,16 +2825,10 @@
      ]
     },
     "capacity": {
-     "value": "Total unknown. Sibelco says it doubled Spruce Pine capacity in 2023-25 (hypothesis). Jiangsu Pacific Quartz states about 100,000 t/yr of HPQ sand (all grades, not semiconductor-only).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Both figures come from search snippets, not primary documents I read. No tonnage found for The Quartz Corp.",
      "sources": [
-      {
-       "url": "https://data.eastmoney.com/report/info/AP202606071823340037.html",
-       "says": "Brokerage report snippet: by end-2024 Pacific Quartz completed 100,000 t/yr HPQ sand capacity.",
-       "class": "hypothesis",
-       "source_type": "industry_report"
-      },
       {
        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-quartz.pdf",
        "says": "USGS: two US companies produced HPQ near Spruce Pine in 2025, both continuing capacity expansion.",
@@ -2938,15 +2841,7 @@
      "requirements": "Crucible makers and wafer makers qualify each sand lot and source by running crystal pulls and checking wafer yield, bubble content, and impurities. Chinese semiconductor-grade sand is reported to be only starting to pass certification.",
      "lead_time": "Unknown; typically many months to years (hypothesis).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202605273751543824.html",
-       "says": "Pacific Quartz says its purity reached 5N4 and quartz made from semiconductor-grade sand has passed certification at key domestic and foreign customers (snippet).",
-       "class": "management_projection",
-       "date": "2026-05-27",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -2996,18 +2891,6 @@
        "says": "Expansion update page, seen in search results only",
        "class": "hypothesis",
        "source_type": "company_release"
-      }
-     },
-     {
-      "company": "Jiangsu Pacific Quartz",
-      "what": "HPQ sand to 100,000 t/yr by end-2024; semiconductor-grade sand used in-house",
-      "status": "completed",
-      "capacity_added": "100,000 t/yr (all grades)",
-      "source": {
-       "url": "https://data.eastmoney.com/report/info/AP202606071823340037.html",
-       "says": "Brokerage report snippet on capacity",
-       "class": "hypothesis",
-       "source_type": "industry_report"
       }
      }
     ],
@@ -3106,18 +2989,7 @@
      "exchange": "SSE",
      "makes": "Chinese pegmatite-derived HPQ sand up to about 5N4 (not Spruce Pine); semiconductor-grade sand mostly captive",
      "country": "China",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202605273751504445.html",
-       "says": "Semiconductor-grade HPQ sand currently only for own use (snippet, 2026-05)",
-       "class": "hypothesis"
-      },
-      {
-       "url": "https://data.eastmoney.com/report/info/AP202606071823340037.html",
-       "says": "100,000 t/yr HPQ capacity by end-2024",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "product_revenue_share": "unknown",
      "market_cap_usd": null,
@@ -3223,7 +3095,7 @@
    "not_checked": [
     "Primary Sibelco and Quartz Corp releases were not opened (search snippets only)",
     "The Quartz Corp ownership and July 2026 closure unconfirmed",
-    "Market caps not found",
+    "[note kept private]",
     "Other possible makers not checked: Norway, Russia (Polar Quartz), Brazil, India, Madagascar, Japan",
     "Ferroglobe quarry locations and semiconductor-grade status",
     "Whether Graphene & Solar Technologies is truly new to engine (only grepped known.txt for other names)",
@@ -3240,7 +3112,7 @@
     "name": "Wet process, thinning/grinding, dispensing, laser and thermal tools for CoWoS (Taiwan supply chain)",
     "kind": "equipment",
     "product": "Single-wafer spin cleaners/etchers, automated wet benches, wafer grinders/thinners, temporary bonding/debonding tools, dispensers and die-attach/film tools, laser tools, and bake/curing ovens used in CoWoS-class 2.5D packaging lines (300 mm wafers, interposers, chip-on-wafer).",
-    "explain": "CoWoS is TSMC's way of mounting several chips (GPU plus HBM memory stacks) side by side on a large silicon interposer. Making that interposer and bonding chips to it needs many 'back-end' machines: wet tools that clean and chemically etch wafers, grinders that thin wafers to a few tens of microns, machines that glue wafers to temporary carriers and later peel them off (often with lasers), dispensers that apply underfill or adhesive, and ovens that cure it. These machines are far simpler than lithography tools but they are bought in the hundreds when CoWoS capacity doubles. Taiwanese mid-caps (Grand Process Technology, Scientech, All Ring, Gallant, GPM) supply much of TSMC's local base, with Japanese leaders (Disco in grinding, Screen/TEL in wet and coat) above them. It is hard because yields on thin, warped, large interposers are unforgiving and TSMC qualifies each tool on its own lines, so orders follow TSMC's expansion schedule.",
+    "explain": "[note kept private]",
     "parents": [
      "cowos-advanced-packaging"
     ],
@@ -3378,14 +3250,7 @@
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://news.cnyes.com/news/id/5869612",
-       "says": "Search snippet names Grand Process (3131) as a wet-process equipment supplier for TSMC advanced packaging",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Scientech (辛耘企業)",
@@ -3416,14 +3281,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=0017&SN=72741900",
-       "says": "Search snippet: All Ring (6187) among CoWoS equipment names supplying dispensing, AOI, film attach",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Gallant Precision Machining / GPM (志聖工業)",
@@ -3445,23 +3303,16 @@
      ]
     },
     {
-     "name": "Gallant Micro Machining / Gallant (均豪精密 5443; 均華精密 6640)",
+     "name": "[note kept private]",
      "status": "public",
      "ticker": "5443 / 6640",
      "exchange": "TPEx",
      "country": "Taiwan",
-     "makes": "Wafer/panel handling, die bonding, AOI and wet/cleaning tools (均豪 5443); die bonders (均華); exact split of the two entities not verified",
+     "makes": "[note kept private]",
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=0017&SN=72741900",
-       "says": "Snippet lists 均豪 (5443) and 均華 among CoWoS equipment vendors",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Marketech International (帆宣)",
@@ -3765,7 +3616,7 @@
    ],
    "not_checked": [
     "Web budget (2 searches) allowed only one used search; no company filings from TWSE/TPEx read",
-    "Market caps for all makers not found",
+    "[note kept private]",
     "Vendor backlogs and order intake",
     "Korean (Hanmi, SEMES, Jusung) and Chinese domestic makers (Kingsemi, Naura) not researched",
     "Tool-level capacity and lead times",
@@ -4127,7 +3978,7 @@
    ],
    "not_checked": [
     "No confirmed named ceramic supplier for any bonder maker",
-    "Market caps not found for any public maker",
+    "[note kept private]",
     "Capacity and lead times unknown",
     "SEC full-text found no filers using these phrases",
     "Chinese and Taiwanese ceramic heater makers not searched",
@@ -4242,7 +4093,7 @@
      "market_cap_source": "withheld: only a third-party web page gave a figure",
      "mentions_ai": "unknown",
      "product_revenue_share": "Direct drive and linear motors are one of three revenue lines; share not extracted.",
-     "position": "Micro-cap, China-based, tiny share of the global market.",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -4318,7 +4169,7 @@
      "makes": "Precision motion control and vibration control (Newport stages, isolation tables) in its Photonics Solutions Division.",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "position": "Large cap; one line.",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -4342,7 +4193,7 @@
      "makes": "Precision motion control solutions for semiconductor and other automation applications (Electromechanical group).",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "position": "Large cap; motion is a small part.",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -4497,7 +4348,7 @@
    "concentration": "Unknown; likely fragmented among large bonder makers' in-house designs and a handful of specialist suppliers.",
    "not_checked": [
     "Which supplier each bonder maker (Hanmi, ASMPT, Besi, Hanwha Semitech, Semes, Shinkawa) uses",
-    "Market caps for Allient, MKS, AMETEK, Yaskawa, Renishaw, Hiwin, THK, NSK",
+    "[note kept private]",
     "Tungray semiconductor revenue share",
     "Capacity, lead times, prices and expansions: no sources found",
     "Japanese, Korean and Taiwanese exchange filings: network blocked beyond SEC",
@@ -4784,7 +4635,7 @@
     "Nikon packaging steppers and current models",
     "SMEE product lines and specs",
     "Ultratech JetStep status within Veeco",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Tool unit capacity and lead times",
     "KrF stitching tools",
     "Panel-level lithography entrants (about ten suppliers per trade press)",
@@ -4814,29 +4665,14 @@
        "class": "verified",
        "source_type": "sec_filing",
        "date": "2026-04-01"
-      },
-      {
-       "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-       "says": "Headline: AI compute heats up the electronic-resin track; listed companies expand capacity (snippet only, not opened).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-02"
       }
      ]
     },
     "capacity": {
-     "value": "Unknown for the specialty grades. One unverified figure: Hongchang Electronic (Chinese listed) reportedly makes ABF-type build-up film at 1.728 million square metres per year (film, not resin).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Single investment-concept article summarized in a search snippet; not opened.",
-     "sources": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202507091705814965_1.pdf",
-       "says": "Search summary attributes 172.8万 sqm/year build-up film output to Hongchang Electronic; data to be confirmed against company filings.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025-07"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Customer-specific: film maker qualifies each resin/hardener lot for purity (chloride, metal ions), flow, cure and dielectric loss; substrate makers then requalify the film. Lead time unknown.",
@@ -4867,33 +4703,9 @@
        "source_type": "sec_filing",
        "date": "2026-04-01"
       }
-     },
-     {
-      "claim": "Unimicron said ABF substrate capacity is extremely tight and top-tier 2026 capacity is largely booked (reported by a search snippet, not opened). No resin-level price increases found.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://wap.eastmoney.com/a/202612023945601111.html",
-       "says": "Snippet: ABF carrier-board capacity extremely tight.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-12-02"
-      }
      }
     ],
-    "expansions": [
-     {
-      "company": "Shengquan Group (SSE:605589)",
-      "what": "Capacity expansion or chain extension plans for electronic-grade epoxy and phenolic resin and high-frequency high-speed materials reported Nov-Dec 2026 (details not read)",
-      "status": "announced",
-      "source": {
-       "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-       "says": "Securities Times style report: Daosheng Tianhe, Tongyu New Material, Shengquan Group announced expansion or chain-extension plans since November.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-02"
-      }
-     }
-    ],
+    "expansions": [],
     "cross_links": [
      {
       "chain": "ai-chips",
@@ -5061,15 +4873,7 @@
      "exchange": "SSE",
      "ticker": "605589",
      "country": "China",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-       "says": "Named among listed firms expanding electronic-resin capacity for AI compute (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-02"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -5082,15 +4886,7 @@
      "exchange": "SSE",
      "ticker": "603002",
      "country": "China",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202507091705814965_1.pdf",
-       "says": "Search summary: main product ABF substrate build-up film, 1.728M sqm/year, collaborating with Jinghua Technology on GBF film.",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2025-07"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -5102,15 +4898,7 @@
      "makes": "Electronic resin, reported expanding for AI compute",
      "exchange": "unknown (ticker not confirmed)",
      "country": "China",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-       "says": "Named in expansion report (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-02"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true
     },
@@ -5120,15 +4908,7 @@
      "makes": "Electronic resin, reported expanding for AI compute",
      "exchange": "unknown",
      "country": "China",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-       "says": "Named in expansion report (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-12-02"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true
     },
@@ -5206,7 +4986,7 @@
    ],
    "not_checked": [
     "Primary-source confirmation that DIC, Nippon Kayaku, NSCM, Mitsubishi Chemical supply ABF-grade resins/hardeners",
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity by maker and any 2024-2026 expansion details (Chinese expansion articles only seen as search snippets)",
     "Pricing, lead time and qualification detail",
     "Other makers: Taiwan Union Technology, Chang Chun, Daicel, Sanyo, Meiwa, Air Water, Lonza, Hexion, Sumitomo Chemical, Showa/Resonac, Kolon",
@@ -5254,7 +5034,7 @@
      ]
     },
     "capacity": {
-     "value": "Unknown. No maker publishes tonnes of sub-micron ABF-grade capacity; Admatechs reported as the world leader in spherical silica for semiconductor encapsulants with annual sales target [withheld] for FY2024.",
+     "value": "[note kept private]",
      "class": "unknown",
      "basis": "No verified capacity figure found. SEC full-text search returned zero hits on all phrasings (the makers are Japanese/Chinese non-SEC filers).",
      "sources": [
@@ -5610,7 +5390,7 @@
    "not_checked": [
     "Web search budget (2) used; no maker site opened",
     "SEC searches returned zero hits (no SEC-filer makers/buyers)",
-    "Market caps not looked up",
+    "[note kept private]",
     "Korean, Taiwanese and Indian makers not searched",
     "Capacities by maker unknown",
     "Admatechs ownership and Chinese firm tickers from memory, unverified",
@@ -5707,7 +5487,7 @@
      "makes": "Vertically integrated CVD ZnSe, polycrystalline diamond windows and CO2 laser optics; claims to be the largest supplier of CO2 laser optics for EUV laser systems.",
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "market_cap_source": "10-K cover: non-affiliate market value about $34.5 billion at 2025-12-31 (non-affiliate float, not total market cap)",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": null,
      "product_revenue_share": "Not stated; laser optics sit inside the Materials segment, a small part of revenue (10-K lists 'Engineered materials, laser optics' as one product line)",
      "confidence": "high",
@@ -5740,7 +5520,7 @@
      "makes": "Germanium, silicon and ZnSe aspheric and spherical lenses made by diamond turning, plus BlackDiamond chalcogenide glass; infrared lenses, not shown to be CO2 high-power or EUV.",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "market_cap_source": "10-K cover: non-affiliate market value about $580.1 million at 2025-12-31 (float only)",
+     "market_cap_source": "[note kept private]",
      "market_cap_date": null,
      "product_revenue_share": "Not stated; infrared optics are a large share of revenue (hypothesis)",
      "confidence": "medium",
@@ -5940,7 +5720,7 @@
    "not_checked": [
     "Whether any optics beyond Coherent are in TRUMPF/ASML EUV lasers (no supplier list found)",
     "Sumitomo Electric, Element Six, Jenoptik, Gooch & Housego, Excelitas CO2 optics status (not verified)",
-    "Market caps for new public makers (only SEC float figures; no stated total market cap)",
+    "[note kept private]",
     "Capacity, expansion, pricing and shortage data (none found)",
     "Demand growth figure",
     "Japanese and Korean listed makers beyond Sumitomo Electric"
@@ -6290,7 +6070,7 @@
     "Share by maker (reports paywalled)",
     "Whether Nitto Denko, Lintec, Furukawa lead DAF (hypothesis)",
     "Korean and Chinese wheel makers",
-    "Market caps of all public makers left null",
+    "[note kept private]",
     "SEC searches for tape and wheels returned no filer hits; only K&S for blades",
     "Capacity, expansions, prices, shortage evidence not found; 1 of 2 web searches used"
    ],
@@ -6633,7 +6413,7 @@
     }
    ],
    "not_checked": [
-    "No market caps found for any maker (no source stating market capitalization retrieved)",
+    "[note kept private]",
     "Denka emitter product line and revenue share not confirmed from Denka filings; evidence is a reseller listing only",
     "ASML 20-F URL is a placeholder directory taken from the map record, not read",
     "Beijing Zhongke Keyi: listing status/ticker unconfirmed; STAR-market listing not verified",
@@ -6884,7 +6664,7 @@
      "euv-lithography"
     ],
     "demand_growth_2030": {
-     "value": "Not found as a specific figure; demand follows EUV tool shipments (High-NA adds larger optics and tighter specs) and mask counts. Photomask market reports cited by Japanese aggregators project about [withheld] percent CAGR 2026-2032 (paid-report summary).",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Market-research press summaries only; no primary source read.",
      "sources": [
@@ -7228,7 +7008,7 @@
    ],
    "web_searches_used": 2,
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Absolute capacity by maker",
     "Shin-Etsu, Tosoh, Heraeus, Nikon, Ohara maker evidence unverified (hypothesis)",
     "Chinese and Korean substrate makers (e.g. Feilihua) not researched",
@@ -7401,7 +7181,7 @@
      "new_to_engine": true,
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Small-cap Japanese loom specialist (Ishikawa); loom orders are its core product. Glass-cloth link is hypothesis from own knowledge; no 2026 order evidence found.",
+     "position": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.gii.co.jp/report/tbrc2183635-air-jet-loom-global-market-report.html",
@@ -7590,7 +7370,7 @@
    ],
    "not_checked": [
     "Loom lead times and order backlogs",
-    "Market caps for all public makers (none found, left null)",
+    "[note kept private]",
     "Whether Toyota Industries is still listed after the Toyota-group tender offer",
     "Which loom brands Nittobo, Nan Ya and Chien Jung actually use",
     "Chinese loom makers for glass fabric (Jingwei, Rifa) are own knowledge",
@@ -8070,7 +7850,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (no stated figures found within budget)",
+    "[note kept private]",
     "Capacity and revenue share for any maker",
     "Whether Han's Laser, Screen, Orc, Iwasaki, Hamamatsu, Tongtai make ABF-substrate-grade products (unverified)",
     "Ownership of Via Mechanics",
@@ -8589,7 +8369,7 @@
    ],
    "makers_not_found": "false",
    "not_checked": [
-    "Market caps for all public makers (none sourced)",
+    "[note kept private]",
     "Chip-grade tonnage by maker",
     "Tokuyama and Mitsubishi Materials current status and expansion",
     "Chinese electronic-grade producers beyond Tongwei, Daqo, Xinte, GCL, Asia Silicon (e.g. Luoyang Zhonggui, Sichuan Yongxiang, Hoshine) not verified",
@@ -8614,7 +8394,7 @@
     "demand_growth_2030": {
      "value": "Unknown for this part specifically; one industry-report snippet says EUV PAGs are the fastest-growing PAG segment and puts the whole PAG market at about $0.64B in 2025. Demand tracks EUV/ArF wafer layers and leading-edge and HBM DRAM wafer starts, so likely high single to low double digits CAGR (hypothesis).",
      "class": "hypothesis",
-     "basis": "Market-research aggregator snippet, not opened; no primary figure found.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://marketresearch.com/GlobalInfoResearch-v4117/Global-Photo-Acid-Generator-PAG-39422175",
@@ -9072,7 +8852,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers (none found, left null)",
+    "[note kept private]",
     "Per-maker capacity and revenue share",
     "Ownership of San-Apro",
     "Korean, Taiwanese (Eternal Materials), Indian and other Chinese makers (Jiangsu Aisen, Xuzhou B&C, Shanghai Sinyang) not confirmed",
@@ -9127,15 +8907,7 @@
      "requirements": "Each filler grade is qualified inside the customer's resin formulation and then in the memory or packaging maker's line (void-free flow, warpage, thermal cycling, alpha-emission counts, moisture and ion extraction). The resin formulator, such as Namics, Resonac, Nagase, Sumitomo Bakelite or Henkel, qualifies the filler first. The HBM maker (SK hynix, Samsung, Micron) then qualifies the full material. Low-alpha certification and particle top-cut control are the gates.",
      "lead_time": "Roughly 12 to 36 months for a new grade or new supplier (hypothesis).",
      "class": "hypothesis",
-     "sources": [
-      {
-       "url": "https://m.gelonghui.com/news/5316622",
-       "says": "Broker note says Lianrui low-alpha spherical alumina is a key HBM filler and the company is expanding capacity for ultra-pure spherical powders (web search summary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     ]
+     "sources": []
     },
     "substitutes": [
      {
@@ -9154,43 +8926,8 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Chinese financial press in mid-2026 describes tight supply and sharp price rises for spherical silica serving AI substrates and packaging. These are secondary, unverified claims.",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260602145203911729360",
-       "says": "Article headed 'how severe is the shortage (May-June 2026)' on spherical silica; figures not verified.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-02"
-      },
-      "class": "hypothesis"
-     },
-     {
-      "claim": "Lianrui New Material, per its own investor-platform reply in August 2026, said low-alpha product sales are growing but a small share of revenue, which tempers the 'HBM core supplier' narrative.",
-      "source": {
-       "url": "https://news.10jqka.com.cn/20261002/c680432444.shtml",
-       "says": "Company reply on investor platform, as summarised by web search: low-alpha sales growing, small revenue share (summary, not primary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
-      },
-      "class": "hypothesis"
-     }
-    ],
-    "pricing_power": [
-     {
-      "claim": "Premium low-alpha and fine-top-cut grades are sold at multiples of standard EMC silica prices (hypothesis from industry knowledge). No verified price increase was found.",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260602145203911729360",
-       "says": "Secondary article reports price increases in spherical silica (unverified).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-02"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Jiangsu Lianrui New Material (SSE STAR:688300)",
@@ -9222,22 +8959,6 @@
        "class": "hypothesis",
        "source_type": "industry_report",
        "date": "2025"
-      }
-     },
-     {
-      "company": "Yuanli Co (SZSE:300174) and Jiangsu Yoke Technology (SZSE:002409)",
-      "what": "Press says Yuanli is acquiring Fujian Tongsheng and Yoke's subsidiary is entering spherical silica. Both unverified secondary claims.",
-      "status": "unknown",
-      "timing": "2026",
-      "capacity_added": "unknown",
-      "capex": "unknown",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://caifuhao.eastmoney.com/news/20260602145203911729360",
-       "says": "Secondary article mentions these moves (web search summary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-02"
       }
      }
     ],
@@ -9433,13 +9154,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2025"
-      },
-      {
-       "url": "https://news.10jqka.com.cn/20261002/c680432444.shtml",
-       "says": "Low-alpha sales growing but limited revenue contribution (summary).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-10-02"
       }
      ]
     },
@@ -9473,15 +9187,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260602145203911729360",
-       "says": "Article says a Yoke subsidiary is positioning in spherical silica (unverified).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-02"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Fujian Yuanli Active Carbon / Yuanli Co. (元力股份)",
@@ -9493,15 +9199,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://caifuhao.eastmoney.com/news/20260602145203911729360",
-       "says": "Article mentions the Tongsheng acquisition (unverified).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-06-02"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Jiangsu Pacific Quartz Co.",
@@ -9596,7 +9294,7 @@
    "not_checked": [
     "No SEC filer found naming spherical silica suppliers; only snippets from web search were used.",
     "Owner of Admatechs not verified.",
-    "No market caps found; none stated by an allowed source.",
+    "[note kept private]",
     "Primary company filings (Denka, Lianrui, Bestry, Tatsumori, Admatechs) not read, so capacity, share and revenue materiality are unverified.",
     "Korean and Taiwanese makers (e.g. Sukgyung AT, KOSDAQ) not searched.",
     "NOVORAY identity unknown.",
@@ -10013,7 +9711,7 @@
    ],
    "not_checked": [
     "SEC full-text search returned almost nothing for these phrases; every maker beyond Brewer and 3M is from prior knowledge or unopened snippets",
-    "Market caps not looked up",
+    "[note kept private]",
     "Chinese and Korean makers not identified",
     "Capacity, expansions and price increases not found",
     "Nissan, TOK, Shin-Etsu, Resonac, Toray product claims unconfirmed"
@@ -10385,8 +10083,8 @@
    "not_checked": [
     "Web search budget used (2 searches): no vendor-level market share or capacity found",
     "Tokyo Electron, Ebara, AMAT, SEMES TSV products not verified from primary sources",
-    "Korean, Japanese and Taiwanese small-cap makers (PSK, Jusung, Eugene, Wonik IPS, Samco, SCREEN, Ulvac, Hanmi) not checked",
-    "Market caps for new public makers not found",
+    "[note kept private]",
+    "[note kept private]",
     "Capacity, lead times, prices not found",
     "Hwatsing, Piotech, Kingsemi, Wuhan Jingce listings not verified"
    ],
@@ -10752,7 +10450,7 @@
    ],
    "not_checked": [
     "Capacity, expansion and qualification lead times: not found in SEC filings or searches",
-    "Market caps for new public makers not found (no source stating them)",
+    "[note kept private]",
     "Chinese and Korean CaF2 growers and listed fused-silica makers not identified; web budget used",
     "Shin-Etsu Quartz and Heraeus not independently confirmed as optical-grade makers in this pass",
     "Other possible makers unverified: Hellma, Crystran, Schott, Ohara, Sumita, Hoya, Photran, Materion, CDGM, Lianyungang quartz firms",
@@ -10777,16 +10475,8 @@
     "demand_growth_2030": {
      "value": "Unknown. No sourced forecast for UV crystals; demand follows DUV inspection-laser volumes.",
      "class": "unknown",
-     "basis": "No source found. Only an actual: Castech's 2025 nonlinear-crystal segment revenue grew 13.68 percent (all end markets, not only semiconductor UV).",
-     "sources": [
-      {
-       "url": "https://finance.eastmoney.com/a/202604293724087617.html",
-       "says": "Castech 2025 revenue 1.158bn RMB, +32.21 percent; nonlinear optical crystal segment revenue +13.68 percent (search snippet)",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-04-29"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "capacity": {
      "value": "Unknown; no total or per-maker crystal output figure found.",
@@ -10844,20 +10534,12 @@
      "ticker": "002222",
      "country": "China",
      "makes": "BBO, LBO and other nonlinear and laser crystals, optical elements",
-     "product_revenue_share": "Not found; nonlinear crystals are the largest segment of 2025 revenue of 1.158bn RMB (unverified)",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "capacity": "Unknown",
-     "evidence": [
-      {
-       "url": "https://finance.eastmoney.com/a/202604293724087617.html",
-       "says": "Company says its BBO and LBO share is about 70 percent globally; 2025 revenue 1.158bn RMB (+32.21 percent), net profit about 279m RMB; 470.25m shares",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-04-29"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -10969,8 +10651,8 @@
    ],
    "not_checked": [
     "Capacity, shortage, pricing and expansion data: none found",
-    "Market caps: not found",
-    "Japanese and Korean small-cap makers",
+    "[note kept private]",
+    "[note kept private]",
     "Castech annual report segment detail",
     "Whether the Faraday rotator cross-link node id exists"
    ],
@@ -10983,7 +10665,7 @@
     "name": "Synthetic silica (SiCl4 / sol-gel) for crucible inner layers",
     "kind": "chemical",
     "product": "High-purity synthetic amorphous silica powder (flame hydrolysis of SiCl4, or sol-gel from silicon alkoxides) with metal impurities in the ppb range and controlled hydroxyl (OH) and alkali, fed into an arc to form the bubble-free 1-3 mm inner layer of semiconductor-grade fused-quartz crucibles.",
-    "explain": "A silicon wafer starts as a crystal pulled from molten silicon held in a bowl of fused quartz at about 1,450 C. The bowl slowly dissolves into the melt, so its inner face must be extremely pure and free of bubbles. Normally that face is made from natural sand from very few deposits (Spruce Pine, North Carolina). Synthetic silica is the chemical alternative: silicon tetrachloride (SiCl4) is burned in a hydrogen-oxygen flame so it turns into fine silica, or liquid silicon compounds are turned into a gel, dried and fired (sol-gel). The result has far fewer metal impurities than sand and does not depend on one mine district. It is expensive, so crucible makers use it only for the thin inner layer or blend it with natural quartz; the thick outer wall stays natural. Japanese specialists (Shin-Etsu Quartz, Tosoh, Sumco's Japan Super Quartz) and Germany's Heraeus are the established players; Corning, AGC and Nikon run the same SiCl4 flame chemistry for optical-grade fused silica. It is hard because purity is measured in parts per billion, powder density and OH content must be tuned to avoid bubbles at crystal-growth temperature, and recipes are closely guarded. Evidence note: SEC full-text search found essentially nothing (0 relevant hits); most claims rest on one patent-focused web search and industry knowledge, so they are hypothesis.",
+    "explain": "[note kept private]",
     "demand_growth_2030": {
      "value": "Unknown as a separate figure. Demand follows semiconductor-grade crucible volume (300 mm wafer area), with synthetic share of the inner layer likely rising as natural high-purity quartz is constrained.",
      "class": "hypothesis",
@@ -11394,7 +11076,7 @@
    "not_checked": [
     "Only 2 web searches budgeted and 1 used; SEC full-text returned no relevant hits",
     "Capacity, expansions, prices and agreements for synthetic crucible powder not found",
-    "Market caps of all makers not looked up (null)",
+    "[note kept private]",
     "Japanese-language sources (Tatsumori, Sumco JSQ, Tosoh Quartz) not checked",
     "Whether Chinese listed firms (Feilihua, Pacific Quartz) make synthetic powder not verified",
     "Wacker, Evonik, Cabot fumed-silica routes not assessed as crucible feed"
@@ -11412,17 +11094,10 @@
     "product": "Automatic test equipment (SoC testers), probe cards and wafer probers, test handlers, burn-in systems and system-level-test (SLT) cells, plus the outsourced test service run on them",
     "explain": "Every AI accelerator is tested several times. First at wafer level, where a probe card (a board of thousands of microscopic needles) touches each die so bad ones are found before they are packaged next to expensive HBM memory. Then the finished package goes into a tester that runs speed, power and logic checks, into an oven-like burn-in system that stresses it to expose early failures, and into system-level test, which runs real software. The test machines are made by a handful of equipment firms: Advantest (est. about 65% of testers, per a second-hand source) and Teradyne together hold most of the SoC tester market, and each customer's test programs are written for one platform, so switching is slow. Probe cards come from FormFactor, Technoprobe and Micronics Japan (MJC), and handlers and contactors from Cohu and others. Test is hard because a big AI package draws hundreds of watts, needs high-speed signal contacts and long test times, so more testers are needed per chip made. The test work is mostly run by outsourced test houses (ASE, Amkor and Taiwanese/Korean peers) or in-house at the chip maker.",
     "demand_growth_2030": {
-     "value": "Not found as a stated 2030 figure. Advantest plans SoC tester output of at least 5,000 units a year by March 2027, up from 3,000 in July 2025, with a mid-term plan to 7,500 and later 10,000 (about 3x on 2025 base).",
+     "value": "[note kept private]",
      "class": "management_projection",
      "basis": "Company capacity plan reported via search snippet; a second-hand estimate puts the 2025 tester market at about 9.0B USD, up 50%. Not opened.",
      "sources": [
-      {
-       "url": "https://www.bloomberg.com/news/articles/2026-01-28/advantest-rushes-to-boost-ai-chip-tester-capacity-to-meet-demand",
-       "class": "hypothesis",
-       "date": "2026-01-28",
-       "says": "Advantest rushes to boost AI chip tester capacity to meet demand (headline only; details via search summary)",
-       "source_type": "news"
-      },
       {
        "url": "https://www.rcrwireless.com/20260130/test-measurement/advantest-rises-with-the-ai-tide",
        "class": "hypothesis",
@@ -11433,7 +11108,7 @@
      ]
     },
     "capacity": {
-     "value": "Advantest SoC testers: about 3,000/yr (Jul 2025) rising to at least 5,000/yr by Mar 2027. Other makers' capacity unknown.",
+     "value": "[note kept private]",
      "class": "management_projection",
      "basis": "Search summary of Advantest statements; not read in a primary document.",
      "sources": [
@@ -11477,28 +11152,7 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Advantest is rushing to expand tester capacity; CEO reportedly called 5,000/yr the bare minimum",
-      "source": {
-       "url": "https://www.bloomberg.com/news/articles/2026-01-28/advantest-rushes-to-boost-ai-chip-tester-capacity-to-meet-demand",
-       "class": "hypothesis",
-       "date": "2026-01-28",
-       "says": "Advantest rushes to boost AI chip tester capacity to meet demand",
-       "source_type": "news"
-      }
-     },
-     {
-      "claim": "Micronics Japan raised FY2026 guidance on memory probe card capacity expansion; Jan-Sep 2026 sales +62.6% y/y to JPY 81.96B; full-year sales guidance raised JPY 103.8B to 110B",
-      "source": {
-       "url": "https://www.asset-alive.com/media/?p=108",
-       "class": "hypothesis",
-       "date": "2026-11",
-       "says": "MJC raised operating profit to JPY 36.1B on HBM inspection demand (search summary, not opened)",
-       "source_type": "news"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [
      {
       "claim": "Tester and probe-card makers show very high margins (MJC operating margin reported 32.8%), suggesting pricing power; not verified in primary filing",
@@ -11511,38 +11165,7 @@
       }
      }
     ],
-    "expansions": [
-     {
-      "company": "Advantest",
-      "what": "SoC tester capacity from 3,000 to 5,000+ per year",
-      "timing": "by March 2027",
-      "capacity_added": "+2,000 testers/yr",
-      "status": "announced",
-      "class": "management_projection",
-      "source": {
-       "url": "https://apps.digitimes.com/news/a20260129PD222/advantest-soc-ic-inspection-equipment-capacity-2027.html",
-       "class": "hypothesis",
-       "date": "2026-01-29",
-       "says": "Advantest SoC IC inspection equipment capacity 2027",
-       "source_type": "trade_press"
-      }
-     },
-     {
-      "company": "Micronics Japan (TSE:6871)",
-      "what": "Expanded memory probe card production capacity",
-      "timing": "2026",
-      "capacity_added": "not stated",
-      "status": "under_construction",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://finance.matsui.co.jp/news/574963/index",
-       "class": "hypothesis",
-       "date": "2026",
-       "says": "Guidance raised due to expanded memory probe card production capacity and strong DRAM products",
-       "source_type": "news"
-      }
-     }
-    ],
+    "expansions": [],
     "terminal": {
      "is_terminal": false
     },
@@ -11705,13 +11328,6 @@
      "new_to_engine": true,
      "product_revenue_share": "97.7% probe cards (2025, per summary)",
      "evidence": [
-      {
-       "url": "https://www.moneypost.jp/1441836",
-       "class": "hypothesis",
-       "date": "2026",
-       "says": "World top share in memory probe cards; probe cards 97.7% of 2025 sales",
-       "source_type": "news"
-      },
       {
        "url": "https://www.asset-alive.com/media/?p=108",
        "class": "hypothesis",
@@ -11937,7 +11553,7 @@
    ],
    "makers_note": "unused",
    "not_checked": [
-    "Market caps for all makers (no stated figure found; left null)",
+    "[note kept private]",
     "Technoprobe, Hon Precision, Chroma tickers and facts not verified against filings",
     "Korean/Chinese test makers (Techwing, Eoflex, Leeno, ISC, Hanmi test, Chinese ATE) not searched",
     "Taiwanese test houses (KYEC, Ardentec, ChipMOS) and Japanese Seiko/Yokogawa not checked against known.txt hits beyond grep",
@@ -11959,7 +11575,7 @@
     "product": "Processed 300 mm silicon wafers carrying the compute die at 5/4 nm (N4), 3 nm (N3) and, from late 2025, 2 nm (N2) class logic processes, using EUV lithography for the critical layers. Delivered as finished wafers (large reticle-size dies, roughly 800 mm2 for flagship GPUs) to the packager/test house, with known-good-die yield and low defect density.",
     "explain": "This is the factory step that prints the processor itself. Billions of transistors are built in layers on a 300 mm silicon wafer through hundreds of repeated cycles of coating, light-patterning (lithography), etching, depositing thin films and cleaning, taking about three months per wafer inside ultra-clean fabs. The wafers are then cut into chips and attached to memory in the packaging stage above. Nvidia and AMD GPUs and the custom accelerators Broadcom and Marvell design for hyperscalers are made almost entirely by TSMC in Taiwan (with Arizona ramping). Samsung and Intel have comparable-class processes but have carried little or no merchant AI accelerator volume, and China's SMIC makes a generation-behind 7 nm-class chip. It is hard because each new node costs tens of billions of dollars of fab and tools, depends on a handful of equipment makers (above all ASML for EUV), and big AI dies need extremely low defect rates to yield. Years of co-developed design rules also make switching foundries slow.",
     "demand_growth_2030": {
-     "value": "Strong but not quantified from a primary source in this pass. Reported: Goldman Sachs expects data-center AI chips to exceed 40% of TSMC revenue by 2029; Morgan Stanley expects TSMC to lift its AI foundry growth outlook to 60-75%. TSMC says 2025 revenue grew 31.6% on advanced-node mix and wafer shipments and plans capex focused on N2/N3.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Analyst figures relayed by trade press; TSMC's own 2030 CAGR target not found in the one search allowed.",
      "sources": [
@@ -12382,7 +11998,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers (no source read)",
+    "[note kept private]",
     "SMIC, Rapidus, Samsung SF2 and Intel 18A facts beyond model knowledge; SEC search found nothing for them",
     "Capacity split by node and by maker",
     "Exact TSMC N4/N3 wafer starts and price increases",
@@ -13444,12 +13060,12 @@
     }
    ],
    "not_checked": [
-    "No stated market caps for any non-US public maker (none retrieved; all null)",
+    "[note kept private]",
     "Unit capacity by maker not published; not checked",
     "Specific 2024-2026 expansion announcements (Lam Malaysia, Applied EPIC, TEL, Kokusai, ASM, Wonik IPS) are from memory and unverified",
     "Market share figures by tool segment not verified",
     "Veeco/Axcelis merger status not verified",
-    "Taiwanese, Indian and other small-cap wet/thermal makers (e.g. Marketech, All Ring, Hermes Epitek) not searched",
+    "[note kept private]",
     "Revenue share of this product for new makers not read from filings",
     "Only 1 of 2 allowed web searches used, SEC phrase searches for equipment returned only US filers"
    ],
@@ -13524,17 +13140,6 @@
     "priority": "high",
     "shortage_evidence": [
      {
-      "claim": "China's export controls on high-purity tungsten were reported to have left Japan's two main WF6 suppliers short of stock; Chinese WF6 export price reported up from about RMB 350k/t in 2025 to about RMB 1.45M/t in May 2026 (roughly 4x).",
-      "source": {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Chinese financial article snippet: WF6 supply tight due to tungsten export controls; domestic makers such as CSSC Special Gases and Haohua accelerating to fill gap (search snippet, page not opened; price figures from another 2026 article in same search)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     },
-     {
       "claim": "Japan's NF3 sector is contracting under price competition: Mitsui Chemicals' subsidiary Shimonoseki Mitsui Chemicals ends NF3 production at end of March 2026. This signals oversupply and weak pricing for NF3, the opposite of a shortage.",
       "source": {
        "url": "https://www.gasworld.com/story/japans-nf3-sector-under-strain-as-global-competition-bites/2167279.article/",
@@ -13579,19 +13184,7 @@
       "class": "verified"
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Mixed: WF6 has strong pricing power now because of tungsten export controls (reported [withheld] export price rise, unverified); NF3 is oversupplied with price competition and Japanese exits; industrial-gas majors price on long-term take-or-pay on-site contracts rather than spot.",
-      "source": {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "WF6 export price rise and supply gap (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "class": "hypothesis"
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Air Products",
@@ -13604,19 +13197,6 @@
        "date": "undated"
       },
       "status": "completed",
-      "class": "hypothesis"
-     },
-     {
-      "company": "CSSC Special Gases (Peric) and Haohua Technology",
-      "what": "Accelerating domestic WF6 and NF3 output to fill the supply gap left by Japanese suppliers (no capacity figures found)",
-      "source": {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Domestic firms accelerating to fill gap (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      },
-      "status": "announced",
       "class": "hypothesis"
      },
      {
@@ -13773,15 +13353,7 @@
      "ticker": "688146",
      "parent": "CSSC (state-owned)",
      "makes": "Ultra-high-purity NF3, WF6 and 90+ other specialty gases; integrated-circuit about 61% of revenue per a 2026 article",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Products over 90 types including ultra-high-purity NF3 and WF6; IC field about 61% of revenue (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-03"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -13793,15 +13365,7 @@
      "exchange": "Shanghai",
      "ticker": "600378",
      "makes": "Fluorine-based electronic gases incl. NF3, WF6 and others",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Haohua named among domestic firms accelerating to fill the WF6 gap (snippet)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -13812,15 +13376,7 @@
      "exchange": "SZSE",
      "ticker": "300346",
      "makes": "Electronic specialty gases (NF3, phosphine, arsine) alongside MO precursors; already tracked in engine",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Not named in the snippet; maker status from own knowledge",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -13830,15 +13386,7 @@
      "exchange": "Shanghai STAR",
      "ticker": "688268",
      "makes": "Excimer-laser neon-mixed gases, rare gases, specialty gases for fabs; reputed domestic leader in Ne/Kr/Xe laser mixes",
-     "evidence": [
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H301_AP202305241587131051_1.pdf",
-       "says": "Chinese research PDF returned for electronic specialty gas query; Hua Te not confirmed in the snippet, maker status from knowledge",
-       "class": "hypothesis",
-       "source_type": "industry_report",
-       "date": "2023-05"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -13849,15 +13397,7 @@
      "exchange": "Shanghai STAR",
      "ticker": "688106",
      "makes": "Bulk and specialty electronic gases including ammonia, nitrous oxide, silane",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Search did not return capacity data; maker status from knowledge",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -13868,15 +13408,7 @@
      "exchange": "Shenzhen",
      "ticker": "002549",
      "makes": "Electronic-grade gases and rare gases (recovered from petrochemical streams), moving into semiconductor-grade",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Not confirmed in search; knowledge only",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -13887,15 +13419,7 @@
      "exchange": "Shanghai",
      "ticker": "301286",
      "makes": "Air-separation gases with expanding rare gases (neon, xenon, krypton) and electronic gas business",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Search summary said Qiaoyuan is expanding rare gases neon, xenon, krypton as a new profit driver",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null
@@ -13981,15 +13505,7 @@
      "exchange": "TSE",
      "ticker": "4004",
      "makes": "WF6 and other high-purity specialty gases (one of Japan's two main WF6 suppliers, hypothesis)",
-     "evidence": [
-      {
-       "url": "https://finance.sina.cn/2026-03-24/detail-inhsavws1656669.d.html?vt=4",
-       "says": "Japan's two largest WF6 suppliers short of stock (names not in snippet; Resonac and Central Glass/Kanto Denka are candidates)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false
     },
@@ -14189,7 +13705,7 @@
    "customer_investments": [],
    "not_checked": [
     "Capacity by maker for NF3, WF6, neon, helium",
-    "Market caps for all newly found public makers",
+    "[note kept private]",
     "Whether Hua Te, Jinhong, Kemei and Qiaoyuan actually produce the semiconductor-grade gases listed (knowledge only)",
     "Korean makers (Foosung, Soulbrain, Wonik Materials, DNF) and Japanese Iwatani, Air Water, Sumitomo Seika",
     "Indian and European smaller makers (SIAD, Messer, Gulf Cryo)",
@@ -14371,22 +13887,6 @@
        "class": "hypothesis",
        "source_type": "news",
        "date": "2026-06-06"
-      }
-     },
-     {
-      "company": "Korean quartz makers (company not named in source)",
-      "what": "Silicon and quartz capex that stalled after 2022-23 resumed in 2026",
-      "capacity_added": "unknown",
-      "capex": "unknown",
-      "timing": "2026",
-      "status": "announced",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://alphasquare.co.kr/home/theme-factor?theme-id=152",
-       "says": "Korean semiconductor materials/parts theme list (search summary of an IR deck on 2026 quartz capex restart)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
       }
      }
     ],
@@ -14815,15 +14315,7 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "evidence": [
-      {
-       "url": "https://thevc.kr/mico",
-       "says": "Search result for Mico (KOSDAQ 059090 per summary); broker note says ceramics subsidiary localised ceramic heaters and ESCs, ownership 62.59% at Q1 2026",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Hana Materials Inc.",
@@ -15034,7 +14526,7 @@
    ],
    "not_checked": [
     "Primary company filings for NGK, Niterra, Sumitomo Osaka Cement, Toto and Kyocera (Japanese exchange filings not reachable)",
-    "Market caps for all makers (no source found; all null)",
+    "[note kept private]",
     "Revenue share of ESC and ceramic parts per maker",
     "Chinese and Taiwanese makers (none verified; search budget used)",
     "Korean listings and exact tickers for Mico/KoMiCo, Hana, Wonik QnC, LK Engineering and Egisco",
@@ -15438,7 +14930,7 @@
    ],
    "not_checked": [
     "Wafer capacity by maker",
-    "Market caps (none sourced)",
+    "[note kept private]",
     "HBM share by vendor",
     "Samsung/SK hynix capex and fab announcements 2024-2026",
     "Whether TSMC base die for SK hynix is current",
@@ -16011,10 +15503,10 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Capacity by maker",
     "Probe card market share by maker",
-    "Korean and Taiwanese small caps beyond own knowledge",
+    "[note kept private]",
     "Price increases and lead times",
     "Advantest and Teradyne HBM statements not read directly",
     "Technoprobe, JEM, MJC filings (non-SEC, no search budget)"
@@ -16864,7 +16356,7 @@
    "not_checked": [
     "Stage capacity by maker",
     "Expansion announcements 2024-2026",
-    "Market caps for new public makers (none sourced)",
+    "[note kept private]",
     "Tickers and listing details for Chinese, Korean and Taiwanese makers",
     "Whether Allient (ALNT), AMETEK (AME) and Parker (PH) motion units supply air-bearing semiconductor stages",
     "Ownership of TMC, Kinetic Systems, Zygo",
@@ -17154,7 +16646,7 @@
    "not_checked": [
     "Origin Co 6513 identity and formic product confirmation",
     "PVA TePla and Shibaura Mechatronics formic/plasma bonder modules",
-    "Market caps for all publics",
+    "[note kept private]",
     "ASMPT, Hanmi, Besi, TEL, Shinkawa in-house modules",
     "Capacity, lead times, pricing; only 1 web search used"
    ],
@@ -17389,7 +16881,7 @@
      "exchange": "NASDAQ",
      "ticker": "LPTH",
      "country": "US",
-     "makes": "Small-cap precision lenses and optical assemblies (infrared and visible); bonder use unverified",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/Archives/edgar/data/889971",
@@ -17600,7 +17092,7 @@
    ],
    "not_checked": [
     "Which vision vendors are actually inside Hanmi, ASMPT, Besi, K&S, SEMES and Hanwha bonders",
-    "Market caps for all public makers",
+    "[note kept private]",
     "Capacity, expansions, shortage and price evidence (none found)",
     "Only 1 web search used; SEC full-text search weak for this product",
     "Korean, Taiwanese, Chinese vision vendors not enumerated"
@@ -17721,7 +17213,7 @@
      ],
      "confidence": "high",
      "country": "US",
-     "product_revenue_share": "immaterial (large cap)",
+     "product_revenue_share": "[note kept private]",
      "new_to_engine": false
     },
     {
@@ -17784,15 +17276,7 @@
      "exchange": "TSE",
      "ticker": "3445",
      "makes": "Reclaimed and prime 300 mm test/monitor wafers (hypothesis from knowledge; not verified this pass)",
-     "evidence": [
-      {
-       "url": "https://www.rs-tec.jp",
-       "says": "Not opened; knowledge-based, market cap not found",
-       "class": "hypothesis",
-       "source_type": "company_site",
-       "date": "2026-12-11"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "country": "Japan",
      "market_cap_usd": null,
@@ -17910,7 +17394,7 @@
    "not_checked": [
     "Web budget (1 search) used; maker list beyond TSI, Thermo Fisher, Applied Physics, VLSI Standards is from knowledge and unverified",
     "Ownership of VLSI Standards (KLA vs Bruker) not reconciled",
-    "Market caps and revenue shares for RS Technologies, Kinik, Phoenix Silicon, Pure Wafer not found",
+    "[note kept private]",
     "Korean, Chinese and European calibration-standard makers not searched",
     "No capacity, expansion, pricing or shortage evidence found; SEC full-text had no hits for calibration wafers, reference wafers or particle size standards"
    ],
@@ -18301,7 +17785,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of any maker",
+    "[note kept private]",
     "Revenue share of CMP at each maker",
     "Capacity, expansions, shortage and pricing evidence",
     "Tickers beyond Entegris verified only by own knowledge",
@@ -19070,7 +18554,7 @@
    ],
    "concentration": "Targets highly concentrated: JX Advanced Metals about 64 percent of semiconductor targets in 2023 (Fuji Keizai via web snippet, hypothesis). Precursors fragmented among Merck, Entegris, Air Liquide, Korean/Japanese specialists.",
    "not_checked": [
-    "Market caps for all makers (none found from a permitted source)",
+    "[note kept private]",
     "Revenue share of this product for each public maker",
     "Exact capacity by maker",
     "WF6 maker list and capacity",
@@ -19264,7 +18748,7 @@
      "exchange": "Nasdaq",
      "ticker": "NVDA",
      "country": "US",
-     "makes": "GPUs used for defect-classification compute (large cap, competes with AI chain)",
+     "makes": "[note kept private]",
      "mentions_ai": "yes",
      "confidence": "medium",
      "new_to_engine": false,
@@ -19319,7 +18803,7 @@
    ],
    "children": [],
    "not_checked": [
-    "Market caps not searched",
+    "[note kept private]",
     "Which sensor vendor supplies which tool maker (KLA, AMAT, Hitachi High-Tech, Lasertec)",
     "Sony, Canon, onsemi, Photon Dynamics, SmartSens and other sensor makers not verified",
     "Capacity, expansions, pricing and shortage evidence: none found",
@@ -19390,7 +18874,7 @@
     ],
     "not_checked": [
      "Capacity, expansion and pricing numbers (no source found; one web search only)",
-     "Market caps (not searched)",
+     "[note kept private]",
      "Ownership of HD MicroSystems after DuPont/Qnity spin and Resonac stake",
      "Chinese PSPI makers (Jiangsu Aisen, Beijing Kempur/Jingrui, Wuhan Rouchi) listing status",
      "Whether Shin-Etsu, Kaneka, Ube, Mitsui Chemicals, Kolon sell packaging PSPI",
@@ -19681,7 +19165,7 @@
     "product": "Ultra-thin (2-5 micron carrier-supported) and very-low-profile (HVLP/RTF) electrodeposited copper foil for ABF build-up and core layers; electroless and electrolytic copper plating chemistry (with desmear and etch chemicals); laser-drill and mechanical micro-drill consumables for microvias.",
     "explain": "A chip substrate is a small multilayer circuit board, and its wiring is copper. Copper arrives in three forms. First, very thin copper foil, only a few microns thick and usually sold on a carrier sheet, which is laminated on the layers. The surface must be extremely smooth (HVLP, hyper very low profile) so high-speed signals do not lose energy. Second, plating chemistry: after lasers drill tiny holes (microvias) through the insulating film, a bath of chemicals first deposits a thin seed layer of copper, then grows it by electroplating to fill the holes and form wiring. Third, consumables that wear out: laser optics and fine drill bits. Foil is made by electroplating copper onto a rotating drum then treating its surface; this is dominated by Japanese (Mitsui Kinzoku, JX, Furukawa) and Taiwanese/Korean makers, with Chinese entrants rising. Plating chemistry is dominated by Atotech (now MKS), Uyemura, MacDermid Alpha (Element Solutions) and DuPont/Qnity, where each bath is qualified line by line. It is hard because smoothness, adhesion and void-free fill all need tight control, and each substrate customer qualifies materials over many months.",
     "demand_growth_2030": {
-     "value": "Not found as a figure for substrate-grade foil specifically. Qualitative: HVLP4-class foil in structural deficit; one cited analyst estimate (J.P. Morgan, via vendor blogs) of ~700 t/month deficit in 2026 rising to ~1,200 t/month in 2027.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Secondary vendor blog citing J.P. Morgan; could not open primary. Note this deficit is mostly for AI-server PCB/CCL (HVLP on high-speed boards) rather than ABF substrates, which use ultra-thin carrier foil/ semi-additive plating.",
      "sources": [
@@ -20016,7 +19500,7 @@
      "ticker": "4182",
      "exchange": "TSE",
      "country": "Japan",
-     "makes": "Resin-coated copper foil (reported [withheld] price rise)",
+     "makes": "[note kept private]",
      "new_to_engine": true,
      "evidence": [
       {
@@ -20093,7 +19577,7 @@
    "not_checked": [
     "Capacity by maker",
     "Primary-source confirmation of foil makers and tickers (Chang Chun entity, Co-Tech, SK Nexilis, Lotte Energy Materials, Chinese makers such as Nuode, Lingbao Wason, Jiangxi Copper)",
-    "Market caps",
+    "[note kept private]",
     "Drill bit and laser consumable makers (Union Tool, Tera Research, Posalux etc.)",
     "Product revenue shares",
     "Expansion announcements"
@@ -20330,7 +19814,7 @@
    ],
    "not_checked": [
     "Web search budget (1) used on one generic query; no maker confirmed",
-    "Listing status and market caps of Hirano Tecseed, Nordson, Chugai Ro not verified",
+    "[note kept private]",
     "Whether Ajinomoto builds lines in-house",
     "Capacity, expansion, pricing, lead-time evidence not found",
     "Korean, Chinese and Taiwanese coating-line builders not searched"
@@ -20710,7 +20194,7 @@
     ]
    },
    "not_checked": [
-    "Market caps for FST, S&S Tech, Lintec, NGK",
+    "[note kept private]",
     "Asahi Kasei, Shin-Etsu, Gudeng, Teratech, Chinese pellicle developers",
     "Revenue share of pellicles per company",
     "Actual 2026 qualification status",
@@ -20775,20 +20259,7 @@
       }
      }
     ],
-    "expansions": [
-     {
-      "company": "Zhejiang Jingsheng (SZSE:300316)",
-      "what": "Company states full-chain 8-12 inch silicon wafer equipment now domestically substituted",
-      "status": "unknown",
-      "source": {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "Company replied it has full-chain 8-12 inch large-wafer core equipment with leading domestic share",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-07-09"
-      }
-     }
-    ],
+    "expansions": [],
     "terminal": {
      "is_terminal": false
     },
@@ -20825,13 +20296,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "Czochralski crystal pullers and graphite/quartz hot-zone parts via Kayex/Ferrotec crystal growth unit",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "Not a Ferrotec source; Ferrotec as puller maker is from the engine map and my knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20843,13 +20308,7 @@
      "exchange": "XETRA",
      "country": "Germany",
      "makes": "Czochralski and float-zone crystal growing systems",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "Maker per engine map; no source read",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20861,21 +20320,7 @@
      "exchange": "SZSE",
      "country": "China",
      "makes": "8-12 inch Czochralski and float-zone furnaces, plus wafer grinding/polishing and epi tools",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "Company says it has full-chain 8-12 inch large-wafer equipment with leading domestic share",
-       "class": "hypothesis",
-       "date": "2026-07-09",
-       "source_type": "web_snippet"
-      },
-      {
-       "url": "https://pdf.dfcfw.com/pdf/H3_AP202601301818596841_1.pdf",
-       "says": "Broker report; PE [withheld] for 2025-27, no market cap figure read",
-       "class": "hypothesis",
-       "source_type": "industry_report"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": true,
      "market_cap_usd": null,
@@ -20889,13 +20334,7 @@
      "exchange": "SZSE",
      "country": "China",
      "makes": "Crystal growth furnaces and epi equipment (also main fab tools)",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "Known to engine; furnace line from my knowledge",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20907,13 +20346,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "Wafer slicing/grinding/polishing tools (wire saw, grinders)",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "From knowledge; no source read",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20925,13 +20358,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "Wafer grinders, polishers",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "From knowledge; no source read",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20943,13 +20370,7 @@
      "exchange": "TSE",
      "country": "Japan",
      "makes": "Wafer slicing, grinding, polishing equipment",
-     "evidence": [
-      {
-       "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-       "says": "From engine map; no source read",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false,
      "market_cap_usd": null
@@ -20983,7 +20404,7 @@
      "ticker": "AMAT",
      "exchange": "Nasdaq",
      "country": "US",
-     "makes": "Epitaxial reactors (large cap)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/",
@@ -21001,7 +20422,7 @@
      "ticker": "ASM",
      "exchange": "Euronext Amsterdam",
      "country": "Netherlands",
-     "makes": "Epitaxial reactors (large cap)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.sec.gov/",
@@ -21163,7 +20584,7 @@
     }
    ],
    "not_checked": [
-    "Maker market caps",
+    "[note kept private]",
     "Unit capacity and market shares",
     "Qualification times",
     "Whether Kayex is still owned by Ferrotec",
@@ -21468,7 +20889,7 @@
    "customer_investments": [],
    "not_checked": [
     "Only one web search was allowed and it returned distributor pages, so maker identities beyond the map record are from my knowledge.",
-    "No maker market cap found in any source; all null.",
+    "[note kept private]",
     "Korean, Chinese and Taiwanese listed detector or scintillator makers not searched.",
     "Whether Hamamatsu, Exosens or onsemi supply e-beam inspection tools was not verified.",
     "No capacity, price or lead-time data found.",
@@ -21693,7 +21114,7 @@
    "not_checked": [
     "Japanese specialists (THK, Sumitomo Heavy, Nikon, Canon, Nidec, Rorze, Daihen, Yaskawa) not verified",
     "Physik Instrumente, Hiwin Mikrosystem, TMC, Kinetic Systems, Integrated Dynamics specifics",
-    "Demand growth, capacity, expansions, pricing, market caps",
+    "[note kept private]",
     "Wafer-handler robot makers (Brooks/Azenta, Rorze, Kawasaki, Daihen) not verified",
     "SEC search for stage phrases mostly returned zero hits; only 1 web search used"
    ],
@@ -22107,7 +21528,7 @@
    ],
    "not_checked": [
     "SEC searches for ion pumps, ultra-high vacuum pumps and turbomolecular pumps returned few or no document hits, so SEC evidence is thin.",
-    "Market caps and revenue shares for all public makers were not found. All market_cap fields are null.",
+    "[note kept private]",
     "Capacity, expansions, lead times, pricing and shortage evidence were not found.",
     "Listing status of Chinese and Czech makers (KYKY, SKY Technology, Vakuum Praha) was not checked.",
     "Other possible public makers were not researched: Ebara, INFICON, VAT Group, Glassman, Excelitas, Comet, Hamamatsu, Kashiyama, Shinko Seiki, Canon Anelva (Canon), Sumitomo Heavy.",
@@ -22690,7 +22111,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for new public makers",
+    "[note kept private]",
     "Chinese A-share epoxy/phenolic makers (e.g. Sanmu, Shengquan)",
     "Kukdo/Nippon Kayaku filings",
     "Hexion private status",
@@ -23014,7 +22435,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers (no sourced figures)",
+    "[note kept private]",
     "Nikon, Keysight, Renishaw, Bruker, Fujifilm product details not verified in filings",
     "Whether 4D Technology is owned by a listed parent",
     "Chinese, Korean and Taiwanese interferometer makers not identified",
@@ -23224,7 +22645,7 @@
    "not_checked": [
     "Web search budget (1) spent; Zeiss tool suppliers unconfirmed",
     "Japanese-language search for Canon Anelva / Ulvac EUV multilayer tools not done",
-    "Market caps not found",
+    "[note kept private]",
     "Capacity, expansion, shortage evidence not found"
    ],
    "web_searches_used": 1,
@@ -23485,7 +22906,7 @@
    "not_checked": [
     "Real supplier of EUV-grade tin to ASML or Gigaphoton",
     "Assignees of the high-purity tin patents",
-    "Market caps of any maker",
+    "[note kept private]",
     "Droplet generator suppliers of nozzles and piezos",
     "Chinese EUV source developers",
     "Capacity and expansion data"
@@ -23507,35 +22928,13 @@
      "value": "Not quantified. Towa guided FY2026 (to Mar 2027) revenue up to 71 billion yen from 64 billion and reported first-half orders up 118.8% to 54.78 billion yen, tied to AI/HBM; Towa targets doubling annual revenue by 2032.",
      "class": "management_projection",
      "basis": "Company statements as relayed by trade press; not opened",
-     "sources": [
-      {
-       "url": "https://finance.technews.tw/2026/11/09/towa-raises-financial-forecast/",
-       "says": "Towa raised FY2026 forecast to 71bn yen revenue, record orders on generative AI, data centers and HBM",
-       "class": "management_projection",
-       "date": "2026-11-09",
-       "source_type": "trade_press"
-      },
-      {
-       "url": "https://gurufocus.com/news/2406003/ai-demand-surge-propels-kyoto-firm-towa-to-lead-in-chip-molding-market",
-       "says": "Towa holds about two-thirds of the chip molding equipment market per TechInsights",
-       "class": "hypothesis",
-       "date": "2024",
-       "source_type": "news"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
      "value": "Unknown. Towa reportedly exploring capacity to add about 75 billion yen of revenue and a 20 percent Kyoto factory increase (unconfirmed).",
      "class": "hypothesis",
      "basis": "Secondary snippets only",
-     "sources": [
-      {
-       "url": "https://uanalyze.com.tw/articles/9518651479",
-       "says": "Towa says AI drives advanced-packaging expansion; panel-level molding investment wave expected",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ]
+     "sources": []
     },
     "qualification": {
      "requirements": "Tool must be qualified in the customer's pilot and volume line (void-free molding, warpage, thickness uniformity, particle control); typically 6-18 months per generation, hypothesis.",
@@ -23558,33 +22957,8 @@
      "is_terminal": false
     },
     "priority": "medium",
-    "shortage_evidence": [
-     {
-      "claim": "Towa record orders and raised guidance imply tight demand for molding tools; no explicit lead-time or allocation statement found.",
-      "source": {
-       "url": "https://finance.technews.tw/2026/11/09/towa-raises-financial-forecast/",
-       "says": "Record orders, raised forecast",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "trade_press"
-      }
-     }
-    ],
-    "expansions": [
-     {
-      "company": "Towa",
-      "what": "Capacity expansion plan targeting about 75bn yen added revenue; new INNOMS compression molding system going on sale August 2026 with a 50 percent cost-reduction goal",
-      "source": {
-       "url": "https://uanalyze.com.tw/articles/9518651479",
-       "says": "Towa expects PLP investment wave in H2; expanding capacity",
-       "class": "hypothesis",
-       "date": "2026",
-       "source_type": "web_snippet"
-      },
-      "status": "announced",
-      "class": "hypothesis"
-     }
-    ],
+    "shortage_evidence": [],
+    "expansions": [],
     "cross_links": [
      {
       "chain": "ai-chips",
@@ -23623,15 +22997,7 @@
      "sec_filer": false,
      "product_revenue_share": "Molding is the core business; FY2025 revenue 54.36bn yen",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://finance.technews.tw/2026/11/09/towa-raises-financial-forecast/",
-       "says": "Raised FY2026 forecast to 71bn yen; record orders from AI and HBM",
-       "class": "hypothesis",
-       "date": "2026-11-09",
-       "source_type": "trade_press"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Apic Yamada Corporation",
@@ -23907,8 +23273,8 @@
     }
    ],
    "not_checked": [
-    "Apic Yamada, Besi and ASMPT molding share, capacity and market caps",
-    "All market caps",
+    "[note kept private]",
+    "[note kept private]",
     "Korean, Taiwanese and Chinese molding and coating makers",
     "Which companies actually build NCF coating lines (likely private Japanese)",
     "Primary-source capacity and lead times",
@@ -24264,7 +23630,7 @@
    ],
    "not_checked": [
     "Web search not used (budget); no non-SEC verification of Zeiss in-house tooling",
-    "No market caps found; none verified",
+    "[note kept private]",
     "Veeco-Axcelis merger completion status not verified",
     "Japanese, Chinese and Korean toolmakers (e.g. Canon Anelva, Nikon, Hoya in-house, Sumitomo Heavy, NTGL, Cutting Edge Optronics) not researched",
     "Shincron listing status conflicts between engine record and own knowledge",
@@ -24533,7 +23899,7 @@
     }
    ],
    "not_checked": [
-    "Capacity, expansions, pricing evidence, market caps",
+    "[note kept private]",
     "Japanese/Korean/Chinese laser and spindle makers (NSK, Nakanishi, Raycus, Inno Laser, Quantel)",
     "Search budget was one query; most maker claims are hypotheses"
    ],
@@ -24814,7 +24180,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all makers",
+    "[note kept private]",
     "Okuno, Meltex, MEC, Uyemura tickers and maker status are from own knowledge only",
     "Chinese, Korean, Taiwanese makers not searched (search budget of 1)",
     "Capacity, expansions, pricing and shortage evidence",
@@ -25149,8 +24515,8 @@
    ],
    "not_checked": [
     "Plant-level capacities",
-    "Market caps (none stated by sources found)",
-    "Chinese, Taiwanese, Indian small-cap resist makers (e.g. Everlight, Xuzhou B&C, Jiangsu Nata, Shanghai Sinyang, Soulbrain) not searched",
+    "[note kept private]",
+    "[note kept private]",
     "SEC buy-cue searches for named suppliers",
     "Cross-links to other chains",
     "Price and lead-time claims unverified",
@@ -25172,21 +24538,13 @@
     ],
     "priority": "medium",
     "demand_growth_2030": {
-     "value": "Market about $3.78B in 2025, down about 2.6% from about $3.88B in 2024; growth to 2030 follows advanced-node litho tool shipments. No sourced 2030 forecast found.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "Third-party 2025 market size via press article; no 2030 forecast located.",
-     "sources": [
-      {
-       "url": "https://247wallst.com/investing/2026/10/22/tokyo-electron-ltd-controls-87-of-this-semiconductor-equipment-market-can-smaller-rivals-break-in/",
-       "says": "TEL about 86.6% of 2025 photoresist track revenue (about $3.78B); SEMES 4.4%, SCREEN 4.0%, Kingsemi 3.4%, others 1.6%",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-10-22"
-      }
-     ]
+     "sources": []
     },
     "capacity": {
-     "value": "Unknown. Annual market about $3.78B (2025); TEL about 86.6% by revenue.",
+     "value": "[note kept private]",
      "class": "hypothesis",
      "basis": "No unit capacity located.",
      "sources": []
@@ -25219,14 +24577,7 @@
      "exchange": "TSE",
      "ticker": "8035",
      "makes": "CLEAN TRACK coater/developers (about 87-91% share)",
-     "evidence": [
-      {
-       "url": "https://247wallst.com/investing/2026/10/22/tokyo-electron-ltd-controls-87-of-this-semiconductor-equipment-market-can-smaller-rivals-break-in/",
-       "says": "TEL about 86.6% of 2025 track revenue",
-       "class": "hypothesis",
-       "date": "2026-10-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "high",
      "new_to_engine": false
     },
@@ -25236,14 +24587,7 @@
      "exchange": "TSE",
      "ticker": "7735",
      "makes": "Coater/developers, about 4.0% of 2025 track revenue",
-     "evidence": [
-      {
-       "url": "https://247wallst.com/investing/2026/10/22/tokyo-electron-ltd-controls-87-of-this-semiconductor-equipment-market-can-smaller-rivals-break-in/",
-       "says": "SCREEN 4.0%",
-       "class": "hypothesis",
-       "date": "2026-10-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -25253,14 +24597,7 @@
      "parent": "Samsung Electronics KRX:005930",
      "exchange": "KRX",
      "makes": "Coater/developers, about 4.4%, mainly captive to Samsung",
-     "evidence": [
-      {
-       "url": "https://247wallst.com/investing/2026/10/22/tokyo-electron-ltd-controls-87-of-this-semiconductor-equipment-market-can-smaller-rivals-break-in/",
-       "says": "SEMES 4.4%",
-       "class": "hypothesis",
-       "date": "2026-10-22"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium",
      "new_to_engine": false
     },
@@ -25326,13 +24663,7 @@
      "exchange": "XETRA",
      "ticker": "SMHN",
      "makes": "Coaters/developers for advanced packaging and MEMS (not EUV)",
-     "evidence": [
-      {
-       "url": "https://sharedresearch.jp/en/companies/8035/report/694cef3d05f04596c2a90b52",
-       "says": "market-report summaries name SUSS among competitors",
-       "class": "hypothesis"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "new_to_engine": false
     }
@@ -25360,7 +24691,7 @@
    "web_searches_used": 1,
    "not_checked": [
     "Unit capacity and lead times",
-    "Market caps",
+    "[note kept private]",
     "Tazmo, Toray Engineering, PNC Process Systems coaters",
     "metrology makers not verified",
     "2030 forecast"
@@ -25624,7 +24955,7 @@
    ],
    "not_checked": [
     "Primary-source confirmation of Pall, Cobetter, Porvair, Roki Techno, Pullner, ADVANTEC as photoresist filter makers and listings/tickers",
-    "Market caps",
+    "[note kept private]",
     "Capacity, expansion announcements, pricing evidence",
     "Korean/Taiwanese/Indian filter makers",
     "Danaher 10-K filtration segment disclosure"
@@ -26077,7 +25408,7 @@
     }
    ],
    "not_checked": [
-    "Maker-by-maker capacity, expansions, and market caps (not searched)",
+    "[note kept private]",
     "Revenue share of RF/MFC in each public maker",
     "Fujikin parent and ticker unverified",
     "Horiba, Comet, Daihen, Azbil, CKD, Sevenstar roles come from knowledge and the map, not read sources",
@@ -26148,19 +25479,6 @@
       "class": "hypothesis"
      },
      {
-      "company": "Soulbrain (KRX:357780)",
-      "what": "Korean HF plant intended to replace imports from Japan; date unclear",
-      "timing": "unknown",
-      "status": "unknown",
-      "source": {
-       "url": "https://ca.news.yahoo.com/south-korean-firm-boost-output-085001895.html",
-       "says": "South Korean firm to boost output of chipmaking chemical amid Japan curbs",
-       "class": "hypothesis",
-       "source_type": "news"
-      },
-      "class": "hypothesis"
-     },
-     {
       "company": "Stella Chemifa (TSE:4109)",
       "what": "Capital and business alliance with Soulbrain (Korea)",
       "timing": "unknown year",
@@ -26174,18 +25492,7 @@
       "class": "hypothesis"
      }
     ],
-    "shortage_evidence": [
-     {
-      "claim": "Japan's 2019 export controls on high-purity HF to Korea showed concentrated supply; no current 2026 shortage evidence found",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://ca.news.yahoo.com/south-korean-firm-boost-output-085001895.html",
-       "says": "Korean firm boosts chipmaking chemical output amid Japan curbs",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     }
-    ],
+    "shortage_evidence": [],
     "pricing_power": [],
     "substitutes_note": "see substitutes",
     "cross_links": [
@@ -26508,7 +25815,7 @@
      "known_makers": [
       "Entegris",
       "Pall (Danaher)",
-      "Nomura Micro Science"
+      "[note kept private]"
      ]
     },
     {
@@ -26524,7 +25831,7 @@
    ],
    "not_checked": [
     "Only 1 web search used; SEC full-text searches mostly returned zero relevant makers",
-    "Market caps for all makers unchecked",
+    "[note kept private]",
     "Capacity by maker, price increases, long-term agreements not found",
     "Chinese makers (Jiangyin Jianghua, Runma, Xingfa, Sanfu), Korean (ENF, Hansol, Duksan, Foosung), Taiwan (Chang Chun, Formosa) unverified",
     "Tickers for Kanto Chemical, Kanto Denka, Mitsubishi Gas Chemical from memory"
@@ -26689,7 +25996,7 @@
    ],
    "not_checked": [
     "SEC search found no filers that state making silane coupling agents; Japanese/Chinese small makers (e.g. Nissin, Jingzhou Jianghan Fine Chem, Nanjing Union) not verified",
-    "Market caps not found",
+    "[note kept private]",
     "Which silane Nittobo uses for T-glass",
     "Capacity, expansions and pricing not found",
     "Only one web search used"
@@ -26938,7 +26245,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Revenue share of TSV chemistry",
     "Capacity, expansions and pricing evidence (none found)",
     "Japanese, Korean, Chinese TSV chemistry makers (budget of 1 web search used)",
@@ -27410,7 +26717,7 @@
    ],
    "not_checked": [
     "Web search budget (1) used; no Japanese/Korean/Chinese-language checks",
-    "Market caps not found for any listed maker",
+    "[note kept private]",
     "Capacity, lead times, prices and shortage evidence not found",
     "Which coating houses supply KLA/Lasertec/Onto/Nova not disclosed in filings",
     "Most non-SEC makers are knowledge-based hypotheses; Jenoptik, Nikon, Hoya, Zeiss UV coating roles unverified",
@@ -27538,7 +26845,7 @@
      "makes": "Diode lasers, including pump sources for high-power fiber lasers and for optical amplifiers. Its DPSS-specific pump line is unconfirmed.",
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "position": "Large cap",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -27562,7 +26869,7 @@
      "makes": "Pump lasers and high-power diode lasers made in house, and DPSS lasers that use them",
      "mentions_ai": "yes",
      "market_cap_usd": null,
-     "position": "Large cap, vertically integrated",
+     "position": "[note kept private]",
      "confidence": "high",
      "evidence": [
       {
@@ -27588,7 +26895,7 @@
      "market_cap_usd": null,
      "market_cap_source": "not found in sources read",
      "product_revenue_share": "Unknown for DPSS UV pumping; its main sales are industrial and defense lasers",
-     "position": "Small/mid cap",
+     "position": "[note kept private]",
      "confidence": "medium",
      "evidence": [
       {
@@ -27634,7 +26941,7 @@
      "makes": "Semiconductor laser diodes and laser modules (hypothesis, from own knowledge; not checked)",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Mid/large cap",
+     "position": "[note kept private]",
      "confidence": "low",
      "evidence": [
       {
@@ -27656,7 +26963,7 @@
      "makes": "Industrial lasers and pump sources (hypothesis; unverified)",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Mid cap",
+     "position": "[note kept private]",
      "confidence": "low",
      "evidence": [
       {
@@ -27678,7 +26985,7 @@
      "makes": "High-power diode laser bars, stacks and micro-optics (hypothesis from own knowledge; not verified here)",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Small/mid cap",
+     "position": "[note kept private]",
      "confidence": "low",
      "evidence": [
       {
@@ -27700,7 +27007,7 @@
      "makes": "Fiber lasers; named by nLIGHT as a competitor. Whether it makes DPSS pump diodes is unconfirmed.",
      "mentions_ai": "unknown",
      "market_cap_usd": null,
-     "position": "Mid cap",
+     "position": "[note kept private]",
      "confidence": "low",
      "evidence": [
       {
@@ -27800,7 +27107,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for all publics",
+    "[note kept private]",
     "Japanese and Korean diode makers such as Sumitomo, Nichia, Hamamatsu details",
     "Which pump diodes KLA or Lasertec lasers actually use",
     "Chinese listed makers' pump-diode lines (Focuslight, Han's, Raycus) unverified",
@@ -28186,9 +27493,9 @@
    ],
    "not_checked": [
     "Chinese domestic dry pump and abatement makers (STAR/ChiNext listings) not identified",
-    "Taiwan and Korean small caps (tickers for GST and CS Clean Solutions unconfirmed)",
-    "Japanese small caps (Kashiyama private; Kanken Techno, Shimadzu turbo pumps, Taiyo Nippon Sanso not checked)",
-    "Market caps for all public makers",
+    "[note kept private]",
+    "[note kept private]",
+    "[note kept private]",
     "Capacity, pricing and lead time data",
     "Leybold ownership and Pfeiffer delisting status",
     "Applied Materials/Lam OEM pump relationships"
@@ -28469,7 +27776,7 @@
    "not_checked": [
     "Web search budget (1) used on a generic query that returned only lab arc-furnace vendors",
     "No sources found on in-house furnace builders or external furnace vendors",
-    "Market caps for all listed makers not checked",
+    "[note kept private]",
     "Chinese crucible makers and furnace builders (e.g. solar crucible firms) not identified",
     "Japanese/Korean/Taiwan graphite makers beyond those named from knowledge",
     "Demand growth, capacity, expansions, shortage and pricing evidence all not found"
@@ -28719,7 +28026,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (none found)",
+    "[note kept private]",
     "Whether any listed company sells complete 4N8 hot-chlorination lines",
     "Japanese, Korean and Chinese-language equipment makers (one web search only)",
     "Capacity, expansions, shortage and pricing evidence for the equipment",
@@ -29001,7 +28308,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all makers",
+    "[note kept private]",
     "SEC searches for Chinese makers' own filings",
     "Applied/Axcelis revenue shares and capacity",
     "Nissin parent listing",
@@ -29064,7 +28371,7 @@
       "source_type": "web_snippet",
       "date": "2026-08-29"
      },
-     "corrections": "Aggregator snippet only; CMP pad/slurry maker per own knowledge."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "hybrid-bond-prep-cmp-plasma",
@@ -29461,7 +28768,7 @@
       "date": "2026-08-06"
      },
      "class_corrections": [
-      "MarketScreener news claim stays hypothesis; KLA 10-K competitor mention is verified only as a competitor listing, not as product proof"
+      "[note kept private]"
      ]
     },
     {
@@ -29565,7 +28872,7 @@
      "listing": "ASX:XRF",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "corrections": "Only a page title seen; platinum labware maker. Need a primary page statement of bushings (not labware). Market cap not found.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null,
      "class_corrections": [
       "company_site evidence stays hypothesis: page not opened"
@@ -29669,7 +28976,7 @@
      "listing": "NYSE:ROK",
      "verdict": "keep",
      "product": "confirmed",
-     "corrections": "Makes servo drives and motors per its 10-K, but it is US not Japanese; a substitute maker, not a Japanese one. Market cap not stated in source read.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null,
      "class_corrections": [],
      "product_evidence": {
@@ -29781,7 +29088,7 @@
      "listing": "OTC:GSTX",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "corrections": "SEC 10-K (filed 2026-02-25) exists, but it says it acquired a portfolio aiming at HPQ sand; Ausquartz is Australian silica sand, semiconductor-grade purity (4N+) unproven. Not Spruce Pine ore. Micro-cap OTC; market cap unknown.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null,
      "class_corrections": [],
      "product_evidence": {
@@ -30016,12 +29323,12 @@
      "listing": "Nasdaq:TRSG",
      "verdict": "keep_flagged",
      "product": "confirmed",
-     "corrections": "20-F confirms direct drive and linear motors, but bonder supply not shown. Market cap set null: figure came from an aggregator snippet (third-party page; figure withheld), kept as hypothesis only.",
+     "corrections": "[note kept private]",
      "market_cap_usd": null,
      "market_cap_source": null,
      "market_cap_date": null,
      "class_corrections": [
-      "market cap hypothesis, aggregator"
+      "[note kept private]"
      ],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1943444/000109690626000600/trsg-20251231_20f.htm",
@@ -30187,13 +29494,7 @@
      "product": "unverified",
      "market_cap_usd": null,
      "corrections": "Ticker matches own knowledge. News snippet only; ABF-grade resin not shown.",
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-      "says": "Named among firms expanding electronic resin capacity (snippet).",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-12-02"
-     },
+     "product_evidence": null,
      "class_corrections": [],
      "agreements": []
     },
@@ -30205,13 +29506,7 @@
      "product": "unverified",
      "market_cap_usd": null,
      "corrections": "Epoxy resin maker for copper-clad laminates (own knowledge); the ABF film claim from the snippet may describe a different company (build-up film is not a known Hongchang product). Treat resin claim only.",
-     "product_evidence": {
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202507091705814965_1.pdf",
-      "says": "Snippet about ABF film; company attribution uncertain.",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2025-07"
-     },
+     "product_evidence": null,
      "class_corrections": [],
      "agreements": []
     },
@@ -30223,13 +29518,7 @@
      "product": "unverified",
      "market_cap_usd": null,
      "corrections": "Ticker was blank; supplied from memory, needs confirmation.",
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20261202/c682428748.shtml",
-      "says": "Named in expansion report (snippet).",
-      "class": "hypothesis",
-      "source_type": "news",
-      "date": "2026-12-02"
-     },
+     "product_evidence": null,
      "class_corrections": [],
      "agreements": []
     },
@@ -30539,7 +29828,7 @@
      "verdict": "keep_flagged",
      "product": "unverified",
      "market_cap_usd": null,
-     "corrections": "Aggregator snippet only; Lintec is a known back-grind/dicing tape maker.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.knowledge-sourcing.com/report/semiconductor-wafer-dicing-tape-market",
       "says": "Lintec supplies specialized tapes for back-end processes.",
@@ -30926,13 +30215,7 @@
      "product": "unverified",
      "listing": "TSE:6201; check: Toyota Industries was subject to a 2025-2026 take-private plan by the Toyota group, so listing status must be rechecked",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.gii.co.jp/report/tbrc2183635-air-jet-loom-global-market-report.html",
-      "says": "Aggregator snippet naming Toyota among top five loom makers; no SEC coverage; suitability for glass-yarn weaving unproven",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -30958,13 +30241,7 @@
      "product": "unverified",
      "listing": "Euronext Brussels:PIC",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.gii.co.jp/report/tbrc2183635-air-jet-loom-global-market-report.html",
-      "says": "Aggregator snippet only; glass-fabric capability not shown",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2026"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -31144,7 +30421,7 @@
      "market_cap_usd": null,
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/polysilicon-market/companies",
-      "says": "Aggregator says electronic grade up to [withheld] t/yr",
+      "says": "[note kept private]",
       "class": "hypothesis",
       "source_type": "industry_report"
      },
@@ -31641,9 +30918,9 @@
       "date": "2025-03-03"
      },
      "class_corrections": [
-      "Non-affiliate market value of $1,371.2 million is not total market capitalization and is dated 2025-06-30; do not use. The URL is the FY2024 10-K filed 2025-03-03, so the 2026-03-02 date on that figure is inconsistent."
+      "[note kept private]"
      ],
-     "corrections": "Market cap null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "tsv-etch-plating-tools",
@@ -31652,7 +30929,7 @@
      "product": "unverified",
      "listing": "NASDAQ:AMAT correct",
      "market_cap_usd": null,
-     "corrections": "Evidence is an aggregator snippet; a 10-K check is needed. Maker is very likely."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "tsv-etch-plating-tools",
@@ -32297,7 +31574,7 @@
      "product": "unverified",
      "listing": "TSE:5232 (from my knowledge)",
      "market_cap_usd": null,
-     "corrections": "The capacity-doubling claim comes from an industry-report aggregator page, which is hypothesis.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "hypothesis"
      ]
@@ -33486,7 +32763,7 @@
      },
      "agreements": [],
      "market_cap_usd": null,
-     "corrections": "The [withheld] price rise is press-reported, not verified. MGC is a laminate and BT-resin maker, so it is more a substrate-material than a foil maker."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "abf-coating-lamination-equipment",
@@ -33561,13 +32838,7 @@
      "listing": "SZSE:300316",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-      "says": "Company claims full-chain [withheld] inch wafer equipment (aggregator snippet)",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-07-09"
-     },
+     "product_evidence": null,
      "corrections": "Widely known crystal furnace maker, but no primary source read; needs company annual report."
     },
     {
@@ -33703,13 +32974,7 @@
      "listing": "Parent Atlas Copco AB, Nasdaq Stockholm:ATCO-A/B (Leybold is a subsidiary, not separately listed)",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://www.marketresearch.com/APO-Research-Inc-v4273/Global-Ion-Pumps-Size-Type-40552746",
-      "says": "Aggregator snippet only",
-      "class": "hypothesis",
-      "source_type": "industry_report",
-      "date": "2026-12"
-     },
+     "product_evidence": null,
      "corrections": "Leybold makes turbo and dry pumps (knowledge); ion pump claim unverified. Record parent listing, class A and B shares."
     },
     {
@@ -33793,7 +33058,7 @@
       "class": "hypothesis",
       "source_type": "company_site"
      },
-     "corrections": "Use parent listing; parent market cap is not relevant to the epoxy business."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "electronic-epoxy-resins-hardeners",
@@ -34064,7 +33329,7 @@
       "says": "No source read",
       "class": "hypothesis"
      },
-     "corrections": "The cited 10jqka URL is not a Ferrotec source. Plausible puller maker."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "crystal-growth-wafering-equipment",
@@ -34089,11 +33354,7 @@
      "listing": "SZSE:002371",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-      "says": "Not a Naura source",
-      "class": "hypothesis"
-     },
+     "product_evidence": null,
      "corrections": "Crystal furnace line plausible; no source."
     },
     {
@@ -34104,11 +33365,7 @@
      "listing": "TSE:6146",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-      "says": "Not a Disco source",
-      "class": "hypothesis"
-     },
+     "product_evidence": null,
      "corrections": "Grinders/polishers/slicers plausible; wire saw claim unverified."
     },
     {
@@ -34119,11 +33376,7 @@
      "listing": "TSE:6125",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-      "says": "Not an Okamoto source",
-      "class": "hypothesis"
-     },
+     "product_evidence": null,
      "corrections": "No source read."
     },
     {
@@ -34134,11 +33387,7 @@
      "listing": "TSE:7729",
      "market_cap_usd": null,
      "agreements": [],
-     "product_evidence": {
-      "url": "https://stock.10jqka.com.cn/20260709/c678078393.shtml",
-      "says": "Not a Tokyo Seimitsu source",
-      "class": "hypothesis"
-     },
+     "product_evidence": null,
      "corrections": "Mostly prober and dicing; wafer-making tools unverified."
     },
     {
@@ -34329,13 +33578,7 @@
      "product": "unverified",
      "market_cap_usd": null,
      "corrections": "Listing right. Makes molding systems (HBM relevant), which is encapsulation, not film coating/lamination; fit to this node is weak. Forecast figure is trade-press only.",
-     "product_evidence": {
-      "url": "https://finance.technews.tw/2026/11/09/towa-raises-financial-forecast/",
-      "says": "Raised FY2026 forecast to 71bn yen; record AI/HBM orders",
-      "class": "hypothesis",
-      "source_type": "trade_press",
-      "date": "2026-11-09"
-     },
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -35243,7 +34486,7 @@
      "product": "confirmed",
      "listing": "TSE:8035",
      "market_cap_usd": null,
-     "corrections": "Share figure (about [withheld]) comes from a 247wallst article (news): hypothesis. Maker status is firmly known (own knowledge) but I did not read a TEL filing.",
+     "corrections": "[note kept private]",
      "class_corrections": [
       "share figure: hypothesis"
      ]
@@ -36004,7 +35247,7 @@
      "product": "confirmed",
      "listing": "NASDAQ:ACLS (10-K filer, CIK 1113232; consistent with 10-K of 2026-02-26)",
      "market_cap_usd": null,
-     "corrections": "Product confirmed: ion implantation systems per FY2025 10-K. Market cap not stated in the quote I read; leave null.",
+     "corrections": "[note kept private]",
      "class_corrections": [],
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm",
@@ -36121,18 +35364,18 @@
     ],
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "none found; search gave only a share price of [withheld] on 12 Nov 2026 (no share count)",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "why": "MJC makes probe cards, the thousands-of-pins needle boards that touch each chip on a wafer so it can be electrically tested before packaging. Memory makers must test every DRAM die before it goes into an HBM stack, because one bad die scraps the whole stack. MJC is a leader in memory probe cards and probe cards are nearly all of its sales (97.7% in 2025 per an earlier-pass summary), so the company is a near pure play on HBM testing volume. Earnings change if HBM and Chinese DRAM test capacity grows, or if Taiwanese and Korean entrants take share.",
     "constraint_evidence": "[hypothesis, press] Japanese press (asset-alive, 2026-11) reports full-year 2026 guidance raised: operating profit JPY 31.4B to 36.1B, sales JPY 103.8B to 110B, net profit 23.0B to 26.8B; Q3 memory probe card sales about double year on year, probe card margin about 40%. Few makers (Advantest, FormFactor, MJC, JEM, Technoprobe), per-customer qualification. No lead-time or allocation statement found.",
     "evidence_strength": "moderate",
     "primary_sources": [
      "https://www.asset-alive.com/media/?p=108 (news, Nov 2026, guidance raise)",
-     "https://finance.matsui.co.jp/news/574963/index (news, DRAM product strength)"
+     "[note kept private]"
     ],
     "open_questions": [
      "Primary TSE kessan tanshin not read",
-     "Market cap",
+     "[note kept private]",
      "Share of HBM versus conventional DRAM",
      "Q3 pull-forward: Q4 profit lower"
     ]
@@ -36157,7 +35400,7 @@
     "open_questions": [
      "Read JEM filing for DRAM and HBM exposure",
      "Share of sales to AI-related customers",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36180,7 +35423,7 @@
     "primary_sources": [],
     "open_questions": [
      "Read Borsa Italiana annual report for AI accelerator share",
-     "Market cap",
+     "[note kept private]",
      "Exposure to a single large customer"
     ]
    },
@@ -36204,7 +35447,7 @@
     "primary_sources": [],
     "open_questions": [
      "Read TSE results for order backlog trend",
-     "Market cap",
+     "[note kept private]",
      "High-NA inspection demand",
      "Gigaphoton or Chinese actinic entrants"
     ]
@@ -36223,7 +35466,7 @@
     "market_cap_source": "none",
     "market_cap_date": "",
     "why": "Amtech's 10-K filed 2026-12-09 says its new reflow process uses targeted formic acid zones to remove oxides for fluxless soldering, meeting needs for finer interconnects, thinner substrates and higher reliability. Fluxless oxide removal is needed in thermo-compression bonding of HBM stacks. Small company, and the product is new, so the upside is large if adopted, but there is no customer or revenue evidence yet.",
-    "constraint_evidence": "[verified] Amtech 10-K FY2026 (filed 2026-12-09) quote above. Niche is fragmented (K&S integrates its own); not a shortage.",
+    "constraint_evidence": "[note kept private]",
     "evidence_strength": "moderate",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/720500/000072050026000015/asys-20260930.htm (10-K, 2026-12-09)"
@@ -36231,7 +35474,7 @@
     "open_questions": [
      "Any HBM or CoWoS customer named?",
      "Revenue size of the formic product",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36245,7 +35488,7 @@
     ],
     "new_to_engine": true,
     "market_cap_usd": null,
-    "market_cap_source": "earlier-pass figure of [withheld] had no stated source or date, so not used",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "why": "Photronics is the largest independent maker of photomasks, the quartz stencils used to print every chip layer, and photomasks are essentially all its revenue (about USD 871M per an earlier-pass investor presentation). Its 10-K (filed 2025-12-17) discusses EUV photomasks. Merchant mask makers are few (Photronics, Tekscend, DNP, Taiwan Mask) and the largest chipmakers make their own advanced masks, so Photronics' leading-edge AI exposure is probably small; the case rests on mature-node and packaging masks.",
     "constraint_evidence": "[verified] 10-K excerpt defines EUV photomasks. [hypothesis] Qualification per customer; no shortage evidence.",
@@ -36256,7 +35499,7 @@
     "open_questions": [
      "How much revenue is high-end (28 nm and below)",
      "EUV mask volume",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36273,7 +35516,7 @@
     "market_cap_usd": null,
     "market_cap_source": "none",
     "market_cap_date": "",
-    "why": "Enpro's 10-K (2026-02-19) states Technetics Semi makes front-end wafer processing sub-systems and new and refurbished electrostatic chuck pedestals, the ceramic plates that hold wafers in etch and deposition tools. Japanese rivals (NGK, Toto, Sumitomo Osaka Cement, Kyocera, Niterra) are all expanding ESC capacity, suggesting tight supply. Enpro is a diversified mid-cap with a semiconductor segment, so the part is a meaningful but not dominant revenue share.",
+    "why": "[note kept private]",
     "constraint_evidence": "[verified] 10-K quote. [hypothesis] ESC capacity expansions by several Japanese firms; no allocation statement found.",
     "evidence_strength": "moderate",
     "primary_sources": [
@@ -36282,7 +35525,7 @@
     "open_questions": [
      "Semi segment share of revenue",
      "Refurbished versus new mix",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36305,7 +35548,7 @@
     "open_questions": [
      "Confirm in Toto results or release",
      "ESC share of operating profit",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36328,7 +35571,7 @@
     "open_questions": [
      "Primary release for the plant",
      "ESC share of profit",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36351,7 +35594,7 @@
     "open_questions": [
      "Verify share in company material",
      "Order backlog",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -36390,7 +35633,7 @@
    },
    {
     "name": "Applied Materials, Lam, Tokyo Electron, KLA, TSMC, Samsung, SK hynix, Micron, Linde, Air Liquide, Siemens, Corning, Shin-Etsu",
-    "why": "Large caps where the part is immaterial to the company."
+    "why": "[note kept private]"
    },
    {
     "name": "Daqo New Energy",
@@ -36398,7 +35641,7 @@
    },
    {
     "name": "Tungray Technologies",
-    "why": "Micro-cap making linear motors; not shown to supply bonders or any chain part."
+    "why": "[note kept private]"
    },
    {
     "name": "Hwatsing, Anji, Dinglong, Naura and other Chinese names",
@@ -36423,8 +35666,8 @@
    "Electrostatic chucks look tight: Toto, NGK, Sumitomo Osaka Cement and others are expanding at once, though no lead-time or allocation statement was found.",
    "The Japanese servo and motor shortage lengthens substrate-equipment lead times to about 30 months, a hidden brake on ABF substrate capacity.",
    "NF3 is the opposite of tight: Mitsui Chemicals' subsidiary exits NF3 in March 2026, signalling oversupply, while WF6 is pressured by Chinese tungsten export controls.",
-   "Amtech's formic-acid fluxless process is new and unproven in HBM; hybrid-bond prep is dominated by large caps already known to the engine.",
-   "This pass was limited: SEC full-text search covers few foreign filers, only one web search was used, and market caps could not be sourced, so most candidates rest on press or prior-pass claims."
+   "[note kept private]",
+   "[note kept private]"
   ],
   "private_watch": [
    {

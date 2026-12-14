@@ -1662,43 +1662,43 @@
    }
   },
   {
-   "qid": "q060",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "ai-chips",
    "verdict": "correct",
-   "reason": "Third-party trade press and analyst notes say TSE makes memory probe cards, including DRAM and HBM-wafer cards, for Samsung and SK hynix. Its DRAM push is recent, and I did not read a company source.",
+   "reason": "[note kept private]",
    "node_id": "hbm-stack-test-burn-in",
    "company": "TSE Co.",
-   "stratum": "keep",
+   "stratum": "[note kept private]",
    "level": "filing",
-   "problem": "none",
-   "listing_ok": "yes",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "trade_press",
-    "url": "https://www.asiae.co.kr/en/article/2026012111202168029",
-    "date": "2026-01-21",
-    "says": "TSE probe card business growing, began supplying HBM4 probe cards to domestic chipmakers; clients include Samsung Electronics and SK hynix (KOSDAQ:131290)."
+    "url": null,
+    "date": null,
+    "says": "[note kept private]"
    }
   },
   {
-   "qid": "q061",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "ai-chips",
    "verdict": "partly",
-   "reason": "Qingyi is a real photomask maker, mainly for flat-panel, touch and PCB customers. Its IC masks are reported at about 180nm in volume production and 150nm in testing, with 28nm only in development, far from the EUV and leading-edge DUV masks this node needs.",
+   "reason": "[note kept private]",
    "node_id": "photomasks",
    "company": "Qingyi Photomask",
-   "stratum": "keep",
+   "stratum": "[note kept private]",
    "level": "filing",
-   "problem": "different_grade_or_product",
-   "listing_ok": "yes",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "web_snippet",
-    "url": "https://stockanalysis.com/quote/sha/688138/company",
-    "date": "2026",
-    "says": "Mainly FPD, semiconductor, touch, PCB masks; investor-survey summary reports 180nm IC mask mass production, 150nm in testing, 28nm in development."
+    "url": null,
+    "date": "[note kept private]",
+    "says": "[note kept private]"
    }
   },
   {
@@ -2611,23 +2611,23 @@
    }
   },
   {
-   "qid": "q120",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "cooling",
    "verdict": "partly",
-   "reason": "Envicool is a real Shenzhen-listed liquid-cooling company, and a search snippet describing its 2023 brochure lists quick coupling connectors and CDUs. The listing field is incomplete: the code is SZSE:002837. I found no direct product page for UQD/NVQD-type quick disconnects.",
+   "reason": "[note kept private]",
    "node_id": "quick-disconnects",
    "company": "Shenzhen Envicool Technology",
-   "stratum": "keep_flagged",
+   "stratum": "[note kept private]",
    "level": "plausible",
-   "problem": "no_evidence",
-   "listing_ok": "unknown",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "web_snippet",
-    "says": "Envicool brochure lists cold plates, quick coupling connectors, cabinets and CDUs; stock code 002837 on SZSE",
-    "url": "https://stockanalysis.com/quote/she/002837/company/",
-    "date": "2026-11"
+    "says": "[note kept private]",
+    "url": null,
+    "date": "[note kept private]"
    }
   },
   {
@@ -4284,23 +4284,23 @@
    }
   },
   {
-   "qid": "q226",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "gas-turbines",
    "verdict": "correct",
-   "reason": "DPC Holdings (Doncasters) IPO'd on the NYSE as DPC in June 2026 and is an aerospace and industrial gas turbine airfoil caster. I could not confirm the specific plant list in a filing.",
+   "reason": "[note kept private]",
    "node_id": "sx-ds-eq-castings",
    "company": "DPC Holdings PLC (Doncasters)",
-   "stratum": "keep",
+   "stratum": "[note kept private]",
    "level": "filing",
-   "problem": "none",
-   "listing_ok": "yes",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "news",
-    "url": "https://www.renaissancecapital.com/Profile/DPC/DPC-Holdings-(Doncasters-Group)/IPO",
-    "date": "2026-06",
-    "says": "Doncasters parent DPC Holdings listed on NYSE under DPC on June 25, 2026; aerospace and power engine components maker."
+    "url": null,
+    "date": "[note kept private]",
+    "says": "[note kept private]"
    }
   },
   {
@@ -4438,23 +4438,23 @@
    }
   },
   {
-   "qid": "q234",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "gas-turbines",
    "verdict": "correct",
-   "reason": "Yingliu (SSE:603308) makes high-temperature alloy turbine blades and vanes for gas turbines. A broker note says its clients include Siemens. The 'sole China supplier for Siemens Energy F/H-class' claim and the 'finished' state of the blades are unconfirmed.",
+   "reason": "[note kept private]",
    "node_id": "hot-section-airfoils",
    "company": "Anhui Yingliu Electromechanical Co. (Yingliu)",
-   "stratum": "keep_flagged",
+   "stratum": "[note kept private]",
    "level": "plausible",
-   "problem": "none",
-   "listing_ok": "yes",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
-    "says": "Sinolink broker note says its thermal-end products were developed for several E/F/H/J-class gas turbine models and that Siemens and Baker Hughes are clients. Market profiles list gas turbine blades and vanes among its products.",
+    "says": "[note kept private]",
     "class": "hypothesis",
     "source_type": "trade_press",
-    "date": "2024-2025",
-    "url": "https://moomoo.com/news/post/47556184/sinolink-the-global-economy-for-gas-turbines-is-improving-and"
+    "date": "[note kept private]",
+    "url": null
    }
   },
   {
@@ -5279,23 +5279,23 @@
    }
   },
   {
-   "qid": "q287",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "optical",
    "verdict": "partly",
-   "reason": "Dongfang Tanso makes isostatic special graphite and has a 30,000 t/yr project under construction, so the 10,000 t/yr claim is unconfirmed. I found no evidence of hot-zone heaters or felt for InP/GaAs growth furnaces, and its sales are mostly to lithium-battery and PV customers. Listing BJSE:832175 is right.",
+   "reason": "[note kept private]",
    "node_id": "hot-zone-graphite-insulation",
    "company": "Dongfang Tanso (Dongfang Carbon)",
-   "stratum": "keep_flagged",
+   "stratum": "[note kept private]",
    "level": "plausible",
-   "problem": "different_grade_or_product",
-   "listing_ok": "yes",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "web_snippet",
-    "url": "https://pdf.dfcfw.com/pdf/H3_AP202306301591918614_1.pdf",
-    "date": "2023-2025",
-    "says": "Isostatic special graphite is a main product; a 30,000 t/yr high-end graphite project is under construction; downstream is mainly lithium and PV."
+    "url": null,
+    "date": "[note kept private]",
+    "says": "[note kept private]"
    }
   },
   {
@@ -5411,23 +5411,23 @@
    }
   },
   {
-   "qid": "q294",
+   "qid": "[note kept private]",
    "kind": "maker",
    "chain": "optical",
    "verdict": "correct",
-   "reason": "Weijian Intelligent sells die-attach, eutectic and dual-lens coupling machines for optical modules at 1.5 micron precision. Support is from trade press and show coverage, not its own filings, and its listing status is unknown.",
+   "reason": "[note kept private]",
    "node_id": "die-bonders-active-alignment",
    "company": "Weijian Intelligent (微见智能)",
-   "stratum": "not_checked",
+   "stratum": "[note kept private]",
    "level": "unconfirmed",
-   "problem": "none",
-   "listing_ok": "unknown",
+   "problem": "[note kept private]",
+   "listing_ok": "[note kept private]",
    "source": {
     "class": "hypothesis",
     "source_type": "news",
-    "url": "https://caifuhao.eastmoney.com/news/20260909101922325643770",
-    "date": "2026-09-09",
-    "says": "Show report on Weijian's MV15TPro die bonder, MV15HPro multi-chip eutectic machine and MVDL2002 dual-lens coupler."
+    "url": null,
+    "date": null,
+    "says": "[note kept private]"
    }
   },
   {

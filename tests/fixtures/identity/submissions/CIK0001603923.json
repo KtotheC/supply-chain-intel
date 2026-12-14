@@ -1,0 +1,69 @@
+{
+ "cik": "0001603923",
+ "name": "Weatherford International Corp",
+ "tickers": [
+  "WFRD"
+ ],
+ "exchanges": [
+  "Nasdaq"
+ ],
+ "note": "Slice of https://data.sec.gov/submissions/CIK0001603923.json read 2026-12-12: listing-related filings and the latest periodic reports.",
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0001603923-26-000148",
+    "0001603923-26-000135",
+    "0001603923-26-000122",
+    "0001603923-26-000085"
+   ],
+   "filingDate": [
+    "2026-11-16",
+    "2026-11-13",
+    "2026-10-21",
+    "2026-07-22"
+   ],
+   "acceptanceDateTime": [
+    "2026-11-16T21:34:14.000Z",
+    "2026-11-13T11:04:44.000Z",
+    "2026-10-21T20:30:47.000Z",
+    "2026-07-22T20:30:40.000Z"
+   ],
+   "form": [
+    "15-12G",
+    "8-K12B",
+    "10-Q",
+    "10-Q"
+   ],
+   "items": [
+    "",
+    "1.01,2.01,2.03,3.02,3.03,5.02,5.03,8.01,9.01",
+    "",
+    ""
+   ],
+   "primaryDocument": [
+    "form15.htm",
+    "wft-20261113.htm",
+    "wfrd-20260930.htm",
+    "wfrd-20260630.htm"
+   ],
+   "reportDate": [
+    "",
+    "2026-11-13",
+    "2026-09-30",
+    "2026-06-30"
+   ]
+  }
+ },
+ "formerNames": [
+  {
+   "name": "Weatherford International plc",
+   "from": "2014-04-10T00:00:00.000Z",
+   "to": "2026-10-29T00:00:00.000Z"
+  },
+  {
+   "name": "Weatherford International Ltd",
+   "from": "2014-04-02T00:00:00.000Z",
+   "to": "2014-06-19T00:00:00.000Z"
+  }
+ ]
+}

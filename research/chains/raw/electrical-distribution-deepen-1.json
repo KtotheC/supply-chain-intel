@@ -19,30 +19,14 @@
     "demand_growth_2030": {
      "value": "No chromium-powder-specific forecast found. Demand follows vacuum interrupters and MV switchgear, which are growing with grid and data-center buildout.",
      "class": "hypothesis",
-     "basis": "Qualitative inference only. Sirui's reported powder output rose from [withheld] t (2024) to [withheld] t (2025), about [withheld] (calculated from a third-party aggregator).",
-     "sources": [
-      {
-       "url": "https://basic.10jqka.com.cn/688102/operate.html",
-       "says": "Sirui high-performance chromium powder output 1290.22 t (2025 year-end basis) vs 1133.29 t (2024 basis)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-12"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "capacity": {
-     "value": "Total unknown. Sirui reports output of about 1,290 t/yr of high-performance chromium powder (output, not nameplate). A private Chinese vendor page, not opened, claims 400 t/yr of hydrogen-reduced high-purity Cr.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Aggregator figure from a search snippet and an unopened vendor page. No global total found.",
-     "sources": [
-      {
-       "url": "https://basic.10jqka.com.cn/688102/operate.html",
-       "says": "Output of high-performance metal chromium powder 1290.22 t",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-12"
-      }
-     ]
+     "basis": "[note kept private]",
+     "sources": []
     },
     "qualification": {
      "requirements": "Oxygen and gas content, particle size distribution and lot consistency are checked by the contact maker and then by the interrupter maker through vacuum-life and breaking tests. Customer-specific qualification, with no public standard found.",
@@ -84,20 +68,7 @@
     ],
     "shortage_evidence": [],
     "pricing_power": [],
-    "expansions": [
-     {
-      "company": "Shaanxi Sirui Advanced Materials (SSE STAR:688102)",
-      "what": "IPO proceeds (about CNY 420m) for 40,000 t/yr Cu-Fe and CrZrCu alloy project (phase 1 20,000 t). Not chromium powder, shown for context.",
-      "source": {
-       "url": "https://basic.10jqka.com.cn/688102/operate.html",
-       "says": "IPO 2022 raised about CNY 4.2bn-class project funding per snippet; 40,000 t/yr copper-iron and chromium-zirconium-copper project",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-12"
-      },
-      "status": "unknown"
-     }
-    ],
+    "expansions": [],
     "cross_links": [
      {
       "chain": "gas-turbines",
@@ -155,22 +126,14 @@
      "ticker": "688102",
      "country": "China",
      "makes": "High-performance metal chromium powder (used internally for CuCr contacts, also sold for superalloy and targets), plus CuCr contacts",
-     "capacity": "Output about 1,290 t (2025) and 1,133 t (2024); nameplate unknown",
+     "capacity": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "mentions_ai": "unknown",
      "sec_filer": false,
      "confidence": "medium",
      "product_revenue_share": "Unknown. Chromium powder is one of four named core product lines.",
-     "evidence": [
-      {
-       "url": "https://basic.10jqka.com.cn/688102/operate.html",
-       "says": "Four core products incl. high-performance metal chromium powder; output 1290.22 t (2025 basis)",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026-12"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Plansee Group (Plansee SE)",
@@ -274,7 +237,7 @@
     "Maker list is mostly unconfirmed: only Sirui has a source, and that is a search snippet that was not opened",
     "Chinese chromium metal producers, Japanese makers (e.g. Nippon Denko/Tosoh) and Russian or Indian chromium makers not checked",
     "SEC search found no filer that makes or buys vacuum-grade chromium powder",
-    "Market caps not found for any maker (all null)",
+    "[note kept private]",
     "Plansee/Doduco in-house vs bought-in chromium not established"
    ],
    "web_searches_used": 2,
@@ -594,7 +557,7 @@
    ],
    "not_checked": [
     "Company-level capacity and prices for body-grade alumina",
-    "Market caps (none sourced)",
+    "[note kept private]",
     "Chinese, Korean and Indian producers (Sinocera, Hindalco, etc.) unverified",
     "Whether Kyocera/CeramTec/Maruwa buy powder externally or make in-house",
     "Only one web search used; second not needed"
@@ -998,7 +961,7 @@
    "not_checked": [
     "Web search budget (2 searches) used; no primary-source confirmation of any maker's brazing line",
     "Hydrogen metallizing furnace makers (e.g., Japanese: Koyo Thermo, Chugai Ro, Noritake; Chinese listed firms like NAURA) not verified",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Capacity, expansions, price increases, long-term agreements not found",
     "SEC full-text phrases for vacuum brazing returned no filer; most makers are non-SEC",
     "Ceramic makers (Kyocera, Maruwa, CeramTec) may run in-house furnaces; unverified"
@@ -1100,14 +1063,7 @@
      "name": "Baoshan Iron & Steel (Baosteel)",
      "status": "public",
      "makes": "In-house domain-refinement lines for its own GOES (captive). Hypothesis.",
-     "evidence": [
-      {
-       "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-       "says": "Chinese search surfaced silicon-steel makers Baosteel (600019), Shougang (000959) and Wangbian Electric (603191); no scribing equipment detail.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "exchange": "SSE",
      "ticker": "600019",
@@ -1117,14 +1073,7 @@
      "name": "Han's Laser Technology",
      "status": "public",
      "makes": "General industrial laser systems; whether it sells GOES scribing machines is unconfirmed.",
-     "evidence": [
-      {
-       "url": "https://finance.ifeng.com/c/8s1sPlz8kGK",
-       "says": "Generic laser-brand ranking; no mention of silicon-steel scribing.",
-       "class": "hypothesis",
-       "source_type": "web_snippet"
-      }
-     ],
+     "evidence": [],
      "confidence": "low",
      "exchange": "SZSE",
      "ticker": "002008",
@@ -1153,7 +1102,7 @@
    "not_checked": [
     "Equipment vendors for GOES scribing lines (candidate: Chinese laser makers such as Han's Laser, HGTECH; Japanese and Korean steelmaker in-house builders)",
     "Patent assignees of the cited USPTO patents (not displayed in snippets)",
-    "Market caps, capacity, expansions, lead times, pricing",
+    "[note kept private]",
     "SEC full-text search returned no relevant hits for scribing or domain refinement terms"
    ],
    "web_searches_used": 2,
@@ -1498,7 +1447,7 @@
     "Whether Oerlikon still sells nonwoven lines",
     "Nordson, Hills, Jwell, CL Nonwoven ownership and listing status",
     "Japanese, Korean and Taiwanese makers",
-    "Market caps for all public candidates",
+    "[note kept private]",
     "Capacity, lead time, pricing and expansion data",
     "Any Chinese listed spunbond-line maker"
    ],
@@ -1521,7 +1470,7 @@
     "demand_growth_2030": {
      "value": "Not directly measured. Demand follows silicon-steel MgO: about 44,000 t/year in 2025 per a paid market-research summary. China alone has over 2 million t of grain-oriented steel capacity awaiting commissioning in 2026-2030, mostly 2026-27, plus India (JSW JFE Vijayanagar 100,000 t/yr by 2027) and US (Flux Steel Ohio plant, planned). Equipment demand would rise with new MgO lines, but no figure was found.",
      "class": "hypothesis",
-     "basis": "Derived from steel-side expansions and a market-research aggregator figure; not a primary source.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://news.metal.com/newscontent/103781937-smm-silicon-steel-in-depth---capacity-chapter-silicon-steel-landscape-undergoes-dramatic-changes-high-end-surges-low-end",
@@ -1660,7 +1609,7 @@
      "ticker": "FLS",
      "exchange": "Nasdaq Copenhagen",
      "country": "Denmark",
-     "makes": "Rotary kilns and calciners for minerals (large-cap, one line)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.flsmidth.com/",
@@ -1678,7 +1627,7 @@
      "ticker": "METSO",
      "exchange": "Nasdaq Helsinki",
      "country": "Finland",
-     "makes": "Kilns, calciners and grinding and classifying equipment for minerals (large-cap, one line)",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://www.metso.com/",
@@ -1834,7 +1783,7 @@
    ],
    "not_checked": [
     "Equipment lead times and prices",
-    "Market caps of all public makers",
+    "[note kept private]",
     "Which OEMs actually supplied Tateho, Konoshima, Ube and Yinsheng (may be in-house built)",
     "Whether the listed makers are material in revenue to this product (likely immaterial)",
     "Cross-links to other chains (none identified in the quick grep)",
@@ -2074,7 +2023,7 @@
      "ticker": "ETN",
      "country": "Ireland/US",
      "makes": "Pad-mount and substation liquid-filled and dry-type transformers, unit substations",
-     "position": "Large cap",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": false,
      "confidence": "medium",
@@ -2374,7 +2323,7 @@
      "exchange": "KRX",
      "ticker": "103590 / 033100 / 017040",
      "country": "South Korea",
-     "makes": "Distribution transformers (pad-mount exports to US); small caps",
+     "makes": "[note kept private]",
      "market_cap_usd": null,
      "new_to_engine": true,
      "confidence": "low",
@@ -2571,7 +2520,7 @@
    "concentration": "Fragmented across many makers; Forgent, Eaton, Hubbell, GE Vernova/Prolec, Hitachi Energy, Virginia Transformer, Hammond and Korean exporters are the main North American suppliers (not quantified).",
    "web_searches_used": 2,
    "not_checked": [
-    "Market caps for all public makers (none found from a permitted source)",
+    "[note kept private]",
     "Unit capacity by maker",
     "Japan, India, China, Taiwan and European listed makers (candidates named but not verified)",
     "Forgent transformer share of revenue",
@@ -2590,7 +2539,7 @@
      "L0"
     ],
     "priority": "high",
-    "product": "Oil-filled power transformers rated 100 MVA and above at 115-765 kV, including generator step-up (GSU) units and substation autotransformers. Built to order, tested to IEEE C57 / IEC 60076 (impulse, temperature rise, short-circuit withstand), shipped as 200-500+ tonne units by special rail or heavy-haul.",
+    "product": "[note kept private]",
     "explain": "A large power transformer is a very big oil-filled steel tank holding copper windings around a core of special electrical steel. It steps voltage up or down so power can travel through the grid and reach a site. For an AI data center campus, a 345 or 230 kV substation transformer steps utility power down to the 34.5 or 13.8 kV used on site, and a generator step-up (GSU) transformer ties an on-site or nearby gas turbine to the grid. Each unit is custom designed. The windings are wound, wrapped in pressboard and paper, dried under vacuum for days, fitted in the tank with bushings and a tap changer, then tested at very high voltage. Order to delivery takes years. Hitachi Energy, Siemens Energy, GE Vernova (through Prolec GE) and the Korean trio Hyosung, HD Hyundai Electric and LS Electric dominate Western supply; Chinese makers dominate at home. It is hard because every unit is bespoke, factory test and crane capacity is limited, key inputs (grain-oriented steel, insulation board, bushings) are scarce, and utilities only buy from proven suppliers because a failure on a live grid is costly.",
     "demand_growth_2030": {
      "value": "Strong growth but no unit-volume CAGR to 2030 found. Rystad (2026-06) puts global grid capex above USD 650 billion in 2026 and expects a capacity-expansion wave through 2028. Hyosung raised its annual order target from 8.4 to 12 trillion won; HD Hyundai Electric from USD 4.222 to 5.185 billion.",
@@ -2628,7 +2577,7 @@
      ]
     },
     "qualification": {
-     "requirements": "Utility and EPC vendor qualification: proven design with short-circuit and impulse test records, factory audits, IEEE C57 / IEC 60076 type and routine tests, 765 kV needs a 765 kV-capable test floor; US federal AD/CVD on Korean large power transformers applies (Kenon 20-F).",
+     "requirements": "[note kept private]",
      "lead_time": "WoodMac Q2 2025: about 128 weeks power transformers, about 143-144 weeks GSUs; Rystad 2026: two to three years in Europe and North America; CRS April 2026: up to four years.",
      "class": "hypothesis",
      "sources": [
@@ -2685,20 +2634,6 @@
        "says": "Charlotte expected to begin production early 2027",
        "class": "hypothesis",
        "source_type": "trade_press",
-       "date": "2026"
-      }
-     },
-     {
-      "company": "HD Hyundai Electric",
-      "what": "Second Alabama plant, about USD 200M, 765 kV-class capability, about +50% US capacity",
-      "status": "under_construction",
-      "timing": "completion April 2027",
-      "capacity_added": "about +50%",
-      "source": {
-       "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-       "says": "Groundbreaking for second US plant, completion April next year",
-       "class": "management_projection",
-       "source_type": "company_release",
        "date": "2026"
       }
      },
@@ -2879,13 +2814,7 @@
      "exchange": "KRX",
      "country": "South Korea",
      "makes": "Extra-high-voltage power transformers up to 765 kV; Ulsan, Montgomery Alabama",
-     "evidence": [
-      {
-       "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-       "says": "Second US plant groundbreaking, completion April 2027",
-       "class": "management_projection"
-      }
-     ],
+     "evidence": [],
      "confidence": "high",
      "market_cap_usd": null,
      "new_to_engine": true,
@@ -3326,7 +3255,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all new public makers not found (only 2 web searches used)",
+    "[note kept private]",
     "Per-maker capacity in filings for Korean, Chinese and Indian makers",
     "Japanese, Taiwanese (Fortune Electric, Chung-Hsin) and European maker evidence not opened",
     "Revenue share of large power transformers per public maker",
@@ -3957,15 +3886,7 @@
      "new_to_engine": false,
      "sec_filer": false,
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2317507",
-       "says": "Chinese press on switchgear market for data centers; company inclusion from knowledge",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Zhejiang Chint Electrics",
@@ -3979,15 +3900,7 @@
      "new_to_engine": true,
      "sec_filer": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2317507",
-       "says": "Knowledge-based, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Beijing Creative Distribution Automation (Kelin)",
@@ -4001,15 +3914,7 @@
      "new_to_engine": true,
      "sec_filer": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2317507",
-       "says": "Knowledge-based, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "CG Power and Industrial Solutions",
@@ -4023,15 +3928,7 @@
      "new_to_engine": false,
      "sec_filer": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2317507",
-       "says": "Knowledge-based, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Larsen & Toubro (Electrical and Automation)",
@@ -4045,15 +3942,7 @@
      "new_to_engine": false,
      "sec_filer": false,
      "confidence": "low",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/2317507",
-       "says": "Knowledge-based, not verified",
-       "class": "hypothesis",
-       "source_type": "web_snippet",
-       "date": "2026"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "COL Group (to be acquired by Eaton)",
@@ -4182,7 +4071,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers (no stated-market-cap source found)",
+    "[note kept private]",
     "Asian makers unit capacity, revenue share and AI mentions",
     "Hubbell, Legrand, Hammond Power and Indian listed makers (Siemens Ltd, Hitachi Energy India, GE Vernova T&D India)",
     "Chinese listed makers (XJ Electric, Pinggao, TBEA, China XD) not verified",
@@ -4570,15 +4459,7 @@
      "new_to_engine": false,
      "confidence": "low",
      "market_cap_usd": null,
-     "evidence": [
-      {
-       "url": "https://magazine.hankyung.com/money/article/202608104622c",
-       "says": "Korean press coverage of the transformer boom. Core detail not verified.",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-08"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Ilijin Electric",
@@ -4735,7 +4616,7 @@
    ],
    "not_checked": [
     "Capacity by maker and global core capacity (no source found)",
-    "Market caps for all public makers (none sourced)",
+    "[note kept private]",
     "Whether Cleveland-Cliffs Butler or Forgent run in-house core shops",
     "Chinese and Japanese listed core processors (only one Chinese search done)",
     "Lead times for core cutting and stacking",
@@ -4769,33 +4650,19 @@
        "class": "hypothesis",
        "source_type": "trade_press",
        "date": "2025"
-      },
-      {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Search snippet: overseas grid ageing lifts power-transformer demand, overseas customer order books for magnet-wire makers rising",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
       }
      ]
     },
     "capacity": {
-     "value": "Global total not found. Known points: Apar CTC 7,350 t/yr rising to 20,490 t/yr (target Q3 FY26); Jingbei Electric (Jinbei Dianggong) flat magnet-wire theoretical 110,000 t/yr (all flat wire, not only transformer grade), dedicated transformer flat wire 20,000 t/yr.",
+     "value": "[note kept private]",
      "class": "hypothesis",
-     "basis": "Search-result snippets (powerpeakdigest, cls.cn, broker PDF) that I could not open; figures are company-stated plans or broker-reported.",
+     "basis": "[note kept private]",
      "sources": [
       {
        "url": "https://powerpeakdigest.com/tag/ctc-expansion/",
        "says": "Apar Industries to triple CTC capacity from 7,350 tpa to 20,490 tpa by Q3 FY26",
        "class": "hypothesis",
        "source_type": "trade_press",
-       "date": "2025"
-      },
-      {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Jinbei Electric (002533.SZ) flat magnet wire theoretical capacity 110,000 t/yr, plans Czech plant with first phase 8,000 t",
-       "class": "hypothesis",
-       "source_type": "news",
        "date": "2025"
       }
      ]
@@ -4840,19 +4707,7 @@
       }
      }
     ],
-    "pricing_power": [
-     {
-      "claim": "Hongyuan reported 2024 CTC revenue of RMB 1.634bn, up 47.9% y/y, showing volume growth; margin or price-increase evidence not found.",
-      "class": "hypothesis",
-      "source": {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Search summary (broker report): Hongyuan Co. 2024 transposed-conductor revenue RMB 1.634bn, +47.9%",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     }
-    ],
+    "pricing_power": [],
     "expansions": [
      {
       "company": "Apar Industries",
@@ -4867,22 +4722,6 @@
        "says": "Apar to triple CTC capacity by Q3 FY26",
        "class": "management_projection",
        "source_type": "trade_press",
-       "date": "2025"
-      }
-     },
-     {
-      "company": "Jinbei Electric (Hunan)",
-      "what": "Phase III flat magnet-wire expansion (due 2025) and Czech overseas plant",
-      "capacity_added": "Czech phase 1: 8,000 t/yr",
-      "timing": "2025-2026",
-      "status": "announced",
-      "capex": "not found",
-      "class": "management_projection",
-      "source": {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Plans Czech overseas base, first-phase 8,000 t",
-       "class": "hypothesis",
-       "source_type": "news",
        "date": "2025"
       }
      }
@@ -4973,21 +4812,13 @@
      "ticker": "920018",
      "country": "China",
      "makes": "Transformer magnet wire, CTC (transposed conductor), paper-insulated wire",
-     "product_revenue_share": "CTC revenue RMB 1.634bn in 2024 (hypothesis, broker report); share of total revenue not found",
+     "product_revenue_share": "[note kept private]",
      "market_cap_usd": null,
      "mentions_ai": "unknown",
      "new_to_engine": true,
      "position": "Named a national single-champion in magnet wire for transformers; UHV supplier",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Hongyuan: 2024 CTC revenue RMB 1.634bn +47.9%; supplies HV/EHV/UHV transformers",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Jinbei Electric (金杯电工)",
@@ -5003,15 +4834,7 @@
      "new_to_engine": true,
      "position": "Described by brokers as the leader in transformer flat magnet wire in China",
      "confidence": "medium",
-     "evidence": [
-      {
-       "url": "https://www.cls.cn/detail/1972840",
-       "says": "Capacity and H1 2025 revenue figures; Czech base planned",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2025"
-      }
-     ]
+     "evidence": []
     },
     {
      "name": "Furukawa Electric (owner of Essex Furukawa Magnet Wire)",
@@ -5260,7 +5083,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers (none found from permitted sources)",
+    "[note kept private]",
     "Whether Apar's Q3 FY26 CTC expansion was completed",
     "Global capacity totals and shares",
     "Korean, Taiwanese, Mexican and other Chinese listed makers (e.g. LS Cable, Tatung, Condumex, Sam Dong) not searched",
@@ -5509,7 +5332,7 @@
      "sec_filer": true,
      "makes": "UPS (incl. Tripp Lite), PDUs, busway (50% stake in Jiangsu YiNeng busway in China), switchgear",
      "mentions_ai": "yes",
-     "position": "Large cap; major UPS and busway supplier",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "evidence": [
       {
@@ -5528,7 +5351,7 @@
      "ticker": "SU",
      "exchange": "Euronext Paris",
      "makes": "UPS, busway, PDUs, switchgear",
-     "position": "Global top-tier; large cap",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "evidence": [
       {
@@ -5545,7 +5368,7 @@
      "ticker": "LR",
      "exchange": "Euronext Paris",
      "makes": "Starline track busway, rack PDUs, UPS",
-     "position": "Strong in busway/rack PDU; mid-large cap",
+     "position": "[note kept private]",
      "market_cap_usd": null,
      "evidence": [
       {
@@ -5876,7 +5699,7 @@
    "customer_investments": [],
    "not_checked": [
     "Non-US listed makers (Schneider, Legrand, ABB, Siemens, Mitsubishi Electric, Fuji Electric, Delta, LS Electric, Kehua, Kstar, Mersen) not verified: only 1 web search allowed and SEC lacks them",
-    "Market caps not found for any maker",
+    "[note kept private]",
     "Capacity by maker, price increases, long-term agreements and customer prepayments not found",
     "Hubbell, nVent and AZZ product scope not quoted from filings",
     "Vendor-level UPS/busway market shares not found",
@@ -6269,7 +6092,7 @@
     "Names/tickers of Chinese, Japanese, Korean, Indian listed makers; Nippon Kodoshi ticker and role unverified",
     "Ownership of Pucaro, Cottrell and Delfort",
     "Board prices, allocation, long-term agreements",
-    "Market caps",
+    "[note kept private]",
     "Web budget (1) used; only search snippets, none opened"
    ],
    "web_searches_used": 1,
@@ -6682,7 +6505,7 @@
    "not_checked": [
     "Web search budget (1) used; tank/radiator-specific maker lists, capacities, prices and lead times were not found",
     "SEC full-text found no filer naming transformer tank or radiator suppliers",
-    "Market caps for all makers unchecked (null)",
+    "[note kept private]",
     "Atlanta Electricals listing/ticker unverified; Hi-Tech Radiators ownership unknown",
     "Chinese, Korean, European independent tank makers not researched",
     "US independent tank fabricators (private) not identified",
@@ -6977,8 +6800,8 @@
     }
    ],
    "not_checked": [
-    "Only 1 web search was allowed and no maker pages were opened, so capacity by maker and Yunlu/AT&M market caps are unknown",
-    "Other Chinese casters (e.g. Foshan Huaxin Microlite, Zhaojing, Londian) and Indian or Korean producers were not verified",
+    "[note kept private]",
+    "[note kept private]",
     "Proterial's ownership and market share are from memory (hypothesis)",
     "Whether Proterial's India plant started in Oct 2026 is unconfirmed",
     "Yunlu's amorphous revenue share not checked"
@@ -7355,8 +7178,8 @@
     "Capacity by maker",
     "Expansions 2024-2026",
     "Maker ownership (Lapp, PPC, Seves, Hubbell)",
-    "Market caps for all public makers",
-    "Korean, Taiwanese and Indian small caps",
+    "[note kept private]",
+    "[note kept private]",
     "Shortage and price evidence",
     "Whether Chinese tickers are correct"
    ],
@@ -7555,7 +7378,7 @@
     "Ownership split of Haefely between Hubbell and Pfiffner",
     "Whether Nissin builds or resells impulse equipment",
     "Other listed makers (Chinese, Korean, Indian and European) such as Hitachi Energy in-house, Meidensha, Hyosung, LS Electric, Sieyuan, Pinggao",
-    "Capacity, expansions, lead times, pricing, market caps",
+    "[note kept private]",
     "Independent test labs (KEMA, CESI, Chinese national labs)"
    ],
    "web_searches_used": 1,
@@ -7695,9 +7518,9 @@
     },
     {
      "name": "Xinxu Copper Industry Technology (Anhui Xinxu)",
-     "status": "public",
-     "exchange": "Nasdaq",
-     "ticker": "XXC",
+     "status": "unknown",
+     "exchange": null,
+     "ticker": null,
      "sec_filer": true,
      "cik": "0001875994",
      "country": "China",
@@ -7715,7 +7538,8 @@
      "new_to_engine": true,
      "market_cap_usd": null,
      "mentions_ai": "unknown",
-     "product_revenue_share": "unknown; busbars and rods appear to be core products"
+     "product_revenue_share": "unknown; busbars and rods appear to be core products",
+     "listing_unconfirmed": "Nasdaq:XXC"
     },
     {
      "name": "Steel Dynamics",
@@ -7906,7 +7730,7 @@
    ],
    "not_checked": [
     "Capacity by maker",
-    "Market caps for new public makers",
+    "[note kept private]",
     "Mueller, KGHM, Aurubis, Hydro and Wieland not verified in SEC search",
     "Japanese, Korean, Chinese and Indian rod and busbar makers (e.g. Mitsubishi Materials, Poongsan, Hindalco, Hailiang)",
     "Lead times",
@@ -8258,7 +8082,7 @@
    "not_checked": [
     "Web budget (1 search) spent; results were market-research snippets only",
     "SEC full-text search found no 10-K/20-F/40-F filers naming CuCr, vacuum interrupter or metallized ceramic (only Powell mention of vacuum circuit breaker engineering)",
-    "No market caps found for any public maker",
+    "[note kept private]",
     "No capacity, lead-time, price or shortage data found",
     "Chinese listed makers (Wenzhou Hongfeng 300283, Zhejiang Fuda 603045) and Mitsubishi Electric, Fuji Electric, LS Electric, Maruwa, NGK Insulators not checked as CuCr or ceramic envelope makers",
     "Luvata ownership by Mitsubishi Materials not verified",
@@ -8337,19 +8161,7 @@
       }
      }
     ],
-    "expansions": [
-     {
-      "company": "Cargill",
-      "what": "Expanded production capacity said to serve grid and data center markets (product and plant not identified in the snippet)",
-      "status": "unknown",
-      "source": {
-       "url": "https://www.webull.com/news/15259996102812672",
-       "says": "July 2026 press release snippet; not opened.",
-       "class": "hypothesis",
-       "source_type": "news"
-      }
-     }
-    ],
+    "expansions": [],
     "cross_links": [],
     "parents": [
      "lpt",
@@ -8439,15 +8251,7 @@
      "status": "private",
      "country": "US",
      "makes": "Envirotemp FR3 natural ester fluid",
-     "evidence": [
-      {
-       "url": "https://www.webull.com/news/15259996102812672",
-       "says": "Cargill says expanded capacity serves grid and data center markets (snippet).",
-       "class": "hypothesis",
-       "source_type": "news",
-       "date": "2026-07"
-      }
-     ],
+     "evidence": [],
      "confidence": "medium"
     },
     {
@@ -8484,7 +8288,7 @@
     {
      "name": "Shell, Idemitsu, ENEOS, Sinopec, PetroChina Kunlun, Apar Industries, Gandhar Oil, Savita Oil",
      "status": "public",
-     "makes": "Transformer oil from my knowledge (not verified here); candidates for follow-up with tickers and market caps",
+     "makes": "[note kept private]",
      "evidence": [
       {
        "url": "https://nynas.com",
@@ -8539,7 +8343,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers",
+    "[note kept private]",
     "Asian, European and Indian public makers (Idemitsu, ENEOS, Sinopec, Apar, Gandhar, Savita) not verified",
     "Capacity by maker",
     "Ester maker ownership (MIDEL parent)",
@@ -8816,7 +8620,7 @@
     "Only 1 web search used; SEC full-text search for tap changer, epoxy laminate, silver contacts returned essentially nothing (Olin epoxy for electrical laminates, CPS copper tungsten, neither OLTC-specific)",
     "Japanese, Korean, Chinese, German-language searches not done",
     "Independent merchant suppliers of OLTC contacts and laminates (e.g. Isovolta, Von Roll, Sumitomo Bakelite, Mersen, Umicore, Heraeus) not verified",
-    "Market caps not looked up",
+    "[note kept private]",
     "Capacity, expansions, pricing, shortage evidence not found",
     "Hyosung Heavy Industries ticker from own knowledge"
    ],
@@ -9028,7 +8832,7 @@
    ],
    "not_checked": [
     "Dedicated OLTC endurance-rig builders (none found with one search)",
-    "Market caps and revenue shares for all listed names",
+    "[note kept private]",
     "Chinese listed test-equipment makers (e.g. Wuhan/Beijing instrument firms)",
     "Japanese and Korean listed test-lab or HV test-equipment firms",
     "Hubbell/Haefely link unverified in SEC",
@@ -9332,7 +9136,7 @@
    "not_checked": [
     "Web search budget used (1): returned only generic bellows suppliers; no source linking any bellows maker to interrupter makers",
     "Senior plc, Witzenmann, Nippon Pillar, Eagle Industry/NOK not verified; Chinese/Korean/Indian bellows makers not searched",
-    "Market caps not found",
+    "[note kept private]",
     "Demand, capacity, expansions, shortage evidence not found"
    ],
    "web_searches_used": 1,
@@ -9549,7 +9353,7 @@
     }
    ],
    "not_checked": [
-    "Market caps, SECO/WARWICK and PVA TePla revenue shares and tickers (unverified)",
+    "[note kept private]",
     "Japanese, Chinese, Korean, Indian and Taiwanese furnace makers, for example ULVAC, Shinko, Chugai Ro and Chinese furnace builders",
     "Interrupter makers' in-house furnace and bake-out lines",
     "Capacity, expansions, lead times, pricing, shortage evidence and demand growth",
@@ -9794,7 +9598,7 @@
    "not_checked": [
     "Elantas, Hexion, Chinese, Indian and Japanese bushing-resin makers (Japanese, Chinese, Indian listings) not verified",
     "Capacity and demand growth for bushing-grade systems not found",
-    "Market caps not looked up",
+    "[note kept private]",
     "Only one web search used and it did not name bushing resin suppliers"
    ],
    "web_searches_used": 1,
@@ -10057,7 +9861,7 @@
    "not_checked": [
     "Equipment makers for dry presses and precision grinders (e.g. Japanese and Chinese grinder makers) not researched",
     "No SEC evidence found for kiln/isostatic press sellers beyond SCI Engineered Materials and Sintx, both users",
-    "Market caps, product revenue share, capacity, lead times and expansion data not found",
+    "[note kept private]",
     "Chinese listed furnace and press makers not identified",
     "Child nodes not decomposed due to the 1-search budget"
    ],
@@ -10336,7 +10140,7 @@
     "SEC full-text found zero relevant filers for VPD, winding machines, impulse or short-circuit labs",
     "Winding machine and VPD autoclave builders not identified",
     "Public makers in Japan, Korea, China, India not individually checked (Hyundai Electric, Hyosung HI, LS Electric, TBEA, Toshiba, Voltamp, TRIL)",
-    "Capacity, demand growth, prices and market caps not found",
+    "[note kept private]",
     "Web search budget (1) used"
    ],
    "web_searches_used": 1,
@@ -10595,7 +10399,7 @@
    "not_checked": [
     "Japanese, Korean, Chinese, Indian machine builders and any listed ones (searched only once on the web)",
     "Machine lead times, prices and capacity",
-    "Market caps",
+    "[note kept private]",
     "Kuroda Precision and Mitsubishi/Fuji machinery roles unverified",
     "Burr/Alpha cutters unidentified",
     "Listed Indian/Chinese transformer core equipment makers"
@@ -10932,7 +10736,7 @@
    ],
    "not_checked": [
     "Whether any CuCr maker actually buys from the listed furnace makers",
-    "Market caps of all public makers",
+    "[note kept private]",
     "Furnace lead times, prices and order backlogs",
     "Chinese listed furnace builders (e.g. Naura-type or smaller A-share firms)",
     "Capacity and expansion data",
@@ -11350,7 +11154,7 @@
    ],
    "not_checked": [
     "No SEC filer was found naming these mill builders for electrical steel (searches returned 0 hits for Sendzimir and 20-high phrasings).",
-    "Market caps for Andritz, Danieli, MHI and others were not searched.",
+    "[note kept private]",
     "Current ownership of Primetals Technologies and Sendzimir Inc. not verified.",
     "Mill capacity and lead times: no source found.",
     "Chinese, Korean and Taiwanese mill builders not searched in local languages (only 1 web search was allowed).",
@@ -11765,7 +11569,7 @@
    ],
    "not_checked": [
     "Web budget (1 search) used on Cliffs Butler; no search for non-US makers or hot band suppliers",
-    "Market caps for all makers not retrieved",
+    "[note kept private]",
     "Whether thyssenkrupp Electrical Steel, Tata/Cogent, Aperam still produce GOES, and the ownership after any 2024-26 sale",
     "Per-maker GOES/slab capacity",
     "2030 GOES demand growth",
@@ -12144,7 +11948,7 @@
    ],
    "not_checked": [
     "Capacity, expansions, shortage and pricing evidence: none found",
-    "Market caps for all public makers (not stated by an allowed source in this pass)",
+    "[note kept private]",
     "Which listed groups actually sell Mo-Mn paste versus making it captive",
     "Japanese/Korean/Chinese-language search (web budget 1 used)",
     "Plating chemical suppliers listed from knowledge only"
@@ -12347,7 +12151,7 @@
     "No SEC filer found via full-text search (0 hits across several phrasings)",
     "No capacity, lead time, price or shortage data",
     "Tuboly-Astronic ownership, listing and current offering unverified",
-    "Product revenue shares and market caps not found"
+    "[note kept private]"
    ],
    "web_searches_used": 1,
    "depth": 1
@@ -12536,7 +12340,7 @@
    ],
    "not_checked": [
     "Whether any dedicated builder of electrotechnical or small specialty-paper machines exists (for example in Japan, China or Europe)",
-    "Market caps for all makers",
+    "[note kept private]",
     "Machine lead times and prices",
     "Which transformer-paper mills (Weidmann, Nippon Kodoshi, others) installed new machines in 2024-2026",
     "Demand growth for creped bushing paper",
@@ -13068,7 +12872,7 @@
    "not_checked": [
     "SEC full-text searches for MgO separator, colloidal silica coating and GOES MgO returned zero hits, so no filing evidence on additive suppliers.",
     "Only one web search was allowed. No maker-to-GOES link was confirmed for any listed company, so all makers are low-confidence candidates.",
-    "Market caps were not looked up (null).",
+    "[note kept private]",
     "Listing status of Tateho and Konoshima is unverified. Konoshima Chemical was not covered in the search.",
     "Chinese, Korean and Indian additive suppliers (Baosteel and POSCO captive blending, Chinese MgO and rare-earth makers) were not identified.",
     "Capacity, expansions, price or lead-time evidence was not found.",
@@ -13207,7 +13011,7 @@
    "not_checked": [
     "Equipment vendors for MgO kilns and mills (none named by any source)",
     "Whether Tateho, Konoshima and Chinese MgO makers build their own lines",
-    "Market caps of any maker",
+    "[note kept private]",
     "Capacity, expansion and lead-time data",
     "Japanese, Chinese and Korean sources, since the web budget (1) was used on one English query",
     "Exact node id of the gas-turbines mill-vendor node"
@@ -13389,7 +13193,7 @@
      "status": "public",
      "ticker": "COHR",
      "exchange": "NYSE",
-     "makes": "Industrial fibre and solid-state lasers (large cap, one line)",
+     "makes": "[note kept private]",
      "country": "US",
      "cik": "0000820318",
      "sec_filer": true,
@@ -13614,7 +13418,7 @@
     }
    ],
    "not_checked": [
-    "Market caps of all public makers (no stated source found)",
+    "[note kept private]",
     "Raycus and Han's filings (Shenzhen exchange; not reachable)",
     "Actual laser vendors used by GOES scribing system builders (Chinese and Japanese mills)",
     "Capacity by maker, expansions 2024-2026, and kW laser price trend",
@@ -13828,8 +13632,8 @@
     {
      "name": "Linde plc / Air Liquide / Air Products",
      "status": "public",
-     "exchange": "NYSE/Euronext Paris",
-     "ticker": "LIN / AI / APD",
+     "exchange": "Nasdaq",
+     "ticker": "LIN",
      "makes": "Industrial hydrogen and nitrogen gases and on-site supply",
      "evidence": [
       {
@@ -13839,7 +13643,19 @@
       }
      ],
      "confidence": "low",
-     "new_to_engine": false
+     "new_to_engine": false,
+     "other_listings": [
+      {
+       "name": "Air Liquide",
+       "listing": "Euronext Paris:AI",
+       "cik": null
+      },
+      {
+       "name": "Air Products and Chemicals",
+       "listing": "NYSE:APD",
+       "cik": "0000002969"
+      }
+     ]
     },
     {
      "name": "SECO/WARWICK S.A.",
@@ -13993,7 +13809,7 @@
    "makers_note": "none",
    "not_checked": [
     "Capacity and prices of furnace-grade refractories and elements",
-    "Market caps for all public makers (not searched)",
+    "[note kept private]",
     "Whether named refractory/element makers actually supply GOES annealing lines",
     "Kanthal current parent and listing",
     "Puyang Refractories ticker and GOES relevance",
@@ -14230,7 +14046,7 @@
     "Chinese domestic line builders (e.g. CISDI, WISDRI) and Nippon Steel Engineering not researched",
     "Vendor capacity, lead times, prices not found",
     "Primetals ownership not verified",
-    "No market caps found",
+    "[note kept private]",
     "Only 1 web search used; SEC filers do not name line vendors"
    ],
    "web_searches_used": 1,
@@ -14713,7 +14529,7 @@
    "concentration": "Base epoxy resin is concentrated among a few large producers (Olin, Westlake, Huntsman, Nan Ya, Kukdo, Japanese houses). Bushing-grade share per maker is unknown.",
    "qualified_count": "Unknown. Hitachi Energy's resin supplier was not found.",
    "not_checked": [
-    "No maker market caps found",
+    "[note kept private]",
     "No bushing-grade tonnage or capacity",
     "Hitachi Energy and other bushing makers' resin suppliers not identified",
     "Non-US makers (Japan, Korea, Taiwan, China, India) not verified beyond my knowledge",
@@ -15052,7 +14868,7 @@
    "not_checked": [
     "Only 1 web search allowed and it returned patents only; no third-party coating supplier confirmed",
     "Patent assignees not opened (snippets did not name them), so maker attribution is inference",
-    "No market caps or revenue shares found",
+    "[note kept private]",
     "No capacity, expansion, price or lead-time data for the coating itself",
     "Chinese, Japanese and Korean language searches not done",
     "SEC phrase searches for coating terms returned zero filer hits"
@@ -15488,7 +15304,7 @@
    "not_checked": [
     "Additive tonnage per tonne of GOES and total market size",
     "Which makers actually supply separator additives (no source names them; maker list is generic chemical producers, mostly hypothesis)",
-    "Market caps for all public makers (none searched)",
+    "[note kept private]",
     "Eti Maden, Sakai Chemical, Chemical Products Corp, Solvay barium-strontium status",
     "Current antimony export-control effect on prices and supply",
     "Whether steelmakers (JFE, Nippon Steel, POSCO, Baosteel) blend their own additives in-house",
@@ -15735,7 +15551,7 @@
     }
    ],
    "not_checked": [
-    "Market caps for all public makers",
+    "[note kept private]",
     "Qualitrol current parent (Fortive vs Ralliant)",
     "Numeric demand growth and capacity",
     "Chinese, Japanese, Indian listed relay and monitoring makers (e.g. NR Electric, Beijing Sifang, Toshiba, Mitsubishi Electric)",
@@ -16189,8 +16005,8 @@
    ],
    "web_searches_used": 1,
    "not_checked": [
-    "Market caps and insulator revenue share for all public makers (no exchange data reachable)",
-    "Chinese A-share, Korean, Taiwanese and Indian small-cap insulator and interrupter-ceramic makers; tickers unconfirmed",
+    "[note kept private]",
+    "[note kept private]",
     "Actual envelope suppliers to Eaton, Siemens, ABB, Schneider",
     "Capacity by maker, lead times, price and shortage evidence",
     "Pfisterer ticker and Seves/Lapp ownership",
@@ -16491,7 +16307,7 @@
    "not_checked": [
     "Web search budget (1) used; no confirmation of who now makes C4-FN/C5-FK after 3M exit",
     "Chinese, Japanese, Korean, Indian fluorochemical makers of SF6-alternative gases (e.g. Zhejiang Juhua, Dongyue, Kanto Denka, Resonac, SRF, Gujarat Fluorochemicals) not verified",
-    "Market caps not retrieved",
+    "[note kept private]",
     "SF6 producers themselves not mapped",
     "Mitsubishi Electric, Schneider, Eaton, Toshiba SF6-free offerings not verified",
     "Capacity, expansions, prices, long-term agreements not found"
@@ -16603,14 +16419,8 @@
      "product": "unverified",
      "listing": "SSE STAR:688102",
      "market_cap_usd": null,
-     "corrections": "The only source is a 10jqka aggregator page (hypothesis class, correctly marked). It is a Chinese filer outside SEC search. Chromium powder is probably captive for CuCr; need the company annual report to confirm it is sold or used.",
-     "product_evidence": {
-      "url": "https://basic.10jqka.com.cn/688102/operate.html",
-      "says": "Aggregator page listing chromium powder as a core product, [withheld] t output.",
-      "class": "hypothesis",
-      "source_type": "web_snippet",
-      "date": "2026-12"
-     }
+     "corrections": "[note kept private]",
+     "product_evidence": null
     },
     {
      "node_id": "cr-powder",
@@ -16817,12 +16627,7 @@
      "listing": "SSE:600019",
      "market_cap_usd": null,
      "corrections": "Same: a steelmaker that uses scribing lines, not a laser machine seller. The cited Chinese search snippet mentions Baosteel as a silicon-steel maker only.",
-     "product_evidence": {
-      "url": "https://epaper.cs.com.cn/zgzqb/images/2026-06/24/B034/zqB03424.pdf",
-      "says": "Lists silicon-steel makers; no scribing equipment detail.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "goes-domain-refinement-lasers",
@@ -16832,12 +16637,7 @@
      "listing": "SZSE:002008 (not re-verified)",
      "market_cap_usd": null,
      "corrections": "The source is a generic laser brand ranking with no silicon-steel scribing mention. It is a plausible seller of industrial laser systems, but no GOES scribing evidence.",
-     "product_evidence": {
-      "url": "https://finance.ifeng.com/c/8s1sPlz8kGK",
-      "says": "Generic laser brand ranking; no silicon-steel scribing.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     }
+     "product_evidence": null
     },
     {
      "node_id": "pet-spunbond-lines",
@@ -16930,7 +16730,7 @@
       "source_type": "sec_filing",
       "date": "2026-11-12"
      },
-     "corrections": "Market cap not found; compute only from a stated figure. Offering terms ($49.00, share counts) were not checked in this pass.",
+     "corrections": "[note kept private]",
      "class_corrections": []
     },
     {
@@ -17119,12 +16919,7 @@
      "product": "unverified",
      "listing": "KRX:267260",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.barchart.com/story/news/627111/hd-hyundai-electric-expands-u-s-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market",
-      "says": "Second US plant groundbreaking, completion April 2027 (press release repost).",
-      "class": "hypothesis",
-      "source_type": "news"
-     },
+     "product_evidence": null,
      "corrections": "The proposer's class management_projection is too generous: an aggregator repost is hypothesis. The April 2027 completion is a plan. Already known to the engine under another name.",
      "class_corrections": [
       "management_projection -> hypothesis (aggregator repost, not the primary release)"
@@ -17498,12 +17293,7 @@
      "product": "unverified",
      "listing": "SSE:601877 (from knowledge)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.cls.cn/detail/2317507",
-      "says": "Not opened.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "class_corrections": []
     },
     {
@@ -17513,12 +17303,7 @@
      "product": "unverified",
      "listing": "SZSE:002350 (from knowledge)",
      "market_cap_usd": null,
-     "product_evidence": {
-      "url": "https://www.cls.cn/detail/2317507",
-      "says": "Not opened.",
-      "class": "hypothesis",
-      "source_type": "web_snippet"
-     },
+     "product_evidence": null,
      "class_corrections": []
     },
     {
@@ -17691,7 +17476,7 @@
      "name": "Dalian Insulator Group",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "corrections": "Aggregator snippet only; ticker [withheld] unverified.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/industrial-insulator-market",
       "says": "Snippet mentions Dalian Insulator as composite producer.",
@@ -17705,7 +17490,7 @@
      "name": "China XD Electric",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "corrections": "Aggregator snippet only; listing as SSE:601179 unverified (may be China XD Electric [withheld], fine, but no primary source).",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/industrial-insulator-market",
       "says": "Snippet names China XD Group in UHVDC bushing supply.",
@@ -17719,7 +17504,7 @@
      "name": "Pinggao Electric",
      "verdict": "keep_flagged",
      "product": "unverified",
-     "corrections": "Aggregator snippet only; SSE:600312 unverified by source.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.mordorintelligence.com/industry-reports/industrial-insulator-market",
       "says": "Snippet names Pinggao Group in UHVDC supply.",
@@ -17764,7 +17549,7 @@
      "name": "Xinxu Copper Industry Technology (Anhui Xinxu)",
      "verdict": "keep",
      "product": "confirmed",
-     "corrections": "Product confirmed by re-reading the 20-F (T2 copper busbars, tin-plated bars). Listing Nasdaq:XXC taken from the filing index but current listing status and market cap not verified; micro-cap foreign filer.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1875994/000121390025111691/ea0265744-20f_xinxu.htm",
       "says": "Our product portfolio is currently composed of T2 copper busbars, T2 copper rods, electrolytic copper, and aluminum bars.",
@@ -18311,7 +18096,7 @@
      "product": "unverified",
      "listing": "SZSE:002270",
      "market_cap_usd": null,
-     "corrections": "OLTC maker plausible; the aggregator page does not show in-house component machining.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://directindustry.com/prod/huaming-power-equipment-co-ltd/product-236850-2390053.html",
       "says": "Lists on-load tap changers",
@@ -18615,7 +18400,7 @@
      "product": "confirmed",
      "listing": "NYSE:HUN",
      "market_cap_usd": null,
-     "corrections": "The 10-K quote was re-checked in the filing text and matches. It states supply of insulating materials for insulators and bushings. Market cap not found from a permitted source.",
+     "corrections": "[note kept private]",
      "product_evidence": {
       "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/hun20251231_10k.htm",
       "says": "We are a leading global supplier of insulating materials for motors, generators, switchgears, distribution and instrument transformers, and insulators and bushings for electrical power applications.",
@@ -18760,12 +18545,8 @@
      "product": "unverified",
      "listing": "Subsidiary of Hitachi TSE:6501; not separately listed",
      "market_cap_usd": null,
-     "corrections": "Uses VPD and test halls in-house for its own transformers. That makes it a user, not a seller of this equipment or process. The only source is an aggregator page.",
-     "product_evidence": {
-      "url": "https://energy-solutions.co/supply-chain/grid-equipment/transformer-test-bay-capacity-and-delays",
-      "says": "Ludvika test hall expansion (aggregator snippet)",
-      "class": "hypothesis"
-     },
+     "corrections": "[note kept private]",
+     "product_evidence": null,
      "agreements": []
     },
     {
@@ -20095,7 +19876,7 @@
      "class_corrections": [
       "Vaisala OPT100 / hydrogen+moisture sensor claim stays hypothesis (snippet unopened)"
      ],
-     "corrections": "Product-level claim (OPT100 DGA monitor) not confirmed by a primary source I could read; competitor mention in a US filing is indirect. Market cap null."
+     "corrections": "[note kept private]"
     },
     {
      "node_id": "ceramic-porcelain",
@@ -20467,11 +20248,11 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Powell builds the medium-voltage switchgear lineups and prefabricated power control rooms (a switchgear room built in a factory and shipped as a module) that take utility-voltage power into industrial sites and data centers. It is a mid-cap whose revenue is almost entirely this kind of gear, so data center demand moves earnings directly. The map record cites a data center mega-order above [withheld] in April 2026 (company release, not opened here).",
+    "why": "[note kept private]",
     "constraint_evidence": "The FY2026 10-K (filed 2026-11-17) lists its principal products as power control rooms, e-houses, traditional and arc-resistant distribution switchgear, medium-voltage circuit breakers, motor control centers and bus duct. Its forward-looking statement defines 'mega' orders as above $50M and cites data center demand. Evidence class: verified for the product; the April 2026 $400M order is hypothesis until the 8-K or release is read. Constraint is custom engineered-to-order capacity and long lead times, not a single scarce material. No backlog figure was extracted from the 10-K in this pass.",
     "evidence_strength": "strong",
     "market_cap_usd": null,
-    "market_cap_source": "none found; no stated market capitalization read",
+    "market_cap_source": "[note kept private]",
     "market_cap_date": "",
     "primary_sources": [
      "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm (10-K, 2026-11-17, products list, verified)"
@@ -20480,7 +20261,7 @@
      "FY2026 backlog and data center share of backlog",
      "Capacity expansion and book-to-bill",
      "Margin trend and tariff exposure",
-     "Current market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20506,7 +20287,7 @@
      "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/fps-20260930.htm (10-Q, 2026-11-12)"
     ],
     "open_questions": [
-     "Market cap and recent IPO lock-up dates",
+     "[note kept private]",
      "Share of revenue from data centers and customer concentration",
      "Where core steel and core cutting come from (supplier concentration)",
      "Debt and sponsor ownership"
@@ -20523,7 +20304,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "AMSC, historically a grid power-electronics company, bought Comtrafo, a Brazilian maker of large power and distribution transformers, giving a small-cap an actual transformer factory in a market with multi-year lead times. Transformers are now a new, material revenue line, but the company is not a pure play and must show Comtrafo can sell into the US.",
+    "why": "[note kept private]",
     "constraint_evidence": "10-Q for the quarter ended 2026-09-30 (filed 2026-11-04) describes Comtrafo as a Brazil-based manufacturer of large power and distribution transformers, acquired under a Stock Exchange Agreement dated 2025-12-05. Verified for the product and acquisition. Capacity, voltage ratings and export qualification not extracted. Shortage context (lead times up to four years) is hypothesis from the map.",
     "evidence_strength": "moderate",
     "market_cap_usd": null,
@@ -20536,7 +20317,7 @@
      "Comtrafo revenue, order backlog and capacity",
      "Can Comtrafo products be qualified for US utilities and data centers",
      "Purchase price and dilution",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20562,7 +20343,7 @@
      "Transformer oil volume and price vs. other naphthenic uses",
      "Leverage and renewable diesel project dominating the equity story",
      "Any qualification by transformer OEMs",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20575,7 +20356,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Owns one of the few naphthenic lubricant refineries in North America, a possible transformer-oil feedstock source. A micro-cap partnership with a refinery whose output is only partly electrical grade; the link to transformer oil is plausible but unconfirmed.",
+    "why": "[note kept private]",
     "constraint_evidence": "FY2025 10-K (2026-02-23): owns one naphthenic lubricants refinery in Smackover, Arkansas with capacity of 7,700 barrels per day. Verified for the refinery and capacity. No filing text read tying it to transformer oil (hypothesis).",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -20587,7 +20368,7 @@
     "open_questions": [
      "Share of Smackover output sold as transformer oil",
      "Debt and distribution status",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20612,7 +20393,7 @@
     "open_questions": [
      "Customers (data center or grid vs. general industry)",
      "Liquidity and governance of a very small Nasdaq listing",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20625,7 +20406,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "A mid-cap dry-type transformer maker (Guelph, Mexico) with a data center push; dry-type units step power down inside buildings and are a core data center component. Evidence this pass is only the map record, not a filing.",
+    "why": "[note kept private]",
     "constraint_evidence": "None primary read this pass; no SEC filings exist (Canadian filer on SEDAR). Hypothesis from the map record only. Needs the annual report and MD&A.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -20638,7 +20419,7 @@
      "Data center share of sales and backlog",
      "Capacity additions",
      "Lead times",
-     "Market cap"
+     "[note kept private]"
     ]
    },
    {
@@ -20651,7 +20432,7 @@
     ],
     "parent": "",
     "new_to_engine": true,
-    "why": "Continuously transposed cable (CTC) is the specialized braided copper conductor used in transformer windings, made by only a handful of specialists; Apar is one and is reported to be tripling CTC capacity. It is mid-cap with the conductors segment a material part of revenue, and also sells transformer oil.",
+    "why": "[note kept private]",
     "constraint_evidence": "Map record names Apar among a small CTC specialist group and notes tripling capacity (hypothesis). No primary source read this pass. Needs annual report segment data.",
     "evidence_strength": "weak",
     "market_cap_usd": null,
@@ -20663,7 +20444,7 @@
     "open_questions": [
      "CTC revenue share and export mix",
      "Capacity expansion timing and customers (Hitachi Energy, Siemens Energy?)",
-     "Market cap"
+     "[note kept private]"
     ]
    }
   ],
@@ -20697,7 +20478,7 @@
   "rejected": [
    {
     "name": "Eaton, Hubbell, GE Vernova, ABB, Siemens, Siemens Energy, Schneider, Hitachi, Mitsubishi Electric, Vertiv, nVent",
-    "why": "Large caps where this chain is a minor share of revenue; Hubbell already on the engine's list for this chain."
+    "why": "[note kept private]"
    },
    {
     "name": "Hyosung Heavy, HD Hyundai Electric, LS Electric, Iljin, TBEA, Sieyuan, China XD, CG Power, Hitachi Energy India, TARIL",
@@ -20748,10 +20529,10 @@
    "The binding constraints are finished-equipment capacity (large power and distribution transformers, MV switchgear), not the upstream sub-parts. For nearly every node mapped upstream (alumina powder, brazing and sintering furnaces, spunbond lines, kilns, lasers, cold-rolling mills, epoxy) the pass found no shortage evidence, and several (lasers, epoxy) show overcapacity and price pressure.",
    "SEC filings confirm integrated US data-center electrical makers: Forgent (10-K, FY ended June 2026) says it makes MV switchgear and dry-type transformers in-house to offer short lead times, and Powell (10-K filed 2026-11-17) lists PCRs, e-houses, arc-resistant switchgear and MV breakers; both are new to the engine and not on the earlier shortlist.",
    "Vertical integration is the differentiator: companies that make both transformers and switchgear in-house (Forgent) can quote shorter lead times than integrators that buy transformers, which links the dist-xfmr and mv-switchgear nodes.",
-   "Large power transformer capacity is held mostly by non-US listed makers (Korean, Japanese, European, Chinese, Indian) with no SEC filings; public-company coverage of lpt through EDGAR alone is thin, so exchange filings are needed. Only AMSC (via Comtrafo, Brazil) offers a small-cap US-listed transformer maker found here.",
+   "[note kept private]",
    "Naphthenic transformer oil is a niche inside refiners: Calumet and Martin Midstream (Smackover, 7,700 bpd) are the US-listed makers found, but transformer oil is a small part of their output and the filings do not quantify it.",
    "Copper bar and busbar stock appears unconstrained as a part; the only dedicated public maker found by SEC search is Xinxu (tiny Nasdaq-listed Chinese filer), and the exposure is copper price, not scarcity.",
-   "Not checked: web search budget unused and no market caps read, so all market caps are null and shortage claims from the map (Wood Mackenzie deficits, Hitachi pressboard doubling, amorphous lead times) remain hypothesis.",
+   "[note kept private]",
    "Cross-links: busbar/switchgear parts share copper and silver inputs with the vacuum interrupter chain nodes (cu-cr-contact, Baoguang), and vacuum furnace makers (PVA TePla, SECO/WARWICK, ALD/AMG) also appear in the gas-turbine and aero-engine chains' LMC furnace nodes, competing for the same furnace capacity."
   ]
  },
